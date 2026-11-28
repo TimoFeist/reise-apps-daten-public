@@ -130,6 +130,10 @@ Je Land eine Liste `{"art": "warnung|do|dont|gesetz|fakt", "de": "…", "city": 
 * Die Übersetzungsdateien gehen mit `website/verteilen.sh` im App-Projekt nach localappfinder.uk/kunde/<sprache>.json. Nach neuen Übersetzungen also einmal verteilen.
 * Pflege-Modus: Bei jedem neu abgerufenen Land die Landeskunde mitprüfen (Gesetze ändern sich), Länder ohne Einträge ergänzen, danach fehlende Übersetzungen nachziehen.
 
+## Wetter (Durchschnitt je Monat)
+
+`python3 tools/klima.py` holt für jede Hauptstadt (Koordinaten aus Wikidata, CC0) und jede Stadt mit Koordinaten (`info/stadt-koordinaten.json`) die Tageswerte 2011 bis 2025 von NASA POWER (power.larc.nasa.gov) und rechnet je Monat: `hi`/`lo` mittlere Tageshöchst- und Tiefsttemperatur in °C, `mm` Niederschlag im Monat, `rt` Tage mit mindestens 1 mm. Ergebnis `info/klima.json`; ohne Schalter nur neue oder verschobene Orte, `--alle` rechnet alles neu (etwa einmal im Jahr, dann `VON`/`BIS` anpassen). `merge_raw.py` setzt daraus `info.klima` (mit `ort` und `ll` für das aktuelle Wetter) und `cities[].klima`. Das aktuelle Wetter holt die App selbst live von Open-Meteo.
+
 ## Regeln
 
 * Nichts erfinden. Jede App braucht eine Quelle (`src`).
