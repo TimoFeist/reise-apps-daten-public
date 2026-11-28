@@ -8,6 +8,11 @@ Läuft von Hand (python3 info/wikidata.py), das Ergebnis wird mit eingecheckt.
 merge_raw.py übernimmt es dann als "info" in data.json.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
+try:
+    import pycountry  # aktuelle ISO-4217-Liste; fehlt das Paket, wird nicht gefiltert
+    ISO4217 = {c.alpha_3 for c in pycountry.currencies}
+except ImportError:
+    ISO4217 = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "wikidata.json")
@@ -37,6 +42,7 @@ SELECT ?iso ?v ?name WHERE {
   FILTER NOT EXISTS { ?st pq:P582 ?end }
   ?cur wdt:P498 ?v.
   OPTIONAL { ?cur rdfs:label ?name. FILTER(LANG(?name) = "de") }
+  OPTIONAL { ?cur rdfs:label ?name_en. FILTER(LANG(?name_en) = "en") }
 }""",
     "drive": """
 SELECT ?iso ?v WHERE {
@@ -125,8 +131,9 @@ def main():
                 if field == "frequency" and n in (50, 60):
                     add(iso, "hz", int(n), True)
             elif field == "currency":
-                if re.fullmatch(r"[A-Z]{3}", v):
-                    name = r.get("name", {}).get("value", "")
+                # Nur gültige ISO-4217-Codes: Wikidata führt teils abgelöste Währungen ohne Enddatum (z. B. BOP, GWP)
+                if re.fullmatch(r"[A-Z]{3}", v) and (ISO4217 is None or v in ISO4217):
+                    name = r.get("name", {}).get("value", "") or r.get("name_en", {}).get("value", "")
                     d = info.setdefault(iso.upper(), {})
                     cur = d.setdefault("currency", [])
                     if all(c["code"] != v for c in cur):
