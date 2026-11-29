@@ -10,13 +10,13 @@
   {
    "name": "HOP Bahamas",
    "cat": "taxi",
-   "pkg": "",
+   "pkg": "com.hopbahamas.rider",
    "ess": false,
    "note": "Fahrten mit Festpreis vorbuchen, Kartenzahlung",
    "city": "Nassau",
-   "use": "limited",
-   "req": "Nur iPhone und Web, keine geprüfte Android-App",
-   "src": "https://www.bento.travel/bahamas/ride-hailing"
+   "use": "ok",
+   "req": "",
+   "src": "https://hopbahamas.com/"
   },
   {
    "name": "Aqua Rides Passenger",
@@ -121,6 +121,88 @@
    "url": "https://www.bahamasweather.org.bs",
    "nostore": true,
    "src": "https://www.bahamasweather.org.bs"
+  },
+  {
+   "name": "Tribur",
+   "cat": "taxi",
+   "pkg": "tribur.taxi.bahamas.passenger",
+   "note": "Taxi-App für Nassau, Freeport, Abaco und Eleuthera",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=tribur.taxi.bahamas.passenger"
+  },
+  {
+   "name": "Exempt",
+   "cat": "entry",
+   "pkg": "com.myexempt",
+   "note": "Zollerklärung für die Einreise vorab digital abgeben",
+   "use": "ok",
+   "src": "https://www.bahamascustoms.gov.bs/"
+  },
+  {
+   "name": "Atlantis Bahamas",
+   "cat": "tourism",
+   "pkg": "com.atlantisbahamas.android",
+   "note": "Resort-App mit Karte, Aktivitäten und Reservierungen",
+   "city": "Paradise Island",
+   "use": "limited",
+   "req": "Vor allem für Gäste und Tagesbesucher des Resorts",
+   "src": "https://play.google.com/store/apps/details?id=com.atlantisbahamas.android"
+  },
+  {
+   "name": "Experience Baha Mar",
+   "cat": "tourism",
+   "pkg": "com.experience.bahamar",
+   "note": "Resort-App für Baha Mar mit Karte und Angeboten",
+   "city": "Nassau",
+   "use": "limited",
+   "req": "Vor allem für Gäste des Resorts",
+   "src": "https://play.google.com/store/apps/details?id=com.experience.bahamar"
+  },
+  {
+   "name": "The Out Islands of The Bahamas",
+   "cat": "tourism",
+   "note": "Offizielle Seite für Exumas, Abacos, Eleuthera und mehr",
+   "use": "ok",
+   "url": "https://www.myoutislands.com/",
+   "nostore": true,
+   "src": "https://www.myoutislands.com/"
+  },
+  {
+   "name": "Grand Bahama Island",
+   "cat": "tourism",
+   "note": "Offizieller Reiseführer für Freeport und Grand Bahama",
+   "city": "Freeport",
+   "use": "ok",
+   "url": "https://www.grandbahamavacations.com/",
+   "nostore": true,
+   "src": "https://www.grandbahamavacations.com/"
+  },
+  {
+   "name": "Western Air",
+   "cat": "flights",
+   "note": "Inlandsflüge ab Nassau, Buchung auf der Webseite",
+   "use": "ok",
+   "url": "https://www.westernairbahamas.com/",
+   "nostore": true,
+   "src": "https://www.westernairbahamas.com/"
+  },
+  {
+   "name": "Kanoo",
+   "cat": "payment",
+   "pkg": "com.caribpay.kanoo",
+   "note": "Bahamaisches Wallet für Zahlungen bei Händlern",
+   "use": "limited",
+   "req": "Verifizierung nötig, Nutzung für Besucher nicht belegt",
+   "src": "https://www.kanoopays.com/"
+  },
+  {
+   "name": "SunCash",
+   "cat": "payment",
+   "pkg": "com.pyx.suncashcustomer",
+   "note": "Lizenziertes Wallet für Zahlungen und Überweisungen",
+   "use": "limited",
+   "req": "Verifizierung nötig, Nutzung für Besucher nicht belegt",
+   "src": "https://www.mysuncash.com/"
   }
  ]
 }
