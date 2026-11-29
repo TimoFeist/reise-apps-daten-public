@@ -157,6 +157,92 @@
    "note": "Fahrplan und Infos zum Regionalzug TER Dakar",
    "use": "ok",
    "src": "https://seter.sn/"
+  },
+  {
+   "name": "KAI nu dem",
+   "cat": "taxi",
+   "pkg": "sn.kai",
+   "note": "Taxi und Fahrer in Dakar und in die Regionen",
+   "use": "ok",
+   "src": "https://kai.sn/"
+  },
+  {
+   "name": "Allo Dakar H24",
+   "cat": "taxi",
+   "pkg": "sn.allodakarh24.app",
+   "note": "Fahrdienst mit Festpreis, Zahlung auch per Wave",
+   "city": "Dakar",
+   "use": "ok",
+   "src": "https://allodakarh24.sn/"
+  },
+  {
+   "name": "CETUD Mobilités",
+   "cat": "transit",
+   "pkg": "sn.cetud.move",
+   "note": "Offizieller Routenplaner für Bus, BRT, TER und AFTU",
+   "city": "Dakar",
+   "use": "ok",
+   "src": "https://www.cetud.sn"
+  },
+  {
+   "name": "Dakar Food Delivery",
+   "cat": "delivery",
+   "pkg": "com.dakar.food.delivery",
+   "note": "Essen von Restaurants in Dakar liefern lassen",
+   "city": "Dakar",
+   "use": "ok",
+   "src": "https://dakarfooddelivery.com/"
+  },
+  {
+   "name": "Bring Me Sénégal",
+   "cat": "delivery",
+   "pkg": "com.angularfirebase.bringme",
+   "note": "Lebensmittel und Restaurantessen, Lieferung Tag und Nacht",
+   "use": "ok",
+   "src": "https://www.bringme.sn"
+  },
+  {
+   "name": "Mixx Sénégal",
+   "cat": "payment",
+   "pkg": "sn.free.app",
+   "note": "Mobile Money von Yas: Überweisen und per QR zahlen",
+   "use": "no",
+   "req": "Senegalesische Yas-SIM nötig",
+   "src": "https://www.yas.sn/"
+  },
+  {
+   "name": "Sunu autoroute",
+   "cat": "misc",
+   "pkg": "com.sunuautoroute",
+   "note": "Mautautobahn Dakar bis AIBD: Preise und Rapido-Karte",
+   "use": "ok",
+   "src": "https://www.autoroutedelavenir.sn/"
+  },
+  {
+   "name": "Dakar Aeroport",
+   "cat": "flights",
+   "pkg": "com.dakaraeroport.dakaraeroport",
+   "note": "Flughafen Dakar AIBD: Flugstatus und Infos",
+   "use": "ok",
+   "src": "https://www.dakaraeroport.com/en/"
+  },
+  {
+   "name": "Batobi (COSAMA)",
+   "cat": "rail",
+   "note": "Fährtickets Dakar nach Ziguinchor online kaufen",
+   "use": "ok",
+   "url": "https://batobi.sn/",
+   "nostore": true,
+   "src": "https://www.cosama.sn/"
+  },
+  {
+   "name": "Air Sénégal",
+   "cat": "flights",
+   "note": "Nationale Airline: Buchung und Check-in nur im Web",
+   "use": "ok",
+   "url": "https://flyairsenegal.com/",
+   "nostore": true,
+   "src": "https://flyairsenegal.com/"
   }
  ]
 }

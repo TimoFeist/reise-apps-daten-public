@@ -147,6 +147,41 @@
    "url": "https://anrpts.gov.mr/visa/requestvisa",
    "nostore": true,
    "src": "https://www.auswaertiges-amt.de/de/service/laender/mauretanien-node/mauretaniensicherheit-219190"
+  },
+  {
+   "name": "Sedad",
+   "cat": "payment",
+   "pkg": "mr.digi.sedad",
+   "note": "Verbreitete Wallet der Bank BMI, Zahlen per Code",
+   "use": "no",
+   "req": "Mauretanische Nummer und Ausweis nötig",
+   "src": "https://play.google.com/store/apps/details?id=mr.digi.sedad"
+  },
+  {
+   "name": "Moov Money",
+   "cat": "payment",
+   "pkg": "net.moovmoney.moovmoney",
+   "note": "Mobiles Geld von Moov Mauritel",
+   "use": "no",
+   "req": "SIM von Moov Mauritel nötig",
+   "src": "https://play.google.com/store/apps/details?id=net.moovmoney.moovmoney"
+  },
+  {
+   "name": "GazaPay",
+   "cat": "payment",
+   "pkg": "mr.next.gazapay",
+   "note": "Lokale Wallet für Überweisung und Bezahlen",
+   "use": "no",
+   "req": "Mauretanische Nummer und Ausweis nötig",
+   "src": "https://play.google.com/store/apps/details?id=mr.next.gazapay"
+  },
+  {
+   "name": "Diaango TRANSPORTS",
+   "cat": "taxi",
+   "pkg": "org.wafr.transports",
+   "note": "Fahrten, Flughafentransfer und Mitfahrten buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=org.wafr.transports"
   }
  ]
 }

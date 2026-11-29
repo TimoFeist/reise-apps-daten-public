@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-29 11:14",
+ "version": "2026-11-29 12:23",
  "categories": [
   {
    "id": "entry",
@@ -31956,6 +31956,80 @@
      "url": "https://www.publictransport.com.mt/en/tallinja-bike",
      "nostore": true,
      "src": "https://www.publictransport.com.mt/en/tallinja-bike"
+    },
+    {
+     "name": "Moovit",
+     "cat": "transit",
+     "pkg": "com.tranzmate",
+     "note": "Routenplaner für die Busse auf Malta und Gozo",
+     "src": "https://play.google.com/store/apps/details?id=com.tranzmate",
+     "ios": 498477945,
+     "ic": "pKE_kPsExlHJ3q68oDr4sMdhRoskymtTGak4QaS_TXVrdOXq5uANlza3UGnG94vzslF45crK3NcbWFMC7obNMw"
+    },
+    {
+     "name": "Virtu Ferries",
+     "cat": "rail",
+     "pkg": "com.virtuferries.mobile",
+     "note": "Schnellfähre Malta nach Sizilien, Tickets und Fahrplan",
+     "src": "https://www.virtuferries.com/"
+    },
+    {
+     "name": "Malta Taxi",
+     "cat": "taxi",
+     "pkg": "com.malta.taxi.app",
+     "note": "Offizielle App der weißen Taxis (Taxiverband)",
+     "src": "https://play.google.com/store/apps/details?id=com.malta.taxi.app"
+    },
+    {
+     "name": "KM Malta Airlines",
+     "cat": "flights",
+     "pkg": "com.maltairlines",
+     "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
+     "src": "https://www.kmmaltairlines.com/"
+    },
+    {
+     "name": "eXplore Malta",
+     "cat": "tourism",
+     "pkg": "com.museumsensevisitorapp.exploremalta",
+     "note": "Staatliche Besucher-App zu Museen und Sehenswürdigkeiten",
+     "src": "https://culture.gov.mt/explore-malta/"
+    },
+    {
+     "name": "Lidl Plus",
+     "cat": "shopping",
+     "pkg": "com.lidl.eci.lidlplus",
+     "note": "Lidl Malta: Angebote, Coupons, Filialen und Zeiten",
+     "src": "https://www.lidl.com.mt/",
+     "ios": 1238611143,
+     "ic": "ku44WH37gEmpMA8wUGWey6LNB2lKGMvgZvHKKdA_jeXYAoVNl91rXvXCOoGxmuxJqMCX0pEhDR3gu5Jp43mPuA"
+    },
+    {
+     "name": "Welbee's",
+     "cat": "shopping",
+     "pkg": "io.loyale.welbees",
+     "note": "Supermarktkette: Angebote, Filialen, Bonuspunkte",
+     "src": "https://play.google.com/store/apps/details?id=io.loyale.welbees"
+    },
+    {
+     "name": "PAVI PAMA",
+     "cat": "shopping",
+     "pkg": "com.pggroup.pavipama",
+     "note": "Große Supermärkte PAVI und PAMA: Angebote, Bonus",
+     "src": "https://play.google.com/store/apps/details?id=com.pggroup.pavipama"
+    },
+    {
+     "name": "Greens Supermarket",
+     "cat": "shopping",
+     "pkg": "com.green.supermarket",
+     "note": "Supermarkt mit Onlinebestellung und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.green.supermarket"
+    },
+    {
+     "name": "ShowsHappening",
+     "cat": "misc",
+     "pkg": "com.iu.shows_happening",
+     "note": "Maltesisches Ticketportal für Konzerte und Events",
+     "src": "https://play.google.com/store/apps/details?id=com.iu.shows_happening"
     }
    ],
    "cities": [
@@ -31973,6 +32047,13 @@
        "ios": 6466782863,
        "pkg": "mt.gov.eventsingozo",
        "ic": "CJbL6GFbFNwB3MDac91caCZK6TtgTnKE8d0tOk8O6DVpujzDJQ2Mw7WSsJLcaz5ln8sawa2Ha05YQoAa2BtCVg"
+      },
+      {
+       "name": "Experience Gozo",
+       "cat": "tourism",
+       "pkg": "com.outdooractive.gozo",
+       "note": "Offizielle Wander- und Tourenkarten für Gozo",
+       "src": "https://play.google.com/store/apps/details?id=com.outdooractive.gozo"
       }
      ],
      "ll": [
@@ -59269,9 +59350,110 @@
      "src": "https://flouci.com/fr",
      "ic": "7mMIDBQ-DsWB5GZluLfTwMXROjPTiJDS1LyQDPKRS8G20dW3LD8GGTU68FZ1hhbwM7-5jqe5QNMiDjQrIoDV",
      "ios": 1486786024
+    },
+    {
+     "name": "E-Taxi",
+     "cat": "taxi",
+     "pkg": "tn.etaxi.client",
+     "note": "Taxi sofort oder vorab bestellen, auch zum Flughafen",
+     "src": "https://www.etaxi.tn/fr"
+    },
+    {
+     "name": "Wassalni",
+     "cat": "taxi",
+     "pkg": "com.transportor.taxi.wassalni",
+     "note": "Tunesische Taxi-App mit festen Preisen",
+     "src": "https://play.google.com/store/apps/details?id=com.transportor.taxi.wassalni"
+    },
+    {
+     "name": "MenuTium",
+     "cat": "delivery",
+     "pkg": "project.iobird.menutium",
+     "note": "Essen von Restaurants nach Hause liefern lassen",
+     "src": "https://play.google.com/store/apps/details?id=project.iobird.menutium"
+    },
+    {
+     "name": "ZigZag Delivery",
+     "cat": "delivery",
+     "pkg": "com.zigzag.delivery",
+     "note": "Tunesischer Essenslieferdienst lokaler Restaurants",
+     "src": "https://zigzag-delivery.com/"
+    },
+    {
+     "name": "mymg.tn",
+     "cat": "shopping",
+     "pkg": "com.magasingeneral.mymg",
+     "note": "Magasin Général: Prospekte, Angebote und Treuepunkte",
+     "src": "https://mymg.tn/"
+    },
+    {
+     "name": "Monoprix Tunisie",
+     "cat": "shopping",
+     "pkg": "com.apeiron.monoprix",
+     "note": "Supermarktkette: online einkaufen und Angebote",
+     "src": "https://monoprix.tn"
+    },
+    {
+     "name": "Carrefour Tunisie",
+     "cat": "shopping",
+     "pkg": "io.mintit.carrefourTunisie",
+     "note": "Carrefour: Prospekte, Einkaufsliste und Treuekarte",
+     "src": "https://www.carrefour.tn/"
+    },
+    {
+     "name": "Magasins Aziza",
+     "cat": "shopping",
+     "pkg": "tn.aziza.app",
+     "note": "Discounter Aziza: Angebote und Filialsuche",
+     "src": "https://aziza.tn/"
+    },
+    {
+     "name": "SNCFT",
+     "cat": "rail",
+     "note": "Staatsbahn im Web: Fahrpläne und Zugverfolgung, keine App",
+     "url": "https://www.sncft.com.tn/",
+     "nostore": true,
+     "src": "https://www.sncft.com.tn/"
     }
    ],
    "cities": [
+    {
+     "name": "Sfax",
+     "match": [
+      "Sfax"
+     ],
+     "apps": [
+      {
+       "name": "Inno",
+       "cat": "taxi",
+       "pkg": "tn.innocustomer.android",
+       "note": "Taxi in Sfax bestellen, Preis selbst vorschlagen",
+       "src": "https://play.google.com/store/apps/details?id=tn.innocustomer.android"
+      },
+      {
+       "name": "SONO_TRACKing",
+       "cat": "rail",
+       "pkg": "com.emkatech.sonotrak_mobile_app",
+       "note": "Fähre Sfax nach Kerkennah: Abfahrten und Schiffsposition",
+       "src": "https://play.google.com/store/apps/details?id=com.emkatech.sonotrak_mobile_app"
+      }
+     ]
+    },
+    {
+     "name": "Sousse",
+     "match": [
+      "Sousse"
+     ],
+     "apps": [
+      {
+       "name": "Thunder Express",
+       "cat": "delivery",
+       "pkg": "io.thunder.express.tn",
+       "note": "Essen liefern und TGO-Taxi in Sousse und Monastir",
+       "src": "https://thunder-express.com/"
+      }
+     ]
+    },
     {
      "name": "Tunis",
      "match": [
@@ -71750,6 +71932,27 @@
      "src": "https://www.aruba.com/us/plan-your-visit/tips-for-visitors/aruparking",
      "ic": "LWYVEbTvE2NCpiQgXRaLlMUg4pYNjRiLALFQixiq3kKqMqK6PUQNJjKoXXOWZp1nLIeigILKFTFm8FKxapBt",
      "ios": 1481997388
+    },
+    {
+     "name": "LYNX",
+     "cat": "taxi",
+     "pkg": "aw.nebula.lynx",
+     "note": "Lizenziertes Taxi zum amtlichen Tarif ohne Gebühr",
+     "src": "https://www.aruba.com/us/explore/lynx-aruba-taxi-driver"
+    },
+    {
+     "name": "Aruba Smart Map",
+     "cat": "maps",
+     "pkg": "com.arubasmartmap.aruba_smart_map",
+     "note": "Offlinekarte der Insel mit Stränden und Restaurants",
+     "src": "https://arubasmartmap.com/"
+    },
+    {
+     "name": "Super Food Plaza Aruba",
+     "cat": "shopping",
+     "pkg": "com.superfood.superfoodaruba.googleplay",
+     "note": "Großer Supermarkt: Einkauf online vorbestellen",
+     "src": "https://play.google.com/store/apps/details?id=com.superfood.superfoodaruba.googleplay"
     }
    ],
    "cities": [
@@ -74052,6 +74255,63 @@
      "url": "https://visitparaguay.travel/",
      "nostore": true,
      "src": "https://visitparaguay.travel/"
+    },
+    {
+     "name": "Biggie Express",
+     "cat": "shopping",
+     "pkg": "py.com.biggie.app",
+     "note": "24h-Minimärkte: Bestellen und Abholen oder Liefern",
+     "src": "https://play.google.com/store/apps/details?id=py.com.biggie.app"
+    },
+    {
+     "name": "Superseis",
+     "cat": "shopping",
+     "pkg": "py.com.superseis.app",
+     "note": "Supermarktkette: Angebote, Bestellung, Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=py.com.superseis.app"
+    },
+    {
+     "name": "PuntoFarma",
+     "cat": "shopping",
+     "pkg": "com.farma",
+     "note": "Apothekenkette mit Bestellung und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.farma"
+    },
+    {
+     "name": "Billetera Zimple",
+     "cat": "payment",
+     "pkg": "py.com.bancard.billeterabancard",
+     "note": "Wallet von Bancard, QR-Zahlung im Handel",
+     "use": "no",
+     "req": "Paraguayischer Ausweis (Cédula) nötig",
+     "src": "https://play.google.com/store/apps/details?id=py.com.bancard.billeterabancard"
+    },
+    {
+     "name": "Wally",
+     "cat": "payment",
+     "pkg": "py.com.wally",
+     "note": "Digitale Geldbörse für Überweisung und QR-Zahlung",
+     "use": "no",
+     "req": "Paraguayischer Ausweis (Cédula) nötig",
+     "src": "https://play.google.com/store/apps/details?id=py.com.wally"
+    },
+    {
+     "name": "Billetera Mango",
+     "cat": "payment",
+     "pkg": "com.mangopayment.mangoapp",
+     "note": "Verbreitete Wallet für QR-Zahlung und Überweisung",
+     "use": "no",
+     "req": "Paraguayischer Ausweis (Cédula) nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.mangopayment.mangoapp"
+    },
+    {
+     "name": "Central de Pasajes",
+     "cat": "rail",
+     "pkg": "com.centraldepasajes",
+     "note": "Fernbustickets, auch Argentinien und Brasilien",
+     "src": "https://play.google.com/store/apps/details?id=com.centraldepasajes",
+     "ios": 1163617548,
+     "ic": "TwRaEiWN9tGlgFL9k4L0tZ4zZljrJ5LlAvgfYzVKo1vuKUmkp7nbdFa7OP-X1LcERGiCIkCh2VRkdAKy1gG7"
     }
    ],
    "cities": [
@@ -74069,6 +74329,36 @@
        "src": "https://www.bento.travel/paraguay",
        "ios": 498477945,
        "ic": "pKE_kPsExlHJ3q68oDr4sMdhRoskymtTGak4QaS_TXVrdOXq5uANlza3UGnG94vzslF45crK3NcbWFMC7obNMw"
+      },
+      {
+       "name": "Más Tarjeta",
+       "cat": "transit",
+       "pkg": "net.mastarjeta.app",
+       "note": "Buskarte Más: Guthaben, Linien, Busse live",
+       "use": "limited",
+       "req": "Physische Más-Karte nötig",
+       "src": "https://play.google.com/store/apps/details?id=net.mastarjeta.app"
+      },
+      {
+       "name": "JAHA GPS",
+       "cat": "transit",
+       "pkg": "com.eycon_py_app_usuario_jaha",
+       "note": "Busse der Jaha-Karte in Echtzeit verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.eycon_py_app_usuario_jaha"
+      },
+      {
+       "name": "Buzz PY",
+       "cat": "transit",
+       "pkg": "br.bus2.buzzpy2",
+       "note": "Echtzeit-Busse, Haltestellen und Routenplaner",
+       "src": "https://infonegocios.com.py/infotecnologia/buzzpy-la-app-paraguaya-que-muestra-los-buses-en-tiempo-real-y-mejora-la-movilidad-urbana"
+      },
+      {
+       "name": "delSol",
+       "cat": "shopping",
+       "pkg": "com.teixido.shoppingdelsol",
+       "note": "Einkaufszentrum Shopping del Sol: Läden und Aktionen",
+       "src": "https://play.google.com/store/apps/details?id=com.teixido.shoppingdelsol"
       }
      ],
      "ll": [
@@ -74141,6 +74431,28 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Ciudad del Este",
+     "match": [
+      "Ciudad del Este"
+     ],
+     "apps": [
+      {
+       "name": "ib-tur",
+       "cat": "tourism",
+       "pkg": "gov.itaipu.outsystems.itour",
+       "note": "Besuche am Itaipú-Staudamm buchen und planen",
+       "src": "https://play.google.com/store/apps/details?id=gov.itaipu.outsystems.itour"
+      },
+      {
+       "name": "Compras Paraguai",
+       "cat": "shopping",
+       "pkg": "br.com.mobileasy.comprasparaguai",
+       "note": "Preisvergleich und Ladenkarte für Ciudad del Este",
+       "src": "https://play.google.com/store/apps/details?id=br.com.mobileasy.comprasparaguai"
+      }
+     ]
     }
    ],
    "note": "Für Stadtbusse im Großraum Asunción eine physische Jaha- oder Más-Karte besorgen, Bargeld nehmen sie nicht.",
@@ -81753,6 +82065,66 @@
      "url": "https://www.meteo.cw",
      "nostore": true,
      "src": "https://www.meteo.cw/Data_www/misc/html/about_us.html"
+    },
+    {
+     "name": "Sentoo",
+     "cat": "payment",
+     "pkg": "io.sentoo",
+     "note": "Lokale Bezahl-App über Banken der Insel",
+     "use": "no",
+     "req": "Konto bei einer Bank auf Curaçao nötig",
+     "src": "https://sentoo.io/"
+    },
+    {
+     "name": "KFC Curacao",
+     "cat": "delivery",
+     "pkg": "uk.co.hungrrr.kfccuracao",
+     "note": "KFC bestellen, Abholung oder Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=uk.co.hungrrr.kfccuracao"
+    },
+    {
+     "name": "Pizza Hut Curacao",
+     "cat": "delivery",
+     "pkg": "uk.co.hungrrr.pizzahutcuracao",
+     "note": "Pizza bestellen, Abholung oder Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=uk.co.hungrrr.pizzahutcuracao"
+    },
+    {
+     "name": "Otra Guide",
+     "cat": "tourism",
+     "pkg": "com.otraguide.app",
+     "note": "Kuratierter Inselführer: Strände, Lokale, Events",
+     "src": "https://play.google.com/store/apps/details?id=com.otraguide.app"
+    },
+    {
+     "name": "Master Rental",
+     "cat": "carshare",
+     "pkg": "master.rental.app",
+     "note": "E-Autos und E-Bikes minutenweise per App mieten",
+     "src": "https://play.google.com/store/apps/details?id=master.rental.app"
+    },
+    {
+     "name": "Airside Digital Identity",
+     "cat": "entry",
+     "pkg": "com.airsidemobile.digitalid.android.prod",
+     "note": "Curaçao Express Pass für die Schnellspur am Flughafen",
+     "src": "https://www.entrust.com/products/airside-app/curacao-express-pass"
+    },
+    {
+     "name": "Health Online",
+     "cat": "safety",
+     "pkg": "app.healthonline.care",
+     "note": "Arzt per Video für Urlauber auf Curaçao",
+     "src": "https://www.curacao.com/en/travel-guide-app"
+    },
+    {
+     "name": "KLM",
+     "cat": "flights",
+     "pkg": "com.afklm.mobile.android.gomobile.klm",
+     "note": "Wichtigste Airline ab Europa über Amsterdam",
+     "src": "https://play.google.com/store/apps/details?id=com.afklm.mobile.android.gomobile.klm",
+     "ios": 391732065,
+     "ic": "-AwZa6UwzbzjZTmAtFwOzaxHNIskwRrE_8R_X047uqogrTR6MGpWCfqlNL1WuoNZuh4kRbV3UTrNM7-MWL-l"
     }
    ],
    "cities": [
@@ -82196,6 +82568,20 @@
      "src": "https://www.explorecayman.com/water-taxi",
      "ic": "fOOp9Za_7Qsm3WkSdjnBmnQ4i0WBIRRC9pSlGzLHwNQqmjiddmvOayQ6BUj96r389isH8GS7_-NMkg3gALFoxA",
      "ios": 1562346409
+    },
+    {
+     "name": "National Trust Cayman Islands",
+     "cat": "tourism",
+     "pkg": "ky.org.nationaltrust.android",
+     "note": "Naturschutzgebiete und historische Orte aller drei Inseln",
+     "src": "https://nationaltrust.org.ky"
+    },
+    {
+     "name": "Hurley's",
+     "cat": "shopping",
+     "pkg": "com.loyality.user",
+     "note": "Supermarkt auf Grand Cayman, Punkte und Angebote",
+     "src": "https://play.google.com/store/apps/details?id=com.loyality.user"
     }
    ],
    "cities": [
@@ -95002,6 +95388,69 @@
      "url": "https://www.visitguatemala.com",
      "nostore": true,
      "src": "https://www.visitguatemala.com"
+    },
+    {
+     "name": "Litegua",
+     "cat": "rail",
+     "pkg": "com.companyname.AppMovil",
+     "note": "Fernbus zur Karibikküste, Tickets in der App",
+     "src": "https://play.google.com/store/apps/details?id=com.companyname.AppMovil"
+    },
+    {
+     "name": "avianca",
+     "cat": "flights",
+     "pkg": "areamovil.aviancataca",
+     "note": "Größte Airline ab Guatemala, Buchung und Check-in",
+     "src": "https://www.avianca.com",
+     "ic": "2qLwxi8EJ9qwDFjVQrSWjFo5gSAbRFgcm_65AatToV9aqqYCAkDmxpw9gqD6w8Z1RqTxnhcT0nde86cWtlbHaQ"
+    },
+    {
+     "name": "Volaris",
+     "cat": "flights",
+     "pkg": "com.volaris.app",
+     "note": "Billigflieger nach Mexiko und Mittelamerika",
+     "src": "https://www.volaris.com",
+     "ios": 6739004533,
+     "ic": "BHX4ssFF4S5S-NaBOiLkLD-uRWho4atFYOvHRtEsLZa1tVcvYG4_MJYO5-JZnkxeCvj17e4k36MWx_-VDFbcll4"
+    },
+    {
+     "name": "Pollo Campero Guatemala",
+     "cat": "delivery",
+     "pkg": "com.pollocampero.pc_gt_mobile",
+     "note": "Landestypische Hähnchenkette, Lieferung und Abholung",
+     "src": "https://play.google.com/store/apps/details?id=com.pollocampero.pc_gt_mobile"
+    },
+    {
+     "name": "Walmart Centroamérica",
+     "cat": "shopping",
+     "pkg": "com.walmart.cam.walmart",
+     "note": "Supermarkt, Bestellung mit Lieferung oder Abholung",
+     "src": "https://play.google.com/store/apps/details?id=com.walmart.cam.walmart",
+     "ios": 6502963335,
+     "ic": "OszbOMjoQw73HjpKWQdFUebO3lbAIbuGs6i8wp89JU3a8QI4uDF0r6rmTgDDO7Adk3OiAoRBwwvHZe5tyM0GMA"
+    },
+    {
+     "name": "Paiz",
+     "cat": "shopping",
+     "pkg": "com.walmart.cam.paiz",
+     "note": "Supermarktkette, Bestellung mit Lieferung oder Abholung",
+     "src": "https://play.google.com/store/apps/details?id=com.walmart.cam.paiz"
+    },
+    {
+     "name": "Supermercados La Torre",
+     "cat": "shopping",
+     "pkg": "com.lumation.latorreapp",
+     "note": "Einheimische Supermarktkette mit Lieferdienst",
+     "src": "https://play.google.com/store/apps/details?id=com.lumation.latorreapp"
+    },
+    {
+     "name": "fri",
+     "cat": "payment",
+     "pkg": "com.soyfri.app",
+     "note": "Geld senden zwischen Bankkonten in Guatemala",
+     "use": "no",
+     "req": "Bankkonto in Guatemala nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.soyfri.app"
     }
    ],
    "cities": [
@@ -95983,6 +96432,47 @@
      "url": "https://www.weather.gov/gum",
      "nostore": true,
      "src": "https://www.weather.gov/gum"
+    },
+    {
+     "name": "FEMA",
+     "cat": "safety",
+     "pkg": "gov.fema.mobile.android",
+     "note": "US-Katastrophenschutz: Warnungen und Notunterkünfte",
+     "src": "https://play.google.com/store/apps/details?id=gov.fema.mobile.android",
+     "ios": 474807486,
+     "ic": "SpHNsTxIGUOZN2rghOEcJFCHc2vOFMI6GqiIp6zfSEvi-1sGRRPm0tTRDa9oGFgfPjW99VrpCTF2b_Ua2Yi8744"
+    },
+    {
+     "name": "Disaster Alert",
+     "cat": "safety",
+     "pkg": "disasterAlert.PDC",
+     "note": "Taifun-, Erdbeben- und Tsunami-Warnungen im Pazifik",
+     "src": "https://play.google.com/store/apps/details?id=disasterAlert.PDC"
+    },
+    {
+     "name": "United Airlines",
+     "cat": "flights",
+     "pkg": "com.united.mobile.android",
+     "note": "Flüge nach Saipan über Guam und Tokio",
+     "src": "https://play.google.com/store/apps/details?id=com.united.mobile.android",
+     "ios": 449945214,
+     "ic": "DViJ4gWGE-x8OQFuEqIEjXgyMLDWb6g2yLTo4Tf1xm2j4-myXGsz-uAjOOXRJTu0jNvGwmgkyaAoGMBDQZA"
+    },
+    {
+     "name": "Jeju Air",
+     "cat": "flights",
+     "pkg": "com.parksmt.jejuair.android16",
+     "note": "Flüge Seoul nach Saipan",
+     "src": "https://play.google.com/store/apps/details?id=com.parksmt.jejuair.android16",
+     "ic": "WynylTsYexoEVXPqSxg39fvb3TidPPaCWJ3xebvI7VKj36NZWUxKRpG55XTZSvEfhlFbQEdqQJRU5ouhx7aYIg"
+    },
+    {
+     "name": "Trinity Airways",
+     "cat": "flights",
+     "pkg": "com.twayair.m.app",
+     "note": "Früher T'way Air, Flüge Seoul nach Saipan",
+     "src": "https://play.google.com/store/apps/details?id=com.twayair.m.app",
+     "ic": "RYKTwzA5-Wr8ZaFvaNVWVPawOdGgd3qHEEEG_qZEOC8tB69s3M_tAsI4lXX-CVOik9FIlQEjtGI2O8GsmDB9Lw"
     }
    ],
    "cities": [
@@ -96021,6 +96511,15 @@
        "note": "Reiseführer zu Kultur, Geschichte und Natur auf Saipan",
        "src": "https://play.google.com/store/apps/details?id=com.ldi.saipan&hl=en_US",
        "ic": "GWHe4f118qp_f2MoDip556wWiL5TRmCmOJRjabetYzqROEcQbY_dL8JJwbmiiDpI0PWGNC84wUKulkxzFGkFQg"
+      },
+      {
+       "name": "National Park Service",
+       "cat": "tourism",
+       "pkg": "gov.nps.mobileapp",
+       "note": "Offizielle NPS-App, auch American Memorial Park",
+       "src": "https://www.nps.gov/amme/",
+       "ios": 1549226484,
+       "ic": "alnUdgSV0KT8J-PCwNl8j0yLY1pOnjSpBC_QTTH6UHXq1octDAiPqPtIdolWuMNJAIFrvae67U1jeS8bLMTj"
       }
      ],
      "ll": [
@@ -111455,6 +111954,40 @@
      "url": "https://anrpts.gov.mr/visa/requestvisa",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/service/laender/mauretanien-node/mauretaniensicherheit-219190"
+    },
+    {
+     "name": "Sedad",
+     "cat": "payment",
+     "pkg": "mr.digi.sedad",
+     "note": "Verbreitete Wallet der Bank BMI, Zahlen per Code",
+     "use": "no",
+     "req": "Mauretanische Nummer und Ausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=mr.digi.sedad"
+    },
+    {
+     "name": "Moov Money",
+     "cat": "payment",
+     "pkg": "net.moovmoney.moovmoney",
+     "note": "Mobiles Geld von Moov Mauritel",
+     "use": "no",
+     "req": "SIM von Moov Mauritel nötig",
+     "src": "https://play.google.com/store/apps/details?id=net.moovmoney.moovmoney"
+    },
+    {
+     "name": "GazaPay",
+     "cat": "payment",
+     "pkg": "mr.next.gazapay",
+     "note": "Lokale Wallet für Überweisung und Bezahlen",
+     "use": "no",
+     "req": "Mauretanische Nummer und Ausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=mr.next.gazapay"
+    },
+    {
+     "name": "Diaango TRANSPORTS",
+     "cat": "taxi",
+     "pkg": "org.wafr.transports",
+     "note": "Fahrten, Flughafentransfer und Mitfahrten buchen",
+     "src": "https://play.google.com/store/apps/details?id=org.wafr.transports"
     }
    ],
    "cities": [
@@ -124244,6 +124777,59 @@
      "src": "https://seter.sn/",
      "ic": "jkJtPIViqO1Pp9_0vBxWGriENlyDPb2806-WnevbH6Ct5679pKuslZpSoopW4WLYEEsAzGmHiqAs43kTJEZ_-g",
      "ios": 6698889387
+    },
+    {
+     "name": "KAI nu dem",
+     "cat": "taxi",
+     "pkg": "sn.kai",
+     "note": "Taxi und Fahrer in Dakar und in die Regionen",
+     "src": "https://kai.sn/"
+    },
+    {
+     "name": "Bring Me Sénégal",
+     "cat": "delivery",
+     "pkg": "com.angularfirebase.bringme",
+     "note": "Lebensmittel und Restaurantessen, Lieferung Tag und Nacht",
+     "src": "https://www.bringme.sn"
+    },
+    {
+     "name": "Mixx Sénégal",
+     "cat": "payment",
+     "pkg": "sn.free.app",
+     "note": "Mobile Money von Yas: Überweisen und per QR zahlen",
+     "use": "no",
+     "req": "Senegalesische Yas-SIM nötig",
+     "src": "https://www.yas.sn/"
+    },
+    {
+     "name": "Sunu autoroute",
+     "cat": "misc",
+     "pkg": "com.sunuautoroute",
+     "note": "Mautautobahn Dakar bis AIBD: Preise und Rapido-Karte",
+     "src": "https://www.autoroutedelavenir.sn/"
+    },
+    {
+     "name": "Dakar Aeroport",
+     "cat": "flights",
+     "pkg": "com.dakaraeroport.dakaraeroport",
+     "note": "Flughafen Dakar AIBD: Flugstatus und Infos",
+     "src": "https://www.dakaraeroport.com/en/"
+    },
+    {
+     "name": "Batobi (COSAMA)",
+     "cat": "rail",
+     "note": "Fährtickets Dakar nach Ziguinchor online kaufen",
+     "url": "https://batobi.sn/",
+     "nostore": true,
+     "src": "https://www.cosama.sn/"
+    },
+    {
+     "name": "Air Sénégal",
+     "cat": "flights",
+     "note": "Nationale Airline: Buchung und Check-in nur im Web",
+     "url": "https://flyairsenegal.com/",
+     "nostore": true,
+     "src": "https://flyairsenegal.com/"
     }
    ],
    "cities": [
@@ -124273,6 +124859,27 @@
        "pkg": "prod.maasify.dakar",
        "ic": "-0ll4Uz1kIDpgXnp9ihw97SYF7ZcnyDT4JE5rXDI7kbik9_WAAAPLQtuuxxwk2g49_MkpaNDMqnPDplm5Ps51eg",
        "ios": 6476969132
+      },
+      {
+       "name": "Allo Dakar H24",
+       "cat": "taxi",
+       "pkg": "sn.allodakarh24.app",
+       "note": "Fahrdienst mit Festpreis, Zahlung auch per Wave",
+       "src": "https://allodakarh24.sn/"
+      },
+      {
+       "name": "CETUD Mobilités",
+       "cat": "transit",
+       "pkg": "sn.cetud.move",
+       "note": "Offizieller Routenplaner für Bus, BRT, TER und AFTU",
+       "src": "https://www.cetud.sn"
+      },
+      {
+       "name": "Dakar Food Delivery",
+       "cat": "delivery",
+       "pkg": "com.dakar.food.delivery",
+       "note": "Essen von Restaurants in Dakar liefern lassen",
+       "src": "https://dakarfooddelivery.com/"
       }
      ],
      "ll": [
@@ -129761,9 +130368,91 @@
      "url": "https://uhmr.gov.mk",
      "nostore": true,
      "src": "https://uhmr.gov.mk"
+    },
+    {
+     "name": "Traveling.com Bus & Ferry",
+     "cat": "rail",
+     "pkg": "com.getbybus.mobile",
+     "note": "Fernbus-Tickets, früher GetByBus, auch Skopje und Ohrid",
+     "src": "https://getbybus.com/en/buses/north-macedonia",
+     "ic": "O5DBFhdhZOji-5hbWN-6XgDmE-jkgGW4yAepGRbch6o3nFxqHVwtEXMnhhM2xdEzn-kq0R5fxxaXlKyIAT97gQ"
+    },
+    {
+     "name": "Domino's Pizza Macedonia",
+     "cat": "delivery",
+     "pkg": "com.iproject.dominos.mk",
+     "note": "Pizza bestellen, Lieferung oder Abholung",
+     "src": "https://play.google.com/store/apps/details?id=com.iproject.dominos.mk"
+    },
+    {
+     "name": "AirCare",
+     "cat": "safety",
+     "pkg": "com.gorjan.airquality",
+     "note": "Luftqualität, im Winter in Skopje wichtig",
+     "src": "https://play.google.com/store/apps/details?id=com.gorjan.airquality"
+    },
+    {
+     "name": "Wizz Air",
+     "cat": "flights",
+     "pkg": "com.wizzair.WizzAirApp",
+     "note": "Größte Airline ab Skopje und Ohrid",
+     "src": "https://play.google.com/store/apps/details?id=com.wizzair.WizzAirApp",
+     "ios": 583348801,
+     "ic": "KPB2Yt_Wk1hjUnUlu39NvXzPMh209MktGGA-sqZ0SCVUfJLZwyRKaW7gKA4qQ8uOfwyrC55Oldz7k-p9ZVjBJEI"
+    },
+    {
+     "name": "Ramstore",
+     "cat": "shopping",
+     "pkg": "com.obase.loyalty.ramscope",
+     "note": "Supermarktkette: Angebote, Aktionen, Kundenkarte",
+     "src": "https://play.google.com/store/apps/details?id=com.obase.loyalty.ramscope"
+    },
+    {
+     "name": "Tinex",
+     "cat": "shopping",
+     "pkg": "com.dmilosavleski.Tinex",
+     "note": "Supermarktkette, digitale POEN+ Kundenkarte",
+     "src": "https://play.google.com/store/apps/details?id=com.dmilosavleski.Tinex"
+    },
+    {
+     "name": "Vero marketi",
+     "cat": "shopping",
+     "pkg": "gr.sieben.veropoulosskopia",
+     "note": "Supermarktkette Vero: Angebote und Prospekte",
+     "src": "https://play.google.com/store/apps/details?id=gr.sieben.veropoulosskopia"
     }
    ],
    "cities": [
+    {
+     "name": "Bitola",
+     "match": [
+      "Bitola"
+     ],
+     "apps": [
+      {
+       "name": "Bitola City Bus",
+       "cat": "transit",
+       "pkg": "mk.bitolacitybus",
+       "note": "Stadtbusse in Bitola live verfolgen, Linien und Halte",
+       "src": "https://play.google.com/store/apps/details?id=mk.bitolacitybus"
+      }
+     ]
+    },
+    {
+     "name": "Ohrid",
+     "match": [
+      "Ohrid"
+     ],
+     "apps": [
+      {
+       "name": "Bel Mercedes Taksi Ohrid",
+       "cat": "taxi",
+       "pkg": "com.digitalcentar.digitaltaxiclientbelmercedes",
+       "note": "Taxi-Zentrale in Ohrid, Bestellung per App",
+       "src": "https://play.google.com/store/apps/details?id=com.digitalcentar.digitaltaxiclientbelmercedes"
+      }
+     ]
+    },
     {
      "name": "Skopje",
      "match": [
@@ -129839,6 +130528,13 @@
        "pkg": "mk.parking",
        "ic": "PgaGAZ-pen-Gd4-jKKew983VS6iMnW6darU9K_GUt9wX24__WiAIYzByffvl6glOCJejq5B61tvjuwWnbLWXwo0",
        "ios": 6452723570
+      },
+      {
+       "name": "Nase Taxi Skopje",
+       "cat": "taxi",
+       "pkg": "com.androcab.customer.naseskopje",
+       "note": "Taxi-Zentrale in Skopje, Bestellung per App",
+       "src": "https://play.google.com/store/apps/details?id=com.androcab.customer.naseskopje"
       }
      ],
      "ll": [
@@ -148181,6 +148877,62 @@
      "url": "https://www.gomongolia.gov.mn",
      "nostore": true,
      "src": "https://www.gomongolia.gov.mn/?p=409"
+    },
+    {
+     "name": "MIAT Mongolian Airlines",
+     "cat": "flights",
+     "pkg": "com.amadeus.merci.om",
+     "note": "Nationale Airline, Buchung und Check-in",
+     "src": "https://www.miat.com"
+    },
+    {
+     "name": "Hunnu Air",
+     "cat": "flights",
+     "pkg": "com.tapatrip.hunnuair",
+     "note": "Inlandsflüge und Regionalflüge buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.tapatrip.hunnuair"
+    },
+    {
+     "name": "CU Mongolia",
+     "cat": "shopping",
+     "pkg": "central.express.cu",
+     "note": "Größte 24-Stunden-Ladenkette, Filialsuche und Angebote",
+     "src": "https://play.google.com/store/apps/details?id=central.express.cu"
+    },
+    {
+     "name": "Emart Mongolia",
+     "cat": "shopping",
+     "pkg": "com.emartmn.mobile",
+     "note": "Großer Verbrauchermarkt in Ulaanbaatar",
+     "src": "https://play.google.com/store/apps/details?id=com.emartmn.mobile"
+    },
+    {
+     "name": "NOMIN",
+     "cat": "shopping",
+     "pkg": "mn.nomin.eshop",
+     "note": "Kaufhaus- und Supermarktkette mit Onlineshop",
+     "src": "https://play.google.com/store/apps/details?id=mn.nomin.eshop"
+    },
+    {
+     "name": "Carrefour Mongolia",
+     "cat": "shopping",
+     "pkg": "mn.io.carrefour",
+     "note": "Supermarktkette in Ulaanbaatar",
+     "src": "https://play.google.com/store/apps/details?id=mn.io.carrefour"
+    },
+    {
+     "name": "monpay",
+     "cat": "payment",
+     "pkg": "mn.mobicom.candy",
+     "note": "Verbreitete Wallet von Mobicom für QR-Zahlungen",
+     "src": "https://play.google.com/store/apps/details?id=mn.mobicom.candy"
+    },
+    {
+     "name": "Bolor Toli",
+     "cat": "misc",
+     "pkg": "com.bolorsoft.bolortoli",
+     "note": "Führendes Mongolisch-Wörterbuch, auch offline",
+     "src": "https://play.google.com/store/apps/details?id=com.bolorsoft.bolortoli"
     }
    ],
    "cities": [
@@ -148263,6 +149015,13 @@
        "pkg": "com.sixt.reservation",
        "ic": "dirhuxbXhFds-2TQEw51a2M66bDwtP_DdshPFk8yjNHYIy_AJF5oN3pZkG4kgF08wW2qRpucdWZAHg5cL9Mqmw",
        "ios": 295079411
+      },
+      {
+       "name": "UBCARD",
+       "cat": "transit",
+       "pkg": "com.publictransport.bus_passenger",
+       "note": "Städtische Bus-App mit Echtzeit und Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.publictransport.bus_passenger"
       }
      ],
      "ll": [
