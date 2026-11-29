@@ -123,6 +123,32 @@
    "url": "https://www.inmg.gov.cv",
    "nostore": true,
    "src": "https://www.inmg.gov.cv"
+  },
+  {
+   "name": "CV Interilhas",
+   "cat": "rail",
+   "note": "Fähren zwischen den Inseln, Tickets im Browser",
+   "use": "ok",
+   "url": "https://cvinterilhas.ferrycloud.com/B2C-FerryCloud/#/auth/welcoming",
+   "nostore": true,
+   "src": "https://www.cvinterilhas.cv/"
+  },
+  {
+   "name": "Visit Cabo Verde",
+   "cat": "tourism",
+   "pkg": "cv.turismo.app",
+   "note": "Offizielle Tourismus-App mit Orten auf allen Inseln",
+   "use": "ok",
+   "src": "https://www.visit-caboverde.com"
+  },
+  {
+   "name": "Televinti4",
+   "cat": "payment",
+   "pkg": "pt.bizfirst.cv.bizmobile.prod",
+   "note": "Zahlen und Bargeld im Vinti4-Netz per Handy",
+   "use": "no",
+   "req": "Kapverdische Vinti4-Karte nötig",
+   "src": "https://play.google.com/store/apps/details?id=pt.bizfirst.cv.bizmobile.prod"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-29 15:14",
+ "version": "2026-11-29 17:57",
  "categories": [
   {
    "id": "entry",
@@ -65290,9 +65290,39 @@
      "url": "https://www.fiji.travel",
      "nostore": true,
      "src": "https://www.fiji.travel/articles/visa-and-entry"
+    },
+    {
+     "name": "Superstore Fiji",
+     "cat": "delivery",
+     "pkg": "com.digital.superstore.customerapp",
+     "note": "Lebensmittel online bestellen mit Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.digital.superstore.customerapp"
+    },
+    {
+     "name": "VitiKart",
+     "cat": "shopping",
+     "pkg": "com.fijiapp",
+     "note": "Online-Marktplatz von Vodafone Fiji",
+     "src": "https://play.google.com/store/apps/details?id=com.fijiapp"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Suva",
+     "match": [
+      "Suva"
+     ],
+     "apps": [
+      {
+       "name": "BulaParki",
+       "cat": "parking",
+       "pkg": "au.com.cdsw.parki.bula",
+       "note": "Parkzeit in Suva per Handy kaufen",
+       "src": "https://play.google.com/store/apps/details?id=au.com.cdsw.parki.bula"
+      }
+     ]
+    }
+   ],
    "note": "Deutsche brauchen kein Visum, der Reisepass muss bei Ausreise noch 6 Monate gültig sein. Bargeld mitnehmen und Inselfähren früh buchen.",
    "src": "https://www.bento.travel/fiji",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind entkriminalisiert, die Akzeptanz in der ländlichen Bevölkerung ist laut Auswärtigem Amt aber gering.",
@@ -71848,6 +71878,30 @@
      "url": "https://www.inmg.gov.cv",
      "nostore": true,
      "src": "https://www.inmg.gov.cv"
+    },
+    {
+     "name": "CV Interilhas",
+     "cat": "rail",
+     "note": "Fähren zwischen den Inseln, Tickets im Browser",
+     "url": "https://cvinterilhas.ferrycloud.com/B2C-FerryCloud/#/auth/welcoming",
+     "nostore": true,
+     "src": "https://www.cvinterilhas.cv/"
+    },
+    {
+     "name": "Visit Cabo Verde",
+     "cat": "tourism",
+     "pkg": "cv.turismo.app",
+     "note": "Offizielle Tourismus-App mit Orten auf allen Inseln",
+     "src": "https://www.visit-caboverde.com"
+    },
+    {
+     "name": "Televinti4",
+     "cat": "payment",
+     "pkg": "pt.bizfirst.cv.bizmobile.prod",
+     "note": "Zahlen und Bargeld im Vinti4-Netz per Handy",
+     "use": "no",
+     "req": "Kapverdische Vinti4-Karte nötig",
+     "src": "https://play.google.com/store/apps/details?id=pt.bizfirst.cv.bizmobile.prod"
     }
    ],
    "cities": [
@@ -85605,6 +85659,51 @@
      "url": "https://www.cotedivoiretourisme.ci",
      "nostore": true,
      "src": "https://annuaireci.com/en/entreprises/cote-divoire-tourisme-office-national-du-tourisme-abidjan-cote-divoire/"
+    },
+    {
+     "name": "Waren Taxi",
+     "cat": "taxi",
+     "pkg": "com.xearth.warentaxi",
+     "note": "Ivorische Fahrdienst App, Preis vorab sichtbar",
+     "src": "https://play.google.com/store/apps/details?id=com.xearth.warentaxi"
+    },
+    {
+     "name": "Tickets UTB",
+     "cat": "rail",
+     "pkg": "com.nekstechnology.ticketsmobilesutb",
+     "note": "Fernbustickets der UTB im ganzen Land",
+     "src": "https://play.google.com/store/apps/details?id=com.nekstechnology.ticketsmobilesutb"
+    },
+    {
+     "name": "TSR Transport CI",
+     "cat": "rail",
+     "pkg": "com.wicsoft.tsrci",
+     "note": "Fernbus TSR, Ticketbuchung und Paketversand",
+     "src": "https://play.google.com/store/apps/details?id=com.wicsoft.tsrci"
+    },
+    {
+     "name": "Moov Money CI",
+     "cat": "payment",
+     "pkg": "ci.moovmoney.mmpayapi",
+     "note": "Mobile Money von Moov Africa",
+     "use": "limited",
+     "req": "Ivorische Moov SIM und Ausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=ci.moovmoney.mmpayapi"
+    },
+    {
+     "name": "Jumia Côte d'Ivoire",
+     "cat": "shopping",
+     "pkg": "com.jumia.android",
+     "note": "Größter Onlinehändler, Lieferung im Land",
+     "src": "https://play.google.com/store/apps/details?id=com.jumia.android",
+     "ic": "PAROaShaNTNX1_emCubsT85vYhPFeaWSxEy6RLn_Fg8zg05fQrYS82CUmtpba54EzFhfPI9vPujSmBpx-7jCkg"
+    },
+    {
+     "name": "Carrefour Côte d'Ivoire",
+     "cat": "shopping",
+     "pkg": "com.cfao.carrefour.civ.app",
+     "note": "Carrefour Märkte, Angebote und Treuekarte",
+     "src": "https://play.google.com/store/apps/details?id=com.cfao.carrefour.civ.app"
     }
    ],
    "cities": [
@@ -85630,6 +85729,13 @@
        "pkg": "com.asis.sotraandroid",
        "ic": "p8e2XpZzDzOHDA9eEODQjLdrE9PONClvudpobKdPNMynz4qVnCPXqTDaNIu1SJc7pA-2WXFGrzm3mFEqIkz3hA",
        "ios": 6443695261
+      },
+      {
+       "name": "WOYO",
+       "cat": "taxi",
+       "pkg": "woyo.taxi.abidjan.passenger",
+       "note": "Taxi und Fahrdienst in Abidjan",
+       "src": "https://play.google.com/store/apps/details?id=woyo.taxi.abidjan.passenger"
       }
      ],
      "ll": [
@@ -87546,6 +87652,20 @@
      "url": "https://meteo.nc/",
      "nostore": true,
      "src": "https://meteo.nc/"
+    },
+    {
+     "name": "Tides NC",
+     "cat": "safety",
+     "pkg": "air.nc.cocogeek.mareeNC2020",
+     "note": "Gezeiten, Wind und Mond für Neukaledonien",
+     "src": "https://play.google.com/store/apps/details?id=air.nc.cocogeek.mareeNC2020"
+    },
+    {
+     "name": "Mon Club NC",
+     "cat": "shopping",
+     "pkg": "com.monclubnc",
+     "note": "Treuekarte vieler Geschäfte in Neukaledonien",
+     "src": "https://play.google.com/store/apps/details?id=com.monclubnc"
     }
    ],
    "cities": [
@@ -87621,6 +87741,13 @@
        "src": "https://apps.apple.com/us/app/id1506137136",
        "ic": "ScPbkNDVyot3bLEH1tKyMJl4YHTHpWsLBjmyF-0CjQ2SLqnZyh43l93Q0mZHN8f6cqYWkJhI_Z8vCiNT3rc4Sg",
        "ios": 1506137136
+      },
+      {
+       "name": "Call Me",
+       "cat": "taxi",
+       "pkg": "callme.nc.transport",
+       "note": "Taxi und Shuttle Nouméa und Flughafen Tontouta",
+       "src": "https://play.google.com/store/apps/details?id=callme.nc.transport"
       }
      ],
      "ll": [
@@ -97434,6 +97561,13 @@
        "cat": "taxi",
        "note": "Taxi per App, auch Premium-Taxis am Flughafen Jackson's",
        "src": "https://www.nbc.com.pg/post/38383/nac-and-odesh-defend-new-jacksons-airport-taxi-system-amid-operator-pushback"
+      },
+      {
+       "name": "PGO!",
+       "cat": "delivery",
+       "pkg": "com.pgo.ordering",
+       "note": "Lieferdienst auf Abruf in Port Moresby",
+       "src": "https://play.google.com/store/apps/details?id=com.pgo.ordering"
       }
      ],
      "ll": [
@@ -104896,6 +105030,38 @@
      "url": "https://www.intur.gob.ni",
      "nostore": true,
      "src": "https://www.intur.gob.ni"
+    },
+    {
+     "name": "La Colonia",
+     "cat": "shopping",
+     "pkg": "ni.com.online.lacolonia",
+     "note": "Supermarktkette, Einkauf und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=ni.com.online.lacolonia"
+    },
+    {
+     "name": "Walmart Centroamérica",
+     "cat": "shopping",
+     "pkg": "com.walmart.cam.walmart",
+     "note": "Walmart, Palí und La Unión online, Land wählbar",
+     "src": "https://play.google.com/store/apps/details?id=com.walmart.cam.walmart",
+     "ios": 6502963335,
+     "ic": "OszbOMjoQw73HjpKWQdFUebO3lbAIbuGs6i8wp89JU3a8QI4uDF0r6rmTgDDO7Adk3OiAoRBwwvHZe5tyM0GMA"
+    },
+    {
+     "name": "Billetera Móvil",
+     "cat": "payment",
+     "pkg": "ni.com.banprogrupopromerica.billeteramovil",
+     "note": "Handy-Geldbörse von Banpro",
+     "use": "no",
+     "req": "nicaraguanischer Ausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=ni.com.banprogrupopromerica.billeteramovil"
+    },
+    {
+     "name": "McDonald's Nicaragua",
+     "cat": "delivery",
+     "pkg": "com.mcdonalds.mcdonaldsni",
+     "note": "Bestellung und Lieferung von McDonald's",
+     "src": "https://play.google.com/store/apps/details?id=com.mcdonalds.mcdonaldsni"
     }
    ],
    "cities": [
@@ -106411,6 +106577,34 @@
      "url": "https://evisa.gov.mw",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/malawisicherheit/208508"
+    },
+    {
+     "name": "Gogo",
+     "cat": "taxi",
+     "pkg": "com.gogo.member",
+     "note": "Fahrten per Auto, Kabaza oder Keke in vielen Städten",
+     "src": "https://www.gogo.mw/"
+    },
+    {
+     "name": "Doorbell Zatheka",
+     "cat": "delivery",
+     "pkg": "com.doorbell.mw.app",
+     "note": "Essen und Lebensmittel nach Hause liefern",
+     "src": "https://play.google.com/store/apps/details?id=com.doorbell.mw.app"
+    },
+    {
+     "name": "Malawi Airlines",
+     "cat": "flights",
+     "pkg": "com.malawiairlines.malawiairlines",
+     "note": "Nationale Airline, Flüge buchen und verwalten",
+     "src": "https://play.google.com/store/apps/details?id=com.malawiairlines.malawiairlines"
+    },
+    {
+     "name": "Sunbird Hotels",
+     "cat": "hotels",
+     "pkg": "africa.bluecloud.sunbird_app",
+     "note": "Größte Hotelkette, auch Resorts am Malawisee",
+     "src": "https://play.google.com/store/apps/details?id=africa.bluecloud.sunbird_app"
     }
    ],
    "cities": [
@@ -116466,6 +116660,31 @@
      "url": "https://www.meteorwanda.gov.rw/",
      "nostore": true,
      "src": "https://www.meteorwanda.gov.rw/"
+    },
+    {
+     "name": "GreenRide Africa",
+     "cat": "taxi",
+     "pkg": "com.greenrideafrica.app",
+     "note": "Fahrdienst in Kigali und im ganzen Land",
+     "src": "https://play.google.com/store/apps/details?id=com.greenrideafrica.app"
+    },
+    {
+     "name": "Twagiye",
+     "cat": "taxi",
+     "pkg": "twagiye.taxi.rental.rwanda.passenger",
+     "note": "Ruandische Taxi und Fahrdienst App",
+     "src": "https://play.google.com/store/apps/details?id=twagiye.taxi.rental.rwanda.passenger"
+    },
+    {
+     "name": "Airtel Money (My Airtel)",
+     "cat": "payment",
+     "pkg": "com.airtel.africa.selfcare",
+     "note": "Airtel Money und Guthaben",
+     "use": "limited",
+     "req": "Ruandische Airtel SIM und Ausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare",
+     "ios": 1462268018,
+     "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
     }
    ],
    "cities": [
@@ -136491,6 +136710,29 @@
      "src": "https://www.togofirst.com/en/transport/0508-16872-lome-to-nouakchott-asky-airlines-expands-network-with-30th-route-in-africa",
      "ic": "X8RnyHpXX0c1Qdve8t6L_78WdzOY8vDfK2RUIWovHy_wsT1ES6KyDpwxhuzfiwEdF_bZYVj6YHTNxbKwxum10Q",
      "ios": 6738847568
+    },
+    {
+     "name": "Destination Togo",
+     "cat": "tourism",
+     "pkg": "com.destinationtogo.www",
+     "note": "Offizielle Tourismus App mit Rundreisen",
+     "src": "https://play.google.com/store/apps/details?id=com.destinationtogo.www"
+    },
+    {
+     "name": "Nagode Bus",
+     "cat": "rail",
+     "pkg": "com.nagode.app",
+     "note": "Fernbustickets von Nagode Transfer",
+     "src": "https://play.google.com/store/apps/details?id=com.nagode.app"
+    },
+    {
+     "name": "Yas Togo",
+     "cat": "misc",
+     "pkg": "com.yas.selfcare.app",
+     "note": "Mobilfunk Yas Togo, Guthaben und Pakete",
+     "use": "limited",
+     "req": "Togoische Yas SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.yas.selfcare.app"
     }
    ],
    "cities": [
@@ -141040,6 +141282,66 @@
      "url": "https://visas.immigration.go.ug",
      "nostore": true,
      "src": "https://washington.mofa.go.ug/node/18"
+    },
+    {
+     "name": "inDrive",
+     "cat": "taxi",
+     "pkg": "sinet.startup.inDriver",
+     "note": "Fahrten mit Preisvorschlag, auch in Kampala",
+     "src": "https://play.google.com/store/apps/details?id=sinet.startup.inDriver",
+     "ios": 780125801,
+     "ic": "xzaieq15Hxs7nhvtPGPHXzRTJduer8mICZQkTt2Ci9nA_7FAqtyj6ERvYGw5vYWfdLsGs9ZAmI5yYsupz4zoqGg"
+    },
+    {
+     "name": "Tinka",
+     "cat": "taxi",
+     "pkg": "com.tinkauser.user",
+     "note": "Ugandische App für Taxi und Boda Boda",
+     "src": "https://play.google.com/store/apps/details?id=com.tinkauser.user"
+    },
+    {
+     "name": "My Airtel",
+     "cat": "payment",
+     "pkg": "com.airtel.africa.selfcare",
+     "note": "Airtel Money und Guthaben",
+     "use": "limited",
+     "req": "ugandische Airtel-SIM, Registrierung mit Pass",
+     "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare",
+     "ios": 1462268018,
+     "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
+    },
+    {
+     "name": "MoMo",
+     "cat": "payment",
+     "pkg": "mtnft.momo.consumer",
+     "note": "MTN Mobile Money als eigene App",
+     "use": "limited",
+     "req": "ugandische MTN-SIM, Registrierung mit Pass",
+     "src": "https://play.google.com/store/apps/details?id=mtnft.momo.consumer",
+     "ios": 6532622230,
+     "ic": "opQUKWOnbiOdFx5nzV60TZvwSBrBLhdE_px2_cN47FmFOFfyeWz_sIn9X8Frj408MYk17R4FGUdjrtjzz00doBk"
+    },
+    {
+     "name": "KFC Uganda",
+     "cat": "delivery",
+     "pkg": "com.kfc.uganda",
+     "note": "Bestellung und Lieferung von KFC",
+     "src": "https://play.google.com/store/apps/details?id=com.kfc.uganda"
+    },
+    {
+     "name": "Jumia",
+     "cat": "shopping",
+     "pkg": "com.jumia.android",
+     "note": "Größter Onlinehändler, Lieferung im Land",
+     "src": "https://play.google.com/store/apps/details?id=com.jumia.android",
+     "ic": "PAROaShaNTNX1_emCubsT85vYhPFeaWSxEy6RLn_Fg8zg05fQrYS82CUmtpba54EzFhfPI9vPujSmBpx-7jCkg"
+    },
+    {
+     "name": "UPF MOBI",
+     "cat": "safety",
+     "pkg": "com.androidhunger.upf",
+     "note": "App der ugandischen Polizei, Meldungen",
+     "src": "https://play.google.com/store/apps/details?id=com.androidhunger.upf"
     }
    ],
    "cities": [
@@ -141058,6 +141360,20 @@
        "src": "https://www.independent.co.ug/beyond-food-what-ugandans-are-really-ordering-on-glovo",
        "ios": 951812684,
        "ic": "3GVYKXAg9x2RiMxhG38CNmCynQUFTvT0vVK2u-Jj8Rrpwh5K6ySiy18aO6J2jHfSkgSBv3JVcv2ISEEWjTUCI2I"
+      },
+      {
+       "name": "Plex Parking",
+       "cat": "parking",
+       "pkg": "com.multiplex.parking",
+       "note": "Straßenparken in Kampala bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.multiplex.parking"
+      },
+      {
+       "name": "CJ's",
+       "cat": "delivery",
+       "pkg": "com.cafejavas",
+       "note": "Café Javas, Restaurantkette mit Lieferung",
+       "src": "https://play.google.com/store/apps/details?id=com.cafejavas"
       }
      ],
      "ll": [
@@ -152194,9 +152510,31 @@
      "use": "limited",
      "req": "Reisewarnung des Auswärtigen Amts beachten",
      "src": "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit/204278"
+    },
+    {
+     "name": "Zakinn",
+     "cat": "taxi",
+     "pkg": "com.zakinn.app",
+     "note": "Taxi per App bestellen mit Preisangabe",
+     "src": "https://english.enabbaladi.net/archives/2025/06/ride-hailing-apps-in-syria-safer-and-cheaper/"
     }
    ],
    "cities": [
+    {
+     "name": "Aleppo",
+     "match": [
+      "Aleppo"
+     ],
+     "apps": [
+      {
+       "name": "Waddini",
+       "cat": "taxi",
+       "pkg": "com.waddini",
+       "note": "Fahrdienst für ganz Aleppo",
+       "src": "https://play.google.com/store/apps/details?id=com.waddini"
+      }
+     ]
+    },
     {
      "name": "Damascus",
      "match": [
@@ -152558,6 +152896,38 @@
      "src": "https://thefintechtimes.com/tajikistan-can-fintech-digitalise-a-remittance-economy/",
      "ic": "yIKq-eCruRuk8BnQL5iGc08cU6SwxuW6lmeuRlNb8_AG1WbDRlqhgl8wbJzugzB8m8L1XqnIo9ETAW7hxq6w5Q",
      "ios": 1575124638
+    },
+    {
+     "name": "Maxim",
+     "cat": "taxi",
+     "pkg": "com.taxsee.taxsee",
+     "note": "Taxi und Lieferung, in Duschanbe aktiv",
+     "src": "https://bento.travel/tajikistan/ride-hailing",
+     "ios": 579985456,
+     "ic": "mMM_XFqsugcxoAQdUToGufvnIVFdMAJ3mK2MR4hj7Q9e5F72kO1Q0QNXbLzicQkRQ4AfllbD7ldk5pKbaSEZ8g"
+    },
+    {
+     "name": "Somon Air",
+     "cat": "flights",
+     "pkg": "com.somonair.app",
+     "note": "Nationale Fluggesellschaft, Buchung und Check-in",
+     "src": "https://play.google.com/store/apps/details?id=com.somonair.app"
+    },
+    {
+     "name": "Paykar",
+     "cat": "shopping",
+     "pkg": "tj.paykar.shop",
+     "note": "Supermarktkette mit Kundenkarte und Angeboten",
+     "src": "https://play.google.com/store/apps/details?id=tj.paykar.shop"
+    },
+    {
+     "name": "My Tcell",
+     "cat": "misc",
+     "pkg": "tj.tcell.odp",
+     "note": "Mobilfunker Tcell, Tarife und Guthaben",
+     "use": "limited",
+     "req": "Tcell-SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=tj.tcell.odp"
     }
    ],
    "cities": [
@@ -152669,6 +153039,21 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Khujand",
+     "match": [
+      "Khujand"
+     ],
+     "apps": [
+      {
+       "name": "Taxi Khujand",
+       "cat": "taxi",
+       "pkg": "tj.taxi.khujand",
+       "note": "Örtliche Taxizentrale in Chudschand",
+       "src": "https://play.google.com/store/apps/details?id=tj.taxi.khujand"
+      }
+     ]
     }
    ],
    "note": "Bis 30 Tage visumfrei mit Registrierung binnen zehn Arbeitstagen, Bargeld ist üblich, also Somoni in größeren Städten abheben.",
