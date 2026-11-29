@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-29 07:51",
+ "version": "2026-11-29 11:14",
  "categories": [
   {
    "id": "entry",
@@ -24699,6 +24699,10 @@
        "de": "Im Februar 1992 wurde hier der Vertrag von Maastricht unterzeichnet, der Gründungsvertrag der Europäischen Union.",
        "src": "https://en.wikipedia.org/wiki/Maastricht_Treaty"
       }
+     ],
+     "ll": [
+      50.8483,
+      5.6889
      ]
     },
     {
@@ -52930,6 +52934,10 @@
        "de": "In Rosario wurde 1812 erstmals die argentinische Flagge gehisst. Lionel Messi und Che Guevara wurden hier geboren.",
        "src": "https://en.wikipedia.org/wiki/Rosario,_Santa_Fe"
       }
+     ],
+     "ll": [
+      -32.9468,
+      -60.6393
      ]
     },
     {
@@ -59656,14 +59664,18 @@
      "cat": "rail",
      "pkg": "tz.co.trc.sgrticket",
      "note": "Tickets für die SGR-Schnellbahn Dar es Salaam bis Dodoma",
-     "src": "https://www.trc.co.tz/"
+     "src": "https://www.trc.co.tz/",
+     "ios": 6758654424,
+     "ic": "b_p17RtLkSX0VVghbYU5RiEV0p8J6n3-PLFzZgxavA_FUIlg2N792QXPAnpOo6ZUJtRzXK41H5JHSW894BzFJA"
     },
     {
      "name": "Zan Fast Ferries",
      "cat": "rail",
      "pkg": "rahisi.com.zanfast",
      "note": "Fährtickets Dar es Salaam, Sansibar und Pemba",
-     "src": "https://zanfastferries.co.tz/"
+     "src": "https://zanfastferries.co.tz/",
+     "ios": 1533528743,
+     "ic": "K17ZJeFLbgvKtlouUFdtVk5pelDLm5bP0p-glnhW5blyKUa2_JV310Yu-OplWxk4VQwEUHgiLl8KrzANY1LnHg"
     },
     {
      "name": "Azam Marine",
@@ -59678,21 +59690,27 @@
      "cat": "rail",
      "pkg": "com.busticketing.busbora",
      "note": "Fernbustickets vieler Busfirmen online buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.busticketing.busbora"
+     "src": "https://play.google.com/store/apps/details?id=com.busticketing.busbora",
+     "ios": 6450421217,
+     "ic": "UO6eDMph0rTFXsh7UjMfKfB6wCdr4nZXyhCoIVBs4PFsUwXbMjPIDhpRAv8VI5JHdCrFXpxTmk6ZVl-PguwkcQ"
     },
     {
      "name": "Abood Bus",
      "cat": "rail",
      "pkg": "tz.co.eafrica.abood",
      "note": "Fernbus Dar es Salaam, Morogoro und weitere Strecken",
-     "src": "https://play.google.com/store/apps/details?id=tz.co.eafrica.abood"
+     "src": "https://play.google.com/store/apps/details?id=tz.co.eafrica.abood",
+     "ios": 1672754974,
+     "ic": "Oktz_cvLzOqWz7bLlVrZteezK16nW5v58aZSqvL32d6XJu_6OdFbwz7iARUYq5scmDjIKbXaX5v7ei4mXuFsTBk"
     },
     {
      "name": "LATRA App",
      "cat": "rail",
      "pkg": "com.latra.latra_app",
      "note": "Amtliche Fahrpreise für Bus und Taxi prüfen, Beschwerden",
-     "src": "https://www.latra.go.tz"
+     "src": "https://www.latra.go.tz",
+     "ios": 6755191706,
+     "ic": "-KNEpN5X2VKD_HaqxW-Pj4DjpVIqbk6nvF8-J09BTBgK6xQ9cpEyYpmxPrkw1MwJ8nSPfiI1KZHeTKkulTARRVc"
     },
     {
      "name": "Little Ride",
@@ -59709,7 +59727,9 @@
      "note": "Mobile Money von Yas (früher Tigo Pesa)",
      "use": "no",
      "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
-     "src": "https://play.google.com/store/apps/details?id=tz.tigo.mfsapp"
+     "src": "https://play.google.com/store/apps/details?id=tz.tigo.mfsapp",
+     "ios": 825924072,
+     "ic": "d6Cw-um5JEbkFhg6u-ieYVFzLEO96GHcIh6lNTLI8gH50niufKfkw-3LzqN3yIsfYLuUR_0fSF8SQmeG3uiR"
     },
     {
      "name": "Airtel Money (My Airtel)",
@@ -59729,7 +59749,9 @@
      "note": "Mobile Money von Halotel",
      "use": "no",
      "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
-     "src": "https://play.google.com/store/apps/details?id=com.halopesa.eu"
+     "src": "https://play.google.com/store/apps/details?id=com.halopesa.eu",
+     "ios": 1532695595,
+     "ic": "vPcTjawZCjG0EWLLqR3__0g18juPOUFYO_tb8uxA5jtbqL41BFNI3y2LEWyLWVW4r7MQ0h9YT6csjK8-nSoOxQ"
     },
     {
      "name": "AzamPesa",
@@ -59738,7 +59760,9 @@
      "note": "Wallet der Azam-Gruppe, auch für Fährtickets",
      "use": "limited",
      "req": "Auf Nutzer in Tansania ausgelegt",
-     "src": "https://play.google.com/store/apps/details?id=com.azampay.azampesa"
+     "src": "https://play.google.com/store/apps/details?id=com.azampay.azampesa",
+     "ios": 1596710999,
+     "ic": "d0LmxEgkCYn-fYCXA1HryZ5TAAw7kDLrvzBjK7wLp53FPV8dMHcwRy9Kw6G7D_5HyvQRA4yfCLgzxyXBEe4g"
     },
     {
      "name": "Selcom Pesa",
@@ -59747,14 +59771,18 @@
      "note": "Wallet mit QR-Zahlung in vielen Geschäften",
      "use": "limited",
      "req": "Auf Nutzer in Tansania ausgelegt",
-     "src": "https://play.google.com/store/apps/details?id=com.selcompesa"
+     "src": "https://play.google.com/store/apps/details?id=com.selcompesa",
+     "ios": 6737184776,
+     "ic": "rFfihLYoOsIA69qKLeo0bIJnQuIVAzU-z5dR8a7CP5p_XpMuFUF9imSdX7Bt-ArG8h6AAxbrXrs3abm7qcpnag"
     },
     {
      "name": "Tanapa Go",
      "cat": "tourism",
      "pkg": "tz.go.tanzaniaparks.tanapa.app",
      "note": "Offizielle App der Nationalparks, Infos und Gebühren",
-     "src": "https://www.tanzaniaparks.go.tz/"
+     "src": "https://www.tanzaniaparks.go.tz/",
+     "ios": 6751841895,
+     "ic": "3bvbEaqq6lnWV1KL4m3MZPtiOqnl5_ZJSl-eEI6ibSTDhjs26eimkc9m4qpwLwFsqjmJYmzfuNjhQgQei7hIlg"
     },
     {
      "name": "e-Visa Tanzania",
@@ -59769,21 +59797,27 @@
      "cat": "flights",
      "pkg": "com.hititcs.airtanzania",
      "note": "Nationale Airline, Buchung und Check-in",
-     "src": "https://www.airtanzania.co.tz/"
+     "src": "https://www.airtanzania.co.tz/",
+     "ios": 1658258036,
+     "ic": "MFlAbyWbHPB4Dvd5-TubYGT9BKEyu1j7fAIPCM1yc-mMbsFcePihMNrLLksLtq-DfTZk4IcC0_vih30T21wJLg"
     },
     {
      "name": "Tanzania Airports",
      "cat": "flights",
      "pkg": "com.go.taa.app",
      "note": "Fluginfos der staatlichen Flughäfen",
-     "src": "https://taa.go.tz"
+     "src": "https://taa.go.tz",
+     "ios": 6781560113,
+     "ic": "uc-wEvs1VGsHJEitwyukbcyu10E4D0ZGpMA4wSITmTQd_MdZ1ipIsAH-dmQfw6Pwa-sggET27_kWX4dLjkB89g"
     },
     {
      "name": "Flightlink",
      "cat": "flights",
      "pkg": "com.dotsyndicate.flightlinkapp",
      "note": "Inlandsflüge zu Safari-Pisten und nach Sansibar",
-     "src": "https://play.google.com/store/apps/details?id=com.dotsyndicate.flightlinkapp"
+     "src": "https://play.google.com/store/apps/details?id=com.dotsyndicate.flightlinkapp",
+     "ios": 6474679209,
+     "ic": "WlWDtaKJnXNs2DnYKjEhGSJnfm_PTSiwIPJ5biKsNKZP165AcKNDwge7LLapl5TZWuFf_WlvTiY98WRxMhKsIQ"
     }
    ],
    "cities": [
@@ -59912,7 +59946,8 @@
        "cat": "delivery",
        "pkg": "com.polepolefood.app",
        "note": "Essenslieferung und Taxi auf Sansibar",
-       "src": "https://play.google.com/store/apps/details?id=com.polepolefood.app"
+       "src": "https://play.google.com/store/apps/details?id=com.polepolefood.app",
+       "ic": "NhjaPeFMzi0K2PL9Vbl-MV-o7H-hza4UuJhl71zruE-ZJaGfco68bemCAotgxdOJJVt3mfC-HrO_t7e36tOx2Q"
       }
      ],
      "ll": [
@@ -65524,7 +65559,9 @@
      "cat": "misc",
      "pkg": "com.nativereo.navigator_maramarama",
      "note": "Tahitisch Wörterbuch mit Redewendungen, offline nutzbar",
-     "src": "https://play.google.com/store/apps/details?id=com.nativereo.navigator_maramarama"
+     "src": "https://play.google.com/store/apps/details?id=com.nativereo.navigator_maramarama",
+     "ios": 6463821252,
+     "ic": "yjucqoQT8jTYK-S53SzwUbQVzYFTZ3mwnQnnBadWC5TLEAf7aSlYPOjjjngG8beRcthsADN7B-qk_o8_iMQNmVk"
     },
     {
      "name": "FenuaPay",
@@ -65533,7 +65570,8 @@
      "note": "Lokale Bezahl-App per NFC oder QR bei Partnerhändlern",
      "use": "limited",
      "req": "Nutzbarkeit für Touristen nicht bestätigt",
-     "src": "https://play.google.com/store/apps/details?id=pf.piti.fenuapay"
+     "src": "https://play.google.com/store/apps/details?id=pf.piti.fenuapay",
+     "ic": "FFOcrCJVjzxqfvMxZWsfsfQoFbc0z1WqZ3Bc3esHxxodQ9XcIZbjOCXDPLLIIrfFSeDe85gF-WUa2oXFgdKa"
     }
    ],
    "cities": [
@@ -65652,7 +65690,9 @@
        "cat": "tourism",
        "pkg": "com.sas_e_reo.exploreo_iamanaha",
        "note": "Sammlungen des Museums von Tahiti und tahitische Sprache",
-       "src": "https://play.google.com/store/apps/details?id=com.sas_e_reo.exploreo_iamanaha"
+       "src": "https://play.google.com/store/apps/details?id=com.sas_e_reo.exploreo_iamanaha",
+       "ios": 6760515408,
+       "ic": "kAYN7gmlBHT-KpLwwxfMw1Hsyh0_r0CunbZP2oRZOuluhbbx6BSWL74v3kiwjejNcKJ2HWGo7_EEanzOMaQOlK8"
       }
      ],
      "ll": [
@@ -70175,28 +70215,36 @@
      "cat": "taxi",
      "pkg": "itaxi.dz.customer",
      "note": "Algerische Taxi-App mit lizenzierten Taxis",
-     "src": "https://www.itaxi.dz/"
+     "src": "https://www.itaxi.dz/",
+     "ios": 6741099515,
+     "ic": "Ajr3ajJ0w0Z9fEyu0fOyOr82gezOyMurVFTE11HcU1qjQgA8UB4uIqZRxuk6fr_jBSxlRmcyJze6vLj6RCqIfw"
     },
     {
      "name": "Wajeez",
      "cat": "delivery",
      "pkg": "com.rymservices.foodbeeper",
      "note": "Essenslieferung (früher FoodBeeper) in großen Städten",
-     "src": "https://www.wajeez.io"
+     "src": "https://www.wajeez.io",
+     "ios": 1381224032,
+     "ic": "FCSFkOjVlHgkibSPY-uyuOGAVbVZ8dt_ctcO7du_Uy6dR7RjyDL1qpg0zVnkR7_ReixquLdjGxy2s2gwf5kF"
     },
     {
      "name": "Qooxy",
      "cat": "delivery",
      "pkg": "production.qooxy.customer",
      "note": "Essenslieferung aus Restaurants und Fastfood",
-     "src": "https://play.google.com/store/apps/details?id=production.qooxy.customer"
+     "src": "https://play.google.com/store/apps/details?id=production.qooxy.customer",
+     "ios": 1499395634,
+     "ic": "7OA_FYZSUWzYygLg6OPqY-5YiXkO2R1sBJpNhok0aRiPmgeKfZ1ccSbbpOkX3BFWt16Yj9rVBJak8CRhJfnx_hk"
     },
     {
      "name": "Namlatic",
      "cat": "hotels",
      "pkg": "com.namlatic.hotel",
      "note": "Algerisches Hotelportal mit vielen lokalen Häusern",
-     "src": "https://namlatic.com/"
+     "src": "https://namlatic.com/",
+     "ios": 1576382422,
+     "ic": "YPU4nZOxAf6tQFGWFeGwZw7SkSAlQpm2KdHdIOKgNQ27U49XByGOBiwaX5JhCzSnb1TOGTDgrSfdhG9KNR66xw"
     }
    ],
    "cities": [
@@ -70231,21 +70279,25 @@
        "cat": "transit",
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM, Linien und Fahrplan",
-       "src": "https://setram.dz"
+       "src": "https://setram.dz",
+       "ios": 6753708937,
+       "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew"
       },
       {
        "name": "Fast",
        "cat": "delivery",
        "pkg": "com.customer.fastdelivery",
        "note": "Restaurant- und Lebensmittellieferung in Algier",
-       "src": "https://play.google.com/store/apps/details?id=com.customer.fastdelivery"
+       "src": "https://play.google.com/store/apps/details?id=com.customer.fastdelivery",
+       "ic": "ILpE7ctDezlowAEx3v83_do6endm9_jF76kYnhyoWIZlGo5ruyjNSAGsBrrb5FsYG-Uxc4f3QLAJgfoV_VL2iyc"
       },
       {
        "name": "Algiers Airport",
        "cat": "flights",
        "pkg": "com.belkacem.HouariBoumedieneAirport",
        "note": "Offizielle App des Flughafens Algier, Fluginfos",
-       "src": "https://www.aeroportalger.dz/"
+       "src": "https://www.aeroportalger.dz/",
+       "ic": "0dVqICyTuE61fe7oigc0G9ZlZu7TwQkZaw5h3MPgyZ3amprUoPNYXUQAhRK_5DGJiBmn--XK1nwvLFZSpUTp"
       }
      ],
      "ll": [
@@ -70330,7 +70382,9 @@
        "cat": "transit",
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM für Constantine",
-       "src": "https://setram.dz"
+       "src": "https://setram.dz",
+       "ios": 6753708937,
+       "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew"
       }
      ]
     },
@@ -70345,8 +70399,14 @@
        "cat": "transit",
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM für Oran",
-       "src": "https://setram.dz"
+       "src": "https://setram.dz",
+       "ios": 6753708937,
+       "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew"
       }
+     ],
+     "ll": [
+      35.6991,
+      -0.6359
      ]
     }
    ],
@@ -81033,21 +81093,26 @@
      "cat": "flights",
      "pkg": "com.bermudair.app.live",
      "note": "Airline der Bermudas: Flüge buchen und verwalten",
-     "src": "https://www.flybermudair.com/"
+     "src": "https://www.flybermudair.com/",
+     "ios": 6451037543,
+     "ic": "jpMeNjpbDlQKLmRnt2cMdo0sX26nvk28novwW5bH56NQOe8akd8zVpPB4qOPwwZINYcO_3RpFHofZCzrjaUU"
     },
     {
      "name": "Pronto",
      "cat": "delivery",
      "pkg": "bm.pronto",
      "note": "Lebensmittel und Alltagsbedarf schnell liefern lassen",
-     "src": "https://play.google.com/store/apps/details?id=bm.pronto"
+     "src": "https://play.google.com/store/apps/details?id=bm.pronto",
+     "ios": 1621448175,
+     "ic": "65YbO4qRZr-vw6u0uL3d_ra-fxKHv4PSHiAgunzS1OYHHl_f1P7cvOVvqMZJSu1wsWA9IGCpBpLqNQVqJZTVPg"
     },
     {
      "name": "Bermuda.com",
      "cat": "tourism",
      "pkg": "com.royalgazette.twib",
      "note": "Inselführer mit Veranstaltungen, Touren und Restaurants",
-     "src": "https://play.google.com/store/apps/details?id=com.royalgazette.twib"
+     "src": "https://play.google.com/store/apps/details?id=com.royalgazette.twib",
+     "ic": "Ywufd1u3ZtPFX6_36BQTJTcMwxj3kwRelONus-LCkP9pfCdRvQWRsjdDvT6Hb0vHPP_Z-kanTA6JSfLMsJQ_WA"
     }
    ],
    "cities": [
@@ -81080,7 +81145,9 @@
        "cat": "parking",
        "pkg": "mobile.easypark.bermuda.prod",
        "note": "Parkzeit in Hamilton per App starten und bezahlen",
-       "src": "https://cityofhamilton.bm/city_services/parking.php"
+       "src": "https://cityofhamilton.bm/city_services/parking.php",
+       "ios": 641013653,
+       "ic": "PQ60B37WEgWWmHsR7YcyNLkw83WAiUpsVu9Urk-IbRxLM4w-5jVRv4Trit8CSgYDVhs52OaoZDMLqz2VkTYHfw"
       }
      ],
      "ll": [
@@ -82903,70 +82970,86 @@
      "cat": "taxi",
      "pkg": "info.voyentaxi",
      "note": "Größte Taxi-App des Landes mit Live-Ortung",
-     "src": "https://play.google.com/store/apps/details?id=info.voyentaxi"
+     "src": "https://play.google.com/store/apps/details?id=info.voyentaxi",
+     "ic": "_VpLUJgedtwowVYYOulwf7n5fRdGhlgXK1OZze8YiOQtBjxi1UujbBg1EtiZmvBkk9DexEGuyHuNWq0cP0d0QA"
     },
     {
      "name": "COT Móvil",
      "cat": "rail",
      "pkg": "uy.com.cot.twa",
      "note": "Fernbus COT: Tickets und Fahrpläne",
-     "src": "https://play.google.com/store/apps/details?id=uy.com.cot.twa"
+     "src": "https://play.google.com/store/apps/details?id=uy.com.cot.twa",
+     "ic": "rnxEfg-gwbOuqu1JhknRu6cdPz2s0IaQMzlOmAKrRSS5r0YplvxOfGpBs24Y-SNDHCkHU4jfFC5YZOtHDYlwJg"
     },
     {
      "name": "SeguíTuBus",
      "cat": "rail",
      "pkg": "trescruces.com.seguitubus",
      "note": "Fernbusse ab Terminal Tres Cruces live verfolgen",
-     "src": "https://play.google.com/store/apps/details?id=trescruces.com.seguitubus"
+     "src": "https://play.google.com/store/apps/details?id=trescruces.com.seguitubus",
+     "ios": 1562898602,
+     "ic": "vHjHEsr8hIksiQKtduT2ZEOj9nrJ8e_PrJizY-FT06swrnk_eDaMr2WPaJNjJpomW9C3TN17-eVlEGTkjbe6gg"
     },
     {
      "name": "INUMET",
      "cat": "safety",
      "pkg": "uy.gub.meteorologia.inumet",
      "note": "Staatlicher Wetterdienst: Vorhersage und Warnungen",
-     "src": "https://www.inumet.gub.uy/"
+     "src": "https://www.inumet.gub.uy/",
+     "ic": "H_u-Uj5zob9K7IN1LGviC-oYusBPskLnsNxPuxf2DbnoDuZBi7QJ5m6MxwD9J_PoOJIyQ2VNIq6iZCU7aj7FZA"
     },
     {
      "name": "Tienda Inglesa",
      "cat": "shopping",
      "pkg": "com.imasdev.tiendainglesa",
      "note": "Große Supermarktkette mit Angeboten und Bestellung",
-     "src": "https://play.google.com/store/apps/details?id=com.imasdev.tiendainglesa"
+     "src": "https://play.google.com/store/apps/details?id=com.imasdev.tiendainglesa",
+     "ic": "zxqF_RCw4SSpCrTm60Oqo-eg-J6tg1VGAaHD_04VCzySOzOhIZ1nvV60CUA6CgimU0RiEuFxkPE3fV0fO0E"
     },
     {
      "name": "Disco",
      "cat": "shopping",
      "pkg": "com.disco.android.vtex",
      "note": "Supermarktkette: Angebote und Online-Bestellung",
-     "src": "https://play.google.com/store/apps/details?id=com.disco.android.vtex"
+     "src": "https://play.google.com/store/apps/details?id=com.disco.android.vtex",
+     "ios": 1477508185,
+     "ic": "WeQxlilxO-k65tV0CjqRRDUczQyKYOd93TkfaRr-BvXC3aMJxJXrzr67RSb6gYDgIHehnZjr0A87vxnlxXkp"
     },
     {
      "name": "Devoto",
      "cat": "shopping",
      "pkg": "com.imasdev.devoto",
      "note": "Supermarktkette: Angebote und Online-Bestellung",
-     "src": "https://play.google.com/store/apps/details?id=com.imasdev.devoto"
+     "src": "https://play.google.com/store/apps/details?id=com.imasdev.devoto",
+     "ios": 1468333775,
+     "ic": "7ELIhqaCTsTFoCbtW1dwBfg3lr4z1SDKlmDgZsshGAOVJBHurHB3t5ugLm4kcxpuKoqvhQIdhCKKL58ucpOKFQ"
     },
     {
      "name": "Geant",
      "cat": "shopping",
      "pkg": "com.geant.android.vtex",
      "note": "Hypermarkt: Angebote und Online-Bestellung",
-     "src": "https://play.google.com/store/apps/details?id=com.geant.android.vtex"
+     "src": "https://play.google.com/store/apps/details?id=com.geant.android.vtex",
+     "ios": 1529363176,
+     "ic": "5TLTFKHXSQnOAF3Ib-DeoOlo6JCO96GwJVM3QLwNtzd1JsvoU_xVnZbttJjjH1P4MUm8yhYlO4TiJmVKww3o"
     },
     {
      "name": "TaTa",
      "cat": "shopping",
      "pkg": "com.tatauy.android.vtex",
      "note": "Supermarktkette mit Online-Shop",
-     "src": "https://play.google.com/store/apps/details?id=com.tatauy.android.vtex"
+     "src": "https://play.google.com/store/apps/details?id=com.tatauy.android.vtex",
+     "ios": 1569682505,
+     "ic": "Yr_K6ljtibctgMJOsxevKX5tbpjslE08wuWlB7vDGv_g1dUXJ-S5AB1uTtg4IZ_DhsdwrGCncdNHcYxUyRcWQw"
     },
     {
      "name": "Farmashop",
      "cat": "shopping",
      "pkg": "com.farmashop",
      "note": "Apothekenkette, Lieferung teils in einer Stunde",
-     "src": "https://play.google.com/store/apps/details?id=com.farmashop"
+     "src": "https://play.google.com/store/apps/details?id=com.farmashop",
+     "ios": 1207365817,
+     "ic": "Pq3wY_CHbZ3JGmiXqIcJ1gF-aGFxT9Z14SKfPgUeuFQH5fAyyIAqDz_7dDD6Q_cjRv_Lpxxl7WMFA1MeEhRNhFQ"
     }
    ],
    "cities": [
@@ -83016,21 +83099,25 @@
        "cat": "taxi",
        "pkg": "com.pasajero.taxi141",
        "note": "Funktaxi-Zentrale 141 per App bestellen",
-       "src": "https://play.google.com/store/apps/details?id=com.pasajero.taxi141"
+       "src": "https://play.google.com/store/apps/details?id=com.pasajero.taxi141",
+       "ic": "bCHGyfOBXdoLeGqgMVAfCNjbkVrrKrpCQiSLfhEjQ5rNnhjiwfeoaRu_puhSdCM6NRnTeQLLwvXZZ4IWYkBvTg"
       },
       {
        "name": "Taxi 1919 Montevideo",
        "cat": "taxi",
        "pkg": "com.celeritas.user",
        "note": "Offizielle App der Funktaxi-Zentrale 1919",
-       "src": "https://play.google.com/store/apps/details?id=com.celeritas.user"
+       "src": "https://play.google.com/store/apps/details?id=com.celeritas.user",
+       "ic": "40JVBc63RGxL7nwyh-on8ms9K1PuWeQzd-oUAkTzys9VSvB9wYZmtdTDoF_m-fCAp5WR8CTPVojlN9zZPJ4aOA"
       },
       {
        "name": "Cutcsa",
        "cat": "transit",
        "pkg": "com.cutcsa.app",
        "note": "Stadtbus Cutcsa: Ankünfte in Echtzeit und Routenplaner",
-       "src": "https://play.google.com/store/apps/details?id=com.cutcsa.app"
+       "src": "https://play.google.com/store/apps/details?id=com.cutcsa.app",
+       "ios": 6786706979,
+       "ic": "-gzyjmC_UeCO2CQa2MihV3gzjZ5E7rhZ5OYiVTHxkG4eWOY8tgPkMFl6ZgsDOSrPkfWXULdSou-s-_4ElCN-Wg"
       },
       {
        "name": "Moovit",
@@ -90245,6 +90332,10 @@
        "de": "Der Kinabalu ist mit 4.095 Metern Malaysias höchster Berg. Hinauf geht es nur mit Bergführer, höchstens 130 Personen am Tag.",
        "src": "https://en.wikipedia.org/wiki/Mount_Kinabalu"
       }
+     ],
+     "ll": [
+      5.9749,
+      116.0724
      ]
     },
     {
@@ -92164,28 +92255,35 @@
      "cat": "rail",
      "pkg": "com.edrp.passenger",
      "note": "Tickets und Fahrplan der Bahn Addis Abeba nach Dschibuti",
-     "src": "https://play.google.com/store/apps/details?id=com.edrp.passenger"
+     "src": "https://play.google.com/store/apps/details?id=com.edrp.passenger",
+     "ios": 6780386356,
+     "ic": "1OmfYC6FlJPDtL19S4LR3ywLaVp9woR3w-BAvg8E0bhyQ4JbVTZ2P3MGJ0sDCoge2MUYfM9uCrCyfaUSyX-ln-c"
     },
     {
      "name": "Mengedegna",
      "cat": "rail",
      "pkg": "com.waliatech.mengedegna",
      "note": "Fernbus-Tickets vieler Busbetreiber im ganzen Land",
-     "src": "https://play.google.com/store/apps/details?id=com.waliatech.mengedegna"
+     "src": "https://play.google.com/store/apps/details?id=com.waliatech.mengedegna",
+     "ios": 1620853454,
+     "ic": "3pPhhoL1_IP3T4dAGvw_xcyxtYaJ_zoyFFz51ncSZMK9bwzUcSVLy2huDEUogjPRHYMkPOShNlCHmD7fPnzQD7s"
     },
     {
      "name": "Liyubus",
      "cat": "rail",
      "pkg": "com.liybus.customer",
      "note": "Fernbus-Tickets bei mehreren Busunternehmen buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.liybus.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.liybus.customer",
+     "ic": "BQYf4wjY-VSGBVKkM4u2fr7y-zLg4qbr1SgDIEt7kK8Chtjz8mHXY9-3ndHM9Oj1kxKHeUDwZqdhMD9gfXeEeCM"
     },
     {
      "name": "Taxiye",
      "cat": "taxi",
      "pkg": "com.taxiye",
      "note": "Lokaler Fahrdienst mit Taxi und Bajaj",
-     "src": "https://play.google.com/store/apps/details?id=com.taxiye"
+     "src": "https://play.google.com/store/apps/details?id=com.taxiye",
+     "ios": 1455202776,
+     "ic": "JRlXZKtkId6RCkweKOCA8zDPYQKK1qgBQNTIp8xTyT9jt_PEjN-Fc-0ppmVDeRWJOR0_0XZSuVXGcR1xToar"
     },
     {
      "name": "M-PESA Safaricom Ethiopia",
@@ -92194,21 +92292,27 @@
      "note": "Mobiles Bezahlen bei Händlern und Lieferdiensten",
      "use": "limited",
      "req": "SIM von Safaricom Äthiopien nötig",
-     "src": "https://play.google.com/store/apps/details?id=et.safaricom.mpesa.lifestyle"
+     "src": "https://play.google.com/store/apps/details?id=et.safaricom.mpesa.lifestyle",
+     "ios": 6456039621,
+     "ic": "aNTX4YdITm2ZttFNiuJQ8X-17-656cyOFeTfchNwu9MmhZbBv_Fl1pPUFzv6s5xOMszlrHb3LH6j4JlUrgOiVJk"
     },
     {
      "name": "GuestHome",
      "cat": "hotels",
      "pkg": "com.guesthome.minapp",
      "note": "Unterkünfte bei lokalen Gastgebern in Äthiopien",
-     "src": "https://play.google.com/store/apps/details?id=com.guesthome.minapp"
+     "src": "https://play.google.com/store/apps/details?id=com.guesthome.minapp",
+     "ios": 6751580649,
+     "ic": "EOcs60eLkUaYPa7R2pmjd3z6TEaq11yQozOGt-LS8McQ4Dzi5m9_P-KBgtdzBVD90pd7NG2LHNp0_qaSn10U"
     },
     {
      "name": "EFPApp",
      "cat": "safety",
      "pkg": "guardianX.com.guardian_x",
      "note": "Straftaten an die Bundespolizei melden, mit Standort",
-     "src": "https://play.google.com/store/apps/details?id=guardianX.com.guardian_x"
+     "src": "https://play.google.com/store/apps/details?id=guardianX.com.guardian_x",
+     "ios": 6476086629,
+     "ic": "iTQ58r03oXRfjdX-RbiUmNlsTlxewlcTjMFBUAu0MuYw8CbP-Xbso89PWFIgPGesfnEJleO-k-m0XB6KaySKI20"
     },
     {
      "name": "Telegram",
@@ -92304,21 +92408,26 @@
        "cat": "delivery",
        "pkg": "delivery.klik.customer",
        "note": "Essen, Lebensmittel und Pakete, auch Barzahlung",
-       "src": "https://play.google.com/store/apps/details?id=delivery.klik.customer"
+       "src": "https://play.google.com/store/apps/details?id=delivery.klik.customer",
+       "ios": 6751636030,
+       "ic": "VSalfPKSpHXr_MPwtxcVDxc6uchaGXy8wqWW9In6EArGjlOvKqsTqWXMgn3qhNNB4lc5gqpI1kCkVFsgwdPDqcc"
       },
       {
        "name": "Esoora Food Delivery",
        "cat": "delivery",
        "pkg": "com.ethioclicks.esoora_food_delivery",
        "note": "Essenslieferung von Restaurants in Addis Abeba",
-       "src": "https://play.google.com/store/apps/details?id=com.ethioclicks.esoora_food_delivery"
+       "src": "https://play.google.com/store/apps/details?id=com.ethioclicks.esoora_food_delivery",
+       "ic": "DWtAG40uzU2KoOEVeo_M5_2eeTz8NKFYnZYcqHXwPHnHolMUI78TYBNNjxL8y35rot7olBqvYEIA3mgcJaliAvs"
       },
       {
        "name": "Ride Food",
        "cat": "delivery",
        "pkg": "ride.customer.app",
        "note": "Essenslieferung des Fahrdienstes RIDE",
-       "src": "https://play.google.com/store/apps/details?id=ride.customer.app"
+       "src": "https://play.google.com/store/apps/details?id=ride.customer.app",
+       "ios": 6737522808,
+       "ic": "KY0ALqAA0iE4ffE-Cwsuyx_5nWky1CNhfJaUuJsn_GRHuTntYMDIn-w6K10-32_OoTzsPxoLJwxi_fHcjIf-NQ"
       }
      ],
      "ll": [
@@ -94375,7 +94484,9 @@
      "cat": "shopping",
      "pkg": "com.carrefourgp",
      "note": "Angebote und Prospekte der Carrefour-Märkte der Insel",
-     "src": "https://play.google.com/store/apps/details?id=com.carrefourgp"
+     "src": "https://play.google.com/store/apps/details?id=com.carrefourgp",
+     "ios": 1487957089,
+     "ic": "HGCEUD-QjH3kDWTpqoBLFdDqgTUy87OPimyzzpW7oDUQdnwSulYtBPc6MKazeCOin_nVGVt78y3rVf_c-lQ-LQ"
     },
     {
      "name": "Waze",
@@ -94391,7 +94502,9 @@
      "cat": "tourism",
      "pkg": "com.devgamer24680.BNGT",
      "note": "Offizieller Entdeckerführer für den Norden Grande-Terres",
-     "src": "https://play.google.com/store/apps/details?id=com.devgamer24680.BNGT"
+     "src": "https://play.google.com/store/apps/details?id=com.devgamer24680.BNGT",
+     "ios": 1590403314,
+     "ic": "LNclTJAzsCmnCIyy8JJlHMqgKgFKNqM9mpT5bz8mZgFReWsrM-6H1yJPqAhJPssQRQHltMfHk8rgaXYMXzSWow"
     }
    ],
    "cities": [
@@ -99097,49 +99210,61 @@
      "cat": "taxi",
      "pkg": "lk.bhasha.helago.passenger",
      "note": "Fahrdienst, bei dem Fahrer Preisangebote abgeben",
-     "src": "https://play.google.com/store/apps/details?id=lk.bhasha.helago.passenger"
+     "src": "https://play.google.com/store/apps/details?id=lk.bhasha.helago.passenger",
+     "ios": 6755774618,
+     "ic": "VA-C8VteIFHnxp5-JQJcpCTvzsyYQRI58pKi9GZFhxmiea07ZFIrQMWwnZ5if-ujpN7YZR0X8m17RDKtK-c8Sw"
     },
     {
      "name": "RDMNS.LK",
      "cat": "rail",
      "pkg": "com.rdmns24.chamiapps.rdmns24live",
      "note": "Live-Meldungen zu Zügen: Verspätungen, Ausfälle, Fahrplan",
-     "src": "https://play.google.com/store/apps/details?id=com.rdmns24.chamiapps.rdmns24live"
+     "src": "https://play.google.com/store/apps/details?id=com.rdmns24.chamiapps.rdmns24live",
+     "ic": "hzqVsYZJQ50p9NCyygSAKgYCuTtakg60C8YvDck975_n3KLphgB7gjdB6ywRsIrf1CA_jvKeB_YFLGjCmHTx"
     },
     {
      "name": "BusSeat.lk",
      "cat": "rail",
      "pkg": "lk.busseat.passenger",
      "note": "Sitzplätze in Fernbussen suchen und buchen",
-     "src": "https://play.google.com/store/apps/details?id=lk.busseat.passenger"
+     "src": "https://play.google.com/store/apps/details?id=lk.busseat.passenger",
+     "ic": "8kovwtoyiKrvbK-bT035dCqH7s9PLBzzQqPU_YO1LLzWjnPI36cPydicnpGJtKi2fJ1fqMikFCNOPx5iRJ79NXM"
     },
     {
      "name": "tuktukrental.com",
      "cat": "carshare",
      "pkg": "com.tuktukrental.official",
      "note": "Begleit-App zur Tuk-Tuk-Miete mit Reiseplaner und Orten",
-     "src": "https://play.google.com/store/apps/details?id=com.tuktukrental.official"
+     "src": "https://play.google.com/store/apps/details?id=com.tuktukrental.official",
+     "ios": 6473595311,
+     "ic": "kc1DJr3NAiRQXKKZg5pTSemn9_di0AWdsX-jhoQHa8uHAHe9sfOGUvfzsGkMHwDiEy4d3SGdbaBIpT7GJxS2Tw"
     },
     {
      "name": "ROFI",
      "cat": "carshare",
      "pkg": "lk.rofi",
      "note": "Autos und Roller von privaten Vermietern mieten",
-     "src": "https://rofi.lk"
+     "src": "https://rofi.lk",
+     "ios": 6444506551,
+     "ic": "cSPwrb5-hJoRuCUBkbIUrUGnBfrRi-nuo8w53i0LaP53Vl_wFsX7gCyBnykpD9gDroHF3yIdRvOc0C8mTl73tw"
     },
     {
      "name": "Keells",
      "cat": "shopping",
      "pkg": "com.jkit.keellsretailapp",
      "note": "Supermarktkette: Angebote, Verfügbarkeit, Lieferung",
-     "src": "https://play.google.com/store/apps/details?id=com.jkit.keellsretailapp"
+     "src": "https://play.google.com/store/apps/details?id=com.jkit.keellsretailapp",
+     "ios": 1544201703,
+     "ic": "sJj_QFQNlCywF9NuvoP-treQkco7Zy3PtQk8TabnEAwj1m4ew6Ej1dlyv09z3iGogz3io3n0j7ayMJgydSJj9Q"
     },
     {
      "name": "Cargills Online",
      "cat": "shopping",
      "pkg": "com.service.online.cargills",
      "note": "Lebensmittel der Supermarktkette Cargills liefern lassen",
-     "src": "https://play.google.com/store/apps/details?id=com.service.online.cargills"
+     "src": "https://play.google.com/store/apps/details?id=com.service.online.cargills",
+     "ios": 1524310107,
+     "ic": "6yBtahLW2UvhwcUYGoBdcurzt1Fftv9B2XzguIKuv_EMx-fBiRV-1-cxgNc0qVoOj9_Cl49PVTHiDsf7XPe3rw"
     },
     {
      "name": "iPay",
@@ -99148,35 +99273,43 @@
      "note": "Verbreitete QR-Bezahl-App, an lokale Bankkonten gebunden",
      "use": "no",
      "req": "Bankkonto in Sri Lanka nötig",
-     "src": "https://play.google.com/store/apps/details?id=com.ipay.mobile"
+     "src": "https://play.google.com/store/apps/details?id=com.ipay.mobile",
+     "ios": 1298984091,
+     "ic": "-WVRhmAD-OD3Uvg0Pn7dkwiwd2WP9RH_Xlwv_zN757fpin4vbuBwUOx-H1lOT_vfMTCMQR3Xb2trHZ1N_M7YwA"
     },
     {
      "name": "SriLankan Airlines",
      "cat": "flights",
      "pkg": "com.sla.android.app",
      "note": "Nationale Airline: buchen, einchecken, Flugstatus",
-     "src": "https://play.google.com/store/apps/details?id=com.sla.android.app"
+     "src": "https://play.google.com/store/apps/details?id=com.sla.android.app",
+     "ios": 655557380,
+     "ic": "E3odV4PixnFbJSmG-_Bmr9pOMehiJZgUn7BwMfXEhtxp8gueQUkBOZr1w7Zwosmc-iWKbZj1T0aLhxWczEPp"
     },
     {
      "name": "BIA App",
      "cat": "flights",
      "pkg": "com.airport.bia_airport_app",
      "note": "Flughafen Colombo: Abflüge, Ankünfte, Lounges, Duty Free",
-     "src": "https://play.google.com/store/apps/details?id=com.airport.bia_airport_app"
+     "src": "https://play.google.com/store/apps/details?id=com.airport.bia_airport_app",
+     "ic": "htf7warKlGOGlM8m8OztPRMjhRcX07QnaAjICrqm_ptKjsTV7vPN80OeESNZ0O718U8H2ORAQmyFQVPDjNpAbQ"
     },
     {
      "name": "Sri Lanka Police",
      "cat": "safety",
      "pkg": "lk.slpolice.app",
      "note": "Infos, Meldungen und Kontakte der Polizei",
-     "src": "https://www.police.lk"
+     "src": "https://www.police.lk",
+     "ic": "SorQji3FCQU5YO9-eHBG5muPJY4UTt__5PtthkcHoEg0zO6_r2H57B75hbu_lgH-x6VnTPWMM_ZVAY4vpJxrEQ"
     },
     {
      "name": "Lily Lanka",
      "cat": "tourism",
      "pkg": "com.lilylanka_mobile",
      "note": "Neue Tourismus-App: Unterkünfte, Transport, Erlebnisse",
-     "src": "https://www.newswire.lk/2026/03/18/fm-launches-lily-lanka-tourism-app/"
+     "src": "https://www.newswire.lk/2026/03/18/fm-launches-lily-lanka-tourism-app/",
+     "ios": 6760127534,
+     "ic": "Msk5Ch7Tc2G-N2kTMZk7cwig7g8e23YDBV_Mb_ShAgQrECGRoDdsofEicaui9bAMQo1v3qAYGuhyw5wPmCuJ"
     }
    ],
    "cities": [
@@ -99201,14 +99334,18 @@
        "cat": "taxi",
        "pkg": "kangaroo.lk.clientapp",
        "note": "Taxi-Zentrale in Colombo, auch Flughafentransfers",
-       "src": "https://play.google.com/store/apps/details?id=kangaroo.lk.clientapp"
+       "src": "https://play.google.com/store/apps/details?id=kangaroo.lk.clientapp",
+       "ios": 1166543666,
+       "ic": "7WUSUI1c_hGiFIA6cqc_IjEFEsvyMqOZ0mEnOBnEiSTuMBAygVV0-6C4kRorQR9Xb0Eq4Z_Avwyk9PH4bwz35g"
       },
       {
        "name": "LMT-GO",
        "cat": "transit",
        "pkg": "com.lankametrotransit.lmtgo",
        "note": "Metro-Busse in Colombo: Live-Standort, Route, QR-Zahlung",
-       "src": "https://play.google.com/store/apps/details?id=com.lankametrotransit.lmtgo"
+       "src": "https://play.google.com/store/apps/details?id=com.lankametrotransit.lmtgo",
+       "ios": 6761980523,
+       "ic": "DSj051nsAfRQPzVv98ld-_MtWtdGDbWH_16k2ZZt2OY02WwjhDnVXqhlYZdgJC9yeKCu1DH_ZNVK2Q-bkhBYOA"
       }
      ],
      "kunde": [
@@ -99522,28 +99659,34 @@
      "cat": "rail",
      "pkg": "com.asif.followme",
      "note": "Live-Ortung öffentlich geteilter Boote und Fähren",
-     "src": "https://www.followme.mv"
+     "src": "https://www.followme.mv",
+     "ic": "iDfBoLSZi2peqTIXM5dOUOCW6cLnFbOxd3EG7w4o4FwP4jKuH3r74OKHT4fqnrdWBEIPsLTfs8etvFequNhU"
     },
     {
      "name": "eeezap",
      "cat": "delivery",
      "pkg": "com.eeezap.customer",
      "note": "Essen, Lebensmittel und Fahrten in einer App",
-     "src": "https://play.google.com/store/apps/details?id=com.eeezap.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.eeezap.customer",
+     "ios": 6738035354,
+     "ic": "V0WKRFPDAb7mco7nUHOyP7BxfVvQ76SFRn385jujtxqS2oRCIjQkZuWCVuquRMHpuaMxVynw1MVbd_LmYxQq1A"
     },
     {
      "name": "Moosun",
      "cat": "safety",
      "pkg": "mv.gov.meteorology.moosun2",
      "note": "Offizielle Wetter-App des Wetterdienstes je Insel",
-     "src": "https://play.google.com/store/apps/details?id=mv.gov.meteorology.moosun2"
+     "src": "https://play.google.com/store/apps/details?id=mv.gov.meteorology.moosun2",
+     "ios": 6758646509,
+     "ic": "g8hujDA-iV4Vbk99RBC_Ul8fYXqY6Q82gGZETbwrVFzsBHoL0pvcGz9PlifgFycvOw6AsV_jE_iSRYwmle41YA"
     },
     {
      "name": "PoliceMV",
      "cat": "safety",
      "pkg": "mv.gov.police.policemv",
      "note": "Offizielle Polizei-App mit Notruf und Anzeige",
-     "src": "https://play.google.com/store/apps/details?id=mv.gov.police.policemv"
+     "src": "https://play.google.com/store/apps/details?id=mv.gov.police.policemv",
+     "ic": "5L6ne3PqmmcWnpy7otGljSCHgjr1VVB5bRXTSeWzKF_SkvP7OKGEJjMmPY2NMEq53GLrTOAkx-IswR3KJHF7hw"
     },
     {
      "name": "FahiPay",
@@ -99552,7 +99695,9 @@
      "note": "Lokale Wallet, auch für Fährtickets und Läden",
      "use": "limited",
      "req": "Aufladen nur über maledivische Bank oder Cash Card",
-     "src": "https://play.google.com/store/apps/details?id=mv.fahipay"
+     "src": "https://play.google.com/store/apps/details?id=mv.fahipay",
+     "ios": 1273759375,
+     "ic": "gK_URUpuOrUpYt-dtwDkopKSyasCHzq_zBOevVhgVOe3f7aRXuJ8q1UTZS4ERsXTTev1G5LUVhDKC783k46xUg"
     }
    ],
    "cities": [
@@ -99684,28 +99829,36 @@
        "cat": "taxi",
        "pkg": "nala.taxi.passenger",
        "note": "Taxi per App in Malé, Hulhumalé und zum Flughafen",
-       "src": "https://play.google.com/store/apps/details?id=nala.taxi.passenger"
+       "src": "https://play.google.com/store/apps/details?id=nala.taxi.passenger",
+       "ios": 6740810498,
+       "ic": "cj2mbQy5PWmAyWRj_JOoZlX3dfEGaIk1v_py9dRiDm7ERBEW_2LqiJsqWlk6ksostc60l-zfbr5IjDXKQcaJ"
       },
       {
        "name": "Quick Mv",
        "cat": "taxi",
        "pkg": "quick.mv.maldives.taxi.passenger",
        "note": "Taxi in Malé und Flughafentransfer, rund um die Uhr",
-       "src": "https://play.google.com/store/apps/details?id=quick.mv.maldives.taxi.passenger"
+       "src": "https://play.google.com/store/apps/details?id=quick.mv.maldives.taxi.passenger",
+       "ios": 6673896033,
+       "ic": "a4mV5OQ3T2AnJJpdGNfHl1YViTRv3N0U2wNXPhlkFwVS02HQLrEu7eYLzkbj_iuNqHjA8EorCr8rthVU3GIT"
       },
       {
        "name": "Salhiride",
        "cat": "taxi",
        "pkg": "com.fahiride.riderapp",
        "note": "Taxi-Bestellung im Großraum Malé",
-       "src": "https://play.google.com/store/apps/details?id=com.fahiride.riderapp"
+       "src": "https://play.google.com/store/apps/details?id=com.fahiride.riderapp",
+       "ios": 6450680830,
+       "ic": "nfVQe_X9fV0S9Ai__BQudnk-bfF7ElYowHtEc5eWSENoaK4zZ4g1QsfaJzolKyNknbhP58ForFArmC42ty35bg"
       },
       {
        "name": "GannaMart",
        "cat": "delivery",
        "pkg": "com.gannamart",
        "note": "Lebensmittel-Lieferung im Großraum Malé",
-       "src": "https://play.google.com/store/apps/details?id=com.gannamart"
+       "src": "https://play.google.com/store/apps/details?id=com.gannamart",
+       "ios": 1511332741,
+       "ic": "5ovy3qdtAJsG1SjcInr_hbAoqkbn8GC5okli1X6VPKU8EolsDIS5ECVkWH7IoNOSx0TpV4UdvSi2XTxSWHz5bA"
       }
      ],
      "ll": [
@@ -102757,35 +102910,45 @@
      "cat": "taxi",
      "pkg": "com.amber.travelpal",
      "note": "Taxilizenz prüfen und Fahrt mit Angehörigen teilen",
-     "src": "https://play.google.com/store/apps/details?id=com.amber.travelpal"
+     "src": "https://play.google.com/store/apps/details?id=com.amber.travelpal",
+     "ios": 1601362643,
+     "ic": "YnT8t2k7KjtYSju6cipQWonBotiojInR2_7wiAdsEK59nW5_3EJ9lj8pjU0W3ri-RPxwwWJxPWu1_FXznDO2T2Q"
     },
     {
      "name": "Doorstep JA",
      "cat": "delivery",
      "pkg": "com.cutdiline.customer",
      "note": "Essenslieferung von Restaurants",
-     "src": "https://play.google.com/store/apps/details?id=com.cutdiline.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.cutdiline.customer",
+     "ios": 1527574258,
+     "ic": "hQZ5QvMzU1nPCAVttRs_KjRS99mc4eUhmiK1Fmzc9mW4KVrPpKddx6KWp1VKHg_ZpeY4rbuh0fAah6AVEA0PaQ"
     },
     {
      "name": "HelloFoodJA",
      "cat": "delivery",
      "pkg": "com.hellofoodja.customer",
      "note": "Lieferung von Burger King, Popeyes, Little Caesars",
-     "src": "https://play.google.com/store/apps/details?id=com.hellofoodja.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.hellofoodja.customer",
+     "ios": 6740975036,
+     "ic": "eFwMlUE4y9WgBjMemGAJkgfmOhf6UJ4YLfJLekqUlZgAKeyPKnHJ3mm8MmKaIDy5NBwAR6kiac5mnj6sSobLOWM"
     },
     {
      "name": "Caribbean Airlines",
      "cat": "flights",
      "pkg": "com.caribbeanairlines.app",
      "note": "Flüge ab Kingston und Montego Bay buchen, Flugstatus",
-     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app"
+     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
     },
     {
      "name": "VIP Attractions Booking",
      "cat": "flights",
      "pkg": "com.reliable.rlbapp",
      "note": "Lounges Club Mobay und Club Kingston reservieren",
-     "src": "https://www.vipattractions.com/"
+     "src": "https://www.vipattractions.com/",
+     "ios": 1352180887,
+     "ic": "yxqttsTaFsqt_qptTYgokDioQCQVAtRygevgZJznoE8xXDgecfdoBhY4ttsKGnRAC-ebfG6hQMrvF36I7yQk-Lk"
     },
     {
      "name": "PriceSmart",
@@ -102794,14 +102957,18 @@
      "note": "Großmarkt in Kingston und Portmore",
      "use": "limited",
      "req": "Kostenpflichtige Mitgliedschaft nötig",
-     "src": "https://play.google.com/store/apps/details?id=com.pricesmart.psmtmobileapp"
+     "src": "https://play.google.com/store/apps/details?id=com.pricesmart.psmtmobileapp",
+     "ios": 1488023959,
+     "ic": "o1dtpN5Jr1oHIqTacc0iWGlMaw7kNhB8aWxbMlNw5QfD5s2q7AFWUKjz9f3aaipcE5_thIt-4AH83fuvstp9PQ"
     },
     {
      "name": "Hilo Food Stores",
      "cat": "shopping",
      "pkg": "com.hilofoodstoresja.xStore",
      "note": "Supermarktkette mit Abholung und Lieferung",
-     "src": "https://play.google.com/store/apps/details?id=com.hilofoodstoresja.xStore"
+     "src": "https://play.google.com/store/apps/details?id=com.hilofoodstoresja.xStore",
+     "ios": 1563978073,
+     "ic": "pC3t8-FM_ByDtsB3NVIhBMe1UWv61dFWc-1xhObW6Cd4sYy4JVhNPQ8y2RzgR3tSVZVy21meLM_mnA-c4nwVkg"
     }
    ],
    "cities": [
@@ -106193,56 +106360,71 @@
      "cat": "delivery",
      "pkg": "com.asap.courier",
      "note": "Lokaler Lieferdienst: Essen, Supermarkt, Apotheke",
-     "src": "https://play.google.com/store/apps/details?id=com.asap.courier"
+     "src": "https://play.google.com/store/apps/details?id=com.asap.courier",
+     "ios": 1113558289,
+     "ic": "QfoIuu6PzNIhpk8Yi3qAKp3gKDIwsrZVTEVvFSzcX71oIwFbecjPbh-7gFyWFJ3grCdncmHkyDQDPj0oE9E_"
     },
     {
      "name": "Rey Delivery",
      "cat": "delivery",
      "pkg": "com.grupo.rey",
      "note": "Lieferung und Abholung der Supermarktkette Rey",
-     "src": "https://play.google.com/store/apps/details?id=com.grupo.rey"
+     "src": "https://play.google.com/store/apps/details?id=com.grupo.rey",
+     "ios": 6670762065,
+     "ic": "K8jdBqYqgKxWgyB3w8JymFCElRqpCl9c0f6Q632Bb9HcbWpeC4fjgsSAnL11G-cSPa3iweg_no-AoKsCLQcxd1g"
     },
     {
      "name": "Super 99",
      "cat": "shopping",
      "pkg": "com.super99.app",
      "note": "Große Supermarktkette: Angebote, Bestellung, Abholung",
-     "src": "https://play.google.com/store/apps/details?id=com.super99.app"
+     "src": "https://play.google.com/store/apps/details?id=com.super99.app",
+     "ios": 6740096215,
+     "ic": "bIKrwzu-lpK2TXA6V21kExmRQVHhzYHPoAYXIK87nF4Dzmrt16V5Am7u5zFMrYulSD-7Q40WWGqUl-Eevl6o"
     },
     {
      "name": "Mi app Xtra",
      "cat": "shopping",
      "pkg": "com.mobfiq.superxtra",
      "note": "Supermarktkette Super Xtra: Angebote und Bestellung",
-     "src": "https://play.google.com/store/apps/details?id=com.mobfiq.superxtra"
+     "src": "https://play.google.com/store/apps/details?id=com.mobfiq.superxtra",
+     "ios": 6717610751,
+     "ic": "pUL135VF8jr-sO7pus4r0qrUYnsm_nz2YltdWg1YLcPNP6Hsjvb_aSmq8daRrLDNLY4JtUJuZk81bti2FM8_"
     },
     {
      "name": "Riba Smith",
      "cat": "shopping",
      "pkg": "io.ribasmith.app",
      "note": "Supermarkt mit Importware: Filialen, Bestellungen",
-     "src": "https://play.google.com/store/apps/details?id=io.ribasmith.app"
+     "src": "https://play.google.com/store/apps/details?id=io.ribasmith.app",
+     "ios": 1599753450,
+     "ic": "iLKTFClf_fOqgy_aDyN2d6BiIlzR5bQJn4cDqZyHa-GKGbzJBJjpWPhx8BSFMngQjzfZRWzLMbLl8ln0Fh59"
     },
     {
      "name": "Copa Airlines",
      "cat": "flights",
      "pkg": "com.mttnow.android.copa.production",
      "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.mttnow.android.copa.production"
+     "src": "https://play.google.com/store/apps/details?id=com.mttnow.android.copa.production",
+     "ic": "rwgZCR1m_lRU_R1MHkG1IA7lwqVAiyLJ5KhDimXcODwugUAKNOUXtSVyUPOcaI0MN4EFdwY7nobi5feXAYurXQ"
     },
     {
      "name": "Visit Panama",
      "cat": "tourism",
      "pkg": "com.visitwidget.panama",
      "note": "Offizielle Tourismus-App: Ziele, Karten, Veranstaltungen",
-     "src": "https://www.tourismpanama.com/plan-your-trip/"
+     "src": "https://www.tourismpanama.com/plan-your-trip/",
+     "ios": 6774341959,
+     "ic": "0xvyqfETRLzAdH7K6vYszq6HgH2Hf1GABO2O4FgAOiLH5rg3qViaHzze5MXFiQfK_rSRwfMqxczVlfbJR21qfQ"
     },
     {
      "name": "SismoLive Panamá",
      "cat": "safety",
      "pkg": "pa.gob.mupa.sismolive",
      "note": "Erdbebenmeldungen der Stadt Panama mit Push-Hinweis",
-     "src": "https://play.google.com/store/apps/details?id=pa.gob.mupa.sismolive"
+     "src": "https://play.google.com/store/apps/details?id=pa.gob.mupa.sismolive",
+     "ios": 6822095788,
+     "ic": "_zSinWlQpwgxYoW5KN-LRbeEtbSDA6XbAlaLUmBSk9k3vM41znRqbgJgmX5kHJivwpEFm7GbpUS9Exs-KdCBpQ"
     },
     {
      "name": "Panapass",
@@ -106251,7 +106433,9 @@
      "note": "Maut der Stadtautobahnen: Guthaben prüfen und aufladen",
      "use": "limited",
      "req": "nur mit Panapass-Konto",
-     "src": "https://play.google.com/store/apps/details?id=com.enacorredores.ena"
+     "src": "https://play.google.com/store/apps/details?id=com.enacorredores.ena",
+     "ios": 1121784150,
+     "ic": "qVEFMEs1PB3Mks6Ctyi4fblB7iOIvNU76UJ8rKEPjuktI6gZiUksc6fS7LL02zz-wOc9rRzPLWOcokvld6nI9w"
     }
    ],
    "cities": [
@@ -106306,14 +106490,17 @@
        "cat": "transit",
        "pkg": "com.silice.metropanama",
        "note": "Offizielle Metro-App: Linienstatus, Kartenguthaben",
-       "src": "https://www.elmetrodepanama.com/"
+       "src": "https://www.elmetrodepanama.com/",
+       "ios": 1239369236,
+       "ic": "t8iUc-b_E4EjDyGjznSlQOJ7Wld3iQ3JtFoR2c3nrSKamSkpDp_mWN-eaq6M08oN0TVV2ZXES0l5VW9YBz2Txw"
       },
       {
        "name": "MiBus Maps Panamá",
        "cat": "transit",
        "pkg": "com.Busae.MiBus",
        "note": "Metrobus-Betreiber: Linien, Haltestellen, Routenplaner",
-       "src": "https://play.google.com/store/apps/details?id=com.Busae.MiBus"
+       "src": "https://play.google.com/store/apps/details?id=com.Busae.MiBus",
+       "ic": "dNGaqKPrNDbhdGbe-9IXgm3cNjBaCJSpym0J45psb9Wc8OWMHsiT8Ig5XLRQQOO-Ngcygpt_yMYdS8V0nAn2Ew"
       },
       {
        "name": "Activa Recarga PTY",
@@ -106322,14 +106509,16 @@
        "note": "Online gekaufte Aufladung per NFC auf die Metrokarte",
        "use": "limited",
        "req": "Android mit NFC und Metro-Karte nötig",
-       "src": "https://play.google.com/store/apps/details?id=com.sonda.cargaonlinetarjeta.Utiles"
+       "src": "https://play.google.com/store/apps/details?id=com.sonda.cargaonlinetarjeta.Utiles",
+       "ic": "zqd_m0yfJzvvwccerWh3b5EjeyvMAuEtjdytsnyoYBX3BhLOE9rKpkSQb2MLNOyLD1mZuFq3u1tAapaUyinH"
       },
       {
        "name": "City Sightseeing Panama",
        "cat": "tourism",
        "pkg": "com.desicsl.cityss.turista.pan",
        "note": "Hop-on-Hop-off-Bus: Routen, Haltestellen, Infos",
-       "src": "https://play.google.com/store/apps/details?id=com.desicsl.cityss.turista.pan"
+       "src": "https://play.google.com/store/apps/details?id=com.desicsl.cityss.turista.pan",
+       "ic": "hJwAMJS6poZi-6kqzvr3A-OjFVNUuVqPtxssIUbg5YwxEJfUbz_glRz-uhc61_6A3MMLX6TRnO9hiSunGGJoeg"
       }
      ],
      "ll": [
@@ -106791,7 +106980,9 @@
      "cat": "flights",
      "pkg": "com.v4.mobileapp",
      "note": "Inselflüge nach Vieques und Culebra buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.v4.mobileapp"
+     "src": "https://play.google.com/store/apps/details?id=com.v4.mobileapp",
+     "ios": 6754679427,
+     "ic": "GS9KoIjNSoIieE731o8uOjDPb5ZFWQWL6IBQQxrlPoyMEFB3Ynp6Z6fHBaKSMdahBRSaeHV0U9TEknVVpiObVew"
     },
     {
      "name": "JetBlue",
@@ -106809,28 +107000,36 @@
      "note": "Mautkonto für Autobahnen aufladen und prüfen",
      "use": "limited",
      "req": "AutoExpreso-Konto nötig, Mietwagen meist über Vermieter",
-     "src": "https://play.google.com/store/apps/details?id=com.technologypartnerspr.autoexpreso"
+     "src": "https://play.google.com/store/apps/details?id=com.technologypartnerspr.autoexpreso",
+     "ios": 1499025405,
+     "ic": "eUSxLdiGfW4nmOK0lCMV5zgww_zGnC157wnR8xdLfr2uxnz53FiRgxKZWXcSHNai23YtnCCm6R5DV-DfGuer"
     },
     {
      "name": "Econo To Go",
      "cat": "shopping",
      "pkg": "gopanza.econo.android",
      "note": "Supermarkt Econo, Lieferung oder Abholung",
-     "src": "https://play.google.com/store/apps/details?id=gopanza.econo.android"
+     "src": "https://play.google.com/store/apps/details?id=gopanza.econo.android",
+     "ios": 1318994366,
+     "ic": "7J32bMkhsxJfPVj7-0jsBvDFlG2-6sCpR9YZ2ges6zHNIPaMfli-6qQExWrMqg427wll7GAOTm1qdY-TNRslQw"
     },
     {
      "name": "PuebloWeb",
      "cat": "shopping",
      "pkg": "com.puebloweb.app",
      "note": "Supermarkt Pueblo, online bestellen",
-     "src": "https://play.google.com/store/apps/details?id=com.puebloweb.app"
+     "src": "https://play.google.com/store/apps/details?id=com.puebloweb.app",
+     "ios": 1600694771,
+     "ic": "ZlaSuEzQSFJ64V-VAIyumcROWpEq9ZwYB7NTnd5A4AM6eHreudBUxS0nFhKpo7DacAX-6GJe3Q6cf4UHxmVGR_Y"
     },
     {
      "name": "Selectos Easy Shop",
      "cat": "shopping",
      "pkg": "com.newapp.supermercado.selectos.android.google.consumer",
      "note": "Supermercados Selectos, Lieferung am selben Tag",
-     "src": "https://play.google.com/store/apps/details?id=com.newapp.supermercado.selectos.android.google.consumer"
+     "src": "https://play.google.com/store/apps/details?id=com.newapp.supermercado.selectos.android.google.consumer",
+     "ios": 1396175614,
+     "ic": "zJpz37aRvzFjn7WM6k1t3GA7DPLei0pS3tiiS2FgIia1FJSPCEcr196k_l9IW5lc0QO6tN5m9bYFUEbpaxoZsw"
     }
    ],
    "cities": [
@@ -106872,14 +107071,18 @@
        "cat": "transit",
        "pkg": "com.e3ama.amatrack_rider",
        "note": "Busse der AMA in San Juan live verfolgen",
-       "src": "https://play.google.com/store/apps/details?id=com.e3ama.amatrack_rider"
+       "src": "https://play.google.com/store/apps/details?id=com.e3ama.amatrack_rider",
+       "ios": 6502606261,
+       "ic": "xjxhPJ9gW-w1-_GNicOovSJheuCvMFH_HOWbO08-BCPY1dJN8yaZeNV2Hm6ykxpc-Ex3I1zTnn6cb39TMhOH"
       },
       {
        "name": "KICK",
        "cat": "micro",
        "pkg": "com.kickride.app",
        "note": "E-Scooter leihen in Old San Juan und Condado",
-       "src": "https://play.google.com/store/apps/details?id=com.kickride.app"
+       "src": "https://play.google.com/store/apps/details?id=com.kickride.app",
+       "ios": 6446202561,
+       "ic": "hDICgCqOKV0lHhxLOCs83Ao3PuEuDA33EHnnqkg1gAWyXNCUWhZy3JD84k522duDpyHHQCMAiN3QoUP48o665g"
       }
      ],
      "ll": [
@@ -109593,21 +109796,27 @@
      "cat": "flights",
      "pkg": "com.m.qr",
      "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.m.qr"
+     "src": "https://play.google.com/store/apps/details?id=com.m.qr",
+     "ios": 581264644,
+     "ic": "1ADnbACoW0FurmMnW0zJyx51veQMqEYAZpsdmEAnJ-xPrIjWnQgdEGkuqW_CnOjsl0N6MOtxgnWTK-9rGqS6"
     },
     {
      "name": "badrgo",
      "cat": "taxi",
      "pkg": "com.dotcoder.badr_user_app",
      "note": "Lizenzierter Fahrdienst in Katar mit mehreren Klassen",
-     "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar"
+     "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar",
+     "ios": 6446270605,
+     "ic": "sVwAjtkPiphyhN6W9CzxCxVaCakK8FJICmaZg7ZxFcGZwvzUhcUAWIQPcOzK9hYLG7yxC2NHpFfifa0rAh1D8A"
     },
     {
      "name": "Aabir",
      "cat": "taxi",
      "pkg": "com.aaber.rider",
      "note": "Lizenzierter katarischer Fahrdienst",
-     "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar"
+     "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar",
+     "ios": 6476094429,
+     "ic": "k_8hVrgRQR-JugB6B9Y9-DgFSQEl_OADfGuYXsoTZySj7aoW9Fo_89hvUYOCCXEUqu_6T2CNvmQ70DROCgsADFE"
     },
     {
      "name": "SelfDrive",
@@ -109622,7 +109831,9 @@
      "cat": "delivery",
      "pkg": "com.gorafeeq.qatar",
      "note": "Katarischer Lieferdienst für Essen und Einkäufe",
-     "src": "https://play.google.com/store/apps/details?id=com.gorafeeq.qatar"
+     "src": "https://play.google.com/store/apps/details?id=com.gorafeeq.qatar",
+     "ios": 1450332937,
+     "ic": "QM1CdzVZVjikQO1WRwtnFjeWp5o8IC7c3xWmMwE1Fxyh2zgRkmN-FtX17wvQG0lilEuXkE9n8dbEiW3gG4nh"
     },
     {
      "name": "Carrefour",
@@ -109647,14 +109858,18 @@
      "cat": "shopping",
      "pkg": "googlecom.codelab.meera",
      "note": "Katarische Supermarktkette: Angebote, Filialen, Lieferung",
-     "src": "https://play.google.com/store/apps/details?id=googlecom.codelab.meera"
+     "src": "https://play.google.com/store/apps/details?id=googlecom.codelab.meera",
+     "ios": 1445590345,
+     "ic": "K4R92TjPgYKnsyhFgfvbXF_Ct-8bLpDF7wLA95rrU1PwElGYNZmfcKiV6KiRYnPHv3d5dFQfjU8IuSIODT1mAQ"
     },
     {
      "name": "Family Qatar",
      "cat": "shopping",
      "pkg": "com.familyfoodcentre.app",
      "note": "Family Food Centre: Lebensmittel online bestellen",
-     "src": "https://play.google.com/store/apps/details?id=com.familyfoodcentre.app"
+     "src": "https://play.google.com/store/apps/details?id=com.familyfoodcentre.app",
+     "ios": 1526434458,
+     "ic": "C_xzzonlEpKWiDr2ipCFwd-abj33sQPJo_0oQLHtITu7j1Zd7wbCeE9khGsIA70YrP9p9pBHQx21sdq-JV9m"
     },
     {
      "name": "iPay Qatar",
@@ -109663,14 +109878,17 @@
      "note": "E-Wallet von Vodafone Katar mit Karte und Überweisungen",
      "use": "limited",
      "req": "Nutzbarkeit für Touristen nicht bestätigt",
-     "src": "https://www.vodafone.qa/en/investor-relations/news/vodafone-qatar-granted-first-license-for-electronic-payment-services-through-iPay"
+     "src": "https://www.vodafone.qa/en/investor-relations/news/vodafone-qatar-granted-first-license-for-electronic-payment-services-through-iPay",
+     "ic": "GmEU-BvoHRtkzoiK-JXY27Al6FY6GxxU7AHOMXl2BAoANWEExMl5yFZTNj-GDK0CeMbSW5BbKtiGZFgFqzV1dcY"
     },
     {
      "name": "QTickets",
      "cat": "tourism",
      "pkg": "com.mobile.android.qticketsapp",
      "note": "Tickets für Kino, Konzerte und Events in Katar",
-     "src": "https://play.google.com/store/apps/details?id=com.mobile.android.qticketsapp"
+     "src": "https://play.google.com/store/apps/details?id=com.mobile.android.qticketsapp",
+     "ios": 887860633,
+     "ic": "5aeSJ-vLfQq4N2wfwqvcgj5ojXNojjCE0We6gXKz2F3U1h0375uw1UGBz6XSfLwVyx-TW1i334X2pWGInaqDFQ"
     }
    ],
    "cities": [
@@ -109725,35 +109943,45 @@
        "cat": "flights",
        "pkg": "com.hia.android",
        "note": "Flughafen Doha: Fluginfos, Karte, Läden und Services",
-       "src": "https://dohahamadairport.com/"
+       "src": "https://dohahamadairport.com/",
+       "ios": 1037983478,
+       "ic": "Y8TULbpcETIa0IITpa-o4eML2yquyHPyzOiwI8QlugdtsJMaj3Z60gqgxCTCckYlPeqUNWqj7-KkRDeKyxuyYLo"
       },
       {
        "name": "Msheireb Museums",
        "cat": "tourism",
        "pkg": "it.wedigital.msheireb_museums",
        "note": "Audioguide und Infos zu den vier Msheireb-Museen",
-       "src": "https://play.google.com/store/apps/details?id=it.wedigital.msheireb_museums"
+       "src": "https://play.google.com/store/apps/details?id=it.wedigital.msheireb_museums",
+       "ios": 1459267415,
+       "ic": "y0Il_DGuvp9AjgXgNvWqUnN43O-0YE9J0ue3pL3cIdLvmD8i18hXlIfS9fXFhN5CSMgRq1MZei5jRBb25X5f"
       },
       {
        "name": "Msheireb",
        "cat": "tourism",
        "pkg": "com.oab.msheireb",
        "note": "Viertel Msheireb Downtown: Gastronomie, Kultur, Events",
-       "src": "https://play.google.com/store/apps/details?id=com.oab.msheireb"
+       "src": "https://play.google.com/store/apps/details?id=com.oab.msheireb",
+       "ios": 1220008692,
+       "ic": "7HDIGka5bRFT9Mr2VsxSefyaH6Kj-oAjkvV0qh5r1gBEwnmTyLXKrgnU453-gdPgFzPMMMDWFkct3kY4H4OJ1w"
       },
       {
        "name": "Education City",
        "cat": "tourism",
        "pkg": "com.educationcity.ecapp",
        "note": "Education City: Veranstaltungen, Tickets, Besuch planen",
-       "src": "https://play.google.com/store/apps/details?id=com.educationcity.ecapp"
+       "src": "https://play.google.com/store/apps/details?id=com.educationcity.ecapp",
+       "ios": 1524197304,
+       "ic": "pcsb/AEecphaREQU5NxSoOaKnhcoa4xr52N6oL0AeEbbYKWP4g7HVVBOwnF7Ecp1dg_p6wr5IUcBEC1qBKNzVWiu3qk8N67wsWryehaKK"
       },
       {
        "name": "The Pearl Island",
        "cat": "tourism",
        "pkg": "com.udc.thepearl",
        "note": "The Pearl: Orientierung, Läden, Restaurants, Events",
-       "src": "https://play.google.com/store/apps/details?id=com.udc.thepearl"
+       "src": "https://play.google.com/store/apps/details?id=com.udc.thepearl",
+       "ios": 6444149000,
+       "ic": "NumFXQhzoGhRCGZO6XBUuP5o3M2tQ_f5FRZ_rL8ubIDvA14BcATCJ14yqgDn09Yw6PAArLCu7B6Aw6a-qzwC3Q"
       }
      ],
      "ll": [
@@ -109843,8 +110071,14 @@
        "cat": "tourism",
        "pkg": "com.lusial.app",
        "note": "Lusail: Sehenswertes, Events, Gastronomie, Stadtplan",
-       "src": "https://play.google.com/store/apps/details?id=com.lusial.app"
+       "src": "https://play.google.com/store/apps/details?id=com.lusial.app",
+       "ios": 1536712176,
+       "ic": "Jrv7yZrXHmCTZbBmvNkSMvhtH1mOjTEdui_DVZcQdZRy6ZsVK1McMIgvRT4p50_K7vjxWy26pQgxSepFiFwM"
       }
+     ],
+     "ll": [
+      25.4175,
+      51.5075
      ]
     }
    ],
@@ -114013,91 +114247,116 @@
      "cat": "taxi",
      "pkg": "com.ridataxi.rider",
      "note": "Fahrten per Auto oder Motorrad, Preis selbst vorschlagen",
-     "src": "https://play.google.com/store/apps/details?id=com.ridataxi.rider"
+     "src": "https://play.google.com/store/apps/details?id=com.ridataxi.rider",
+     "ios": 6761409920,
+     "ic": "wpm8bX1lnjEWJ7C8LmCHswcMSQgjCDs__H9PEX7-M4IdiAWmTTWeq-lytBiZ6B4HMBLnl8PJgaxkoApcbR83-A"
     },
     {
      "name": "SimpliRide",
      "cat": "taxi",
      "pkg": "com.simpliride.customer",
      "note": "Fahrdienst in Lagos, Abuja und Port Harcourt",
-     "src": "https://play.google.com/store/apps/details?id=com.simpliride.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.simpliride.customer",
+     "ios": 6478688499,
+     "ic": "oQ_fxmfX8vXPzi5A-iZYvxfD6J7qk5-OomCePhS2X26ktNbne8GFJjxPfWKhLMVMAI0F_7E3fL7AUbz93MjcIQ"
     },
     {
      "name": "Libmot",
      "cat": "rail",
      "pkg": "com.libramotors.libmot",
      "note": "Fernbus-Tickets des Betreibers Libmot buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.libramotors.libmot"
+     "src": "https://play.google.com/store/apps/details?id=com.libramotors.libmot",
+     "ic": "pVvji-RWefhRI-MQaJFjJe2QJyVoPoqEx9oCZOclNejYHK0znhJO8fetXaa0gB-Iecn8hI_WYr_tNQWuZH0kMg"
     },
     {
      "name": "Intercity.ng",
      "cat": "rail",
      "pkg": "com.t40.intercity",
      "note": "Fernbusse mehrerer Betreiber vergleichen und buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.t40.intercity"
+     "src": "https://play.google.com/store/apps/details?id=com.t40.intercity",
+     "ios": 6470801997,
+     "ic": "VIrJgRzvrEB4-ExmB4oqizV6IxX8UMWxDfoAiStcK8M22FX-lzg7UVbptHjy0e9xRjgkdsvXkdy_LRW7Y9iA"
     },
     {
      "name": "Heyfood",
      "cat": "delivery",
      "pkg": "xyz.heypay.heyfood",
      "note": "Essenslieferung aus lokalen Restaurants",
-     "src": "https://play.google.com/store/apps/details?id=xyz.heypay.heyfood"
+     "src": "https://play.google.com/store/apps/details?id=xyz.heypay.heyfood",
+     "ios": 1572221178,
+     "ic": "GlUDHg877aZaEAttDR6CPrmxUGNSFzwyb7beVH30SGQs9w7SPaQDYXD_AHd2KExA5w0DHoHLHJZnuXJ15yYEMQ"
     },
     {
      "name": "MANO",
      "cat": "delivery",
      "pkg": "co.eddress.mano",
      "note": "Schnelllieferung von Lebensmitteln und Essen",
-     "src": "https://play.google.com/store/apps/details?id=co.eddress.mano"
+     "src": "https://play.google.com/store/apps/details?id=co.eddress.mano",
+     "ios": 1545005589,
+     "ic": "u9TiTEIUh2iimMsPSsb5U3jWPBPtRDYZQ_J_6VYJgciiKZisA64L8mDjXKvlplZC7envmhLx6enr0VM0SraLKw"
     },
     {
      "name": "Air Peace",
      "cat": "flights",
      "pkg": "com.flyairpeace.app.airpeace",
      "note": "Nigerianische Airline: Flüge buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.flyairpeace.app.airpeace"
+     "src": "https://play.google.com/store/apps/details?id=com.flyairpeace.app.airpeace",
+     "ios": 1491685731,
+     "ic": "s851hrpxCHhHNzhlyHWzGS9B6onYuTkUGqAqjuOzkS2nnEYdvR54kfcInbyMEdx5ZVlwWfgmCAFVASgv7CJG8w"
     },
     {
      "name": "Arik Air",
      "cat": "flights",
      "pkg": "com.hititcs.arikair",
      "note": "Inlandsflüge buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.hititcs.arikair"
+     "src": "https://play.google.com/store/apps/details?id=com.hititcs.arikair",
+     "ios": 1391645935,
+     "ic": "nfEBbAyWd-CcEu00qL6XQYIZxzhrwjTBEASEJ-iktHaCcVQ1pmDCKQiPiYqc27KlJoFcRjLwPNschY5Qt_s9qw"
     },
     {
      "name": "Ibom Air",
      "cat": "flights",
      "pkg": "com.hititcs.ibomair",
      "note": "Inlandsflüge buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.hititcs.ibomair"
+     "src": "https://play.google.com/store/apps/details?id=com.hititcs.ibomair",
+     "ios": 6743431782,
+     "ic": "0Swjh7RFq-_XB5_f6I44NiGMxObbZLEPrYL3uP-MNdVtKiU8ikci-wGueELjM_RPCYb42ucUmehodsqbAR5HXw"
     },
     {
      "name": "United Nigeria Airlines",
      "cat": "flights",
      "pkg": "com.unitednigeria.booking",
      "note": "Inlandsflüge buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.unitednigeria.booking"
+     "src": "https://play.google.com/store/apps/details?id=com.unitednigeria.booking",
+     "ios": 6474322749,
+     "ic": "7c2Du0zI5iUe0qxH09PGNdrVXezJEQF_PaRjDkwmyoeYMrTRLLT_kf_UhiPncZN0Kdp4dKnP1Ua_-pJ0_aGt"
     },
     {
      "name": "ValueJet",
      "cat": "flights",
      "pkg": "com.flyvaluejet.ibe",
      "note": "Inlandsflüge buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.flyvaluejet.ibe"
+     "src": "https://play.google.com/store/apps/details?id=com.flyvaluejet.ibe",
+     "ios": 6446867963,
+     "ic": "ByAThNzLxlanZYJwN5iI_OvSIe7b-6hKt6FJ6rEzTH5uhNaiLXaFS0Q68odda2rgVUQDATHaBUjVRQtmVwtn"
     },
     {
      "name": "Wakanow",
      "cat": "flights",
      "pkg": "com.wakanow.android",
      "note": "Nigerianisches Reiseportal für Flüge und Hotels",
-     "src": "https://play.google.com/store/apps/details?id=com.wakanow.android"
+     "src": "https://play.google.com/store/apps/details?id=com.wakanow.android",
+     "ios": 1467891138,
+     "ic": "fhWp5EIpw9YgJj3rly5w2LmEJUltgmHKdBzVqEEzOLDyZR4XFx0yzlPeB7_RoKKOuBoeM0dwZSzj9hV63NBsXck"
     },
     {
      "name": "Hotels.ng",
      "cat": "hotels",
      "pkg": "ng.hotels.booking.app",
      "note": "Hotelbuchung in ganz Nigeria",
-     "src": "https://play.google.com/store/apps/details?id=ng.hotels.booking.app"
+     "src": "https://play.google.com/store/apps/details?id=ng.hotels.booking.app",
+     "ios": 1561644946,
+     "ic": "yXy0qbc-4dCpZsT0nmlclaoVbDneKqsdCNgzHgYRL5OYuss6IA7XdQydVC1AUyVQ9kgTPmPxVUVAG6DVjh4Wug"
     },
     {
      "name": "Jumia",
@@ -114112,21 +114371,26 @@
      "cat": "shopping",
      "pkg": "com.konga.androida",
      "note": "Großer Online-Marktplatz mit Lieferung",
-     "src": "https://play.google.com/store/apps/details?id=com.konga.androida"
+     "src": "https://play.google.com/store/apps/details?id=com.konga.androida",
+     "ios": 880918394,
+     "ic": "uH0qfZt0lZ2MAY2CcGc2vwdNeKNefrUbqgmBlW2U4EJJ1Rc2QbsjMEWPtAzIFF-Ed5xDw_1XWSC2MwzsAmCgyg"
     },
     {
      "name": "Justrite",
      "cat": "shopping",
      "pkg": "com.justrite",
      "note": "Supermarktkette: Lieferung oder Abholung im Markt",
-     "src": "https://play.google.com/store/apps/details?id=com.justrite"
+     "src": "https://play.google.com/store/apps/details?id=com.justrite",
+     "ic": "fxy6NLX2JuTebuosgwiKaqSxkLWuEj6xpjIEWsiEKxcE6mpRzcz1ztOTsqjdHo4JMMKQATKyLtlG9QTq3kuTI3U"
     },
     {
      "name": "NPF Rescue Me",
      "cat": "safety",
      "pkg": "com.appcrunk.npf",
      "note": "Offizielle Notfall-App der Polizei mit Panikknopf",
-     "src": "https://guardian.ng/news/police-upgrade-rescue-me-mobile-application/"
+     "src": "https://guardian.ng/news/police-upgrade-rescue-me-mobile-application/",
+     "ios": 1492796816,
+     "ic": "0B7HxUGGL2QDa6NQ4lqml3OBO_EuXAeQWjuBzycPyzo6Pu5EqsKEgG-VNhR1z9BZfQFfA4vB63QAswycUq_KNg"
     }
    ],
    "cities": [
@@ -114141,15 +114405,23 @@
        "cat": "delivery",
        "pkg": "com.samuapp",
        "note": "Essenslieferung aus Restaurants in Abuja",
-       "src": "https://play.google.com/store/apps/details?id=com.samuapp"
+       "src": "https://play.google.com/store/apps/details?id=com.samuapp",
+       "ios": 6444131197,
+       "ic": "BT4MFjYePl7VGmD1SjSJv4PCbOv4y8JVCVyN4qe2ZLdkZ_Y_vAqTzgOaXBrEhZaTlt4s_GBOQqv9boCAUuUr"
       },
       {
        "name": "Burucart",
        "cat": "delivery",
        "pkg": "com.burucart.com",
        "note": "Essen und Einkäufe liefern lassen in Abuja",
-       "src": "https://play.google.com/store/apps/details?id=com.burucart.com"
+       "src": "https://play.google.com/store/apps/details?id=com.burucart.com",
+       "ios": 6756025209,
+       "ic": "FZXMZIWe_WBx1I2pLts82dSlOwv7Cxw9pwUjJrlYgm9fmP2C7gFUlspkQLb_pVhfkcp2519RbX2s5sO4ezqFWQ"
       }
+     ],
+     "ll": [
+      9.0579,
+      7.4951
      ]
     },
     {
@@ -114206,21 +114478,27 @@
        "cat": "transit",
        "pkg": "com.shuttlers.android",
        "note": "Sitzplatz in Pendlerbussen vorab buchen",
-       "src": "https://play.google.com/store/apps/details?id=com.shuttlers.android"
+       "src": "https://play.google.com/store/apps/details?id=com.shuttlers.android",
+       "ios": 1532662341,
+       "ic": "ieWA1jseYuveBRaPeNMiSngSgkr9CqOfRMMaW_ztSJyHuAwYzVeHmmGVHE5zSq3GDGMdnpyZERn85_JX1-nUY4o"
       },
       {
        "name": "FoodCourt",
        "cat": "delivery",
        "pkg": "com.cokitchen.foodcourt",
        "note": "Essenslieferung in Lagos mit Live-Verfolgung",
-       "src": "https://play.google.com/store/apps/details?id=com.cokitchen.foodcourt"
+       "src": "https://play.google.com/store/apps/details?id=com.cokitchen.foodcourt",
+       "ios": 1579693328,
+       "ic": "QM6xGebMSoL_3gl8bgNgSQHRSJQ8iErU9NH3Rg6QCAydUREu-DdVHv9piVVRrLeLrTctXJIf09rwRGFsagmYuA"
       },
       {
        "name": "Gokada",
        "cat": "delivery",
        "pkg": "ng.gokada.superapp_client",
        "note": "Motorrad-Kurier und Essenslieferung in Lagos",
-       "src": "https://play.google.com/store/apps/details?id=ng.gokada.superapp_client"
+       "src": "https://play.google.com/store/apps/details?id=ng.gokada.superapp_client",
+       "ios": 1560095848,
+       "ic": "jGLgnSsumhTbG4RbVHMuek0WRSc_TZkI193D1mQAwGQ7OVRiDGR9NdkVsKBGDWUk-sbhufXW7SHcAgojzbVsPg"
       }
      ],
      "ll": [
@@ -128969,14 +129247,17 @@
      "cat": "rail",
      "pkg": "md.svs.app",
      "note": "Fernbus ab Moldau nach Rumänien, Tschechien, Deutschland",
-     "src": "https://play.google.com/store/apps/details?id=md.svs.app"
+     "src": "https://play.google.com/store/apps/details?id=md.svs.app",
+     "ic": "2GqdUHFqWQsANCUowNBkweCQWuAWvM6Xr8nnTFsCYirnq0hC4DYvYR8RyPj84XSjjSGkizd8P7sPVuN8rW8-9QU"
     },
     {
      "name": "Zakaz.md",
      "cat": "delivery",
      "pkg": "md.zakaz.android",
      "note": "Lebensmittel online bestellen, u. a. aus Metro",
-     "src": "https://play.google.com/store/apps/details?id=md.zakaz.android"
+     "src": "https://play.google.com/store/apps/details?id=md.zakaz.android",
+     "ios": 1504231614,
+     "ic": "pU8tgr5RyCsTGtxjyF5JYdD39_bsnZ5mMBJ_WX9z2F3uPtj4kp_lZQ2dH5-f59i140wPx73udDz6aIpJ4Xf0ow"
     },
     {
      "name": "Paynet Wallet",
@@ -128985,28 +129266,35 @@
      "note": "E-Wallet mit Zahlungskonto und Mastercard",
      "use": "limited",
      "req": "Nutzbarkeit für Touristen nicht bestätigt",
-     "src": "https://paynet.md/"
+     "src": "https://paynet.md/",
+     "ic": "eDFB1Ysm0_r0KFkn5bcUxae2ZkF_MCouq-4HYYuESwraCUAA00opVJKcUXRC-Pq4IjcMScizrLoelVjlWA8aq4Y"
     },
     {
      "name": "iTicket",
      "cat": "tourism",
      "pkg": "com.evoit.iticket",
      "note": "Tickets für Konzerte, Theater und Events in Moldau",
-     "src": "https://iticket.md/"
+     "src": "https://iticket.md/",
+     "ios": 1456260325,
+     "ic": "CKIPV7xcJh8pRGo6g0lMdxlq3N1qznBsO-8kOYUd6ZVjZ1frENYNHDN-NN_9yCUQ0S8sUZioESU8jcpKAtJSrA"
     },
     {
      "name": "Afisha.md",
      "cat": "tourism",
      "pkg": "com.simpals.afisha",
      "note": "Veranstaltungskalender mit Kino, Konzerten, Lokalen",
-     "src": "https://play.google.com/store/apps/details?id=com.simpals.afisha"
+     "src": "https://play.google.com/store/apps/details?id=com.simpals.afisha",
+     "ios": 1295120183,
+     "ic": "Cu3DhvzgdHEDaRWbeOLXz_-86XdqiDQYY1O2btx2fpTxiekMI_ALwJrXSZWJ2O1F7p0EmIUKJAEl_M-0YTzmYkc"
     },
     {
      "name": "Map.md",
      "cat": "maps",
      "pkg": "md.point.map",
      "note": "Detailkarte Moldaus mit Adressen, Orten und ÖPNV-Linien",
-     "src": "https://map.md/"
+     "src": "https://map.md/",
+     "ios": 407750567,
+     "ic": "8aTYQy4LXpC-uv9uPIOJhOtmCmX0DebSVzr2twraU06E-xVLY7LQP2aa5iQO9hzsLsszNNLO6o5A4TuZwMqw1g"
     },
     {
      "name": "FLYONE",
@@ -129022,7 +129310,9 @@
      "cat": "shopping",
      "pkg": "md.takeit.linella",
      "note": "Größte Supermarktkette: Filialen, Angebote, Bonuskarte",
-     "src": "https://play.google.com/store/apps/details?id=md.takeit.linella"
+     "src": "https://play.google.com/store/apps/details?id=md.takeit.linella",
+     "ios": 6738956370,
+     "ic": "Fgw7Ohzuv5abK2zrIcF92ITi_uD4eUfjfNC_hUlvbVWvaz1RRCCXMYM9PkYrHbgKXQNFlwQyQEtfz-6Dc-8f_A"
     },
     {
      "name": "Kaufland",
@@ -129105,7 +129395,9 @@
        "cat": "micro",
        "pkg": "fast.fox.app",
        "note": "E-Scooter-Verleih in Chisinau",
-       "src": "https://play.google.com/store/apps/details?id=fast.fox.app"
+       "src": "https://play.google.com/store/apps/details?id=fast.fox.app",
+       "ios": 6482355024,
+       "ic": "s6P-yRXQ94qazC6j0JZ7lB9MEHKaNRRIkd3SbNPGTSuDMJFWgXFFqoRrUA6o99ha0fiwIrDO-gjy-HIeUplmlQ"
       }
      ],
      "ll": [
@@ -129192,8 +129484,13 @@
        "note": "Taxi-Zentrale für Tiraspol und Transnistrien",
        "use": "limited",
        "req": "In der App nur lokale Clover-Karte hinterlegbar, sonst bar",
-       "src": "https://play.google.com/store/apps/details?id=com.client1517.activity"
+       "src": "https://play.google.com/store/apps/details?id=com.client1517.activity",
+       "ic": "IFwMW0UxSO2oQ-8_5HAqsFvmwCe9YRRSk5TLu7MbRbu9KoMlTRqT4WvpSTH0LSKF4zQmTyzcnkCV82hR_HKj"
       }
+     ],
+     "ll": [
+      46.8428,
+      29.6284
      ]
     }
    ],
@@ -134114,21 +134411,25 @@
      "cat": "rail",
      "pkg": "com.sahal.user",
      "note": "Überlandbusse und Taxi in Somaliland ab Hargeisa",
-     "src": "https://sahaltransport.com/"
+     "src": "https://sahaltransport.com/",
+     "ic": "wqE25WZTUnio6DvW6ZQXeOXFh5bHuQaTecgf9-QqBG9bkEZJ8SEdRHIpk633sNyIeRSGQMNhUMWThvYtgYxkpQ"
     },
     {
      "name": "Bari iyo Galbeed",
      "cat": "rail",
      "pkg": "com.busticketing.bariiyogalbeed",
      "note": "Bustickets zwischen Städten in Somaliland",
-     "src": "https://play.google.com/store/apps/details?id=com.busticketing.bariiyogalbeed"
+     "src": "https://play.google.com/store/apps/details?id=com.busticketing.bariiyogalbeed",
+     "ic": "515srCA0da_yC0SsFKBFq1r2NMvU7d8h0ptIvbqrKZ7GLMCC5cwFZJxZjKUtleBbWABZhBCNe4wLV-PJDH5V"
     },
     {
      "name": "Daallo Airlines",
      "cat": "flights",
      "pkg": "com.d3.mobileapp",
      "note": "Flüge der somalischen Airline buchen und verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.d3.mobileapp"
+     "src": "https://play.google.com/store/apps/details?id=com.d3.mobileapp",
+     "ios": 6499197026,
+     "ic": "buWiMqjun_mX3dt0Db3_R0ohJJnnPmCl5NPcbQ59Wg8-ldWg3JpsRolxDxvYIp03xO22X_jDtWRT8NB68fjj_6k"
     },
     {
      "name": "Premier Wallet",
@@ -134137,7 +134438,9 @@
      "note": "Wallet der Premier Bank für Zahlungen vor Ort",
      "use": "limited",
      "req": "Registrierung mit Ausweis und Selfie",
-     "src": "https://play.google.com/store/apps/details?id=com.premier.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.premier.customer",
+     "ios": 1527270402,
+     "ic": "soGlYxdpeT3ZCMylZoigqsZ4p-H2IaK0Y4EVnnM0mEemvDhKKTMZ_NRky1TtySGIbijiGVwub6y3zJ_bvQlU6g"
     }
    ],
    "cities": [
@@ -134163,7 +134466,9 @@
        "cat": "taxi",
        "pkg": "dalab.taxi.hargeisa.somaliland.passenger",
        "note": "Taxi per App in Hargeisa, auch Flughafen",
-       "src": "https://www.dalabtaxi.com/"
+       "src": "https://www.dalabtaxi.com/",
+       "ios": 6764247488,
+       "ic": "0xOkEBdIs6MfY_vVWtJmQ377ckNHdPS8P0YSsR9X_OWHr8IAWeRudDga2OiDP21sikpwm2ndgB2Eid7PEVYtjw"
       }
      ],
      "ll": [
@@ -134262,7 +134567,9 @@
        "cat": "taxi",
        "pkg": "com.faras",
        "note": "Taxi, Motorrad und Lieferung in Mogadischu",
-       "src": "https://rikaab.com/"
+       "src": "https://rikaab.com/",
+       "ios": 1636848011,
+       "ic": "3PqF-nefWz3v3Uw7GkbjFyuVN3thApv86FjdvydV18MKv4oxNnpklgW3-KJujWce97Vr7JH0fuMwSe8wFmgpT_s"
       }
      ],
      "ll": [
@@ -135882,7 +136189,9 @@
      "cat": "taxi",
      "pkg": "a1taxi.belarus",
      "note": "Taxi-App des Mobilfunkers A1, Zahlung auch bar",
-     "src": "https://play.google.com/store/apps/details?id=a1taxi.belarus"
+     "src": "https://play.google.com/store/apps/details?id=a1taxi.belarus",
+     "ios": 6745179496,
+     "ic": "_X60Z2eeGIxE4XN6vL9-jxZsB-5qdh2T6g-s7ATbAZMB0DKgbkKOVezT64TpCSsA7-llQS5t011MS5VV-LBC"
     },
     {
      "name": "Fasten Belarus",
@@ -135891,7 +136200,9 @@
      "note": "Fahrdienst mit Preis vorab und Zwischenstopps",
      "use": "limited",
      "req": "Ausländische Karten nur eingeschränkt nutzbar, Barzahlung einplanen",
-     "src": "https://play.google.com/store/apps/details?id=ru.yandex.uber_by"
+     "src": "https://play.google.com/store/apps/details?id=ru.yandex.uber_by",
+     "ios": 1447876061,
+     "ic": "2lP0UEhjyNLkQMzDhzFxZ6lc9oRa76ucH8HDruMZqsFoJeo8bOccsD6uv2TbvAmIXJyU01vtPHJMb0XuOxTAGjU"
     },
     {
      "name": "WB Taxi",
@@ -135907,7 +136218,8 @@
      "cat": "transit",
      "pkg": "com.zippybus.zippybus",
      "note": "Fahrpläne für Bus und Trolleybus in vielen Städten",
-     "src": "https://play.google.com/store/apps/details?id=com.zippybus.zippybus"
+     "src": "https://play.google.com/store/apps/details?id=com.zippybus.zippybus",
+     "ic": "pcMIQayleGyn9KCEf0XOJD5u6e2O_9EJjHXUC-w5ubE5jslDPsbydKbFKokukT4FmHySr-1DgQQT1QTekIzb3A"
     },
     {
      "name": "Atlasbus",
@@ -135922,35 +136234,41 @@
      "cat": "rail",
      "pkg": "org.nativescript.Intercars",
      "note": "Bustickets im Inland und nach Polen und ins Baltikum",
-     "src": "https://play.google.com/store/apps/details?id=org.nativescript.Intercars"
+     "src": "https://play.google.com/store/apps/details?id=org.nativescript.Intercars",
+     "ic": "W0RGL_Q2Aj1Y8X77cBM5PU6pkCOQ4Nmv8RW1n_gB6gsWiy7Rpvk7D4U3Ptj_g2Sx9X9l3YYgVz_g2wMQo9egJQ"
     },
     {
      "name": "Едоставка",
      "cat": "delivery",
      "pkg": "by.e_dostavka.edostavka",
      "note": "Lebensmittel von Евроопт nach Hause liefern lassen",
-     "src": "https://play.google.com/store/apps/details?id=by.e_dostavka.edostavka"
+     "src": "https://play.google.com/store/apps/details?id=by.e_dostavka.edostavka",
+     "ic": "LNNN2XBeGugPvEijWmUl-EShYu27-3_NtdwjCuGFWeBHG4z8I9TU1BiSJq-SnI4fvgkED69DQwE9Z1jhqf4Tjg"
     },
     {
      "name": "Еплюс",
      "cat": "shopping",
      "pkg": "by.besmart.euroopt",
      "note": "Angebote und Filialkarte der Supermärkte Евроопт und Хит",
-     "src": "https://play.google.com/store/apps/details?id=by.besmart.euroopt"
+     "src": "https://play.google.com/store/apps/details?id=by.besmart.euroopt",
+     "ios": 1535603669,
+     "ic": "EwlJPEZAaQxIVeqzqeMWiuVlU3dbB3Nk7txmBpMLU0PTs5cAY3BhLwjCZ8bhPw7ExadCIoLgRYfz4oYs-zQ9"
     },
     {
      "name": "Green",
      "cat": "shopping",
      "pkg": "by.green_market.app",
      "note": "Katalog und Angebote der Supermarktkette Green",
-     "src": "https://play.google.com/store/apps/details?id=by.green_market.app"
+     "src": "https://play.google.com/store/apps/details?id=by.green_market.app",
+     "ic": "QIOsK8nepVWE3IzQnIq872rbOVvcuV8rzKIkZKMRU3s3S0Wmpgcd2g9V8BE6rXNxaN8p7V0xhErHBXAbBpn8zk8"
     },
     {
      "name": "Погода в кармане",
      "cat": "safety",
      "pkg": "by.gis.gidrometweather",
      "note": "Wetter und Sturmwarnungen vom Dienst Belhydromet",
-     "src": "https://play.google.com/store/apps/details?id=by.gis.gidrometweather"
+     "src": "https://play.google.com/store/apps/details?id=by.gis.gidrometweather",
+     "ic": "9WsdobACS01OmpuNIX5T0U5PZ_p1J70u7npFUxkmWV_1DJiofXUM0TvAu0Q3VMmcxAkcYgwfCNw0bu2NSEA1HA"
     },
     {
      "name": "BELKART PAY",
@@ -135959,7 +136277,8 @@
      "note": "Kontaktlos zahlen mit der Landeskarte Belkart",
      "use": "no",
      "req": "Belkart-Karte einer belarussischen Bank nötig",
-     "src": "https://play.google.com/store/apps/details?id=com.belkartpay.belkartpay"
+     "src": "https://play.google.com/store/apps/details?id=com.belkartpay.belkartpay",
+     "ic": "2oZV8Lfbk4M1smnOPhWxuTf-oeYDspUfG4TxYgKFKAHzgf2JrpV2jFTPKND5an6aDnRaGoFXvbriH_mJPZS1yQ"
     },
     {
      "name": "Yandex Maps",
@@ -135975,7 +136294,8 @@
      "cat": "tourism",
      "pkg": "com.artox.relax.inf",
      "note": "Restaurants, Veranstaltungen und Tickets in 6 Städten",
-     "src": "https://play.google.com/store/apps/details?id=com.artox.relax.inf"
+     "src": "https://play.google.com/store/apps/details?id=com.artox.relax.inf",
+     "ic": "5dBDgY6pqGAXACft-qFayHOxdKEierLDBKCe5Gri0hB9-8S3ZisqiXMz81kTkab_EzXoVQ8OW7LpLhfZKLBEoA"
     }
    ],
    "cities": [
@@ -135990,8 +136310,13 @@
        "cat": "taxi",
        "pkg": "ru.taximaster.tmtaxicaller.id2987",
        "note": "Taxi in Gomel und über 10 Städten der Region",
-       "src": "https://play.google.com/store/apps/details?id=ru.taximaster.tmtaxicaller.id2987"
+       "src": "https://play.google.com/store/apps/details?id=ru.taximaster.tmtaxicaller.id2987",
+       "ic": "4IsANHblaRldzDefrBa1f_K1pj8CGR0nTxPRiaHfwmPu-fV2t-Ftca8eu1eAhbwPPQ7GgK8liUL4R2o150MS"
       }
+     ],
+     "ll": [
+      55.2987,
+      28.7739
      ]
     },
     {
@@ -136056,7 +136381,9 @@
        "cat": "taxi",
        "pkg": "by.orangesoft.almaz",
        "note": "Minsker Taxizentrale 7788 per App bestellen",
-       "src": "https://play.google.com/store/apps/details?id=by.orangesoft.almaz"
+       "src": "https://play.google.com/store/apps/details?id=by.orangesoft.almaz",
+       "ios": 1088669605,
+       "ic": "GNNsGfxnKg40bsHxAuTYdhYFh6Erkr-PG2E7BkTkRAO7PxtDg_SCDTAbcoW95JK0qQuzqzVDqq_6-AnoisjeAA"
       },
       {
        "name": "Multimotors",
@@ -136065,7 +136392,8 @@
        "note": "Carsharing in Minsk, Fahrten im ganzen Land",
        "use": "limited",
        "req": "Registrierung mit Dokumentprüfung in der App nötig",
-       "src": "https://play.google.com/store/apps/details?id=by.multimotors.app"
+       "src": "https://play.google.com/store/apps/details?id=by.multimotors.app",
+       "ic": "9WJlAU9k13fjGJDrd6roOIIk3yRt54SM-pqZ2WWIyq93TXaFUUwKASpWFms9puq3jTCVc1GRGumBR5sWb0MTqw"
       }
      ],
      "ll": [
@@ -138087,14 +138415,18 @@
      "cat": "flights",
      "pkg": "com.qv.mobileapp",
      "note": "Staatliche Airline: Flüge buchen, Check-in, Flugstatus",
-     "src": "https://play.google.com/store/apps/details?id=com.qv.mobileapp"
+     "src": "https://play.google.com/store/apps/details?id=com.qv.mobileapp",
+     "ios": 1600874405,
+     "ic": "6Fx5ThaWqd5TfCwzLf3nDKT5yc8WqcK2GyroE9atb4StzIO1xO0jZzOlMFkCzOD8QheRlWj0X11v_2GexWJetg"
     },
     {
      "name": "Lao Skyway",
      "cat": "flights",
      "pkg": "com.app.laoskyway.dev",
      "note": "Inlandsflüge der privaten Airline Lao Skyway buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.app.laoskyway.dev"
+     "src": "https://play.google.com/store/apps/details?id=com.app.laoskyway.dev",
+     "ios": 6737459477,
+     "ic": "flY_t1dfmPSx5dthUx6vXVcHO5L6jA2mUON-yLQLAAlp9_kxEOUYnuP14-VcJvOTtmIwHhxJSbRziAyTE-Yg"
     },
     {
      "name": "Umoney",
@@ -138103,7 +138435,9 @@
      "note": "Mobile Geldbörse von Unitel, QR-Zahlung im Land",
      "use": "no",
      "req": "laotische Unitel-Nummer nötig",
-     "src": "https://play.google.com/store/apps/details?id=com.umoney.enduser"
+     "src": "https://play.google.com/store/apps/details?id=com.umoney.enduser",
+     "ios": 1513863808,
+     "ic": "nBhjRI-t5pUWX_nOcIqeZuXGT9M0TCIw9V6MNq7oS3ZJV6HFTM3MEyZA0XqT2lmUluB8R2gJwKL4e76rOLKKUw"
     },
     {
      "name": "M money-X",
@@ -138112,14 +138446,17 @@
      "note": "Mobile Geldbörse von Lao Telecom, QR-Zahlung",
      "use": "limited",
      "req": "Anmeldung mit Mobilnummer, auf Laos ausgelegt",
-     "src": "https://play.google.com/store/apps/details?id=com.ltcdev.mmoney"
+     "src": "https://play.google.com/store/apps/details?id=com.ltcdev.mmoney",
+     "ic": "hnHmobbiz79A5xH7AEEX37foEzwO8ZEQNHtA3djshiqIZzwuiX_O2w8j4-Lf0gUWnRxHgGeJTIiyXkm0J6XkAo4"
     },
     {
      "name": "Lao Travel",
      "cat": "tourism",
      "pkg": "com.utravel",
      "note": "Unitel-Reiseportal: Ziele, Touren, Bahn, Bus, Hotels",
-     "src": "https://play.google.com/store/apps/details?id=com.utravel"
+     "src": "https://play.google.com/store/apps/details?id=com.utravel",
+     "ios": 6747742771,
+     "ic": "RNS7zHqajSwhd88v7YXno1OOQWxZPMqzgodC16BlAx8tdRq5rx7J0d7UYsOMHDQKiARi9hMdPQDPtBjvkOmmdw"
     },
     {
      "name": "Agoda",
@@ -147147,28 +147484,36 @@
      "cat": "flights",
      "pkg": "io.farel.asmanairline",
      "note": "Inlandsflüge der nationalen Airline buchen",
-     "src": "https://asmanairlines.kg/"
+     "src": "https://asmanairlines.kg/",
+     "ios": 6569262648,
+     "ic": "tKtL4Zmn7MU_ziFC_2xIwPmeSJTTcHYPuG-sSEsv77ahZoULZWQ6LRprkr5SJXg7CrrQ-lybLQZzQHsKzqWUaDk"
     },
     {
      "name": "Globus Online",
      "cat": "delivery",
      "pkg": "com.umai.kg",
      "note": "Lebensmittel und Fertiggerichte vom Hypermarkt Globus",
-     "src": "https://play.google.com/store/apps/details?id=com.umai.kg"
+     "src": "https://play.google.com/store/apps/details?id=com.umai.kg",
+     "ios": 6752221742,
+     "ic": "gSedjrjd00IIHgQKr5fWl0hBN4T6hrKz3iR8U1y2et-iktsuVOMjK0e6pUQ76Z82dF9YxHzGEMsRrl5LYU0O"
     },
     {
      "name": "Globus",
      "cat": "shopping",
      "pkg": "com.astor.loyalty_mobile_globus_rsloyalty",
      "note": "Bonus-App der Supermarktkette Globus mit Angeboten",
-     "src": "https://play.google.com/store/apps/details?id=com.astor.loyalty_mobile_globus_rsloyalty"
+     "src": "https://play.google.com/store/apps/details?id=com.astor.loyalty_mobile_globus_rsloyalty",
+     "ios": 1391653458,
+     "ic": "MCQozLZ_bnYqvh3_KmSN4pDWijL5r4rtqaRF6Z-TCz8mcvuNKmI9FDHjDN8sjF__ZwngTjOk5MGN65i4sMoRRvA"
     },
     {
      "name": "MeteoKG",
      "cat": "safety",
      "pkg": "kg.meteo.app",
      "note": "Wetter, Karten und Sturmwarnungen von Kyrgyzhydromet",
-     "src": "https://play.google.com/store/apps/details?id=kg.meteo.app"
+     "src": "https://play.google.com/store/apps/details?id=kg.meteo.app",
+     "ios": 6826181661,
+     "ic": "R9l0MfGbqpBdTXR_BnG_IIVvROlwwJp-5Hi6uk2FH_UADKeYtxaIcjXPtTo-4Z2EthRdAi4SSzAN-RnE4C88NA"
     }
    ],
    "cities": [
@@ -147224,7 +147569,8 @@
        "cat": "taxi",
        "pkg": "ru.taximaster.tmtaxicaller.id2362",
        "note": "Taxizentrale in Bischkek per App bestellen",
-       "src": "https://www.jorgo.kg/"
+       "src": "https://www.jorgo.kg/",
+       "ic": "FQNVE196_IRRo2HbsZG8IeMjWI8Q6AOKJv0cCYgGY3pzEpMexaVduh5IsIM7PM0NAnptHU9D-9k97XT17m8X"
       }
      ],
      "ll": [
@@ -147309,8 +147655,14 @@
        "cat": "misc",
        "pkg": "kg.sanariposh.oshcity",
        "note": "Stadt-App von Osch: Nachrichten, Wetter, Dienste",
-       "src": "https://play.google.com/store/apps/details?id=kg.sanariposh.oshcity"
+       "src": "https://play.google.com/store/apps/details?id=kg.sanariposh.oshcity",
+       "ios": 6759713963,
+       "ic": "Nb05rlEWgYCRHKkazfY1MGs_BCB98mgp5DOIGhrC-QBi-iXAkBYjv2wX3pZqkMiQhFIiP9GBX9qPNfQGTwic1g"
       }
+     ],
+     "ll": [
+      40.5283,
+      72.7985
      ]
     }
    ],
@@ -148326,28 +148678,32 @@
      "cat": "flights",
      "pkg": "com.aims.mia2",
      "note": "Offizielle Flughafen-App mit Fluginfos in Echtzeit",
-     "src": "https://play.google.com/store/apps/details?id=com.aims.mia2"
+     "src": "https://play.google.com/store/apps/details?id=com.aims.mia2",
+     "ic": "gyXdXmjRTgxOT7lOST4s3wktUIeVk7516NmP6qMUrQab86Oymzxmt2HAIPKWPJE_DmcqSPEhjO_P-mFlV1MNbuw"
     },
     {
      "name": "AirMacau",
      "cat": "flights",
      "pkg": "com.neusoft.airmacau",
      "note": "Air Macau: Flüge buchen und online einchecken",
-     "src": "https://play.google.com/store/apps/details?id=com.neusoft.airmacau"
+     "src": "https://play.google.com/store/apps/details?id=com.neusoft.airmacau",
+     "ic": "nlxqFO0NkYrqrdX9Rn8WKo7gbwXfZVBctYj2DGQQJg6tsbXxAuQoHl7vAXYSUg6XlaHxmOEQRZ9CH7feRxyz"
     },
     {
      "name": "Macau GeoGuide",
      "cat": "maps",
      "pkg": "mo.gov.dscc",
      "note": "Amtliche Karte von Macau mit Routen, auch für die LRT",
-     "src": "https://www.gov.mo/en/news/293911/"
+     "src": "https://www.gov.mo/en/news/293911/",
+     "ic": "nRIrTwuIk6d0ZAmjJ_jhjDsumhIpzwjbTlg8nFpEj24HVA414Iv57jIrzyHnLaOKYuCjx6MULfJVdX8RqtnvMA"
     },
     {
      "name": "Macau Price Information",
      "cat": "shopping",
      "pkg": "com.ctm.ui",
      "note": "Preisvergleich für Supermärkte vom Verbraucherrat",
-     "src": "https://play.google.com/store/apps/details?id=com.ctm.ui"
+     "src": "https://play.google.com/store/apps/details?id=com.ctm.ui",
+     "ic": "8cUwviyoKNJjhKbgSU-nUb1R-RxsGdcuzD4WUE_sV-jIQ7tzV4BhcmhmXhCPDvoynEABzvj7Hkm5hveaWfOjWw"
     }
    ],
    "cities": [
@@ -148390,14 +148746,18 @@
        "cat": "tourism",
        "pkg": "mo.enjoymacao.app",
        "note": "Veranstaltungskalender des Kulturamts: Feste, Konzerte",
-       "src": "https://play.google.com/store/apps/details?id=mo.enjoymacao.app"
+       "src": "https://play.google.com/store/apps/details?id=mo.enjoymacao.app",
+       "ios": 6449671796,
+       "ic": "CDxbUWlDpDIPvW9UcfiEJ4-31LhqXNJAxLWQ0H7HIrAAkmiZ_gJ8X3uBWdNeoG-L_2keLUWg1PCUcTFrgpxg"
       },
       {
        "name": "Macau GP",
        "cat": "tourism",
        "pkg": "mo.gov.grandprix.macau.gpapp",
        "note": "Offizielle App zum Macau Grand Prix",
-       "src": "https://play.google.com/store/apps/details?id=mo.gov.grandprix.macau.gpapp"
+       "src": "https://play.google.com/store/apps/details?id=mo.gov.grandprix.macau.gpapp",
+       "ios": 570163577,
+       "ic": "BF3SM3QHA5j2UeYVE59nEttkDAK6Uzp2ANrDdQo06hGI9Hi6kW8mC51uhSQK3bGBL4ZPs13Kk5hIPAjN6IPxLw"
       }
      ],
      "ll": [
@@ -148677,35 +149037,44 @@
      "cat": "rail",
      "pkg": "com.mmbusticket.app",
      "note": "Expressbus-Tickets landesweit vergleichen und buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.mmbusticket.app"
+     "src": "https://play.google.com/store/apps/details?id=com.mmbusticket.app",
+     "ic": "dc3foWCQ8dx4_FwIXS1eaxM8h1bc24Cxc7n9jgckJLRLkV9gfLmQFYrqnELdi9L4n_DM5mhWFt6jNOLh8J1hWtc"
     },
     {
      "name": "JJ Express",
      "cat": "rail",
      "pkg": "com.gmbf.jjexpress",
      "note": "App des Fernbus-Unternehmens JJ Express",
-     "src": "https://www.jjexpress.net"
+     "src": "https://www.jjexpress.net",
+     "ios": 1240711231,
+     "ic": "U0UvBBPgnQUVntAgSNjGBP0dh87krsPwNGVyxidn-vHaWhJUP_ZN24NF6e9Ru_7AfMrztIA3ZazoPU9sA2kOkw"
     },
     {
      "name": "Flymya",
      "cat": "hotels",
      "pkg": "com.flymya",
      "note": "Inlandsflüge, Hotels, Busse und Ballonfahrten in Bagan",
-     "src": "https://play.google.com/store/apps/details?id=com.flymya"
+     "src": "https://play.google.com/store/apps/details?id=com.flymya",
+     "ios": 1241868739,
+     "ic": "rzsxgManmmBbt0G_TUDEMl4Hy0UGYc26hr_7_I4OlvPQyu93fzf0NeRHi0V7LCVH0QrY6AdzW5FTLkLbY9-DnQ"
     },
     {
      "name": "Myanmar National Airlines",
      "cat": "flights",
      "pkg": "com.zapways.myanmar",
      "note": "Staatliche Airline: Flüge buchen, Status, Buchung verwalten",
-     "src": "https://play.google.com/store/apps/details?id=com.zapways.myanmar"
+     "src": "https://play.google.com/store/apps/details?id=com.zapways.myanmar",
+     "ios": 1116200787,
+     "ic": "18HfRjz7oOlVTEslLpB_15pVvx8lA0ZTig8cE2T8tUBNvkqOzAm7xlRJrkwsAV7myib_Cl6kuVae51u3DxXjc9Y"
     },
     {
      "name": "City Mall Online",
      "cat": "shopping",
      "pkg": "mm.com.citymall.app",
      "note": "Supermarktkette City Mart: Angebote, Lieferung ab 2 Stunden",
-     "src": "https://www.citymall.com.mm"
+     "src": "https://www.citymall.com.mm",
+     "ios": 1580332592,
+     "ic": "Up-esi3j1y7JHC6KcTS0rlaYDBGaD8XKWN3z_Vt3UqqAc8m6lAGJDhRL7P6z2qEvjITFx8tGlo3QbNWEtqF6"
     }
    ],
    "cities": [
@@ -148751,7 +149120,9 @@
        "cat": "taxi",
        "pkg": "com.mm.mti.taxi",
        "note": "Lokaler Fahrdienst in Yangon",
-       "src": "https://play.google.com/store/apps/details?id=com.mm.mti.taxi"
+       "src": "https://play.google.com/store/apps/details?id=com.mm.mti.taxi",
+       "ios": 1528927572,
+       "ic": "HQq3buwa0_47FRMa9pWLX0oRBj8wyYeiT2_udu4czNqJrkQSmYN4RsYLUIycWSGBwL8kOw08HE1xBeNYuBjQIDc"
       }
      ],
      "ll": [
@@ -149872,7 +150243,8 @@
      "cat": "taxi",
      "pkg": "com.rocab.customerapp",
      "note": "Lokale Taxi-App für Städte im Westjordanland",
-     "src": "https://play.google.com/store/apps/details?id=com.rocab.customerapp"
+     "src": "https://play.google.com/store/apps/details?id=com.rocab.customerapp",
+     "ic": "H1Ky5-oZGnSnSWi3lfKBR45CxjDle_lVCuNtp1xK7wMaSKSW5KuLG__SB6vbsyffc7494PcAQDTvgNCRPfu_mBQ"
     }
    ],
    "cities": [
@@ -149974,8 +150346,13 @@
        "cat": "misc",
        "pkg": "com.hebronline",
        "note": "Stadt-App Hebron mit Apotheken und Adressen",
-       "src": "https://play.google.com/store/apps/details?id=com.hebronline"
+       "src": "https://play.google.com/store/apps/details?id=com.hebronline",
+       "ic": "mrihiiWGx9Sw89sBKTARZkc06VREGwFHuSrZTytecXtJXAphudKUBDugODNRTVB3oOuPK1i7yaqSe418I2lQ-gA"
       }
+     ],
+     "ll": [
+      31.5294,
+      35.0938
      ]
     },
     {
@@ -152257,7 +152634,8 @@
      "cat": "rail",
      "pkg": "com.star4droid.safirni",
      "note": "Fernbus-Tickets jemenitischer Busfirmen buchen",
-     "src": "https://play.google.com/store/apps/details?id=com.star4droid.safirni"
+     "src": "https://play.google.com/store/apps/details?id=com.star4droid.safirni",
+     "ic": "jJKYKhmvjZ_t6OtMSXjo5Z_ZcP4ATPuQayw7jIVocTp4aZeE0PSTMPPLnzgKYD3QrZ8-ob5D-dAI13f5EZPb"
     },
     {
      "name": "Floosak",
@@ -152266,7 +152644,9 @@
      "note": "Geldbörse für QR-Zahlung und Überweisungen im Land",
      "use": "limited",
      "req": "Auf Nutzer im Jemen ausgelegt",
-     "src": "https://play.google.com/store/apps/details?id=co.ysys.floosak"
+     "src": "https://play.google.com/store/apps/details?id=co.ysys.floosak",
+     "ios": 1382486018,
+     "ic": "zFQM3P20sCb90Z6JHrp7vHAPJAPxXNDyMzVHxABxSMTWVA6i2mCKPQJhtLf3FUlV01jkVS87iDT_wa80NUaQLw"
     },
     {
      "name": "Jaib",
@@ -152275,7 +152655,9 @@
      "note": "E-Geldbörse für Zahlungen und Überweisungen im Land",
      "use": "limited",
      "req": "Auf Nutzer im Jemen ausgelegt, nicht für EU-Nutzer",
-     "src": "https://play.google.com/store/apps/details?id=com.ahd.jaib"
+     "src": "https://play.google.com/store/apps/details?id=com.ahd.jaib",
+     "ios": 6472856710,
+     "ic": "DD6sJ8x9gQZ0uu84r5xD7-yUR2Ckc8CotMJmAhTrTM5pl8NEUdZA0rqBtXUqOyzoSzWC0OfuMvyvoDRRO6EpjQ"
     },
     {
      "name": "Mfloos",
@@ -152284,7 +152666,8 @@
      "note": "Geldbörse von Alkuraimi für Zahlungen im Land",
      "use": "limited",
      "req": "Freigeschaltetes mFloos-Konto nötig",
-     "src": "https://play.google.com/store/apps/details?id=wallet.mfloos.com.mflooswallet.customer"
+     "src": "https://play.google.com/store/apps/details?id=wallet.mfloos.com.mflooswallet.customer",
+     "ic": "KJ9gWWojVRQ_-pEK2-4RYOLu6fvbAIuaPPMLCC5TNwDq7NKtYilo-4k9Pgqe-_jU-0xHrDvDuOor2ceHpwX0Pw"
     }
    ],
    "cities": [
@@ -152310,7 +152693,8 @@
        "cat": "delivery",
        "pkg": "com.talabat.aden.customer",
        "note": "Lokaler Lieferdienst für Essen und Einkäufe",
-       "src": "https://play.google.com/store/apps/details?id=com.talabat.aden.customer"
+       "src": "https://play.google.com/store/apps/details?id=com.talabat.aden.customer",
+       "ic": "D6qWtBelwFZWyvQn_R8QGu1jCv6I_shAWqSewVHiTM6I6gDyj_uSSdLqSMD6sYp9MuD0FzhheZnll244MLypvSc"
       }
      ],
      "ll": [
@@ -152428,14 +152812,18 @@
        "cat": "delivery",
        "pkg": "com.etlobni",
        "note": "Essen und Einkäufe liefern lassen in Sanaa",
-       "src": "https://play.google.com/store/apps/details?id=com.etlobni"
+       "src": "https://play.google.com/store/apps/details?id=com.etlobni",
+       "ios": 1556208614,
+       "ic": "dpRxTagX1kp38X0IBVKdH9-Wozozjvtg961VPPhJbQtryxRp0bFSG11jZcs-pLiRB_i12ZbVdEXl2ZeiwkrnGKk"
       },
       {
        "name": "On Time Tawseel",
        "cat": "delivery",
        "pkg": "com.ontime.application",
        "note": "Lieferdienst für Essen, Supermarkt, Apotheke",
-       "src": "https://play.google.com/store/apps/details?id=com.ontime.application"
+       "src": "https://play.google.com/store/apps/details?id=com.ontime.application",
+       "ios": 6738643595,
+       "ic": "pXu8QKe4fHpp5RAbvAZhm-ctAa4rAuu3jCMFTD53GM4vQLXdK0HaCemw_aSDIUzoQ8xcIwRDTponjJ0p75aC"
       }
      ],
      "ll": [
@@ -158376,7 +158764,8 @@
    "lon": 5.69,
    "month": 6,
    "url": "https://www.pridemaastricht.nl",
-   "last": "2026-06-27"
+   "last": "2026-06-27",
+   "lc": "Maastricht"
   },
   {
    "name": "Dordrecht Pride",
@@ -161495,7 +161884,8 @@
    "lat": -32.947,
    "lon": -60.64,
    "month": 10,
-   "last": "2026-10-03"
+   "last": "2026-10-03",
+   "lc": "Rosario"
   },
   {
    "name": "Marcha del Orgullo Río Grande",
