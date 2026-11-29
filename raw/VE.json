@@ -116,6 +116,113 @@
    "use": "ok",
    "req": "",
    "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/venezuelasicherheit-224982"
+  },
+  {
+   "name": "Conviasa (VCV App)",
+   "cat": "flights",
+   "pkg": "com.vcv.app.android",
+   "note": "Flüge der Staatslinie Conviasa buchen",
+   "use": "ok",
+   "src": "https://conviasa.aero/"
+  },
+  {
+   "name": "Rutaca Air",
+   "cat": "flights",
+   "pkg": "com.back9developers.rutaca",
+   "note": "Inlands und Karibikflüge, Buchung und Check-in",
+   "use": "ok",
+   "src": "https://www.flyrutaca.com/"
+  },
+  {
+   "name": "Avior Air",
+   "cat": "flights",
+   "pkg": "com.avior.testing",
+   "note": "Flüge buchen und online einchecken",
+   "use": "ok",
+   "src": "https://www.aviorair.com/"
+  },
+  {
+   "name": "Busi Boletos",
+   "cat": "rail",
+   "pkg": "com.busitransporte.passengers",
+   "note": "Fernbustickets für über 50 Städte",
+   "use": "ok",
+   "src": "https://busitransporte.com"
+  },
+  {
+   "name": "Conferry",
+   "cat": "rail",
+   "note": "Fähre zur Isla Margarita, Tickets im Web",
+   "city": "Margarita Island",
+   "use": "ok",
+   "url": "https://www.conferry.online/",
+   "nostore": true,
+   "src": "https://www.conferry.online/"
+  },
+  {
+   "name": "Zupper",
+   "cat": "delivery",
+   "pkg": "io.dondemand.zupper",
+   "note": "Essenslieferung vom Ridery Team",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=io.dondemand.zupper"
+  },
+  {
+   "name": "Farmatodo",
+   "cat": "shopping",
+   "pkg": "com.farmatodo.app.ve",
+   "note": "Apotheke und Drogerie mit Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.farmatodo.app.ve"
+  },
+  {
+   "name": "Automercados Plaza's",
+   "cat": "shopping",
+   "pkg": "com.elplazas.mercadosplazas",
+   "note": "Supermarktkette, Einkauf mit Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.elplazas.mercadosplazas"
+  },
+  {
+   "name": "Central Madeirense",
+   "cat": "shopping",
+   "pkg": "com.llamozas.mercadoapp.centralmadeirense",
+   "note": "Supermarktkette, Online Einkauf",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.llamozas.mercadoapp.centralmadeirense"
+  },
+  {
+   "name": "Waze",
+   "cat": "maps",
+   "pkg": "com.waze",
+   "note": "Im Land meistgenutzte Navi App mit Staus",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.waze"
+  },
+  {
+   "name": "Al Cambio",
+   "cat": "misc",
+   "pkg": "com.alcambio.app",
+   "note": "Aktueller Kurs Dollar zu Bolívar",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.alcambio.app"
+  },
+  {
+   "name": "Elefand",
+   "cat": "safety",
+   "pkg": "de.diplo.elefand",
+   "note": "Krisenvorsorgeliste des Auswärtigen Amts",
+   "use": "ok",
+   "src": "https://www.auswaertiges-amt.de"
+  },
+  {
+   "name": "Cashea",
+   "cat": "payment",
+   "pkg": "com.cashea.app",
+   "note": "Ratenkauf in vielen Läden",
+   "use": "no",
+   "req": "Venezolanische Cédula nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.cashea.app"
   }
  ]
 }

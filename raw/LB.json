@@ -105,6 +105,125 @@
    "use": "no",
    "req": "Auf Mobilfunknetzen teils blockiert, Nutzung riskant",
    "src": "https://www.amnesty.org/en/latest/news/2019/05/lebanon-ban-on-gay-dating-app-grindr-a-blow-for-sexual-rights-and-freedom-2/"
+  },
+  {
+   "name": "Allo Taxi",
+   "cat": "taxi",
+   "pkg": "com.haulmont.taxi.mobile.client.beirut",
+   "note": "Bekannte Taxizentrale, Wagen per App bestellen",
+   "city": "Beirut",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.haulmont.taxi.mobile.client.beirut"
+  },
+  {
+   "name": "TeleTaxi",
+   "cat": "taxi",
+   "pkg": "com.teletaxi.app",
+   "note": "Taxi landesweit, auch Flughafentransfer",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.teletaxi.app"
+  },
+  {
+   "name": "HEYA RIDE",
+   "cat": "taxi",
+   "pkg": "heya.ride.lebanon.taxi.passenger",
+   "note": "Fahrdienst mit Fahrerinnen nur für Frauen",
+   "use": "limited",
+   "req": "nur für Frauen",
+   "src": "https://play.google.com/store/apps/details?id=heya.ride.lebanon.taxi.passenger"
+  },
+  {
+   "name": "Taxi Beirut",
+   "cat": "taxi",
+   "pkg": "com.tedmob.taxibeirut.user",
+   "note": "Taxi in Beirut und Umgebung bestellen",
+   "city": "Beirut",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.tedmob.taxibeirut.user"
+  },
+  {
+   "name": "Tekram",
+   "cat": "delivery",
+   "pkg": "com.tekram",
+   "note": "Essen von Restaurants liefern lassen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.tekram"
+  },
+  {
+   "name": "Gozilla",
+   "cat": "delivery",
+   "pkg": "com.linkit.gozilla",
+   "note": "Lieferdienst für Essen und Einkäufe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.linkit.gozilla"
+  },
+  {
+   "name": "VOOM Delivery",
+   "cat": "delivery",
+   "pkg": "com.voomdelivery.app",
+   "note": "Essen, Lebensmittel und Besorgungen liefern",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.voomdelivery.app"
+  },
+  {
+   "name": "Spinneys Lebanon",
+   "cat": "shopping",
+   "pkg": "com.spinneyslebanon.app",
+   "note": "Supermarktkette, Angebote und Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.spinneyslebanon.app"
+  },
+  {
+   "name": "ABC Lebanon",
+   "cat": "shopping",
+   "pkg": "com.tedmob.abc",
+   "note": "Kaufhauskette, Filialen und Angebote",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.tedmob.abc"
+  },
+  {
+   "name": "OMT Pay",
+   "cat": "payment",
+   "pkg": "com.tedmob.omt",
+   "note": "Wallet in USD und LBP, Zahlen per QR",
+   "use": "limited",
+   "req": "Prüfung der Identität, im Alltag zählt Bargeld",
+   "src": "https://omt.com.lb/en/omt-pay"
+  },
+  {
+   "name": "BOB Finance",
+   "cat": "payment",
+   "pkg": "com.bob.click2pay",
+   "note": "Geldtransfer und Wallet, Western Union Partner",
+   "use": "limited",
+   "req": "Prüfung der Identität, im Alltag zählt Bargeld",
+   "src": "https://play.google.com/store/apps/details?id=com.bob.click2pay"
+  },
+  {
+   "name": "Middle East Airlines",
+   "cat": "flights",
+   "pkg": "com.mea.app",
+   "note": "Nationale Airline, Buchen und Check-in",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mea.app"
+  },
+  {
+   "name": "Beirut Rafic Hariri Airport",
+   "cat": "flights",
+   "pkg": "me.opentech.airport",
+   "note": "Offizielle Flughafen-App mit Fluginfos",
+   "city": "Beirut",
+   "use": "ok",
+   "src": "https://www.beirutairport.gov.lb/"
+  },
+  {
+   "name": "Mzaar Resort",
+   "cat": "tourism",
+   "pkg": "io.xtnd.mzaar",
+   "note": "Größtes Skigebiet, Pistenstatus und Buchungen",
+   "city": "Faraya",
+   "use": "ok",
+   "src": "https://www.mzaarskiresort.com"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-29 20:45",
+ "version": "2026-11-29 23:39",
  "categories": [
   {
    "id": "entry",
@@ -65537,6 +65537,54 @@
      "url": "https://www.weather.gov/gum/",
      "nostore": true,
      "src": "https://www.weather.gov/gum/"
+    },
+    {
+     "name": "Good To Go Rides",
+     "cat": "taxi",
+     "pkg": "com.gtgrides.taxi.user",
+     "note": "Fahrdienst auf Guam, auch Flughafentransfer",
+     "src": "https://play.google.com/store/apps/details?id=com.gtgrides.taxi.user"
+    },
+    {
+     "name": "Kakao T",
+     "cat": "taxi",
+     "pkg": "com.kakao.taxi",
+     "note": "Miki Taxi, größte Taxifirma, per Kakao T",
+     "use": "limited",
+     "req": "Kakao-Konto nötig, App koreanisch",
+     "src": "https://www.visitguam.com/listing/miki-taxi-service/2242/",
+     "ios": 981110422,
+     "ic": "5X2OLNovx1Bf1NndZyPq6m0U2lPoopybo2vO56zjB_6fpNAzHWY0Sw0qjB28_G9Eb8rX0AMJbuE2aQEd5O1O7A"
+    },
+    {
+     "name": "Domino's Pizza Guam",
+     "cat": "delivery",
+     "pkg": "com.dominos.pacific",
+     "note": "Pizza bestellen und liefern lassen auf Guam",
+     "src": "https://play.google.com/store/apps/details?id=com.dominos.pacific"
+    },
+    {
+     "name": "United Airlines",
+     "cat": "flights",
+     "pkg": "com.united.mobile.android",
+     "note": "Hauptairline am Flughafen Guam, Drehkreuz",
+     "src": "https://play.google.com/store/apps/details?id=com.united.mobile.android",
+     "ios": 449945214,
+     "ic": "DViJ4gWGE-x8OQFuEqIEjXgyMLDWb6g2yLTo4Tf1xm2j4-myXGsz-uAjOOXRJTu0jNvGwmgkyaAoGMBDQZA"
+    },
+    {
+     "name": "Disaster Alert",
+     "cat": "safety",
+     "pkg": "disasterAlert.PDC",
+     "note": "Warnungen vor Taifun, Tsunami, Erdbeben im Pazifik",
+     "src": "https://play.google.com/store/apps/details?id=disasterAlert.PDC"
+    },
+    {
+     "name": "KUAM News",
+     "cat": "safety",
+     "pkg": "com.mobdub.channel.KUAM",
+     "note": "Lokale Nachrichten und Taifunwarnungen",
+     "src": "https://play.google.com/store/apps/details?id=com.mobdub.channel.KUAM"
     }
    ],
    "cities": [
@@ -72741,6 +72789,77 @@
      "url": "https://www.travelform.gov.bb",
      "nostore": true,
      "src": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements"
+    },
+    {
+     "name": "BajanAlert",
+     "cat": "safety",
+     "pkg": "com.intrinsicdata.bimalert3",
+     "note": "Öffentliche Warnmeldungen bei Sturm und Notfällen",
+     "src": "https://barbadostoday.bb/2019/08/26/storm-watch-app-hopes-to-keep-bajans-alert"
+    },
+    {
+     "name": "BiMPay",
+     "cat": "payment",
+     "pkg": "bb.bimpay.prod",
+     "note": "Sofortzahlung der Zentralbank von Barbados",
+     "use": "no",
+     "req": "Konto bei Bank in Barbados nötig",
+     "src": "https://play.google.com/store/apps/details?id=bb.bimpay.prod&hl=en&gl=BB"
+    },
+    {
+     "name": "Massy Stores",
+     "cat": "shopping",
+     "pkg": "com.massystores",
+     "note": "Große Supermarktkette mit Angeboten",
+     "src": "https://play.google.com/store/apps/details?id=com.massystores&hl=en&gl=BB"
+    },
+    {
+     "name": "PriceSmart",
+     "cat": "shopping",
+     "pkg": "com.pricesmart.psmtmobileapp",
+     "note": "Großmarkt mit Mitgliedschaft in Barbados",
+     "use": "limited",
+     "req": "Mitgliedschaft nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.pricesmart.psmtmobileapp&hl=en&gl=BB",
+     "ios": 1488023959,
+     "ic": "o1dtpN5Jr1oHIqTacc0iWGlMaw7kNhB8aWxbMlNw5QfD5s2q7AFWUKjz9f3aaipcE5_thIt-4AH83fuvstp9PQ"
+    },
+    {
+     "name": "KFC Barbados",
+     "cat": "delivery",
+     "pkg": "com.kfc.barbados",
+     "note": "Bestellung und Lieferung von KFC auf der Insel",
+     "src": "https://play.google.com/store/apps/details?id=com.kfc.barbados&hl=en&gl=BB"
+    },
+    {
+     "name": "Subway Barbados",
+     "cat": "delivery",
+     "pkg": "uk.co.hungrrr.subwaybarbados",
+     "note": "Bestellen bei Subway auf Barbados",
+     "src": "https://play.google.com/store/apps/details?id=uk.co.hungrrr.subwaybarbados&hl=en&gl=BB"
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Karibische Airline mit Flügen ab Bridgetown",
+     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app&hl=en&gl=BB",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
+    },
+    {
+     "name": "My Flow+",
+     "cat": "misc",
+     "pkg": "com.lime.mylime.android",
+     "note": "Flow Prepaid aufladen und Tarife verwalten",
+     "src": "https://play.google.com/store/apps/details?id=com.lime.mylime.android&hl=en&gl=BB"
+    },
+    {
+     "name": "MyDigicel",
+     "cat": "misc",
+     "pkg": "com.digicel.selfcare.mobile",
+     "note": "Digicel Prepaid aufladen und Pakete buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.digicel.selfcare.mobile&hl=en&gl=BB"
     }
    ],
    "cities": [],
@@ -84559,6 +84678,96 @@
      "pkg": "com.aa_app.ui",
      "ios": 582341229,
      "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
+    },
+    {
+     "name": "Conviasa (VCV App)",
+     "cat": "flights",
+     "pkg": "com.vcv.app.android",
+     "note": "Flüge der Staatslinie Conviasa buchen",
+     "src": "https://conviasa.aero/"
+    },
+    {
+     "name": "Rutaca Air",
+     "cat": "flights",
+     "pkg": "com.back9developers.rutaca",
+     "note": "Inlands und Karibikflüge, Buchung und Check-in",
+     "src": "https://www.flyrutaca.com/"
+    },
+    {
+     "name": "Avior Air",
+     "cat": "flights",
+     "pkg": "com.avior.testing",
+     "note": "Flüge buchen und online einchecken",
+     "src": "https://www.aviorair.com/"
+    },
+    {
+     "name": "Busi Boletos",
+     "cat": "rail",
+     "pkg": "com.busitransporte.passengers",
+     "note": "Fernbustickets für über 50 Städte",
+     "src": "https://busitransporte.com"
+    },
+    {
+     "name": "Zupper",
+     "cat": "delivery",
+     "pkg": "io.dondemand.zupper",
+     "note": "Essenslieferung vom Ridery Team",
+     "src": "https://play.google.com/store/apps/details?id=io.dondemand.zupper"
+    },
+    {
+     "name": "Farmatodo",
+     "cat": "shopping",
+     "pkg": "com.farmatodo.app.ve",
+     "note": "Apotheke und Drogerie mit Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.farmatodo.app.ve"
+    },
+    {
+     "name": "Automercados Plaza's",
+     "cat": "shopping",
+     "pkg": "com.elplazas.mercadosplazas",
+     "note": "Supermarktkette, Einkauf mit Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.elplazas.mercadosplazas"
+    },
+    {
+     "name": "Central Madeirense",
+     "cat": "shopping",
+     "pkg": "com.llamozas.mercadoapp.centralmadeirense",
+     "note": "Supermarktkette, Online Einkauf",
+     "src": "https://play.google.com/store/apps/details?id=com.llamozas.mercadoapp.centralmadeirense"
+    },
+    {
+     "name": "Waze",
+     "cat": "maps",
+     "pkg": "com.waze",
+     "note": "Im Land meistgenutzte Navi App mit Staus",
+     "src": "https://play.google.com/store/apps/details?id=com.waze",
+     "ios": 323229106,
+     "ic": "d4dltd4baeDGnfJD1H-ut68ERsIynfywij9zHRL7ioB-PJW3ENw-bFgg08KGPo8zQfSyRW36e58xhlqQ0pE1gg"
+    },
+    {
+     "name": "Al Cambio",
+     "cat": "misc",
+     "pkg": "com.alcambio.app",
+     "note": "Aktueller Kurs Dollar zu Bolívar",
+     "src": "https://play.google.com/store/apps/details?id=com.alcambio.app"
+    },
+    {
+     "name": "Elefand",
+     "cat": "safety",
+     "pkg": "de.diplo.elefand",
+     "note": "Krisenvorsorgeliste des Auswärtigen Amts",
+     "src": "https://www.auswaertiges-amt.de",
+     "ios": 6479429326,
+     "ic": "KTel2ZIof3oGBD7DnqMv8hyh7QwptizcU4txJ9oDAxU8QtgG1vvyzuNPQMV5m47EEHVJobCHdyecUeq5K27Qiw"
+    },
+    {
+     "name": "Cashea",
+     "cat": "payment",
+     "pkg": "com.cashea.app",
+     "note": "Ratenkauf in vielen Läden",
+     "use": "no",
+     "req": "Venezolanische Cédula nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.cashea.app"
     }
    ],
    "cities": [
@@ -84675,6 +84884,22 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Margarita Island",
+     "match": [
+      "Margarita Island"
+     ],
+     "apps": [
+      {
+       "name": "Conferry",
+       "cat": "rail",
+       "note": "Fähre zur Isla Margarita, Tickets im Web",
+       "url": "https://www.conferry.online/",
+       "nostore": true,
+       "src": "https://www.conferry.online/"
+      }
+     ]
     }
    ],
    "note": "Teilreisewarnung für Grenzgebiete, von Reisen in den Rest wird abgeraten; Geldautomaten geben kaum Geld aus, kleine US-Dollar-Scheine mitnehmen.",
@@ -86115,6 +86340,24 @@
      "url": "https://www.evisa.gouv.dj/",
      "nostore": true,
      "src": "https://www.evisa.gouv.dj/"
+    },
+    {
+     "name": "EDR Passenger",
+     "cat": "rail",
+     "pkg": "com.edrp.passenger",
+     "note": "Zugtickets Dschibuti nach Addis Abeba buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.edrp.passenger&hl=en&gl=DJ",
+     "ios": 6780386356,
+     "ic": "1OmfYC6FlJPDtL19S4LR3ywLaVp9woR3w-BAvg8E0bhyQ4JbVTZ2P3MGJ0sDCoge2MUYfM9uCrCyfaUSyX-ln-c"
+    },
+    {
+     "name": "Ethiopian Airlines",
+     "cat": "flights",
+     "pkg": "com.ethiopianairlines.ethiopianairlines",
+     "note": "Wichtigste Airline am Flughafen Dschibuti",
+     "src": "https://play.google.com/store/apps/details?id=com.ethiopianairlines.ethiopianairlines&hl=en&gl=DJ",
+     "ios": 1326734477,
+     "ic": "gQzX6fEUDZ6u95inuKykuQUpy5OoLX1WOmp1yLju1wCI9ltUFXoDk8uEMuJ37l3mJpc4COd31jh0_m1n6g-fsg"
     }
    ],
    "cities": [
@@ -98284,10 +98527,6 @@
     },
     "holidays": [
      {
-      "d": "2026-11-27",
-      "n": "Family Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "Christmas Day"
      },
@@ -103007,6 +103246,15 @@
      "req": "Orange-SIM aus Guinea nötig",
      "src": "https://play.google.com/store/apps/details?id=com.orange.orangemoneyafrique",
      "ic": "OmYzzXUMetKABnxIBd22aZhSLtBlwUFKIWJhA_uLtiPmL8a-gPoemMT_B-s2uhMvWih6cwLGRiZbxmKnMqWnXg"
+    },
+    {
+     "name": "PayCard",
+     "cat": "payment",
+     "pkg": "com.mapaycard.mobilapp",
+     "note": "Guineische Geldbörse mit Visa Prepaidkarte",
+     "use": "limited",
+     "req": "Guineische Telefonnummer nötig",
+     "src": "https://www.financialafrik.com/2025/09/09/paycard-lance-son-service-de-transfert-international-vers-plus-de-60-pays-pour-connecter-les-communautes-et-renforcer-linclusion-financiere/"
     }
    ],
    "cities": [
@@ -103031,6 +103279,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.tictacdrive.app",
        "ic": "69uIDkFH6VdUrdmfUhlwSDfzDbOrFNyzdshWXHf4VQUc0e9ZCd1rNN7tM6CmfLizYfSszMVFwdGKQTEA4DgkWQ",
        "ios": 6446947338
+      },
+      {
+       "name": "B-Express",
+       "cat": "delivery",
+       "pkg": "com.bexpress.bexpress_consumer",
+       "note": "Essenslieferung von Restaurants in Conakry",
+       "src": "https://play.google.com/store/apps/details?id=com.bexpress.bexpress_consumer&hl=en&gl=GN"
       }
      ],
      "ll": [
@@ -113341,6 +113596,40 @@
      "url": "http://inam.gov.mz/",
      "nostore": true,
      "src": "http://inam.gov.mz/"
+    },
+    {
+     "name": "Intercape",
+     "cat": "rail",
+     "pkg": "za.co.intercape.app",
+     "note": "Fernbus Maputo nach Johannesburg und Pretoria",
+     "url": "https://play.google.com/store/apps/details?id=za.co.intercape.app",
+     "src": "https://www.intercape.co.za",
+     "ios": 6636494573,
+     "ic": "Ee_wEj2vlz6on3VQj5LgEWxCCUMQ5i7XvO2CA_LUoS4yC_FIlf3B_06bqS6GMRYadMcOQRzHbTs7q75YS5kxbtY"
+    },
+    {
+     "name": "Visit Mozambique",
+     "cat": "tourism",
+     "pkg": "mz.gov.turismo.visitmozambique",
+     "note": "Offizielle Tourismusplattform des Ministeriums",
+     "url": "https://play.google.com/store/apps/details?id=mz.gov.turismo.visitmozambique",
+     "src": "https://play.google.com/store/apps/details?id=mz.gov.turismo.visitmozambique"
+    },
+    {
+     "name": "SPAR VIP",
+     "cat": "shopping",
+     "pkg": "com.vipgroupo",
+     "note": "Supermarktkette SPAR VIP, 10 Märkte im Land",
+     "url": "https://play.google.com/store/apps/details?id=com.vipgroupo",
+     "src": "https://play.google.com/store/apps/details?id=com.vipgroupo"
+    },
+    {
+     "name": "Bazara",
+     "cat": "shopping",
+     "pkg": "mz.co.bazara.app",
+     "note": "Online-Marktplatz mit Lieferung, Zahlung per M-Pesa",
+     "url": "https://play.google.com/store/apps/details?id=mz.co.bazara.app",
+     "src": "https://play.google.com/store/apps/details?id=mz.co.bazara.app"
     }
    ],
    "cities": [
@@ -113373,6 +113662,14 @@
        "src": "https://apps.apple.com/us/app/grupgo-taxi-mozambique/id6758156232",
        "ic": "2hm2wULUyT-8UuTKCQscgAWI7vPp_8sC39u59ZC3IwUUpQKQXkbSb4L3hLMNBs6jlvwdFOXK-0-jme1P4gIXEQ",
        "ios": 6758156232
+      },
+      {
+       "name": "eFoods Moz",
+       "cat": "delivery",
+       "pkg": "com.efoodsmz.customer",
+       "note": "Essenslieferung von Restaurants in Maputo",
+       "url": "https://play.google.com/store/apps/details?id=com.efoodsmz.customer",
+       "src": "https://play.google.com/store/apps/details?id=com.efoodsmz.customer"
       }
      ],
      "ll": [
@@ -113696,6 +113993,90 @@
      "src": "https://t4a-guide-app.tracks4africa.co.za",
      "ic": "BKUWTaDI-aMVud6ILrYSSzAgeJGUGEwgY_QqEw_0En7Ng04qnICMQw-pzFNptoi-dg30-NDrc-Bd6bkDWfGYzmQ",
      "ios": 918481937
+    },
+    {
+     "name": "E-Taxi Namibia",
+     "cat": "taxi",
+     "pkg": "de.a28apps.etaxi_user_flutter",
+     "note": "Taxi bestellen in Namibia, Stadt und Überland",
+     "url": "https://play.google.com/store/apps/details?id=de.a28apps.etaxi_user_flutter",
+     "src": "https://play.google.com/store/apps/details?id=de.a28apps.etaxi_user_flutter"
+    },
+    {
+     "name": "Msafiri Namibia",
+     "cat": "rail",
+     "pkg": "com.entryr.msafiri",
+     "note": "Fahrten zwischen Städten buchen, Sitzplätze teilen",
+     "url": "https://play.google.com/store/apps/details?id=com.entryr.msafiri",
+     "src": "https://play.google.com/store/apps/details?id=com.entryr.msafiri"
+    },
+    {
+     "name": "Intercape",
+     "cat": "rail",
+     "pkg": "za.co.intercape.app",
+     "note": "Fernbus ab Windhoek nach Südafrika und Nachbarländer",
+     "url": "https://play.google.com/store/apps/details?id=za.co.intercape.app",
+     "src": "https://www.intercape.co.za",
+     "ios": 6636494573,
+     "ic": "Ee_wEj2vlz6on3VQj5LgEWxCCUMQ5i7XvO2CA_LUoS4yC_FIlf3B_06bqS6GMRYadMcOQRzHbTs7q75YS5kxbtY"
+    },
+    {
+     "name": "DAM App (Dial-A-Meal)",
+     "cat": "delivery",
+     "pkg": "na.dialameal.app",
+     "note": "Lieferdienst Windhoek, Walvis Bay, Swakopmund",
+     "url": "https://play.google.com/store/apps/details?id=na.dialameal.app",
+     "src": "https://play.google.com/store/apps/details?id=na.dialameal.app"
+    },
+    {
+     "name": "KFC Namibia",
+     "cat": "delivery",
+     "pkg": "com.kfc.namibia",
+     "note": "KFC bestellen zur Abholung oder Lieferung",
+     "url": "https://play.google.com/store/apps/details?id=com.kfc.namibia",
+     "src": "https://play.google.com/store/apps/details?id=com.kfc.namibia"
+    },
+    {
+     "name": "Debonairs Pizza Namibia",
+     "cat": "delivery",
+     "pkg": "na.co.debonairs.android",
+     "note": "Pizza bestellen bei Debonairs in Namibia",
+     "url": "https://play.google.com/store/apps/details?id=na.co.debonairs.android",
+     "src": "https://play.google.com/store/apps/details?id=na.co.debonairs.android"
+    },
+    {
+     "name": "NamView",
+     "cat": "shopping",
+     "pkg": "com.namviewertest.namviewer_test",
+     "note": "Angebote und Prospekte von 500 Läden in Namibia",
+     "url": "https://play.google.com/store/apps/details?id=com.namviewertest.namviewer_test",
+     "src": "https://play.google.com/store/apps/details?id=com.namviewertest.namviewer_test"
+    },
+    {
+     "name": "MTC Maris",
+     "cat": "payment",
+     "pkg": "com.mtc.maris",
+     "note": "Mobile Geldbörse von MTC",
+     "url": "https://play.google.com/store/apps/details?id=com.mtc.maris",
+     "use": "no",
+     "req": "Namibische MTC-Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.mtc.maris"
+    },
+    {
+     "name": "Gondwana Namibia Bookings",
+     "cat": "hotels",
+     "pkg": "com.gcnam.book",
+     "note": "Lodges, Mietwagen und Transfers von Gondwana",
+     "url": "https://play.google.com/store/apps/details?id=com.gcnam.book",
+     "src": "https://play.google.com/store/apps/details?id=com.gcnam.book"
+    },
+    {
+     "name": "Namibia (Legends Travel)",
+     "cat": "tourism",
+     "pkg": "com.app.p9385EA",
+     "note": "Reiseführer mit Unterkünften, Camping, Tankstellen",
+     "url": "https://play.google.com/store/apps/details?id=com.app.p9385EA",
+     "src": "https://play.google.com/store/apps/details?id=com.app.p9385EA"
     }
    ],
    "cities": [
@@ -113722,6 +114103,14 @@
        "req": "Nur Kartenzahlung in der App, Anmeldung ohne lokale Nummer unklar",
        "src": "https://apps.apple.com/na/app/tap-a-meal/id1503916684",
        "ios": 1503916684
+      },
+      {
+       "name": "City of Windhoek",
+       "cat": "misc",
+       "pkg": "na.org.windhoekcc.cow",
+       "note": "Offizielle Stadt-App, Taxi prüfen, Strafzettel",
+       "url": "https://play.google.com/store/apps/details?id=na.org.windhoekcc.cow",
+       "src": "https://play.google.com/store/apps/details?id=na.org.windhoekcc.cow"
       }
      ],
      "ll": [
@@ -117673,6 +118062,22 @@
      "url": "https://www.visittci.com",
      "nostore": true,
      "src": "https://www.visittci.com"
+    },
+    {
+     "name": "Caicos Express Airways",
+     "cat": "flights",
+     "pkg": "com.caicosexpressairways.reservations",
+     "note": "Inselflüge nach Grand Turk und weiteren Inseln",
+     "src": "https://play.google.com/store/apps/details?id=com.caicosexpressairways.reservations"
+    },
+    {
+     "name": "Budget",
+     "cat": "carshare",
+     "pkg": "com.budget.androidapp",
+     "note": "Mietwagen am Flughafen Providenciales",
+     "src": "https://play.google.com/store/apps/details?id=com.budget.androidapp",
+     "ios": 6460258044,
+     "ic": "ZIsV13izTckN14wJjHmljofcILjhsYfgykMizNVwH4sFujjPXkseHLFcFrFTI6bkch-g4AFDsPvDyP7L3ljoNQ"
     }
    ],
    "cities": [
@@ -117695,6 +118100,13 @@
        "cat": "delivery",
        "note": "Lebensmittel aus lokalen Läden nach Hause geliefert",
        "src": "https://apps.apple.com/app/id6753957597"
+      },
+      {
+       "name": "Order Up",
+       "cat": "delivery",
+       "pkg": "com.customer.orderup",
+       "note": "Essen und Lebensmittel liefern auf Providenciales",
+       "src": "https://play.google.com/store/apps/details?id=com.customer.orderup"
       }
      ],
      "ll": [
@@ -125527,6 +125939,24 @@
      "url": "https://ntb.gov.sl",
      "nostore": true,
      "src": "https://ntb.gov.sl"
+    },
+    {
+     "name": "Salone Ride",
+     "cat": "taxi",
+     "pkg": "com.saloneRide.order",
+     "note": "Fahrdienst mit Auto und Keke in Sierra Leone",
+     "url": "https://play.google.com/store/apps/details?id=com.saloneRide.order",
+     "src": "https://vc4a.com/ventures/saloneride/"
+    },
+    {
+     "name": "Afro Mobile Money",
+     "cat": "payment",
+     "pkg": "com.afro.mobilemoney",
+     "note": "Geld senden und bezahlen über Afro International",
+     "url": "https://play.google.com/store/apps/details?id=com.afro.mobilemoney",
+     "use": "limited",
+     "req": "Lokale Mobilnummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.afro.mobilemoney"
     }
    ],
    "cities": [
@@ -143449,6 +143879,13 @@
      "url": "https://gov.im/weather",
      "nostore": true,
      "src": "https://www.visitisleofman.com/traveltrade/resources/toolkit/useful-information"
+    },
+    {
+     "name": "Loganair",
+     "cat": "flights",
+     "pkg": "uk.co.loganair.booking",
+     "note": "Regionalairline, fliegt die Insel Man an",
+     "src": "https://play.google.com/store/apps/details?id=uk.co.loganair.booking"
     }
    ],
    "cities": [
@@ -143466,6 +143903,13 @@
        "pkg": "com.mxt.dazzler",
        "ic": "i7Qx-nhdsLQlkdiR0s_0curtinrZ7gjCj8sd7UALzbnCfhjON9IfsDS_VYX7rRaz_8jdCLTcaKNNDTFAicTO6w",
        "ios": 6771701530
+      },
+      {
+       "name": "Telecabs Isle of Man",
+       "cat": "taxi",
+       "pkg": "com.telecabs.passengerapp",
+       "note": "Taxi buchen auf der Insel, Fahrer live verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.telecabs.passengerapp"
       }
      ],
      "ll": [
@@ -150506,6 +150950,82 @@
      "pkg": "com.grindrapp.android",
      "ios": 319881193,
      "ic": "YVkgJlX5rQcEY3umoiPIPKrBhDF_DxjhtirMk4-sBzGDUTVxg3qXlADIU_C8JcUtMXx1Jrg0hcwMj6IAEdmK"
+    },
+    {
+     "name": "TeleTaxi",
+     "cat": "taxi",
+     "pkg": "com.teletaxi.app",
+     "note": "Taxi landesweit, auch Flughafentransfer",
+     "src": "https://play.google.com/store/apps/details?id=com.teletaxi.app"
+    },
+    {
+     "name": "HEYA RIDE",
+     "cat": "taxi",
+     "pkg": "heya.ride.lebanon.taxi.passenger",
+     "note": "Fahrdienst mit Fahrerinnen nur für Frauen",
+     "use": "limited",
+     "req": "nur für Frauen",
+     "src": "https://play.google.com/store/apps/details?id=heya.ride.lebanon.taxi.passenger"
+    },
+    {
+     "name": "Tekram",
+     "cat": "delivery",
+     "pkg": "com.tekram",
+     "note": "Essen von Restaurants liefern lassen",
+     "src": "https://play.google.com/store/apps/details?id=com.tekram"
+    },
+    {
+     "name": "Gozilla",
+     "cat": "delivery",
+     "pkg": "com.linkit.gozilla",
+     "note": "Lieferdienst für Essen und Einkäufe",
+     "src": "https://play.google.com/store/apps/details?id=com.linkit.gozilla"
+    },
+    {
+     "name": "VOOM Delivery",
+     "cat": "delivery",
+     "pkg": "com.voomdelivery.app",
+     "note": "Essen, Lebensmittel und Besorgungen liefern",
+     "src": "https://play.google.com/store/apps/details?id=com.voomdelivery.app"
+    },
+    {
+     "name": "Spinneys Lebanon",
+     "cat": "shopping",
+     "pkg": "com.spinneyslebanon.app",
+     "note": "Supermarktkette, Angebote und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.spinneyslebanon.app"
+    },
+    {
+     "name": "ABC Lebanon",
+     "cat": "shopping",
+     "pkg": "com.tedmob.abc",
+     "note": "Kaufhauskette, Filialen und Angebote",
+     "src": "https://play.google.com/store/apps/details?id=com.tedmob.abc"
+    },
+    {
+     "name": "OMT Pay",
+     "cat": "payment",
+     "pkg": "com.tedmob.omt",
+     "note": "Wallet in USD und LBP, Zahlen per QR",
+     "use": "limited",
+     "req": "Prüfung der Identität, im Alltag zählt Bargeld",
+     "src": "https://omt.com.lb/en/omt-pay"
+    },
+    {
+     "name": "BOB Finance",
+     "cat": "payment",
+     "pkg": "com.bob.click2pay",
+     "note": "Geldtransfer und Wallet, Western Union Partner",
+     "use": "limited",
+     "req": "Prüfung der Identität, im Alltag zählt Bargeld",
+     "src": "https://play.google.com/store/apps/details?id=com.bob.click2pay"
+    },
+    {
+     "name": "Middle East Airlines",
+     "cat": "flights",
+     "pkg": "com.mea.app",
+     "note": "Nationale Airline, Buchen und Check-in",
+     "src": "https://play.google.com/store/apps/details?id=com.mea.app"
     }
    ],
    "cities": [
@@ -150523,6 +151043,27 @@
        "pkg": "ee.mtakso.client",
        "ios": 675033630,
        "ic": "iiEjUHqz2W3uHQ0wFchSGFYNMwBMazonXpq9e2j_P81Tbq32iJqsy1VzMmUhzfjnOrO4oTQLbD3ki7zXIOIihlM"
+      },
+      {
+       "name": "Allo Taxi",
+       "cat": "taxi",
+       "pkg": "com.haulmont.taxi.mobile.client.beirut",
+       "note": "Bekannte Taxizentrale, Wagen per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.haulmont.taxi.mobile.client.beirut"
+      },
+      {
+       "name": "Taxi Beirut",
+       "cat": "taxi",
+       "pkg": "com.tedmob.taxibeirut.user",
+       "note": "Taxi in Beirut und Umgebung bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tedmob.taxibeirut.user"
+      },
+      {
+       "name": "Beirut Rafic Hariri Airport",
+       "cat": "flights",
+       "pkg": "me.opentech.airport",
+       "note": "Offizielle Flughafen-App mit Fluginfos",
+       "src": "https://www.beirutairport.gov.lb/"
       }
      ],
      "ll": [
@@ -150595,6 +151136,21 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Faraya",
+     "match": [
+      "Faraya"
+     ],
+     "apps": [
+      {
+       "name": "Mzaar Resort",
+       "cat": "tourism",
+       "pkg": "io.xtnd.mzaar",
+       "note": "Größtes Skigebiet, Pistenstatus und Buchungen",
+       "src": "https://www.mzaarskiresort.com"
+      }
+     ]
     }
    ],
    "note": "Teilreisewarnung beachten; Visum bis einen Monat gratis am Flughafen, Reisepass nötig, US-Dollar oder Euro in bar mitnehmen.",
@@ -154114,6 +154670,34 @@
      "src": "https://apps.apple.com/us/app/tpay-timor-pay/id1514336290",
      "pkg": "com.dokuwallettpay.android",
      "ic": "tklpzyqlyVErglkLEZXm4xnmSzJc5YJVDvP_bg7YsDPe9Z_7LFNZSxbpqqp8M6lhtb6wq5aNBzr8izt82P9o"
+    },
+    {
+     "name": "Tetun.org translator",
+     "cat": "misc",
+     "pkg": "org.tetun.tetunorg",
+     "note": "Übersetzer Tetum Englisch, auch offline",
+     "src": "https://play.google.com/store/apps/details?id=org.tetun.tetunorg"
+    },
+    {
+     "name": "Tetun English Dictionary",
+     "cat": "misc",
+     "pkg": "tl.tetundit.tetunenglish",
+     "note": "Wörterbuch Tetum Englisch vom DIT Sprachzentrum",
+     "src": "https://play.google.com/store/apps/details?id=tl.tetundit.tetunenglish"
+    },
+    {
+     "name": "Aero Dili",
+     "cat": "flights",
+     "pkg": "com.navios.aerodili",
+     "note": "Nationale Fluglinie, Buchung und Check-in",
+     "src": "https://booking.aerodili.com/"
+    },
+    {
+     "name": "Kakoak",
+     "cat": "misc",
+     "pkg": "com.telemor.superapp",
+     "note": "Messenger von Telemor für Chat und Anrufe",
+     "src": "https://play.google.com/store/apps/details?id=com.telemor.superapp"
     }
    ],
    "cities": [

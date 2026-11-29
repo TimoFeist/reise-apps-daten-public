@@ -1,12 +1,222 @@
-{"src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314", "fetched": "2026-11-18", "updated": "18.11.2026", "note": "Seit April 2025 brauchen Deutsche ein Visum, am besten vorab als E-Visum; Reisepass mit 6 Monaten Gültigkeit und 3 freien Seiten.", "lgbtq_note": "Das Verbot gleichgeschlechtlicher Handlungen unter Männern wurde 2024 vom Obersten Gericht gekippt, die Regierung hat Berufung eingelegt; offen gelebte Homosexualität ist gesellschaftlich unerwünscht.", "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314", "discontinued": [], "apps": [
-{"name": "Namibia E-Visum (Visa on Arrival online)", "cat": "entry", "pkg": "", "ess": true, "note": "Offizielles Portal des Innenministeriums, vor Abreise beantragen", "city": "", "use": "ok", "req": "", "src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314"},
-{"name": "Yango", "cat": "taxi", "pkg": "", "ess": true, "note": "Fahrdienst in Windhoek, Swakopmund und Walvis Bay, bar oder Karte", "city": "", "use": "ok", "req": "", "src": "https://yango.com/en_na/rider"},
-{"name": "inDrive", "cat": "taxi", "pkg": "", "ess": false, "note": "Fahrdienst mit eigenem Preisvorschlag, meist Barzahlung", "city": "", "use": "ok", "req": "", "src": "https://indrive.com/en-na/city-rides"},
-{"name": "LEFA Namibia", "cat": "taxi", "pkg": "", "ess": false, "note": "Namibischer Fahrdienst, auch Fahrten zum Flughafen Hosea Kutako", "city": "Windhoek", "use": "limited", "req": "Anmeldung mit Handynummer und E-Mail, ob ausländische Nummern gehen, ist unklar", "src": "https://apps.apple.com/app/id1327371047"},
-{"name": "Tap a Meal", "cat": "delivery", "pkg": "", "ess": false, "note": "Essen aus Restaurants in Windhoek liefern oder abholen", "city": "Windhoek", "use": "limited", "req": "Nur Kartenzahlung in der App, Anmeldung ohne lokale Nummer unklar", "src": "https://apps.apple.com/na/app/tap-a-meal/id1503916684"},
-{"name": "DiscoverCars", "cat": "carshare", "pkg": "", "ess": false, "note": "Mietwagen und Geländewagen in Windhoek und Walvis Bay vergleichen", "city": "", "use": "limited", "req": "Internationaler Führerschein mit deutschem Führerschein nötig, Führerschein seit mindestens 2 Jahren", "src": "https://www.discovercars.com/namibia"},
-{"name": "PayPulse", "cat": "payment", "pkg": "", "ess": false, "note": "Wallet von Standard Bank für QR-Zahlung, Parken und Rechnungen", "city": "", "use": "limited", "req": "Anmeldung per SMS-Code, ob ausländische Nummern gehen, ist unklar; ID-Prüfung für einige Funktionen", "src": "https://www.standardbank.com.na/static_file/Namibia/Personal/pdfs/PayPulse%20Step-By-Step%20Guide.pdf"},
-{"name": "NWR Namibia Wildlife Resorts", "cat": "hotels", "pkg": "na.com.nwr.app.android", "ess": false, "note": "Staatliche Unterkünfte in den Nationalparks prüfen und buchen", "city": "", "use": "limited", "req": "Online-Buchung laut NWR zeitweise nicht verfügbar, dann Anfrage per E-Mail", "src": "https://www.nwr.com.na/?p=33842"},
-{"name": "Etosha App - Namibia", "cat": "tourism", "pkg": "", "ess": false, "note": "Offline-Karte der Wasserlöcher und Tierführer für Etosha", "city": "", "use": "ok", "req": "", "src": "https://apps.apple.com/app/id1582052099"},
-{"name": "Tracks4Africa Guide", "cat": "maps", "pkg": "za.co.tracks4africa.guide.hybrid", "ess": false, "note": "Offline-Reiseführer mit Karten, Namibia-Paket kostenpflichtig", "city": "", "use": "ok", "req": "", "src": "https://t4a-guide-app.tracks4africa.co.za"}
-]}
+{
+ "src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
+ "fetched": "2026-11-18",
+ "updated": "18.11.2026",
+ "note": "Seit April 2025 brauchen Deutsche ein Visum, am besten vorab als E-Visum; Reisepass mit 6 Monaten Gültigkeit und 3 freien Seiten.",
+ "lgbtq_note": "Das Verbot gleichgeschlechtlicher Handlungen unter Männern wurde 2024 vom Obersten Gericht gekippt, die Regierung hat Berufung eingelegt; offen gelebte Homosexualität ist gesellschaftlich unerwünscht.",
+ "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
+ "discontinued": [],
+ "apps": [
+  {
+   "name": "Namibia E-Visum (Visa on Arrival online)",
+   "cat": "entry",
+   "pkg": "",
+   "ess": true,
+   "note": "Offizielles Portal des Innenministeriums, vor Abreise beantragen",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314"
+  },
+  {
+   "name": "Yango",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": true,
+   "note": "Fahrdienst in Windhoek, Swakopmund und Walvis Bay, bar oder Karte",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://yango.com/en_na/rider"
+  },
+  {
+   "name": "inDrive",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Fahrdienst mit eigenem Preisvorschlag, meist Barzahlung",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://indrive.com/en-na/city-rides"
+  },
+  {
+   "name": "LEFA Namibia",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Namibischer Fahrdienst, auch Fahrten zum Flughafen Hosea Kutako",
+   "city": "Windhoek",
+   "use": "limited",
+   "req": "Anmeldung mit Handynummer und E-Mail, ob ausländische Nummern gehen, ist unklar",
+   "src": "https://apps.apple.com/app/id1327371047"
+  },
+  {
+   "name": "Tap a Meal",
+   "cat": "delivery",
+   "pkg": "",
+   "ess": false,
+   "note": "Essen aus Restaurants in Windhoek liefern oder abholen",
+   "city": "Windhoek",
+   "use": "limited",
+   "req": "Nur Kartenzahlung in der App, Anmeldung ohne lokale Nummer unklar",
+   "src": "https://apps.apple.com/na/app/tap-a-meal/id1503916684"
+  },
+  {
+   "name": "DiscoverCars",
+   "cat": "carshare",
+   "pkg": "",
+   "ess": false,
+   "note": "Mietwagen und Geländewagen in Windhoek und Walvis Bay vergleichen",
+   "city": "",
+   "use": "limited",
+   "req": "Internationaler Führerschein mit deutschem Führerschein nötig, Führerschein seit mindestens 2 Jahren",
+   "src": "https://www.discovercars.com/namibia"
+  },
+  {
+   "name": "PayPulse",
+   "cat": "payment",
+   "pkg": "",
+   "ess": false,
+   "note": "Wallet von Standard Bank für QR-Zahlung, Parken und Rechnungen",
+   "city": "",
+   "use": "limited",
+   "req": "Anmeldung per SMS-Code, ob ausländische Nummern gehen, ist unklar; ID-Prüfung für einige Funktionen",
+   "src": "https://www.standardbank.com.na/static_file/Namibia/Personal/pdfs/PayPulse%20Step-By-Step%20Guide.pdf"
+  },
+  {
+   "name": "NWR Namibia Wildlife Resorts",
+   "cat": "hotels",
+   "pkg": "na.com.nwr.app.android",
+   "ess": false,
+   "note": "Staatliche Unterkünfte in den Nationalparks prüfen und buchen",
+   "city": "",
+   "use": "limited",
+   "req": "Online-Buchung laut NWR zeitweise nicht verfügbar, dann Anfrage per E-Mail",
+   "src": "https://www.nwr.com.na/?p=33842"
+  },
+  {
+   "name": "Etosha App - Namibia",
+   "cat": "tourism",
+   "pkg": "",
+   "ess": false,
+   "note": "Offline-Karte der Wasserlöcher und Tierführer für Etosha",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://apps.apple.com/app/id1582052099"
+  },
+  {
+   "name": "Tracks4Africa Guide",
+   "cat": "maps",
+   "pkg": "za.co.tracks4africa.guide.hybrid",
+   "ess": false,
+   "note": "Offline-Reiseführer mit Karten, Namibia-Paket kostenpflichtig",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://t4a-guide-app.tracks4africa.co.za"
+  },
+  {
+   "name": "E-Taxi Namibia",
+   "cat": "taxi",
+   "pkg": "de.a28apps.etaxi_user_flutter",
+   "note": "Taxi bestellen in Namibia, Stadt und Überland",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=de.a28apps.etaxi_user_flutter",
+   "src": "https://play.google.com/store/apps/details?id=de.a28apps.etaxi_user_flutter"
+  },
+  {
+   "name": "Msafiri Namibia",
+   "cat": "rail",
+   "pkg": "com.entryr.msafiri",
+   "note": "Fahrten zwischen Städten buchen, Sitzplätze teilen",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.entryr.msafiri",
+   "src": "https://play.google.com/store/apps/details?id=com.entryr.msafiri"
+  },
+  {
+   "name": "Intercape",
+   "cat": "rail",
+   "pkg": "za.co.intercape.app",
+   "note": "Fernbus ab Windhoek nach Südafrika und Nachbarländer",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=za.co.intercape.app",
+   "src": "https://www.intercape.co.za"
+  },
+  {
+   "name": "City of Windhoek",
+   "cat": "misc",
+   "pkg": "na.org.windhoekcc.cow",
+   "note": "Offizielle Stadt-App, Taxi prüfen, Strafzettel",
+   "city": "Windhoek",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=na.org.windhoekcc.cow",
+   "src": "https://play.google.com/store/apps/details?id=na.org.windhoekcc.cow"
+  },
+  {
+   "name": "DAM App (Dial-A-Meal)",
+   "cat": "delivery",
+   "pkg": "na.dialameal.app",
+   "note": "Lieferdienst Windhoek, Walvis Bay, Swakopmund",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=na.dialameal.app",
+   "src": "https://play.google.com/store/apps/details?id=na.dialameal.app"
+  },
+  {
+   "name": "KFC Namibia",
+   "cat": "delivery",
+   "pkg": "com.kfc.namibia",
+   "note": "KFC bestellen zur Abholung oder Lieferung",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.kfc.namibia",
+   "src": "https://play.google.com/store/apps/details?id=com.kfc.namibia"
+  },
+  {
+   "name": "Debonairs Pizza Namibia",
+   "cat": "delivery",
+   "pkg": "na.co.debonairs.android",
+   "note": "Pizza bestellen bei Debonairs in Namibia",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=na.co.debonairs.android",
+   "src": "https://play.google.com/store/apps/details?id=na.co.debonairs.android"
+  },
+  {
+   "name": "NamView",
+   "cat": "shopping",
+   "pkg": "com.namviewertest.namviewer_test",
+   "note": "Angebote und Prospekte von 500 Läden in Namibia",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.namviewertest.namviewer_test",
+   "src": "https://play.google.com/store/apps/details?id=com.namviewertest.namviewer_test"
+  },
+  {
+   "name": "MTC Maris",
+   "cat": "payment",
+   "pkg": "com.mtc.maris",
+   "note": "Mobile Geldbörse von MTC",
+   "use": "no",
+   "req": "Namibische MTC-Nummer nötig",
+   "url": "https://play.google.com/store/apps/details?id=com.mtc.maris",
+   "src": "https://play.google.com/store/apps/details?id=com.mtc.maris"
+  },
+  {
+   "name": "Gondwana Namibia Bookings",
+   "cat": "hotels",
+   "pkg": "com.gcnam.book",
+   "note": "Lodges, Mietwagen und Transfers von Gondwana",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.gcnam.book",
+   "src": "https://play.google.com/store/apps/details?id=com.gcnam.book"
+  },
+  {
+   "name": "Namibia (Legends Travel)",
+   "cat": "tourism",
+   "pkg": "com.app.p9385EA",
+   "note": "Reiseführer mit Unterkünften, Camping, Tankstellen",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.app.p9385EA",
+   "src": "https://play.google.com/store/apps/details?id=com.app.p9385EA"
+  }
+ ]
+}
