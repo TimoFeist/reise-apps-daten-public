@@ -184,6 +184,140 @@
    "use": "no",
    "req": "Belarussisches Konto nötig, EU Karten gesperrt",
    "src": "https://belarusbank.by/"
+  },
+  {
+   "name": "A1 Такси",
+   "cat": "taxi",
+   "pkg": "a1taxi.belarus",
+   "note": "Taxi-App des Mobilfunkers A1, Zahlung auch bar",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=a1taxi.belarus"
+  },
+  {
+   "name": "Fasten Belarus",
+   "cat": "taxi",
+   "pkg": "ru.yandex.uber_by",
+   "note": "Fahrdienst mit Preis vorab und Zwischenstopps",
+   "use": "limited",
+   "req": "Ausländische Karten nur eingeschränkt nutzbar, Barzahlung einplanen",
+   "src": "https://play.google.com/store/apps/details?id=ru.yandex.uber_by"
+  },
+  {
+   "name": "WB Taxi",
+   "cat": "taxi",
+   "pkg": "uz.wildberries.taxi.client",
+   "note": "Taxi-Dienst von Wildberries in Belarus",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=uz.wildberries.taxi.client"
+  },
+  {
+   "name": "Такси Алмаз 7788",
+   "cat": "taxi",
+   "pkg": "by.orangesoft.almaz",
+   "note": "Minsker Taxizentrale 7788 per App bestellen",
+   "city": "Minsk",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=by.orangesoft.almaz"
+  },
+  {
+   "name": "7273 To-Go",
+   "cat": "taxi",
+   "pkg": "ru.taximaster.tmtaxicaller.id2987",
+   "note": "Taxi in Gomel und über 10 Städten der Region",
+   "city": "Gomel",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.taximaster.tmtaxicaller.id2987"
+  },
+  {
+   "name": "ZippyBus",
+   "cat": "transit",
+   "pkg": "com.zippybus.zippybus",
+   "note": "Fahrpläne für Bus und Trolleybus in vielen Städten",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.zippybus.zippybus"
+  },
+  {
+   "name": "Atlasbus",
+   "cat": "rail",
+   "pkg": "ru.atlasbus.app",
+   "note": "Fernbusse und Kleinbusse zwischen Städten buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.atlasbus.app"
+  },
+  {
+   "name": "Intercars",
+   "cat": "rail",
+   "pkg": "org.nativescript.Intercars",
+   "note": "Bustickets im Inland und nach Polen und ins Baltikum",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=org.nativescript.Intercars"
+  },
+  {
+   "name": "Едоставка",
+   "cat": "delivery",
+   "pkg": "by.e_dostavka.edostavka",
+   "note": "Lebensmittel von Евроопт nach Hause liefern lassen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=by.e_dostavka.edostavka"
+  },
+  {
+   "name": "Multimotors",
+   "cat": "carshare",
+   "pkg": "by.multimotors.app",
+   "note": "Carsharing in Minsk, Fahrten im ganzen Land",
+   "city": "Minsk",
+   "use": "limited",
+   "req": "Registrierung mit Dokumentprüfung in der App nötig",
+   "src": "https://play.google.com/store/apps/details?id=by.multimotors.app"
+  },
+  {
+   "name": "Еплюс",
+   "cat": "shopping",
+   "pkg": "by.besmart.euroopt",
+   "note": "Angebote und Filialkarte der Supermärkte Евроопт und Хит",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=by.besmart.euroopt"
+  },
+  {
+   "name": "Green",
+   "cat": "shopping",
+   "pkg": "by.green_market.app",
+   "note": "Katalog und Angebote der Supermarktkette Green",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=by.green_market.app"
+  },
+  {
+   "name": "Погода в кармане",
+   "cat": "safety",
+   "pkg": "by.gis.gidrometweather",
+   "note": "Wetter und Sturmwarnungen vom Dienst Belhydromet",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=by.gis.gidrometweather"
+  },
+  {
+   "name": "BELKART PAY",
+   "cat": "payment",
+   "pkg": "com.belkartpay.belkartpay",
+   "note": "Kontaktlos zahlen mit der Landeskarte Belkart",
+   "use": "no",
+   "req": "Belkart-Karte einer belarussischen Bank nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.belkartpay.belkartpay"
+  },
+  {
+   "name": "Yandex Maps",
+   "cat": "maps",
+   "pkg": "ru.yandex.yandexmaps",
+   "note": "Karte mit Navigation, Verkehrslage und ÖPNV-Routen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.yandex.yandexmaps"
+  },
+  {
+   "name": "Relax.by",
+   "cat": "tourism",
+   "pkg": "com.artox.relax.inf",
+   "note": "Restaurants, Veranstaltungen und Tickets in 6 Städten",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.artox.relax.inf"
   }
  ]
 }

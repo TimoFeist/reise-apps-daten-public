@@ -1,22 +1,388 @@
-{"src": "https://www.bento.travel/qatar", "fetched": "2026-11-18", "updated": "Last updated: August 2026", "note": "Deutsche erhalten bei Einreise mit mindestens 6 Monate gültigem Reisepass eine Visumbefreiung für bis zu 90 Tage, der Personalausweis wird nicht akzeptiert. Anrufe über WhatsApp und FaceTime sind gesperrt.", "lgbtq_note": "Homosexuelle Handlungen sind verboten und können strafrechtlich verfolgt werden, die Polizei überwacht Dating-Apps auch mit Fake-Profilen und liest bei Kontrollen Handys aus.", "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/katar-node/katarsicherheit-202280", "discontinued": [{"name": "Deliveroo", "pkg": "", "src": "https://www.bento.travel/qatar/food-delivery"}], "apps": [
-{"name": "Uber", "cat": "taxi", "pkg": "com.ubercab", "ess": true, "note": "Lizenzierter Fahrdienst, auch Abholung am Flughafen", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Karwa", "cat": "taxi", "pkg": "com.karwatechnologies.karwataxi", "ess": false, "note": "Offizielle Taxi- und Limousinen-App von Mowasalat mit Taxameter", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar/ride-hailing"},
-{"name": "Ryde", "cat": "taxi", "pkg": "", "ess": false, "note": "Vom Verkehrsministerium lizenzierter Fahrdienst", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar/ride-hailing"},
-{"name": "Careem", "cat": "taxi", "pkg": "", "ess": false, "note": "Bekannter Fahrdienst der Region, in Katar unsicher", "city": "", "use": "no", "req": "Nicht auf der aktuellen Lizenzliste des Verkehrsministeriums, nicht darauf verlassen", "src": "https://www.bento.travel/qatar/ride-hailing"},
-{"name": "talabat", "cat": "delivery", "pkg": "com.talabat", "ess": true, "note": "Restaurants, Lebensmittel und Einkäufe per Lieferung", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Snoonu", "cat": "delivery", "pkg": "com.snoonu.customerapp", "ess": false, "note": "Essen, Einkauf, Apotheke und Geschenke per Lieferung", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Keeta", "cat": "delivery", "pkg": "com.sankuai.sailor.afooddelivery", "ess": false, "note": "Weitere Liefer-App für Essen mit häufigen Rabatten", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Waze", "cat": "maps", "pkg": "com.waze", "ess": false, "note": "Verkehrslage und Spurhinweise beim Autofahren", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Qatar Rail", "cat": "transit", "pkg": "com.qatarrail.QRailCustomerApp", "ess": true, "note": "Offizielle App für Doha Metro und Lusail Tram mit Travel Pass", "city": "Doha", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar/transit"},
-{"name": "Karwa Journey Planner", "cat": "transit", "pkg": "com.mowasalat.karwabus", "ess": false, "note": "Offizieller Planer für Busse, Metrolink und Überlandbusse", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar/transit"},
-{"name": "Visit Qatar", "cat": "tourism", "pkg": "qa.visitqatar.app", "ess": false, "note": "Offizielle Tourismus-App für Sehenswürdigkeiten und Events", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Hayya to Qatar", "cat": "entry", "pkg": "com.pl.qatar", "ess": false, "note": "Offizielle E-Visum-App, nur nötig wenn Hayya verlangt wird", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Q Weather", "cat": "safety", "pkg": "qa.applab.qweather", "ess": false, "note": "Offizielle Wetter-App, auch für Wüste, Strand und Boot", "city": "", "use": "ok", "req": "", "src": "https://www.bento.travel/qatar"},
-{"name": "Apple Pay, Google Pay", "cat": "payment", "pkg": "", "ess": false, "note": "Kontaktlos mit der eigenen Karte zahlen, Bargeld als Reserve", "city": "", "use": "limited", "req": "Heimische Bank muss das Wallet unterstützen", "src": "https://www.bento.travel/qatar/payments"},
-{"name": "QNB Pay Wallet", "cat": "payment", "pkg": "", "ess": false, "note": "Digitale Geldbörse der QNB", "city": "", "use": "limited", "req": "Katarische Nummer von Ooredoo oder Vodafone, Reisepass und Besuchervisum nötig, Identitätsprüfung", "src": "https://www.bento.travel/qatar/payments"},
-{"name": "Ooredoo Money", "cat": "payment", "pkg": "", "ess": false, "note": "Lokales Mobile Money für Rechnungen und Überweisungen", "city": "", "use": "no", "req": "Registrierung meist mit Qatar ID, für Reisende nicht verlässlich", "src": "https://www.bento.travel/qatar/payments"},
-{"name": "Mushwaar", "cat": "carshare", "pkg": "", "ess": false, "note": "Carsharing pro Minute, Tank und Basisversicherung inklusive", "city": "Doha", "use": "limited", "req": "Reisepass, gültiger Führerschein und Bankkarte, Prüfung in der App, Mindestalter 18", "src": "https://getmancar.com/blogs/carsharing-doxa-mushwaar"},
-{"name": "Loop", "cat": "micro", "pkg": "", "ess": false, "note": "E-Scooter und E-Bikes zum Ausleihen per App", "city": "Doha", "use": "limited", "req": "Gültiger Ausweis und Mindestalter 16 üblich, Angebot je nach Gebiet begrenzt", "src": "https://apps.apple.com/qa/app/loop-dreams-on-wheels/id1504675606"},
-{"name": "Mawaqif Qatar", "cat": "parking", "pkg": "", "ess": false, "note": "Parken in angeschlossenen Parkhäusern zahlen", "city": "Doha", "use": "limited", "req": "Gilt nur in angeschlossenen Anlagen, Kennzeichen und Zahlungsdaten registrieren", "src": "https://www.qatarliving.com/en/article/parking-in-doha-zones-fees-mwaqif-app"},
-{"name": "Grindr", "cat": "lgbtq", "pkg": "com.grindrapp.android", "ess": false, "note": "Weltweite Dating-App, in Katar gefährlich", "city": "", "use": "no", "req": "Polizei überwacht Dating-Apps mit Fake-Profilen, Nutzung kann zu Strafverfolgung führen", "src": "https://www.auswaertiges-amt.de/de/service/laender/katar-node/katarsicherheit-202280"}
-]}
+{
+ "src": "https://www.bento.travel/qatar",
+ "fetched": "2026-11-18",
+ "updated": "Last updated: August 2026",
+ "note": "Deutsche erhalten bei Einreise mit mindestens 6 Monate gültigem Reisepass eine Visumbefreiung für bis zu 90 Tage, der Personalausweis wird nicht akzeptiert. Anrufe über WhatsApp und FaceTime sind gesperrt.",
+ "lgbtq_note": "Homosexuelle Handlungen sind verboten und können strafrechtlich verfolgt werden, die Polizei überwacht Dating-Apps auch mit Fake-Profilen und liest bei Kontrollen Handys aus.",
+ "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/katar-node/katarsicherheit-202280",
+ "discontinued": [
+  {
+   "name": "Deliveroo",
+   "pkg": "",
+   "src": "https://www.bento.travel/qatar/food-delivery"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Uber",
+   "cat": "taxi",
+   "pkg": "com.ubercab",
+   "ess": true,
+   "note": "Lizenzierter Fahrdienst, auch Abholung am Flughafen",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Karwa",
+   "cat": "taxi",
+   "pkg": "com.karwatechnologies.karwataxi",
+   "ess": false,
+   "note": "Offizielle Taxi- und Limousinen-App von Mowasalat mit Taxameter",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar/ride-hailing"
+  },
+  {
+   "name": "Ryde",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Vom Verkehrsministerium lizenzierter Fahrdienst",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar/ride-hailing"
+  },
+  {
+   "name": "Careem",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Bekannter Fahrdienst der Region, in Katar unsicher",
+   "city": "",
+   "use": "no",
+   "req": "Nicht auf der aktuellen Lizenzliste des Verkehrsministeriums, nicht darauf verlassen",
+   "src": "https://www.bento.travel/qatar/ride-hailing"
+  },
+  {
+   "name": "talabat",
+   "cat": "delivery",
+   "pkg": "com.talabat",
+   "ess": true,
+   "note": "Restaurants, Lebensmittel und Einkäufe per Lieferung",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Snoonu",
+   "cat": "delivery",
+   "pkg": "com.snoonu.customerapp",
+   "ess": false,
+   "note": "Essen, Einkauf, Apotheke und Geschenke per Lieferung",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Keeta",
+   "cat": "delivery",
+   "pkg": "com.sankuai.sailor.afooddelivery",
+   "ess": false,
+   "note": "Weitere Liefer-App für Essen mit häufigen Rabatten",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Waze",
+   "cat": "maps",
+   "pkg": "com.waze",
+   "ess": false,
+   "note": "Verkehrslage und Spurhinweise beim Autofahren",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Qatar Rail",
+   "cat": "transit",
+   "pkg": "com.qatarrail.QRailCustomerApp",
+   "ess": true,
+   "note": "Offizielle App für Doha Metro und Lusail Tram mit Travel Pass",
+   "city": "Doha",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar/transit"
+  },
+  {
+   "name": "Karwa Journey Planner",
+   "cat": "transit",
+   "pkg": "com.mowasalat.karwabus",
+   "ess": false,
+   "note": "Offizieller Planer für Busse, Metrolink und Überlandbusse",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar/transit"
+  },
+  {
+   "name": "Visit Qatar",
+   "cat": "tourism",
+   "pkg": "qa.visitqatar.app",
+   "ess": false,
+   "note": "Offizielle Tourismus-App für Sehenswürdigkeiten und Events",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Hayya to Qatar",
+   "cat": "entry",
+   "pkg": "com.pl.qatar",
+   "ess": false,
+   "note": "Offizielle E-Visum-App, nur nötig wenn Hayya verlangt wird",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Q Weather",
+   "cat": "safety",
+   "pkg": "qa.applab.qweather",
+   "ess": false,
+   "note": "Offizielle Wetter-App, auch für Wüste, Strand und Boot",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.bento.travel/qatar"
+  },
+  {
+   "name": "Apple Pay, Google Pay",
+   "cat": "payment",
+   "pkg": "",
+   "ess": false,
+   "note": "Kontaktlos mit der eigenen Karte zahlen, Bargeld als Reserve",
+   "city": "",
+   "use": "limited",
+   "req": "Heimische Bank muss das Wallet unterstützen",
+   "src": "https://www.bento.travel/qatar/payments"
+  },
+  {
+   "name": "QNB Pay Wallet",
+   "cat": "payment",
+   "pkg": "",
+   "ess": false,
+   "note": "Digitale Geldbörse der QNB",
+   "city": "",
+   "use": "limited",
+   "req": "Katarische Nummer von Ooredoo oder Vodafone, Reisepass und Besuchervisum nötig, Identitätsprüfung",
+   "src": "https://www.bento.travel/qatar/payments"
+  },
+  {
+   "name": "Ooredoo Money",
+   "cat": "payment",
+   "pkg": "",
+   "ess": false,
+   "note": "Lokales Mobile Money für Rechnungen und Überweisungen",
+   "city": "",
+   "use": "no",
+   "req": "Registrierung meist mit Qatar ID, für Reisende nicht verlässlich",
+   "src": "https://www.bento.travel/qatar/payments"
+  },
+  {
+   "name": "Mushwaar",
+   "cat": "carshare",
+   "pkg": "",
+   "ess": false,
+   "note": "Carsharing pro Minute, Tank und Basisversicherung inklusive",
+   "city": "Doha",
+   "use": "limited",
+   "req": "Reisepass, gültiger Führerschein und Bankkarte, Prüfung in der App, Mindestalter 18",
+   "src": "https://getmancar.com/blogs/carsharing-doxa-mushwaar"
+  },
+  {
+   "name": "Loop",
+   "cat": "micro",
+   "pkg": "",
+   "ess": false,
+   "note": "E-Scooter und E-Bikes zum Ausleihen per App",
+   "city": "Doha",
+   "use": "limited",
+   "req": "Gültiger Ausweis und Mindestalter 16 üblich, Angebot je nach Gebiet begrenzt",
+   "src": "https://apps.apple.com/qa/app/loop-dreams-on-wheels/id1504675606"
+  },
+  {
+   "name": "Mawaqif Qatar",
+   "cat": "parking",
+   "pkg": "",
+   "ess": false,
+   "note": "Parken in angeschlossenen Parkhäusern zahlen",
+   "city": "Doha",
+   "use": "limited",
+   "req": "Gilt nur in angeschlossenen Anlagen, Kennzeichen und Zahlungsdaten registrieren",
+   "src": "https://www.qatarliving.com/en/article/parking-in-doha-zones-fees-mwaqif-app"
+  },
+  {
+   "name": "Grindr",
+   "cat": "lgbtq",
+   "pkg": "com.grindrapp.android",
+   "ess": false,
+   "note": "Weltweite Dating-App, in Katar gefährlich",
+   "city": "",
+   "use": "no",
+   "req": "Polizei überwacht Dating-Apps mit Fake-Profilen, Nutzung kann zu Strafverfolgung führen",
+   "src": "https://www.auswaertiges-amt.de/de/service/laender/katar-node/katarsicherheit-202280"
+  },
+  {
+   "name": "Qatar Airways",
+   "cat": "flights",
+   "pkg": "com.m.qr",
+   "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.m.qr"
+  },
+  {
+   "name": "HIA Qatar",
+   "cat": "flights",
+   "pkg": "com.hia.android",
+   "note": "Flughafen Doha: Fluginfos, Karte, Läden und Services",
+   "city": "Doha",
+   "use": "ok",
+   "src": "https://dohahamadairport.com/"
+  },
+  {
+   "name": "badrgo",
+   "cat": "taxi",
+   "pkg": "com.dotcoder.badr_user_app",
+   "note": "Lizenzierter Fahrdienst in Katar mit mehreren Klassen",
+   "use": "ok",
+   "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar"
+  },
+  {
+   "name": "Aabir",
+   "cat": "taxi",
+   "pkg": "com.aaber.rider",
+   "note": "Lizenzierter katarischer Fahrdienst",
+   "use": "ok",
+   "src": "https://www.mot.gov.qa/en/announcement/announcement-official-list-authorized-ride-hailing-companies-qatar"
+  },
+  {
+   "name": "SelfDrive",
+   "cat": "carshare",
+   "pkg": "com.selfdrive.application",
+   "note": "Mietwagen und Auto-Abo per App, auch in Doha",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.selfdrive.application"
+  },
+  {
+   "name": "Rafeeq",
+   "cat": "delivery",
+   "pkg": "com.gorafeeq.qatar",
+   "note": "Katarischer Lieferdienst für Essen und Einkäufe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.gorafeeq.qatar"
+  },
+  {
+   "name": "Deliveroo",
+   "cat": "delivery",
+   "pkg": "com.deliveroo.orderapp",
+   "note": "Essenslieferung von Restaurants in Doha",
+   "use": "ok",
+   "src": "https://deliveroo.com.qa/en/"
+  },
+  {
+   "name": "Carrefour",
+   "cat": "shopping",
+   "pkg": "com.aswat.carrefouruae",
+   "note": "Carrefour Katar: Lebensmittel bestellen, Angebote",
+   "use": "ok",
+   "src": "https://www.carrefourqatar.com/"
+  },
+  {
+   "name": "LuLu Hypermarket",
+   "cat": "shopping",
+   "pkg": "com.akinon.lulushopping",
+   "note": "Große Supermarktkette: Onlineshop und Angebote",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.akinon.lulushopping"
+  },
+  {
+   "name": "Al Meera",
+   "cat": "shopping",
+   "pkg": "googlecom.codelab.meera",
+   "note": "Katarische Supermarktkette: Angebote, Filialen, Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=googlecom.codelab.meera"
+  },
+  {
+   "name": "Family Qatar",
+   "cat": "shopping",
+   "pkg": "com.familyfoodcentre.app",
+   "note": "Family Food Centre: Lebensmittel online bestellen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.familyfoodcentre.app"
+  },
+  {
+   "name": "iPay Qatar",
+   "cat": "payment",
+   "pkg": "com.mwallet.vfq",
+   "note": "E-Wallet von Vodafone Katar mit Karte und Überweisungen",
+   "use": "limited",
+   "req": "Nutzbarkeit für Touristen nicht bestätigt",
+   "src": "https://www.vodafone.qa/en/investor-relations/news/vodafone-qatar-granted-first-license-for-electronic-payment-services-through-iPay"
+  },
+  {
+   "name": "Msheireb Museums",
+   "cat": "tourism",
+   "pkg": "it.wedigital.msheireb_museums",
+   "note": "Audioguide und Infos zu den vier Msheireb-Museen",
+   "city": "Doha",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=it.wedigital.msheireb_museums"
+  },
+  {
+   "name": "Msheireb",
+   "cat": "tourism",
+   "pkg": "com.oab.msheireb",
+   "note": "Viertel Msheireb Downtown: Gastronomie, Kultur, Events",
+   "city": "Doha",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.oab.msheireb"
+  },
+  {
+   "name": "Education City",
+   "cat": "tourism",
+   "pkg": "com.educationcity.ecapp",
+   "note": "Education City: Veranstaltungen, Tickets, Besuch planen",
+   "city": "Doha",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.educationcity.ecapp"
+  },
+  {
+   "name": "The Pearl Island",
+   "cat": "tourism",
+   "pkg": "com.udc.thepearl",
+   "note": "The Pearl: Orientierung, Läden, Restaurants, Events",
+   "city": "Doha",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.udc.thepearl"
+  },
+  {
+   "name": "QTickets",
+   "cat": "tourism",
+   "pkg": "com.mobile.android.qticketsapp",
+   "note": "Tickets für Kino, Konzerte und Events in Katar",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mobile.android.qticketsapp"
+  },
+  {
+   "name": "Lusail City",
+   "cat": "tourism",
+   "pkg": "com.lusial.app",
+   "note": "Lusail: Sehenswertes, Events, Gastronomie, Stadtplan",
+   "city": "Lusail",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.lusial.app"
+  }
+ ]
+}
