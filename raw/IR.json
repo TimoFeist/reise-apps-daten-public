@@ -118,6 +118,225 @@
    "url": "https://evisa.mfa.ir/",
    "nostore": true,
    "src": "https://evisa.mfa.ir/"
+  },
+  {
+   "name": "Shahrzad",
+   "cat": "transit",
+   "pkg": "gov.shahrzad",
+   "note": "Stadt-App Teheran, QR-Ticket für die Metro (Cafe Bazaar)",
+   "city": "Tehran",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/gov.shahrzad",
+   "src": "https://cafebazaar.ir/app/gov.shahrzad"
+  },
+  {
+   "name": "MyIsfahan",
+   "cat": "transit",
+   "pkg": "ir.isfahan.app.twa",
+   "note": "Stadt-App Isfahan, Buszeiten, Stadtplan (Cafe Bazaar)",
+   "city": "Isfahan",
+   "use": "limited",
+   "req": "iranische Handynummer nötig",
+   "url": "https://cafebazaar.ir/app/ir.isfahan.app.twa",
+   "src": "https://cafebazaar.ir/app/ir.isfahan.app.twa"
+  },
+  {
+   "name": "Shahreman",
+   "cat": "transit",
+   "pkg": "shahreman.mashhad.app",
+   "note": "Stadt-App Maschhad, Metroticket und Parken (Cafe Bazaar)",
+   "city": "Mashhad",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/shahreman.mashhad.app",
+   "src": "https://cafebazaar.ir/app/shahreman.mashhad.app"
+  },
+  {
+   "name": "Sarv Shiraz",
+   "cat": "transit",
+   "pkg": "ir.shiraz.sarv",
+   "note": "Stadt-App Schiras, Metroticket und Stadtplan (Cafe Bazaar)",
+   "city": "Shiraz",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/ir.shiraz.sarv",
+   "src": "https://cafebazaar.ir/app/ir.shiraz.sarv"
+  },
+  {
+   "name": "Ghasedak24",
+   "cat": "rail",
+   "pkg": "com.ghasedk24.ghasedak24train",
+   "note": "Zug-, Bus- und Flugtickets buchen (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.ghasedk24.ghasedak24train",
+   "src": "https://cafebazaar.ir/app/com.ghasedk24.ghasedak24train"
+  },
+  {
+   "name": "MrBilit",
+   "cat": "rail",
+   "pkg": "com.mrbilit.app",
+   "note": "Tickets für Zug, Fernbus und Flug (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.mrbilit.app",
+   "src": "https://cafebazaar.ir/app/com.mrbilit.app"
+  },
+  {
+   "name": "Payaneh",
+   "cat": "rail",
+   "pkg": "ir.sepand.payaneh",
+   "note": "Fernbustickets der Busterminals buchen (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/ir.sepand.payaneh",
+   "src": "https://cafebazaar.ir/app/ir.sepand.payaneh"
+  },
+  {
+   "name": "Flytoday",
+   "cat": "flights",
+   "pkg": "ir.flytoday",
+   "note": "Inlandsflüge, Züge und Hotels buchen (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/ir.flytoday",
+   "src": "https://cafebazaar.ir/app/ir.flytoday"
+  },
+  {
+   "name": "Safarmarket",
+   "cat": "flights",
+   "pkg": "com.safarmarket.app",
+   "note": "Vergleicht Flug-, Zug- und Hotelangebote (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.safarmarket.app",
+   "src": "https://cafebazaar.ir/app/com.safarmarket.app"
+  },
+  {
+   "name": "SnappMarket",
+   "cat": "delivery",
+   "pkg": "com.snappmarket",
+   "note": "Supermarkt-Lieferung, u. a. Hyperstar (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.snappmarket",
+   "src": "https://cafebazaar.ir/app/com.snappmarket"
+  },
+  {
+   "name": "Okala",
+   "cat": "delivery",
+   "pkg": "com.okala",
+   "note": "Online-Supermarkt mit Schnelllieferung (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.okala",
+   "src": "https://cafebazaar.ir/app/com.okala"
+  },
+  {
+   "name": "Jabama",
+   "cat": "hotels",
+   "pkg": "com.jabamaguest",
+   "note": "Ferienwohnungen, Villen und Ökolodges",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.jabamaguest"
+  },
+  {
+   "name": "Otaghak",
+   "cat": "hotels",
+   "pkg": "ir.otaghak.app",
+   "note": "Ferienunterkünfte im ganzen Land",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "src": "https://play.google.com/store/apps/details?id=ir.otaghak.app"
+  },
+  {
+   "name": "Snapp trip",
+   "cat": "hotels",
+   "pkg": "com.pintapin.pintapin",
+   "note": "Hotels und Unterkünfte im Iran buchen (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.pintapin.pintapin",
+   "src": "https://cafebazaar.ir/app/com.pintapin.pintapin"
+  },
+  {
+   "name": "Shab",
+   "cat": "hotels",
+   "pkg": "travel.shab",
+   "note": "Villen und Ferienwohnungen buchen (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/travel.shab",
+   "src": "https://cafebazaar.ir/app/travel.shab"
+  },
+  {
+   "name": "Balad",
+   "cat": "maps",
+   "pkg": "ir.balad",
+   "note": "Führende Karten- und Navi-App mit Verkehr (Cafe Bazaar)",
+   "use": "ok",
+   "url": "https://cafebazaar.ir/app/ir.balad",
+   "src": "https://cafebazaar.ir/app/ir.balad"
+  },
+  {
+   "name": "Digikala",
+   "cat": "shopping",
+   "pkg": "com.digikala",
+   "note": "Größter Onlinehändler des Landes (Cafe Bazaar)",
+   "use": "no",
+   "req": "iranische Bankkarte und Nummer nötig",
+   "url": "https://cafebazaar.ir/app/com.digikala",
+   "src": "https://cafebazaar.ir/app/com.digikala"
+  },
+  {
+   "name": "Ofogh Kourosh (OK Club)",
+   "cat": "shopping",
+   "pkg": "com.golrang.ok",
+   "note": "Kundenclub der Supermarktkette Ofogh Kourosh (Cafe Bazaar)",
+   "use": "limited",
+   "req": "iranische Handynummer nötig",
+   "url": "https://cafebazaar.ir/app/com.golrang.ok",
+   "src": "https://cafebazaar.ir/app/com.golrang.ok"
+  },
+  {
+   "name": "Avayar Iran Audio Guide",
+   "cat": "tourism",
+   "pkg": "com.avayarsanat.client",
+   "note": "Audioguide für Sehenswürdigkeiten und Museen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.avayarsanat.client"
+  },
+  {
+   "name": "Rubika",
+   "cat": "misc",
+   "pkg": "app.rbmain.a",
+   "note": "Verbreitete Super-App mit Messenger (Cafe Bazaar)",
+   "use": "limited",
+   "req": "iranische Handynummer nötig",
+   "url": "https://cafebazaar.ir/app/app.rbmain.a",
+   "src": "https://cafebazaar.ir/app/app.rbmain.a"
+  },
+  {
+   "name": "Eitaa",
+   "cat": "misc",
+   "pkg": "ir.eitaa.messenger",
+   "note": "Einheimischer Messenger, weit verbreitet (Cafe Bazaar)",
+   "use": "limited",
+   "req": "iranische Handynummer nötig",
+   "url": "https://cafebazaar.ir/app/ir.eitaa.messenger",
+   "src": "https://cafebazaar.ir/app/ir.eitaa.messenger"
+  },
+  {
+   "name": "Mah Card",
+   "cat": "payment",
+   "note": "Prepaid-Karte für Touristen, Web-App des Anbieters",
+   "use": "limited",
+   "req": "vorab bestellen, Gebühren, Sanktionen beachten",
+   "url": "https://app.mahcard.com/",
+   "nostore": true,
+   "src": "https://www.mahcard.com/"
   }
  ],
  "replace": [

@@ -1,17 +1,306 @@
-{"src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130", "fetched": "2026-11-18", "updated": "", "note": "Deutsche brauchen ein Visum, online oder bei Ankunft, nur mit mindestens 6 Monate gültigem Reisepass. Das Auswärtige Amt rät derzeit dringend von Reisen nach Kuwait ab.", "lgbtq_note": "Homosexuelle Handlungen und nichtehelicher Geschlechtsverkehr sind verboten und können strafrechtlich verfolgt werden, es gelten strenge islamische Moralvorstellungen.", "lgbtq_src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130", "discontinued": [{"name": "Cari", "pkg": "", "src": "https://248am.com/?p=588708"}], "apps": [
-{"name": "Visit Kuwait", "cat": "tourism", "pkg": "", "ess": true, "note": "Offizielle Tourismus-App mit Events, Karte und Visumantrag", "city": "", "use": "ok", "req": "", "src": "https://apps.apple.com/us/app/-/id6753739605"},
-{"name": "Uber", "cat": "taxi", "pkg": "", "ess": false, "note": "Seit September 2026 in Kuwait, Taxi bis Limousine, nur bargeldlos", "city": "", "use": "ok", "req": "", "src": "https://curlytales.com/now-you-can-book-a-ride-via-uber-in-kuwait-heres-how-you-can-enjoy-off-on-rides/"},
-{"name": "Careem", "cat": "taxi", "pkg": "com.careem.acma", "ess": true, "note": "Beliebtester Fahrdienst, Abholung am Flughafen oft nicht möglich", "city": "", "use": "ok", "req": "", "src": "https://www.airtraveler.club/intel/kuwait-airport-taxi-scam-careem-save-200-percent/"},
-{"name": "WIYAK", "cat": "taxi", "pkg": "", "ess": false, "note": "Lokaler Fahrdienst, auch Fahrer für bis zu 24 Stunden", "city": "", "use": "limited", "req": "Ob die Anmeldung mit ausländischer Nummer klappt, ist nicht belegt", "src": "https://meobserver.news/transport/2026/09/21/uber-enters-kuwait-as-new-rules-reshape-ride-hailing-market/"},
-{"name": "talabat", "cat": "delivery", "pkg": "com.talabat", "ess": true, "note": "Marktführer für Essen, Lebensmittel und Einkäufe", "city": "", "use": "ok", "req": "", "src": "https://blog.menuviel.com/popular-food-delivery-apps-in-kuwait/"},
-{"name": "Deliveroo", "cat": "delivery", "pkg": "", "ess": false, "note": "Lieferdienst mit Fokus auf hochwertigere Restaurants", "city": "", "use": "ok", "req": "", "src": "https://248am.com/?p=588708"},
-{"name": "Keeta", "cat": "delivery", "pkg": "", "ess": false, "note": "Liefer-App von Meituan mit lokalen und internationalen Marken", "city": "", "use": "ok", "req": "", "src": "https://www.verdictfoodservice.com/newsletters/keeta-expands-into-kuwait"},
-{"name": "Jahez", "cat": "delivery", "pkg": "", "ess": false, "note": "Lieferdienst aus Saudi-Arabien mit vielen lokalen Restaurants", "city": "", "use": "ok", "req": "", "src": "https://blog.menuviel.com/popular-food-delivery-apps-in-kuwait/"},
-{"name": "Citybuskw", "cat": "transit", "pkg": "", "ess": false, "note": "Busnetz von CityBus mit Planer, Ankunftszeiten und QR-Tickets", "city": "", "use": "limited", "req": "Für Tickets Registrierung mit Telefonnummer nötig, Live-Daten oft ungenau", "src": "https://apps.apple.com/app/id6448910217"},
-{"name": "Kuwait Finder", "cat": "maps", "pkg": "", "ess": false, "note": "Staatliche Karten-App zum Finden von Adressen, auch offline", "city": "", "use": "ok", "req": "", "src": "https://e.gov.kw/sites/kgoenglish/Pages/ApplicationPages/Application-KuwaitFinder.aspx"},
-{"name": "KuwaitMet", "cat": "safety", "pkg": "kw.gov.dgca.met.kuwaitmet", "ess": false, "note": "Offizielle Wetter-App mit Warnungen bis vier Tage im Voraus", "city": "", "use": "ok", "req": "", "src": "https://www.kuwaitairport.gov.kw/en/news/2018/01/kuwaits-dgca-launches-new-weather-app-on-smart-phones"},
-{"name": "Apple Pay", "cat": "payment", "pkg": "", "ess": false, "note": "Kontaktlos mit der eigenen Karte zahlen, etwas Bargeld als Reserve", "city": "", "use": "limited", "req": "Heimische Bank muss Apple Pay unterstützen", "src": "https://www.remitly.com/blog/travel/what-is-used-most-in-kuwait-cash-or-card/"},
-{"name": "OneClickDrive", "cat": "carshare", "pkg": "com.ocd.oneclickdrive", "ess": false, "note": "Mietwagen verschiedener Anbieter per App vergleichen und buchen", "city": "", "use": "limited", "req": "Reisepass mit Visum, Führerschein, meist ab 21 Jahren, Kreditkarte für Kaution", "src": "https://www.oneclickdrive.com/kuwait"},
-{"name": "Mawqif", "cat": "parking", "pkg": "", "ess": false, "note": "Parken ohne Ticket per Kennzeichenerkennung und Wallet zahlen", "city": "", "use": "limited", "req": "Nur an angeschlossenen Parkplätzen, Guthaben in der App nötig", "src": "https://apps.apple.com/us/app/mawqif/id1489829383"},
-{"name": "Grindr", "cat": "lgbtq", "pkg": "", "ess": false, "note": "Weltweite Dating-App, in Kuwait riskant", "city": "", "use": "no", "req": "Homosexuelle Handlungen sind strafbar, Nutzung kann zu Strafverfolgung führen", "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130"}
-]}
+{
+ "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130",
+ "fetched": "2026-11-18",
+ "updated": "",
+ "note": "Deutsche brauchen ein Visum, online oder bei Ankunft, nur mit mindestens 6 Monate gültigem Reisepass. Das Auswärtige Amt rät derzeit dringend von Reisen nach Kuwait ab.",
+ "lgbtq_note": "Homosexuelle Handlungen und nichtehelicher Geschlechtsverkehr sind verboten und können strafrechtlich verfolgt werden, es gelten strenge islamische Moralvorstellungen.",
+ "lgbtq_src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130",
+ "discontinued": [
+  {
+   "name": "Cari",
+   "pkg": "",
+   "src": "https://248am.com/?p=588708"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Visit Kuwait",
+   "cat": "tourism",
+   "pkg": "",
+   "ess": true,
+   "note": "Offizielle Tourismus-App mit Events, Karte und Visumantrag",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://apps.apple.com/us/app/-/id6753739605"
+  },
+  {
+   "name": "Uber",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Seit September 2026 in Kuwait, Taxi bis Limousine, nur bargeldlos",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://curlytales.com/now-you-can-book-a-ride-via-uber-in-kuwait-heres-how-you-can-enjoy-off-on-rides/"
+  },
+  {
+   "name": "Careem",
+   "cat": "taxi",
+   "pkg": "com.careem.acma",
+   "ess": true,
+   "note": "Beliebtester Fahrdienst, Abholung am Flughafen oft nicht möglich",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.airtraveler.club/intel/kuwait-airport-taxi-scam-careem-save-200-percent/"
+  },
+  {
+   "name": "WIYAK",
+   "cat": "taxi",
+   "pkg": "",
+   "ess": false,
+   "note": "Lokaler Fahrdienst, auch Fahrer für bis zu 24 Stunden",
+   "city": "",
+   "use": "limited",
+   "req": "Ob die Anmeldung mit ausländischer Nummer klappt, ist nicht belegt",
+   "src": "https://meobserver.news/transport/2026/09/21/uber-enters-kuwait-as-new-rules-reshape-ride-hailing-market/"
+  },
+  {
+   "name": "talabat",
+   "cat": "delivery",
+   "pkg": "com.talabat",
+   "ess": true,
+   "note": "Marktführer für Essen, Lebensmittel und Einkäufe",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://blog.menuviel.com/popular-food-delivery-apps-in-kuwait/"
+  },
+  {
+   "name": "Deliveroo",
+   "cat": "delivery",
+   "pkg": "",
+   "ess": false,
+   "note": "Lieferdienst mit Fokus auf hochwertigere Restaurants",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://248am.com/?p=588708"
+  },
+  {
+   "name": "Keeta",
+   "cat": "delivery",
+   "pkg": "",
+   "ess": false,
+   "note": "Liefer-App von Meituan mit lokalen und internationalen Marken",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.verdictfoodservice.com/newsletters/keeta-expands-into-kuwait"
+  },
+  {
+   "name": "Jahez",
+   "cat": "delivery",
+   "pkg": "",
+   "ess": false,
+   "note": "Lieferdienst aus Saudi-Arabien mit vielen lokalen Restaurants",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://blog.menuviel.com/popular-food-delivery-apps-in-kuwait/"
+  },
+  {
+   "name": "Citybuskw",
+   "cat": "transit",
+   "pkg": "",
+   "ess": false,
+   "note": "Busnetz von CityBus mit Planer, Ankunftszeiten und QR-Tickets",
+   "city": "",
+   "use": "limited",
+   "req": "Für Tickets Registrierung mit Telefonnummer nötig, Live-Daten oft ungenau",
+   "src": "https://apps.apple.com/app/id6448910217"
+  },
+  {
+   "name": "Kuwait Finder",
+   "cat": "maps",
+   "pkg": "",
+   "ess": false,
+   "note": "Staatliche Karten-App zum Finden von Adressen, auch offline",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://e.gov.kw/sites/kgoenglish/Pages/ApplicationPages/Application-KuwaitFinder.aspx"
+  },
+  {
+   "name": "KuwaitMet",
+   "cat": "safety",
+   "pkg": "kw.gov.dgca.met.kuwaitmet",
+   "ess": false,
+   "note": "Offizielle Wetter-App mit Warnungen bis vier Tage im Voraus",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.kuwaitairport.gov.kw/en/news/2018/01/kuwaits-dgca-launches-new-weather-app-on-smart-phones"
+  },
+  {
+   "name": "Apple Pay",
+   "cat": "payment",
+   "pkg": "",
+   "ess": false,
+   "note": "Kontaktlos mit der eigenen Karte zahlen, etwas Bargeld als Reserve",
+   "city": "",
+   "use": "limited",
+   "req": "Heimische Bank muss Apple Pay unterstützen",
+   "src": "https://www.remitly.com/blog/travel/what-is-used-most-in-kuwait-cash-or-card/"
+  },
+  {
+   "name": "OneClickDrive",
+   "cat": "carshare",
+   "pkg": "com.ocd.oneclickdrive",
+   "ess": false,
+   "note": "Mietwagen verschiedener Anbieter per App vergleichen und buchen",
+   "city": "",
+   "use": "limited",
+   "req": "Reisepass mit Visum, Führerschein, meist ab 21 Jahren, Kreditkarte für Kaution",
+   "src": "https://www.oneclickdrive.com/kuwait"
+  },
+  {
+   "name": "Mawqif",
+   "cat": "parking",
+   "pkg": "",
+   "ess": false,
+   "note": "Parken ohne Ticket per Kennzeichenerkennung und Wallet zahlen",
+   "city": "",
+   "use": "limited",
+   "req": "Nur an angeschlossenen Parkplätzen, Guthaben in der App nötig",
+   "src": "https://apps.apple.com/us/app/mawqif/id1489829383"
+  },
+  {
+   "name": "Grindr",
+   "cat": "lgbtq",
+   "pkg": "",
+   "ess": false,
+   "note": "Weltweite Dating-App, in Kuwait riskant",
+   "city": "",
+   "use": "no",
+   "req": "Homosexuelle Handlungen sind strafbar, Nutzung kann zu Strafverfolgung führen",
+   "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130"
+  },
+  {
+   "name": "Citylink Kuwait",
+   "cat": "transit",
+   "pkg": "cgc.citylink",
+   "note": "Premium-Busnetz von City Group, Tickets in der App",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=cgc.citylink"
+  },
+  {
+   "name": "SelfDrive",
+   "cat": "carshare",
+   "pkg": "com.selfdrive.application",
+   "note": "Mietwagen per App, Lieferung zum Kunden",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.selfdrive.application"
+  },
+  {
+   "name": "Pass",
+   "cat": "parking",
+   "pkg": "me.getpass.pass",
+   "note": "Parken mit Kennzeichenerkennung, ohne Ticket",
+   "city": "Kuwait City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=me.getpass.pass"
+  },
+  {
+   "name": "Circle",
+   "cat": "delivery",
+   "pkg": "com.trycircle.android",
+   "note": "Lebensmittel in Minuten geliefert",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.trycircle.android"
+  },
+  {
+   "name": "Drops",
+   "cat": "delivery",
+   "pkg": "com.nizek.drops",
+   "note": "Online-Hypermarkt mit Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.nizek.drops"
+  },
+  {
+   "name": "TEC Kuwait",
+   "cat": "tourism",
+   "pkg": "kw.com.tec.app",
+   "note": "Veranstaltungen und Ausflugsziele der TEC",
+   "city": "Kuwait City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=kw.com.tec.app"
+  },
+  {
+   "name": "Kuwait Airways",
+   "cat": "flights",
+   "pkg": "com.kuwaitairways.mapps",
+   "note": "Nationale Fluggesellschaft, Buchung, Check-in",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.kuwaitairways.mapps"
+  },
+  {
+   "name": "Jazeera Airways",
+   "cat": "flights",
+   "pkg": "com.winit.jazeeraairways",
+   "note": "Billigflieger aus Kuwait, Buchung, Check-in",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.winit.jazeeraairways"
+  },
+  {
+   "name": "Kuwait International Airport",
+   "cat": "flights",
+   "pkg": "com.dgca.gov.kw",
+   "note": "Flughafen-App der Luftfahrtbehörde, Fluginfos",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.dgca.gov.kw"
+  },
+  {
+   "name": "Almosafer",
+   "cat": "hotels",
+   "pkg": "com.travel.almosafer",
+   "note": "Hotels und Flüge in der Golfregion buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.travel.almosafer"
+  },
+  {
+   "name": "LuLu Hypermarket",
+   "cat": "shopping",
+   "pkg": "com.akinon.lulushopping",
+   "note": "Hypermarktkette mit Angeboten und Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.akinon.lulushopping"
+  },
+  {
+   "name": "City Hypermarket",
+   "cat": "shopping",
+   "pkg": "com.shopon.citycenter",
+   "note": "Supermarktkette City Centre, Angebote",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.shopon.citycenter"
+  },
+  {
+   "name": "Xcite",
+   "cat": "shopping",
+   "pkg": "com.developmentnow.xcite",
+   "note": "Elektronikhändler von Alghanim",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.developmentnow.xcite"
+  },
+  {
+   "name": "The Avenues",
+   "cat": "shopping",
+   "pkg": "com.pixilapps.TheAvenues",
+   "note": "Größtes Einkaufszentrum, Lageplan und Läden",
+   "city": "Kuwait City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.pixilapps.TheAvenues"
+  },
+  {
+   "name": "Kuwait Visa (Innenministerium)",
+   "cat": "entry",
+   "pkg": "com.visacheckin",
+   "note": "eVisum online beim Innenministerium, sonst bei Ankunft",
+   "use": "ok",
+   "url": "https://kuwaitvisa.moi.gov.kw/",
+   "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130"
+  }
+ ]
+}

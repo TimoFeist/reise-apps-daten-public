@@ -103,6 +103,100 @@
    "use": "no",
    "req": "Konto bei der LLB nötig",
    "src": "https://llb.li/en/business/payments/solutions/lipay"
+  },
+  {
+   "name": "ÖBB Tickets",
+   "cat": "rail",
+   "pkg": "at.oebb.ts",
+   "note": "ÖBB fährt die Bahnstrecke Feldkirch bis Buchs",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=at.oebb.ts",
+   "src": "https://tourismus.li/en/our-country/arrival-transport/public-and-private-transport"
+  },
+  {
+   "name": "Parkingpay",
+   "cat": "parking",
+   "pkg": "ch.parkingcard.customer",
+   "note": "Parkgebühren Parkhaus Marktplatz per App",
+   "city": "Vaduz",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.parkingcard.customer",
+   "src": "https://www.vaduz.li/wohnen-umwelt/umwelt-mobilitaet/parken-ladestationen"
+  },
+  {
+   "name": "TWINT",
+   "cat": "payment",
+   "pkg": "ch.twint.payment",
+   "note": "Gängige Bezahl-App in CH und LI, auch fürs Parken",
+   "use": "no",
+   "req": "Schweizer oder Liechtensteiner Konto nötig",
+   "url": "https://play.google.com/store/apps/details?id=ch.twint.payment",
+   "src": "https://www.vaduz.li/wohnen-umwelt/umwelt-mobilitaet/parken-ladestationen"
+  },
+  {
+   "name": "Alertswiss",
+   "cat": "safety",
+   "pkg": "ch.admin.babs.alertswiss",
+   "note": "Offizielle Warn-App, Liechtenstein als Region wählen",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.admin.babs.alertswiss",
+   "src": "https://www.landespolizei.li/en/latest-news/app-alertswiss"
+  },
+  {
+   "name": "MeteoSwiss",
+   "cat": "safety",
+   "pkg": "ch.admin.meteoswiss",
+   "note": "Wetter und Unwetterwarnungen auch für Liechtenstein",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.admin.meteoswiss",
+   "src": "https://play.google.com/store/apps/details?id=ch.admin.meteoswiss"
+  },
+  {
+   "name": "Rega",
+   "cat": "safety",
+   "pkg": "ch.rega.Rega",
+   "note": "Notruf Luftrettung mit Standortübermittlung",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.rega.Rega",
+   "src": "https://www.rega.ch/en/our-missions/this-is-how-we-help-you/rega-app"
+  },
+  {
+   "name": "Gemeinde Vaduz (Hoi Vaduz)",
+   "cat": "tourism",
+   "pkg": "li.vaduz.app.android",
+   "note": "Gemeinde-App mit News und Veranstaltungen",
+   "city": "Vaduz",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=li.vaduz.app.android",
+   "src": "https://www.vaduz.li/service/gemeinde-app-hoi-vaduz"
+  },
+  {
+   "name": "Coop",
+   "cat": "shopping",
+   "pkg": "ch.coop.coopapp",
+   "note": "Coop-Supermärkte u. a. in Vaduz und Schaan",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.coop.coopapp",
+   "src": "https://play.google.com/store/apps/details?id=ch.coop.coopapp"
+  },
+  {
+   "name": "Migros",
+   "cat": "shopping",
+   "pkg": "ch.migros.app",
+   "note": "Migros-Filiale in Schaan, Angebote und Aktionen",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=ch.migros.app",
+   "src": "https://play.google.com/store/apps/details?id=ch.migros.app"
+  },
+  {
+   "name": "Bergbahnen Malbun Webshop",
+   "cat": "tourism",
+   "note": "Skipass und Bergbahn-Tickets im Webshop",
+   "city": "Malbun",
+   "use": "ok",
+   "url": "https://www.bergbahnen.li/winter/tickets-und-preise",
+   "nostore": true,
+   "src": "https://www.bergbahnen.li/"
   }
  ]
 }
