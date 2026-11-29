@@ -177,6 +177,116 @@
    "use": "no",
    "req": "Panamaisches Bankkonto nötig",
    "src": "https://www.prensa.com/tema/yappy/"
+  },
+  {
+   "name": "Metro de Panamá Oficial",
+   "cat": "transit",
+   "pkg": "com.silice.metropanama",
+   "note": "Offizielle Metro-App: Linienstatus, Kartenguthaben",
+   "city": "Panama City",
+   "use": "ok",
+   "src": "https://www.elmetrodepanama.com/"
+  },
+  {
+   "name": "MiBus Maps Panamá",
+   "cat": "transit",
+   "pkg": "com.Busae.MiBus",
+   "note": "Metrobus-Betreiber: Linien, Haltestellen, Routenplaner",
+   "city": "Panama City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.Busae.MiBus"
+  },
+  {
+   "name": "Activa Recarga PTY",
+   "cat": "transit",
+   "pkg": "com.sonda.cargaonlinetarjeta.Utiles",
+   "note": "Online gekaufte Aufladung per NFC auf die Metrokarte",
+   "city": "Panama City",
+   "use": "limited",
+   "req": "Android mit NFC und Metro-Karte nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.sonda.cargaonlinetarjeta.Utiles"
+  },
+  {
+   "name": "ASAP",
+   "cat": "delivery",
+   "pkg": "com.asap.courier",
+   "note": "Lokaler Lieferdienst: Essen, Supermarkt, Apotheke",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.asap.courier"
+  },
+  {
+   "name": "Rey Delivery",
+   "cat": "delivery",
+   "pkg": "com.grupo.rey",
+   "note": "Lieferung und Abholung der Supermarktkette Rey",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.grupo.rey"
+  },
+  {
+   "name": "Super 99",
+   "cat": "shopping",
+   "pkg": "com.super99.app",
+   "note": "Große Supermarktkette: Angebote, Bestellung, Abholung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.super99.app"
+  },
+  {
+   "name": "Mi app Xtra",
+   "cat": "shopping",
+   "pkg": "com.mobfiq.superxtra",
+   "note": "Supermarktkette Super Xtra: Angebote und Bestellung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mobfiq.superxtra"
+  },
+  {
+   "name": "Riba Smith",
+   "cat": "shopping",
+   "pkg": "io.ribasmith.app",
+   "note": "Supermarkt mit Importware: Filialen, Bestellungen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=io.ribasmith.app"
+  },
+  {
+   "name": "Copa Airlines",
+   "cat": "flights",
+   "pkg": "com.mttnow.android.copa.production",
+   "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mttnow.android.copa.production"
+  },
+  {
+   "name": "Visit Panama",
+   "cat": "tourism",
+   "pkg": "com.visitwidget.panama",
+   "note": "Offizielle Tourismus-App: Ziele, Karten, Veranstaltungen",
+   "use": "ok",
+   "src": "https://www.tourismpanama.com/plan-your-trip/"
+  },
+  {
+   "name": "City Sightseeing Panama",
+   "cat": "tourism",
+   "pkg": "com.desicsl.cityss.turista.pan",
+   "note": "Hop-on-Hop-off-Bus: Routen, Haltestellen, Infos",
+   "city": "Panama City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.desicsl.cityss.turista.pan"
+  },
+  {
+   "name": "SismoLive Panamá",
+   "cat": "safety",
+   "pkg": "pa.gob.mupa.sismolive",
+   "note": "Erdbebenmeldungen der Stadt Panama mit Push-Hinweis",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=pa.gob.mupa.sismolive"
+  },
+  {
+   "name": "Panapass",
+   "cat": "misc",
+   "pkg": "com.enacorredores.ena",
+   "note": "Maut der Stadtautobahnen: Guthaben prüfen und aufladen",
+   "use": "limited",
+   "req": "nur mit Panapass-Konto",
+   "src": "https://play.google.com/store/apps/details?id=com.enacorredores.ena"
   }
  ]
 }

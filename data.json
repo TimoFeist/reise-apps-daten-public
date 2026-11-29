@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-29 02:45",
+ "version": "2026-11-29 07:51",
  "categories": [
   {
    "id": "entry",
@@ -59650,6 +59650,140 @@
      "url": "https://www.meteo.go.tz/",
      "nostore": true,
      "src": "https://www.meteo.go.tz/"
+    },
+    {
+     "name": "TRC SGR Ticket",
+     "cat": "rail",
+     "pkg": "tz.co.trc.sgrticket",
+     "note": "Tickets für die SGR-Schnellbahn Dar es Salaam bis Dodoma",
+     "src": "https://www.trc.co.tz/"
+    },
+    {
+     "name": "Zan Fast Ferries",
+     "cat": "rail",
+     "pkg": "rahisi.com.zanfast",
+     "note": "Fährtickets Dar es Salaam, Sansibar und Pemba",
+     "src": "https://zanfastferries.co.tz/"
+    },
+    {
+     "name": "Azam Marine",
+     "cat": "rail",
+     "note": "Schnellfähre nach Sansibar, Buchung im Browser",
+     "url": "https://azammarine.com/",
+     "nostore": true,
+     "src": "https://azammarine.com/"
+    },
+    {
+     "name": "Busbora",
+     "cat": "rail",
+     "pkg": "com.busticketing.busbora",
+     "note": "Fernbustickets vieler Busfirmen online buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.busticketing.busbora"
+    },
+    {
+     "name": "Abood Bus",
+     "cat": "rail",
+     "pkg": "tz.co.eafrica.abood",
+     "note": "Fernbus Dar es Salaam, Morogoro und weitere Strecken",
+     "src": "https://play.google.com/store/apps/details?id=tz.co.eafrica.abood"
+    },
+    {
+     "name": "LATRA App",
+     "cat": "rail",
+     "pkg": "com.latra.latra_app",
+     "note": "Amtliche Fahrpreise für Bus und Taxi prüfen, Beschwerden",
+     "src": "https://www.latra.go.tz"
+    },
+    {
+     "name": "Little Ride",
+     "cat": "taxi",
+     "pkg": "com.craftsilicon.littlecabrider",
+     "note": "Fahrdienst aus Kenia, auch in Dar es Salaam",
+     "src": "https://techcabal.com/?p=179894",
+     "ic": "-IDwSDK5DtXUJmJAHDj1DAd_XmgOUEK8aAWrk_FGdjvelRst4JlwAILXE4bLKtlcYv8yW_ggnmQc51V8xtrU3Q"
+    },
+    {
+     "name": "Mixx by Yas",
+     "cat": "payment",
+     "pkg": "tz.tigo.mfsapp",
+     "note": "Mobile Money von Yas (früher Tigo Pesa)",
+     "use": "no",
+     "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=tz.tigo.mfsapp"
+    },
+    {
+     "name": "Airtel Money (My Airtel)",
+     "cat": "payment",
+     "pkg": "com.airtel.africa.selfcare",
+     "note": "Mobile Money und Guthaben von Airtel",
+     "use": "no",
+     "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare",
+     "ios": 1462268018,
+     "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
+    },
+    {
+     "name": "HaloPesa",
+     "cat": "payment",
+     "pkg": "com.halopesa.eu",
+     "note": "Mobile Money von Halotel",
+     "use": "no",
+     "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.halopesa.eu"
+    },
+    {
+     "name": "AzamPesa",
+     "cat": "payment",
+     "pkg": "com.azampay.azampesa",
+     "note": "Wallet der Azam-Gruppe, auch für Fährtickets",
+     "use": "limited",
+     "req": "Auf Nutzer in Tansania ausgelegt",
+     "src": "https://play.google.com/store/apps/details?id=com.azampay.azampesa"
+    },
+    {
+     "name": "Selcom Pesa",
+     "cat": "payment",
+     "pkg": "com.selcompesa",
+     "note": "Wallet mit QR-Zahlung in vielen Geschäften",
+     "use": "limited",
+     "req": "Auf Nutzer in Tansania ausgelegt",
+     "src": "https://play.google.com/store/apps/details?id=com.selcompesa"
+    },
+    {
+     "name": "Tanapa Go",
+     "cat": "tourism",
+     "pkg": "tz.go.tanzaniaparks.tanapa.app",
+     "note": "Offizielle App der Nationalparks, Infos und Gebühren",
+     "src": "https://www.tanzaniaparks.go.tz/"
+    },
+    {
+     "name": "e-Visa Tanzania",
+     "cat": "entry",
+     "note": "Offizielles Online-Visum der Einwanderungsbehörde",
+     "url": "https://visa.immigration.go.tz/",
+     "nostore": true,
+     "src": "https://visa.immigration.go.tz/"
+    },
+    {
+     "name": "Air Tanzania",
+     "cat": "flights",
+     "pkg": "com.hititcs.airtanzania",
+     "note": "Nationale Airline, Buchung und Check-in",
+     "src": "https://www.airtanzania.co.tz/"
+    },
+    {
+     "name": "Tanzania Airports",
+     "cat": "flights",
+     "pkg": "com.go.taa.app",
+     "note": "Fluginfos der staatlichen Flughäfen",
+     "src": "https://taa.go.tz"
+    },
+    {
+     "name": "Flightlink",
+     "cat": "flights",
+     "pkg": "com.dotsyndicate.flightlinkapp",
+     "note": "Inlandsflüge zu Safari-Pisten und nach Sansibar",
+     "src": "https://play.google.com/store/apps/details?id=com.dotsyndicate.flightlinkapp"
     }
    ],
    "cities": [
@@ -59772,6 +59906,13 @@
        "url": "https://inbound.visitzanzibar.go.tz/",
        "nostore": true,
        "src": "https://www.norway.no/en/tanzania/norway-tanzania/news-events/mandatory-travel-insurance/"
+      },
+      {
+       "name": "PolePole",
+       "cat": "delivery",
+       "pkg": "com.polepolefood.app",
+       "note": "Essenslieferung und Taxi auf Sansibar",
+       "src": "https://play.google.com/store/apps/details?id=com.polepolefood.app"
       }
      ],
      "ll": [
@@ -60743,6 +60884,43 @@
      "url": "https://www.cuba.travel/en",
      "nostore": true,
      "src": "https://www.frommers.com/destinations/cuba/planning-a-trip/"
+    },
+    {
+     "name": "Viazul",
+     "cat": "rail",
+     "note": "Touristen-Fernbus, Tickets online im Browser",
+     "url": "https://www.viazul.wetransp.com/",
+     "nostore": true,
+     "src": "https://www.viazul.wetransp.com/"
+    },
+    {
+     "name": "toDus",
+     "cat": "misc",
+     "pkg": "cu.todus.android",
+     "note": "Kubanischer Messenger, nur über Apklis erhältlich",
+     "url": "https://www.apklis.cu/application/cu.todus.android",
+     "use": "no",
+     "req": "Kubanische Mobilnummer nötig",
+     "src": "https://todus.cu/"
+    },
+    {
+     "name": "Apklis",
+     "cat": "misc",
+     "pkg": "cu.uci.android.apklis",
+     "note": "Kubanischer App-Store, viele Landes-Apps gibt es nur hier",
+     "url": "https://www.apklis.cu/",
+     "use": "limited",
+     "req": "APK von apklis.cu, Zahl-Apps nur mit kubanischem Konto",
+     "src": "https://www.apklis.cu/"
+    },
+    {
+     "name": "Meliá",
+     "cat": "hotels",
+     "pkg": "es.mobail.meliarewards",
+     "note": "Viele Hotels auf Kuba, Buchung und Check-in",
+     "src": "https://www.melia.com/",
+     "ios": 1151855213,
+     "ic": "8d6bM5Kx-pUuF55KSi3_3rKkYFLqVA6tu4s8QduuFvff0b2QkEFGQRYdrcju9WkIKI8-r4FO_5SupwFHj4IUTcA"
     }
    ],
    "cities": [
@@ -69991,6 +70169,34 @@
      "req": "Algerisches Postkonto nötig",
      "src": "https://play.google.com/store/apps/details?id=dz.poste.eccp&hl=en",
      "ic": "2abr63Zw3vuxvLQQvndDtY8b8Mhv7h_uL_Ke8mGnJ1AgI8URV1MDxavBg13MaRxysQ7bNpUiR06ZaeUMREjD"
+    },
+    {
+     "name": "iTAXI Algeria",
+     "cat": "taxi",
+     "pkg": "itaxi.dz.customer",
+     "note": "Algerische Taxi-App mit lizenzierten Taxis",
+     "src": "https://www.itaxi.dz/"
+    },
+    {
+     "name": "Wajeez",
+     "cat": "delivery",
+     "pkg": "com.rymservices.foodbeeper",
+     "note": "Essenslieferung (früher FoodBeeper) in großen Städten",
+     "src": "https://www.wajeez.io"
+    },
+    {
+     "name": "Qooxy",
+     "cat": "delivery",
+     "pkg": "production.qooxy.customer",
+     "note": "Essenslieferung aus Restaurants und Fastfood",
+     "src": "https://play.google.com/store/apps/details?id=production.qooxy.customer"
+    },
+    {
+     "name": "Namlatic",
+     "cat": "hotels",
+     "pkg": "com.namlatic.hotel",
+     "note": "Algerisches Hotelportal mit vielen lokalen Häusern",
+     "src": "https://namlatic.com/"
     }
    ],
    "cities": [
@@ -70019,6 +70225,27 @@
        "ios": 6572304866,
        "pkg": "dz.etusa.etusa_mob",
        "ic": "obBZBIcSC_TWDzOf2jxQXInTVE0xfCmbbq7idDuTTPXNdtx0VsNFNoeAeoeFz4hNqKQsgXdIGCeh4nOGz4QV"
+      },
+      {
+       "name": "eTWASSEL",
+       "cat": "transit",
+       "pkg": "dz.setram.AppEtwassel",
+       "note": "Offizielle Tram-App der SETRAM, Linien und Fahrplan",
+       "src": "https://setram.dz"
+      },
+      {
+       "name": "Fast",
+       "cat": "delivery",
+       "pkg": "com.customer.fastdelivery",
+       "note": "Restaurant- und Lebensmittellieferung in Algier",
+       "src": "https://play.google.com/store/apps/details?id=com.customer.fastdelivery"
+      },
+      {
+       "name": "Algiers Airport",
+       "cat": "flights",
+       "pkg": "com.belkacem.HouariBoumedieneAirport",
+       "note": "Offizielle App des Flughafens Algier, Fluginfos",
+       "src": "https://www.aeroportalger.dz/"
       }
      ],
      "ll": [
@@ -70091,6 +70318,36 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Constantine",
+     "match": [
+      "Constantine"
+     ],
+     "apps": [
+      {
+       "name": "eTWASSEL",
+       "cat": "transit",
+       "pkg": "dz.setram.AppEtwassel",
+       "note": "Offizielle Tram-App der SETRAM für Constantine",
+       "src": "https://setram.dz"
+      }
+     ]
+    },
+    {
+     "name": "Oran",
+     "match": [
+      "Oran"
+     ],
+     "apps": [
+      {
+       "name": "eTWASSEL",
+       "cat": "transit",
+       "pkg": "dz.setram.AppEtwassel",
+       "note": "Offizielle Tram-App der SETRAM für Oran",
+       "src": "https://setram.dz"
+      }
+     ]
     }
    ],
    "note": "Visum vorab bei der Botschaft beantragen, Kreditkarten werden kaum akzeptiert, daher Euro in bar mitnehmen.",
@@ -91901,6 +92158,66 @@
      "url": "https://www.ethiomet.gov.et/",
      "nostore": true,
      "src": "https://www.ethiomet.gov.et/"
+    },
+    {
+     "name": "EDR Passenger",
+     "cat": "rail",
+     "pkg": "com.edrp.passenger",
+     "note": "Tickets und Fahrplan der Bahn Addis Abeba nach Dschibuti",
+     "src": "https://play.google.com/store/apps/details?id=com.edrp.passenger"
+    },
+    {
+     "name": "Mengedegna",
+     "cat": "rail",
+     "pkg": "com.waliatech.mengedegna",
+     "note": "Fernbus-Tickets vieler Busbetreiber im ganzen Land",
+     "src": "https://play.google.com/store/apps/details?id=com.waliatech.mengedegna"
+    },
+    {
+     "name": "Liyubus",
+     "cat": "rail",
+     "pkg": "com.liybus.customer",
+     "note": "Fernbus-Tickets bei mehreren Busunternehmen buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.liybus.customer"
+    },
+    {
+     "name": "Taxiye",
+     "cat": "taxi",
+     "pkg": "com.taxiye",
+     "note": "Lokaler Fahrdienst mit Taxi und Bajaj",
+     "src": "https://play.google.com/store/apps/details?id=com.taxiye"
+    },
+    {
+     "name": "M-PESA Safaricom Ethiopia",
+     "cat": "payment",
+     "pkg": "et.safaricom.mpesa.lifestyle",
+     "note": "Mobiles Bezahlen bei Händlern und Lieferdiensten",
+     "use": "limited",
+     "req": "SIM von Safaricom Äthiopien nötig",
+     "src": "https://play.google.com/store/apps/details?id=et.safaricom.mpesa.lifestyle"
+    },
+    {
+     "name": "GuestHome",
+     "cat": "hotels",
+     "pkg": "com.guesthome.minapp",
+     "note": "Unterkünfte bei lokalen Gastgebern in Äthiopien",
+     "src": "https://play.google.com/store/apps/details?id=com.guesthome.minapp"
+    },
+    {
+     "name": "EFPApp",
+     "cat": "safety",
+     "pkg": "guardianX.com.guardian_x",
+     "note": "Straftaten an die Bundespolizei melden, mit Standort",
+     "src": "https://play.google.com/store/apps/details?id=guardianX.com.guardian_x"
+    },
+    {
+     "name": "Telegram",
+     "cat": "misc",
+     "pkg": "org.telegram.messenger",
+     "note": "Im Land weit verbreiteter Messenger, auch bei Firmen",
+     "src": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+     "ios": 686449807,
+     "ic": "PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0"
     }
    ],
    "cities": [
@@ -91981,6 +92298,27 @@
        "req": "Registrierung laut Store mit nationalem Ausweis; nur iPhone",
        "src": "https://apps.apple.com/us/app/-/id6742169443",
        "ios": 6742169443
+      },
+      {
+       "name": "klik Delivery",
+       "cat": "delivery",
+       "pkg": "delivery.klik.customer",
+       "note": "Essen, Lebensmittel und Pakete, auch Barzahlung",
+       "src": "https://play.google.com/store/apps/details?id=delivery.klik.customer"
+      },
+      {
+       "name": "Esoora Food Delivery",
+       "cat": "delivery",
+       "pkg": "com.ethioclicks.esoora_food_delivery",
+       "note": "Essenslieferung von Restaurants in Addis Abeba",
+       "src": "https://play.google.com/store/apps/details?id=com.ethioclicks.esoora_food_delivery"
+      },
+      {
+       "name": "Ride Food",
+       "cat": "delivery",
+       "pkg": "ride.customer.app",
+       "note": "Essenslieferung des Fahrdienstes RIDE",
+       "src": "https://play.google.com/store/apps/details?id=ride.customer.app"
       }
      ],
      "ll": [
@@ -94031,6 +94369,29 @@
      "src": "https://play.google.com/store/apps/details?id=fr.meteo",
      "ios": 376197239,
      "ic": "Re6Wdbe1MxCFvLbSmtr-J202tk969QcSFkdO3hGiQMmda1bUYpZFiAo5qLBirs3eLpVPWMKa6uBNL0mxq-gNiA"
+    },
+    {
+     "name": "Carrefour Destreland & Contact",
+     "cat": "shopping",
+     "pkg": "com.carrefourgp",
+     "note": "Angebote und Prospekte der Carrefour-Märkte der Insel",
+     "src": "https://play.google.com/store/apps/details?id=com.carrefourgp"
+    },
+    {
+     "name": "Waze",
+     "cat": "maps",
+     "pkg": "com.waze",
+     "note": "Navigation mit Staumeldungen der Nutzer",
+     "src": "https://play.google.com/store/apps/details?id=com.waze",
+     "ios": 323229106,
+     "ic": "d4dltd4baeDGnfJD1H-ut68ERsIynfywij9zHRL7ioB-PJW3ENw-bFgg08KGPo8zQfSyRW36e58xhlqQ0pE1gg"
+    },
+    {
+     "name": "Boucle du Nord Grande-Terre",
+     "cat": "tourism",
+     "pkg": "com.devgamer24680.BNGT",
+     "note": "Offizieller Entdeckerführer für den Norden Grande-Terres",
+     "src": "https://play.google.com/store/apps/details?id=com.devgamer24680.BNGT"
     }
    ],
    "cities": [
@@ -102390,6 +102751,57 @@
      "src": "https://play.google.com/store/apps/details?id=jm.gov.metservice",
      "ic": "8oVEXhd_nKlYhKWccPwQtSX4k56Z8eATN6A-vD1Lo8BWtUauKjqhgxADCDeWZLtFAM2EcqGqkB9onISSNF7moA",
      "ios": 6446400535
+    },
+    {
+     "name": "Travel Pal Jamaica",
+     "cat": "taxi",
+     "pkg": "com.amber.travelpal",
+     "note": "Taxilizenz prüfen und Fahrt mit Angehörigen teilen",
+     "src": "https://play.google.com/store/apps/details?id=com.amber.travelpal"
+    },
+    {
+     "name": "Doorstep JA",
+     "cat": "delivery",
+     "pkg": "com.cutdiline.customer",
+     "note": "Essenslieferung von Restaurants",
+     "src": "https://play.google.com/store/apps/details?id=com.cutdiline.customer"
+    },
+    {
+     "name": "HelloFoodJA",
+     "cat": "delivery",
+     "pkg": "com.hellofoodja.customer",
+     "note": "Lieferung von Burger King, Popeyes, Little Caesars",
+     "src": "https://play.google.com/store/apps/details?id=com.hellofoodja.customer"
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Flüge ab Kingston und Montego Bay buchen, Flugstatus",
+     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app"
+    },
+    {
+     "name": "VIP Attractions Booking",
+     "cat": "flights",
+     "pkg": "com.reliable.rlbapp",
+     "note": "Lounges Club Mobay und Club Kingston reservieren",
+     "src": "https://www.vipattractions.com/"
+    },
+    {
+     "name": "PriceSmart",
+     "cat": "shopping",
+     "pkg": "com.pricesmart.psmtmobileapp",
+     "note": "Großmarkt in Kingston und Portmore",
+     "use": "limited",
+     "req": "Kostenpflichtige Mitgliedschaft nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.pricesmart.psmtmobileapp"
+    },
+    {
+     "name": "Hilo Food Stores",
+     "cat": "shopping",
+     "pkg": "com.hilofoodstoresja.xStore",
+     "note": "Supermarktkette mit Abholung und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=com.hilofoodstoresja.xStore"
     }
    ],
    "cities": [
@@ -105775,6 +106187,71 @@
      "src": "https://www.prensa.com/tema/yappy/",
      "ic": "2NTa7ADLkFVfP_-xm5cEOwkM4RlDGYk0r-5c5GLHup8yu2E0GPOtJQ1F1iMOw52RdZjyos5KuZpfHNHSA7uA_g",
      "ios": 1585857307
+    },
+    {
+     "name": "ASAP",
+     "cat": "delivery",
+     "pkg": "com.asap.courier",
+     "note": "Lokaler Lieferdienst: Essen, Supermarkt, Apotheke",
+     "src": "https://play.google.com/store/apps/details?id=com.asap.courier"
+    },
+    {
+     "name": "Rey Delivery",
+     "cat": "delivery",
+     "pkg": "com.grupo.rey",
+     "note": "Lieferung und Abholung der Supermarktkette Rey",
+     "src": "https://play.google.com/store/apps/details?id=com.grupo.rey"
+    },
+    {
+     "name": "Super 99",
+     "cat": "shopping",
+     "pkg": "com.super99.app",
+     "note": "Große Supermarktkette: Angebote, Bestellung, Abholung",
+     "src": "https://play.google.com/store/apps/details?id=com.super99.app"
+    },
+    {
+     "name": "Mi app Xtra",
+     "cat": "shopping",
+     "pkg": "com.mobfiq.superxtra",
+     "note": "Supermarktkette Super Xtra: Angebote und Bestellung",
+     "src": "https://play.google.com/store/apps/details?id=com.mobfiq.superxtra"
+    },
+    {
+     "name": "Riba Smith",
+     "cat": "shopping",
+     "pkg": "io.ribasmith.app",
+     "note": "Supermarkt mit Importware: Filialen, Bestellungen",
+     "src": "https://play.google.com/store/apps/details?id=io.ribasmith.app"
+    },
+    {
+     "name": "Copa Airlines",
+     "cat": "flights",
+     "pkg": "com.mttnow.android.copa.production",
+     "note": "Nationale Airline: Buchung, Check-in, Bordkarte",
+     "src": "https://play.google.com/store/apps/details?id=com.mttnow.android.copa.production"
+    },
+    {
+     "name": "Visit Panama",
+     "cat": "tourism",
+     "pkg": "com.visitwidget.panama",
+     "note": "Offizielle Tourismus-App: Ziele, Karten, Veranstaltungen",
+     "src": "https://www.tourismpanama.com/plan-your-trip/"
+    },
+    {
+     "name": "SismoLive Panamá",
+     "cat": "safety",
+     "pkg": "pa.gob.mupa.sismolive",
+     "note": "Erdbebenmeldungen der Stadt Panama mit Push-Hinweis",
+     "src": "https://play.google.com/store/apps/details?id=pa.gob.mupa.sismolive"
+    },
+    {
+     "name": "Panapass",
+     "cat": "misc",
+     "pkg": "com.enacorredores.ena",
+     "note": "Maut der Stadtautobahnen: Guthaben prüfen und aufladen",
+     "use": "limited",
+     "req": "nur mit Panapass-Konto",
+     "src": "https://play.google.com/store/apps/details?id=com.enacorredores.ena"
     }
    ],
    "cities": [
@@ -105823,6 +106300,36 @@
        "src": "https://apps.apple.com/us/app/id6758616312",
        "ic": "4mczt4p6pz0XC_MRGomCxbdzuvu2ioYJY5NCdURsi8BuWBLtScf-UtG2HH_85boZ-_OK-6-c3IYvdrfAxwVD7MI",
        "ios": 6758616312
+      },
+      {
+       "name": "Metro de Panamá Oficial",
+       "cat": "transit",
+       "pkg": "com.silice.metropanama",
+       "note": "Offizielle Metro-App: Linienstatus, Kartenguthaben",
+       "src": "https://www.elmetrodepanama.com/"
+      },
+      {
+       "name": "MiBus Maps Panamá",
+       "cat": "transit",
+       "pkg": "com.Busae.MiBus",
+       "note": "Metrobus-Betreiber: Linien, Haltestellen, Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.Busae.MiBus"
+      },
+      {
+       "name": "Activa Recarga PTY",
+       "cat": "transit",
+       "pkg": "com.sonda.cargaonlinetarjeta.Utiles",
+       "note": "Online gekaufte Aufladung per NFC auf die Metrokarte",
+       "use": "limited",
+       "req": "Android mit NFC und Metro-Karte nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.sonda.cargaonlinetarjeta.Utiles"
+      },
+      {
+       "name": "City Sightseeing Panama",
+       "cat": "tourism",
+       "pkg": "com.desicsl.cityss.turista.pan",
+       "note": "Hop-on-Hop-off-Bus: Routen, Haltestellen, Infos",
+       "src": "https://play.google.com/store/apps/details?id=com.desicsl.cityss.turista.pan"
       }
      ],
      "ll": [
@@ -106278,6 +106785,52 @@
      "url": "https://www.discoverpuertorico.com/",
      "nostore": true,
      "src": "https://www.discoverpuertorico.com/"
+    },
+    {
+     "name": "Vieques Air Link",
+     "cat": "flights",
+     "pkg": "com.v4.mobileapp",
+     "note": "Inselflüge nach Vieques und Culebra buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.v4.mobileapp"
+    },
+    {
+     "name": "JetBlue",
+     "cat": "flights",
+     "pkg": "com.jetblue.JetBlueAndroid",
+     "note": "Viele Flüge nach San Juan, Check-in und Buchung",
+     "src": "https://play.google.com/store/apps/details?id=com.jetblue.JetBlueAndroid",
+     "ios": 481370590,
+     "ic": "n6IZLM48xk6OGXGLL05RjJ1mk_afZKPUQibKtcseTyLeDA2EDAusC7PuvILwYDLNs22l3H2fsi5JZZYyc3l90g"
+    },
+    {
+     "name": "AutoExpreso Móvil",
+     "cat": "misc",
+     "pkg": "com.technologypartnerspr.autoexpreso",
+     "note": "Mautkonto für Autobahnen aufladen und prüfen",
+     "use": "limited",
+     "req": "AutoExpreso-Konto nötig, Mietwagen meist über Vermieter",
+     "src": "https://play.google.com/store/apps/details?id=com.technologypartnerspr.autoexpreso"
+    },
+    {
+     "name": "Econo To Go",
+     "cat": "shopping",
+     "pkg": "gopanza.econo.android",
+     "note": "Supermarkt Econo, Lieferung oder Abholung",
+     "src": "https://play.google.com/store/apps/details?id=gopanza.econo.android"
+    },
+    {
+     "name": "PuebloWeb",
+     "cat": "shopping",
+     "pkg": "com.puebloweb.app",
+     "note": "Supermarkt Pueblo, online bestellen",
+     "src": "https://play.google.com/store/apps/details?id=com.puebloweb.app"
+    },
+    {
+     "name": "Selectos Easy Shop",
+     "cat": "shopping",
+     "pkg": "com.newapp.supermercado.selectos.android.google.consumer",
+     "note": "Supermercados Selectos, Lieferung am selben Tag",
+     "src": "https://play.google.com/store/apps/details?id=com.newapp.supermercado.selectos.android.google.consumer"
     }
    ],
    "cities": [
@@ -106313,6 +106866,20 @@
        "pkg": "net.sharewire.parkmobilev2",
        "ic": "CgWHTUJcYn8d-gaI4cGQczB9zZ7buh249SWLHKbGVwIM4VErZX5dFZuja2JzS_33siq8QMRMB2Iczg30iSoS",
        "ios": 365399299
+      },
+      {
+       "name": "AMA Móvil",
+       "cat": "transit",
+       "pkg": "com.e3ama.amatrack_rider",
+       "note": "Busse der AMA in San Juan live verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.e3ama.amatrack_rider"
+      },
+      {
+       "name": "KICK",
+       "cat": "micro",
+       "pkg": "com.kickride.app",
+       "note": "E-Scooter leihen in Old San Juan und Condado",
+       "src": "https://play.google.com/store/apps/details?id=com.kickride.app"
       }
      ],
      "ll": [
@@ -133541,6 +134108,36 @@
      "pkg": "com.grindrapp.android",
      "ios": 319881193,
      "ic": "YVkgJlX5rQcEY3umoiPIPKrBhDF_DxjhtirMk4-sBzGDUTVxg3qXlADIU_C8JcUtMXx1Jrg0hcwMj6IAEdmK"
+    },
+    {
+     "name": "Sahal Transport",
+     "cat": "rail",
+     "pkg": "com.sahal.user",
+     "note": "Überlandbusse und Taxi in Somaliland ab Hargeisa",
+     "src": "https://sahaltransport.com/"
+    },
+    {
+     "name": "Bari iyo Galbeed",
+     "cat": "rail",
+     "pkg": "com.busticketing.bariiyogalbeed",
+     "note": "Bustickets zwischen Städten in Somaliland",
+     "src": "https://play.google.com/store/apps/details?id=com.busticketing.bariiyogalbeed"
+    },
+    {
+     "name": "Daallo Airlines",
+     "cat": "flights",
+     "pkg": "com.d3.mobileapp",
+     "note": "Flüge der somalischen Airline buchen und verwalten",
+     "src": "https://play.google.com/store/apps/details?id=com.d3.mobileapp"
+    },
+    {
+     "name": "Premier Wallet",
+     "cat": "payment",
+     "pkg": "com.premier.customer",
+     "note": "Wallet der Premier Bank für Zahlungen vor Ort",
+     "use": "limited",
+     "req": "Registrierung mit Ausweis und Selfie",
+     "src": "https://play.google.com/store/apps/details?id=com.premier.customer"
     }
    ],
    "cities": [
@@ -133560,6 +134157,13 @@
        "src": "https://www.euaa.europa.eu/coi/somalia/2025/country-focus/22-hargeisa/222-mobility-and-accessibility",
        "ic": "40kqt4DG2xUKq2EhCXaCbz2rcGgp5ok5_riq9uZlg-r7NIG-J4uaLpcI65TcQJjK5bMnNGal02iP6ZPrmvQe",
        "ios": 1399823559
+      },
+      {
+       "name": "DALAB Taxi",
+       "cat": "taxi",
+       "pkg": "dalab.taxi.hargeisa.somaliland.passenger",
+       "note": "Taxi per App in Hargeisa, auch Flughafen",
+       "src": "https://www.dalabtaxi.com/"
       }
      ],
      "ll": [
@@ -133652,6 +134256,13 @@
        "req": "Letztes Update 2024, Betrieb vorab prüfen",
        "src": "https://apps.apple.com/ae/app/adeegfood-buyer/id6670474509",
        "ios": 6670474509
+      },
+      {
+       "name": "Rikaab",
+       "cat": "taxi",
+       "pkg": "com.faras",
+       "note": "Taxi, Motorrad und Lieferung in Mogadischu",
+       "src": "https://rikaab.com/"
       }
      ],
      "ll": [
@@ -137470,6 +138081,54 @@
      "url": "https://www.tourismlaos.org/",
      "nostore": true,
      "src": "https://www.tourismlaos.org/"
+    },
+    {
+     "name": "Lao Airlines",
+     "cat": "flights",
+     "pkg": "com.qv.mobileapp",
+     "note": "Staatliche Airline: Flüge buchen, Check-in, Flugstatus",
+     "src": "https://play.google.com/store/apps/details?id=com.qv.mobileapp"
+    },
+    {
+     "name": "Lao Skyway",
+     "cat": "flights",
+     "pkg": "com.app.laoskyway.dev",
+     "note": "Inlandsflüge der privaten Airline Lao Skyway buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.app.laoskyway.dev"
+    },
+    {
+     "name": "Umoney",
+     "cat": "payment",
+     "pkg": "com.umoney.enduser",
+     "note": "Mobile Geldbörse von Unitel, QR-Zahlung im Land",
+     "use": "no",
+     "req": "laotische Unitel-Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.umoney.enduser"
+    },
+    {
+     "name": "M money-X",
+     "cat": "payment",
+     "pkg": "com.ltcdev.mmoney",
+     "note": "Mobile Geldbörse von Lao Telecom, QR-Zahlung",
+     "use": "limited",
+     "req": "Anmeldung mit Mobilnummer, auf Laos ausgelegt",
+     "src": "https://play.google.com/store/apps/details?id=com.ltcdev.mmoney"
+    },
+    {
+     "name": "Lao Travel",
+     "cat": "tourism",
+     "pkg": "com.utravel",
+     "note": "Unitel-Reiseportal: Ziele, Touren, Bahn, Bus, Hotels",
+     "src": "https://play.google.com/store/apps/details?id=com.utravel"
+    },
+    {
+     "name": "Agoda",
+     "cat": "hotels",
+     "pkg": "com.agoda.mobile.consumer",
+     "note": "Hotelbuchung mit großer Auswahl in Südostasien",
+     "src": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer",
+     "ios": 440676901,
+     "ic": "OnX2KsVpNq1vK-18zV86P8eBxep0IlwvC1SaafZtYcrAb7TbP6F2W87AKzqOAZQku9oBslCxfD8UEVC0abhqrQ"
     }
    ],
    "cities": [
@@ -149207,6 +149866,13 @@
      "url": "https://israel-entry.piba.gov.il/",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+    },
+    {
+     "name": "Rocab Rider",
+     "cat": "taxi",
+     "pkg": "com.rocab.customerapp",
+     "note": "Lokale Taxi-App für Städte im Westjordanland",
+     "src": "https://play.google.com/store/apps/details?id=com.rocab.customerapp"
     }
    ],
    "cities": [
@@ -149296,6 +149962,21 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Hebron",
+     "match": [
+      "Hebron"
+     ],
+     "apps": [
+      {
+       "name": "Hebron Municipality",
+       "cat": "misc",
+       "pkg": "com.hebronline",
+       "note": "Stadt-App Hebron mit Apotheken und Adressen",
+       "src": "https://play.google.com/store/apps/details?id=com.hebronline"
+      }
+     ]
     },
     {
      "name": "Ramallah",
@@ -151570,6 +152251,40 @@
      "src": "https://www.forbesmiddleeast.com/lists/the-middle-easts-fintech-50-2026/one-cash/",
      "ic": "WqrsU_pFeqT63UuvAH8vavDeee22oJWtrp6TuVyqbWddB8EtkSToVwPUzp-arwD_3em6VnzDHF-8STWhujko1Q",
      "ios": 1661455867
+    },
+    {
+     "name": "Safirni",
+     "cat": "rail",
+     "pkg": "com.star4droid.safirni",
+     "note": "Fernbus-Tickets jemenitischer Busfirmen buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.star4droid.safirni"
+    },
+    {
+     "name": "Floosak",
+     "cat": "payment",
+     "pkg": "co.ysys.floosak",
+     "note": "Geldbörse für QR-Zahlung und Überweisungen im Land",
+     "use": "limited",
+     "req": "Auf Nutzer im Jemen ausgelegt",
+     "src": "https://play.google.com/store/apps/details?id=co.ysys.floosak"
+    },
+    {
+     "name": "Jaib",
+     "cat": "payment",
+     "pkg": "com.ahd.jaib",
+     "note": "E-Geldbörse für Zahlungen und Überweisungen im Land",
+     "use": "limited",
+     "req": "Auf Nutzer im Jemen ausgelegt, nicht für EU-Nutzer",
+     "src": "https://play.google.com/store/apps/details?id=com.ahd.jaib"
+    },
+    {
+     "name": "Mfloos",
+     "cat": "payment",
+     "pkg": "wallet.mfloos.com.mflooswallet.customer",
+     "note": "Geldbörse von Alkuraimi für Zahlungen im Land",
+     "use": "limited",
+     "req": "Freigeschaltetes mFloos-Konto nötig",
+     "src": "https://play.google.com/store/apps/details?id=wallet.mfloos.com.mflooswallet.customer"
     }
    ],
    "cities": [
@@ -151589,6 +152304,13 @@
        "src": "https://play.google.com/store/apps/details?id=trahal.taxi.yemen.passenger&hl=en&gl=YE",
        "ic": "EnO0CF88jI3HUhHVm2Jw6Db1R_HhmKpf9ACdisCSK3P8zDR29cUNZOsnghRPzSh65JoEC7O9iAi1o-ZyZby4kg",
        "ios": 6793150756
+      },
+      {
+       "name": "Talabat Aden",
+       "cat": "delivery",
+       "pkg": "com.talabat.aden.customer",
+       "note": "Lokaler Lieferdienst für Essen und Einkäufe",
+       "src": "https://play.google.com/store/apps/details?id=com.talabat.aden.customer"
       }
      ],
      "ll": [
@@ -151700,6 +152422,20 @@
        "pkg": "com.wagbat",
        "ic": "VizV7Tjqn2bJwd_Sn0T1RmrP5uLNmjoTxJjBnfeKI0qvrrzBUR34rmt602gBZSfPMm2i4cv5xaPxeAO4A236wsg",
        "ios": 1437142224
+      },
+      {
+       "name": "Etlobni",
+       "cat": "delivery",
+       "pkg": "com.etlobni",
+       "note": "Essen und Einkäufe liefern lassen in Sanaa",
+       "src": "https://play.google.com/store/apps/details?id=com.etlobni"
+      },
+      {
+       "name": "On Time Tawseel",
+       "cat": "delivery",
+       "pkg": "com.ontime.application",
+       "note": "Lieferdienst für Essen, Supermarkt, Apotheke",
+       "src": "https://play.google.com/store/apps/details?id=com.ontime.application"
       }
      ],
      "ll": [

@@ -191,6 +191,56 @@
    "url": "https://www.tourismlaos.org/",
    "nostore": true,
    "src": "https://www.tourismlaos.org/"
+  },
+  {
+   "name": "Lao Airlines",
+   "cat": "flights",
+   "pkg": "com.qv.mobileapp",
+   "note": "Staatliche Airline: Flüge buchen, Check-in, Flugstatus",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.qv.mobileapp"
+  },
+  {
+   "name": "Lao Skyway",
+   "cat": "flights",
+   "pkg": "com.app.laoskyway.dev",
+   "note": "Inlandsflüge der privaten Airline Lao Skyway buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.app.laoskyway.dev"
+  },
+  {
+   "name": "Umoney",
+   "cat": "payment",
+   "pkg": "com.umoney.enduser",
+   "note": "Mobile Geldbörse von Unitel, QR-Zahlung im Land",
+   "use": "no",
+   "req": "laotische Unitel-Nummer nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.umoney.enduser"
+  },
+  {
+   "name": "M money-X",
+   "cat": "payment",
+   "pkg": "com.ltcdev.mmoney",
+   "note": "Mobile Geldbörse von Lao Telecom, QR-Zahlung",
+   "use": "limited",
+   "req": "Anmeldung mit Mobilnummer, auf Laos ausgelegt",
+   "src": "https://play.google.com/store/apps/details?id=com.ltcdev.mmoney"
+  },
+  {
+   "name": "Lao Travel",
+   "cat": "tourism",
+   "pkg": "com.utravel",
+   "note": "Unitel-Reiseportal: Ziele, Touren, Bahn, Bus, Hotels",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.utravel"
+  },
+  {
+   "name": "Agoda",
+   "cat": "hotels",
+   "pkg": "com.agoda.mobile.consumer",
+   "note": "Hotelbuchung mit großer Auswahl in Südostasien",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer"
   }
  ]
 }

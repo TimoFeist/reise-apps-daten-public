@@ -138,6 +138,57 @@
    "use": "limited",
    "req": "Lokale Telefonnummer vermutlich nötig, Bargeld bereithalten",
    "src": "https://www.euaa.europa.eu/coi/somalia/2025/country-focus/22-hargeisa/222-mobility-and-accessibility"
+  },
+  {
+   "name": "Rikaab",
+   "cat": "taxi",
+   "pkg": "com.faras",
+   "note": "Taxi, Motorrad und Lieferung in Mogadischu",
+   "city": "Mogadishu",
+   "use": "ok",
+   "src": "https://rikaab.com/"
+  },
+  {
+   "name": "DALAB Taxi",
+   "cat": "taxi",
+   "pkg": "dalab.taxi.hargeisa.somaliland.passenger",
+   "note": "Taxi per App in Hargeisa, auch Flughafen",
+   "city": "Hargeisa",
+   "use": "ok",
+   "src": "https://www.dalabtaxi.com/"
+  },
+  {
+   "name": "Sahal Transport",
+   "cat": "rail",
+   "pkg": "com.sahal.user",
+   "note": "Überlandbusse und Taxi in Somaliland ab Hargeisa",
+   "use": "ok",
+   "src": "https://sahaltransport.com/"
+  },
+  {
+   "name": "Bari iyo Galbeed",
+   "cat": "rail",
+   "pkg": "com.busticketing.bariiyogalbeed",
+   "note": "Bustickets zwischen Städten in Somaliland",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.busticketing.bariiyogalbeed"
+  },
+  {
+   "name": "Daallo Airlines",
+   "cat": "flights",
+   "pkg": "com.d3.mobileapp",
+   "note": "Flüge der somalischen Airline buchen und verwalten",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.d3.mobileapp"
+  },
+  {
+   "name": "Premier Wallet",
+   "cat": "payment",
+   "pkg": "com.premier.customer",
+   "note": "Wallet der Premier Bank für Zahlungen vor Ort",
+   "use": "limited",
+   "req": "Registrierung mit Ausweis und Selfie",
+   "src": "https://play.google.com/store/apps/details?id=com.premier.customer"
   }
  ]
 }

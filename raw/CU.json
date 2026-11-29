@@ -183,6 +183,43 @@
    "use": "limited",
    "req": "Telefonnummer nötig, oft kubanische SIM",
    "src": "https://www.bento.travel/compare/cuba/la-nave-cu-vs-bajanda-cu"
+  },
+  {
+   "name": "Viazul",
+   "cat": "rail",
+   "note": "Touristen-Fernbus, Tickets online im Browser",
+   "use": "ok",
+   "url": "https://www.viazul.wetransp.com/",
+   "nostore": true,
+   "src": "https://www.viazul.wetransp.com/"
+  },
+  {
+   "name": "toDus",
+   "cat": "misc",
+   "pkg": "cu.todus.android",
+   "note": "Kubanischer Messenger, nur über Apklis erhältlich",
+   "use": "no",
+   "req": "Kubanische Mobilnummer nötig",
+   "url": "https://www.apklis.cu/application/cu.todus.android",
+   "src": "https://todus.cu/"
+  },
+  {
+   "name": "Apklis",
+   "cat": "misc",
+   "pkg": "cu.uci.android.apklis",
+   "note": "Kubanischer App-Store, viele Landes-Apps gibt es nur hier",
+   "use": "limited",
+   "req": "APK von apklis.cu, Zahl-Apps nur mit kubanischem Konto",
+   "url": "https://www.apklis.cu/",
+   "src": "https://www.apklis.cu/"
+  },
+  {
+   "name": "Meliá",
+   "cat": "hotels",
+   "pkg": "es.mobail.meliarewards",
+   "note": "Viele Hotels auf Kuba, Buchung und Check-in",
+   "use": "ok",
+   "src": "https://www.melia.com/"
   }
  ]
 }

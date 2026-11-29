@@ -146,6 +146,158 @@
    "url": "https://www.meteo.go.tz/",
    "nostore": true,
    "src": "https://www.meteo.go.tz/"
+  },
+  {
+   "name": "TRC SGR Ticket",
+   "cat": "rail",
+   "pkg": "tz.co.trc.sgrticket",
+   "note": "Tickets für die SGR-Schnellbahn Dar es Salaam bis Dodoma",
+   "use": "ok",
+   "src": "https://www.trc.co.tz/"
+  },
+  {
+   "name": "Zan Fast Ferries",
+   "cat": "rail",
+   "pkg": "rahisi.com.zanfast",
+   "note": "Fährtickets Dar es Salaam, Sansibar und Pemba",
+   "use": "ok",
+   "src": "https://zanfastferries.co.tz/"
+  },
+  {
+   "name": "Azam Marine",
+   "cat": "rail",
+   "note": "Schnellfähre nach Sansibar, Buchung im Browser",
+   "use": "ok",
+   "url": "https://azammarine.com/",
+   "nostore": true,
+   "src": "https://azammarine.com/"
+  },
+  {
+   "name": "Busbora",
+   "cat": "rail",
+   "pkg": "com.busticketing.busbora",
+   "note": "Fernbustickets vieler Busfirmen online buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.busticketing.busbora"
+  },
+  {
+   "name": "Abood Bus",
+   "cat": "rail",
+   "pkg": "tz.co.eafrica.abood",
+   "note": "Fernbus Dar es Salaam, Morogoro und weitere Strecken",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=tz.co.eafrica.abood"
+  },
+  {
+   "name": "LATRA App",
+   "cat": "rail",
+   "pkg": "com.latra.latra_app",
+   "note": "Amtliche Fahrpreise für Bus und Taxi prüfen, Beschwerden",
+   "use": "ok",
+   "src": "https://www.latra.go.tz"
+  },
+  {
+   "name": "Little Ride",
+   "cat": "taxi",
+   "pkg": "com.craftsilicon.littlecabrider",
+   "note": "Fahrdienst aus Kenia, auch in Dar es Salaam",
+   "use": "ok",
+   "src": "https://techcabal.com/?p=179894"
+  },
+  {
+   "name": "PolePole",
+   "cat": "delivery",
+   "pkg": "com.polepolefood.app",
+   "note": "Essenslieferung und Taxi auf Sansibar",
+   "city": "Zanzibar",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.polepolefood.app"
+  },
+  {
+   "name": "Mixx by Yas",
+   "cat": "payment",
+   "pkg": "tz.tigo.mfsapp",
+   "note": "Mobile Money von Yas (früher Tigo Pesa)",
+   "use": "no",
+   "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+   "src": "https://play.google.com/store/apps/details?id=tz.tigo.mfsapp"
+  },
+  {
+   "name": "Airtel Money (My Airtel)",
+   "cat": "payment",
+   "pkg": "com.airtel.africa.selfcare",
+   "note": "Mobile Money und Guthaben von Airtel",
+   "use": "no",
+   "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare"
+  },
+  {
+   "name": "HaloPesa",
+   "cat": "payment",
+   "pkg": "com.halopesa.eu",
+   "note": "Mobile Money von Halotel",
+   "use": "no",
+   "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.halopesa.eu"
+  },
+  {
+   "name": "AzamPesa",
+   "cat": "payment",
+   "pkg": "com.azampay.azampesa",
+   "note": "Wallet der Azam-Gruppe, auch für Fährtickets",
+   "use": "limited",
+   "req": "Auf Nutzer in Tansania ausgelegt",
+   "src": "https://play.google.com/store/apps/details?id=com.azampay.azampesa"
+  },
+  {
+   "name": "Selcom Pesa",
+   "cat": "payment",
+   "pkg": "com.selcompesa",
+   "note": "Wallet mit QR-Zahlung in vielen Geschäften",
+   "use": "limited",
+   "req": "Auf Nutzer in Tansania ausgelegt",
+   "src": "https://play.google.com/store/apps/details?id=com.selcompesa"
+  },
+  {
+   "name": "Tanapa Go",
+   "cat": "tourism",
+   "pkg": "tz.go.tanzaniaparks.tanapa.app",
+   "note": "Offizielle App der Nationalparks, Infos und Gebühren",
+   "use": "ok",
+   "src": "https://www.tanzaniaparks.go.tz/"
+  },
+  {
+   "name": "e-Visa Tanzania",
+   "cat": "entry",
+   "note": "Offizielles Online-Visum der Einwanderungsbehörde",
+   "use": "ok",
+   "url": "https://visa.immigration.go.tz/",
+   "nostore": true,
+   "src": "https://visa.immigration.go.tz/"
+  },
+  {
+   "name": "Air Tanzania",
+   "cat": "flights",
+   "pkg": "com.hititcs.airtanzania",
+   "note": "Nationale Airline, Buchung und Check-in",
+   "use": "ok",
+   "src": "https://www.airtanzania.co.tz/"
+  },
+  {
+   "name": "Tanzania Airports",
+   "cat": "flights",
+   "pkg": "com.go.taa.app",
+   "note": "Fluginfos der staatlichen Flughäfen",
+   "use": "ok",
+   "src": "https://taa.go.tz"
+  },
+  {
+   "name": "Flightlink",
+   "cat": "flights",
+   "pkg": "com.dotsyndicate.flightlinkapp",
+   "note": "Inlandsflüge zu Safari-Pisten und nach Sansibar",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.dotsyndicate.flightlinkapp"
   }
  ]
 }
