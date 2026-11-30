@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-11-29",
+"checked": "2026-11-30",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -143,8 +143,7 @@
 "url": "https://stadtrad-innsbruck.at/",
 "pkg": "de.nextbike",
 "ff": [
-"bicycle",
-"cargo_bicycle"
+"bicycle"
 ]
 },
 {
@@ -8140,15 +8139,6 @@
 "ff": []
 },
 {
-"id": "boltsarpsborg",
-"cc": "NO",
-"loc": "Arpsborg",
-"name": "Bolt",
-"url": "https://www.bolt.eu/",
-"pkg": "ee.mtakso.client",
-"ff": []
-},
-{
 "id": "getaround_asker",
 "cc": "NO",
 "loc": "Asker",
@@ -8315,6 +8305,15 @@
 "ff": [
 "bicycle"
 ]
+},
+{
+"id": "rydelillestrom",
+"cc": "NO",
+"loc": "Lillestrom",
+"name": "Ryde Lillestrøm",
+"url": "https://www.ryde-technology.com/",
+"pkg": "com.ryde_android",
+"ff": []
 },
 {
 "id": "getaround_lorenskog",
@@ -9087,9 +9086,7 @@
 "name": "GO2GO GORIZIA - Nomago Bikes",
 "url": "https://bikes.nomago.si/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "ljubljana",
@@ -11015,6 +11012,10 @@
 "com.ridedott.rider": {
 "t": "Dott (previously TIER)",
 "checked": "2026-11-26"
+},
+"com.ryde_android": {
+"t": "Ryde - Always nearby",
+"checked": "2026-11-30"
 },
 "com.tam_way.mobiletickets": {
 "t": "M'Ticket - TaM mobile ticket",
