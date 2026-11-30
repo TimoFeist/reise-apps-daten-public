@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 17:25",
+ "version": "2026-11-30 17:45",
  "categories": [
   {
    "id": "entry",
@@ -98566,6 +98566,24 @@
      "url": "https://www.kiribatitourism.gov.ki/",
      "nostore": true,
      "src": "https://www.kiribatitourism.gov.ki/"
+    },
+    {
+     "name": "M-PAiSA Kiribati",
+     "cat": "payment",
+     "pkg": "com.kiribatiwalletapp",
+     "note": "Mobiles Geld von Vodafone Kiribati",
+     "use": "limited",
+     "req": "lokale SIM noetig",
+     "src": "https://play.google.com/store/apps/details?id=com.kiribatiwalletapp"
+    },
+    {
+     "name": "Disaster Alert",
+     "cat": "safety",
+     "pkg": "disasterAlert.PDC",
+     "note": "Pazifische Katastrophenwarnungen vom PDC",
+     "src": "https://www.pdc.org/apps/disaster-alert/",
+     "ios": 381289235,
+     "ic": "Ttja9imzKEYclWEVx66zkF6agMUTOI9oaSmGoWoCz7MhjHKZS4SBtP8RNoUkUgxCpa_cXofCNvmvUEaqIWx2sw"
     }
    ],
    "cities": [],
@@ -105160,6 +105178,38 @@
      "url": "https://evisacam.com/ords/dl_portal/r/public_portal/home",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/service/laender/kamerun-node/kamerunsicherheit-208874"
+    },
+    {
+     "name": "Bookaam",
+     "cat": "rail",
+     "pkg": "com.omecodes.bookaam",
+     "note": "Buchung Fernbusse in Kamerun",
+     "src": "https://play.google.com/store/apps/details?id=com.omecodes.bookaam&hl=en&gl=CM"
+    },
+    {
+     "name": "MyMTN Cameroon",
+     "cat": "payment",
+     "pkg": "com.mtn.mtncmr3",
+     "note": "MTN Guthaben und Mobile Money",
+     "use": "limited",
+     "req": "Nur mit MTN-SIM",
+     "src": "https://play.google.com/store/apps/details?id=com.mtn.mtncmr3&hl=en&gl=CM"
+    },
+    {
+     "name": "Blue Recharge",
+     "cat": "payment",
+     "pkg": "com.camtel.blueapp.my_blue",
+     "note": "Camtel Blue Guthaben aufladen",
+     "use": "limited",
+     "req": "Nur mit Camtel-Nummer",
+     "src": "https://play.google.com/store/apps/details?id=com.camtel.blueapp.my_blue&hl=en&gl=CM"
+    },
+    {
+     "name": "Carrefour Cameroun",
+     "cat": "shopping",
+     "pkg": "com.cfao.carrefour.cm.app",
+     "note": "Supermarkt und Treuekarte",
+     "src": "https://play.google.com/store/apps/details?id=com.cfao.carrefour.cm.app&hl=en&gl=CM"
     }
    ],
    "cities": [],
@@ -114161,6 +114211,15 @@
      "url": "https://www.niueisland.com",
      "nostore": true,
      "src": "https://www.niueisland.com"
+    },
+    {
+     "name": "MetService NZ Weather",
+     "cat": "safety",
+     "pkg": "com.metservice.kryten",
+     "note": "Wetter und Zyklonwarnung von NZ MetService",
+     "src": "https://www.metservice.com/warnings/pacific-islands",
+     "ios": 525900888,
+     "ic": "05eD4UXDp7xYgymVOnC1DxsNDQrpcDytLnGTyfYxY0Sv0-ixlwIGwHb9kzn_0zBdXsnZstWhRfmgSSra5mIxYA"
     }
    ],
    "cities": [],
@@ -120421,6 +120480,54 @@
      "url": "https://www.swazimet.gov.sz/",
      "nostore": true,
      "src": "https://www.swazimet.gov.sz/"
+    },
+    {
+     "name": "RIDE TAXIS",
+     "cat": "taxi",
+     "pkg": "com.riide.deltataxis",
+     "note": "Taxi-App in Eswatini, Buchung per Handy",
+     "src": "https://play.google.com/store/apps/details?id=com.riide.deltataxis"
+    },
+    {
+     "name": "Via Eswatini Foods",
+     "cat": "delivery",
+     "pkg": "com.eswatini_foods.user",
+     "note": "Essenslieferung in Eswatini",
+     "src": "https://play.google.com/store/apps/details?id=com.eswatini_foods.user"
+    },
+    {
+     "name": "Galitos Eswatini",
+     "cat": "delivery",
+     "pkg": "sz.co.galitos",
+     "note": "Restaurantkette Galitos, Bestellung und Lieferung",
+     "src": "https://play.google.com/store/apps/details?id=sz.co.galitos"
+    },
+    {
+     "name": "DeltaPay Eswatini",
+     "cat": "payment",
+     "pkg": "com.deltacrypt.deltapayapp",
+     "note": "Lokale Bezahl-App in Eswatini",
+     "use": "limited",
+     "req": "Konto im Land, Registrierung vor Ort",
+     "src": "https://play.google.com/store/apps/details?id=com.deltacrypt.deltapayapp"
+    },
+    {
+     "name": "ELEFAND",
+     "cat": "safety",
+     "pkg": "de.diplo.elefand",
+     "note": "Krisenvorsorgeliste des Auswaertigen Amts",
+     "src": "https://play.google.com/store/apps/details?id=de.diplo.elefand",
+     "ios": 6479429326,
+     "ic": "KTel2ZIof3oGBD7DnqMv8hyh7QwptizcU4txJ9oDAxU8QtgG1vvyzuNPQMV5m47EEHVJobCHdyecUeq5K27Qiw"
+    },
+    {
+     "name": "Sicher Reisen",
+     "cat": "safety",
+     "pkg": "com.aa_app.ui",
+     "note": "Reise und Sicherheitshinweise des Auswaertigen Amts",
+     "src": "https://play.google.com/store/apps/details?id=com.aa_app.ui",
+     "ios": 582341229,
+     "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
     }
    ],
    "cities": [],
@@ -132607,9 +132714,77 @@
      "src": "https://apps.apple.com/us/app/unforgettable-liberia/id6829475956",
      "ic": "IX8o6kteB6MFW_IvZ5_i8o-rr_T_win2Rkwx8T_fK7qWja3dWW1kvQpBjdYeuuknP_lExTdYkIViHDqLXXYcqtQ",
      "ios": 6829475956
+    },
+    {
+     "name": "nextRIDE",
+     "cat": "taxi",
+     "pkg": "com.nextridecustomer",
+     "note": "Fahrten bestellen in Monrovia und weiteren Staedten",
+     "src": "https://play.google.com/store/apps/details?id=com.nextridecustomer"
+    },
+    {
+     "name": "Digital Liberia",
+     "cat": "payment",
+     "pkg": "com.digitalliberia",
+     "note": "Zahlungen und Alltagsdienste in Liberia",
+     "use": "limited",
+     "req": "liberianisches Konto noetig",
+     "src": "https://play.google.com/store/apps/details?id=com.digitalliberia"
+    },
+    {
+     "name": "Brussels Airlines",
+     "cat": "flights",
+     "pkg": "com.brusselsairlines.bmobile",
+     "note": "Direktfluege Bruessel Monrovia",
+     "src": "https://play.google.com/store/apps/details?id=com.brusselsairlines.bmobile",
+     "ios": 1016513055,
+     "ic": "ssGoyyiS1yMijWDTr9sn8DuvXKybSVyjuSoitQ5A5zYclbU7MwJuLZuBCZZmS6lg8yZ9mJVxLqnEDWwOSYR8_Xg"
+    },
+    {
+     "name": "Ethiopian Airlines",
+     "cat": "flights",
+     "pkg": "com.ethiopianairlines.ethiopianairlines",
+     "note": "Umsteiger ueber Addis Abeba nach Monrovia",
+     "src": "https://play.google.com/store/apps/details?id=com.ethiopianairlines.ethiopianairlines",
+     "ios": 1326734477,
+     "ic": "gQzX6fEUDZ6u95inuKykuQUpy5OoLX1WOmp1yLju1wCI9ltUFXoDk8uEMuJ37l3mJpc4COd31jh0_m1n6g-fsg"
+    },
+    {
+     "name": "ASKY",
+     "cat": "flights",
+     "pkg": "com.askymobileapp.askyairlines",
+     "note": "Westafrika Linie mit Halt in Monrovia",
+     "src": "https://play.google.com/store/apps/details?id=com.askymobileapp.askyairlines",
+     "ios": 6738847568,
+     "ic": "X8RnyHpXX0c1Qdve8t6L_78WdzOY8vDfK2RUIWovHy_wsT1ES6KyDpwxhuzfiwEdF_bZYVj6YHTNxbKwxum10Q"
+    },
+    {
+     "name": "KLM",
+     "cat": "flights",
+     "pkg": "com.afklm.mobile.android.gomobile.klm",
+     "note": "Fluege Amsterdam Monrovia buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.afklm.mobile.android.gomobile.klm",
+     "ios": 391732065,
+     "ic": "-AwZa6UwzbzjZTmAtFwOzaxHNIskwRrE_8R_X047uqogrTR6MGpWCfqlNL1WuoNZuh4kRbV3UTrNM7-MWL-l"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Monrovia",
+     "match": [
+      "Monrovia"
+     ],
+     "apps": [
+      {
+       "name": "LIBdelivery",
+       "cat": "delivery",
+       "pkg": "com.libdelivery",
+       "note": "Essen und Pakete liefern in Monrovia",
+       "src": "https://play.google.com/store/apps/details?id=com.libdelivery"
+      }
+     ]
+    }
+   ],
    "note": "Visum vorab bei der Botschaft Liberias in Berlin beantragen, kein Visum bei Ankunft; US-Dollar bar mitnehmen.",
    "src": "https://www.auswaertiges-amt.de/de/service/laender/liberia-node/liberiasicherheit-222378",
    "lgbtq_note": "Einvernehmliche gleichgeschlechtliche Beziehungen sind strafbar und gesellschaftlich nicht akzeptiert, Zurückhaltung wird empfohlen.",
@@ -140715,6 +140890,33 @@
      "url": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790"
+    },
+    {
+     "name": "CellMoni",
+     "cat": "payment",
+     "pkg": "com.digicelfs.cellmoni",
+     "note": "Digicel Guthaben und Zahlungen in Tonga",
+     "use": "limited",
+     "req": "Digicel Nummer vor Ort noetig",
+     "src": "https://play.google.com/store/apps/details?id=com.digicelfs.cellmoni",
+     "ios": 1536997523,
+     "ic": "pV_Pb6-1CefrvYqJtBCm6muIl5g8gBu6htpRsIBB8IaHfIcyEgkuZ_sc0iHXjR1IZwNVMiUm6vAxvRMtZVoM3VU"
+    },
+    {
+     "name": "Air NZ",
+     "cat": "flights",
+     "pkg": "nz.co.airnz.mpass",
+     "note": "Air New Zealand, taeglich nach Nuku'alofa",
+     "src": "https://play.google.com/store/apps/details?id=nz.co.airnz.mpass",
+     "ios": 304851207,
+     "ic": "pOpFhi6O7eJ7DRjM-hLcdkIdV9vvCadwrTqEMad-sUW_Y4cf39nR4lwWELcPxYXqv2qyc1okUDJSBlsQQncxTtI"
+    },
+    {
+     "name": "Digicel International",
+     "cat": "misc",
+     "pkg": "com.digicelgroup.topup",
+     "note": "Guthaben fuer Digicel Nummern in Tonga aufladen",
+     "src": "https://play.google.com/store/apps/details?id=com.digicelgroup.topup"
     }
    ],
    "cities": [],
@@ -147722,6 +147924,35 @@
      "src": "https://apps.apple.com/vc/app/island-eats/id6745320887",
      "ic": "AXPIYDzWwEtLepWJ5x3FNrz5wIA-qJktUwyaOz5OAW2NoFvuPcoicrZJv-3B7UGnEC0F-QXLjfmlRkHdiQGrcw",
      "ios": 6745320887
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Regionale Fluglinie, Bridgetown Verbindungen nach SVG",
+     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
+    },
+    {
+     "name": "Liat Air",
+     "cat": "flights",
+     "pkg": "com.hititcs.liat20",
+     "note": "LIAT 2020, Karibik Regionalfluege ab Antigua",
+     "src": "https://play.google.com/store/apps/details?id=com.hititcs.liat20",
+     "ios": 6760295434,
+     "ic": "Bj_MOJ45wdmWDlEWJVPVHgOZkLlpoXx59PjTPgKarqOQ8sCziUeNPGA4uziI5J2pp01A9JK--pqSx4rAmu5Y"
+    },
+    {
+     "name": "MyDigicel",
+     "cat": "misc",
+     "pkg": "com.digicel.selfcare.mobile",
+     "note": "Digicel Selbstverwaltung in der Karibik",
+     "use": "limited",
+     "req": "Digicel SIM vor Ort",
+     "src": "https://play.google.com/store/apps/details?id=com.digicel.selfcare.mobile",
+     "ios": 1039460951,
+     "ic": "kcj7WvRoSgJMKApOnro4gY6x0rruFpWhQX-9bAyBpvPAbqFkDVge3tTl-pfLLdGxc0YRFsAyhzjae5jSxJRd"
     }
    ],
    "cities": [],
@@ -151974,6 +152205,23 @@
      "src": "https://play.google.com/store/apps/details?id=com.tuvalu.consumer&hl=en&gl=TV",
      "ic": "4DiMKLFia8PvD27lPRcQjnvDwv5hAtew5WS1YZKflCVtJeMG7-HQx0_zUp8VALP0h_F4YJ0VU-A-W3YgrDrt4g",
      "ios": 6468774523
+    },
+    {
+     "name": "Disaster Alert",
+     "cat": "safety",
+     "pkg": "disasterAlert.PDC",
+     "note": "Pazifische Katastrophenwarnungen vom PDC",
+     "src": "https://www.pdc.org/apps/disaster-alert/",
+     "ios": 381289235,
+     "ic": "Ttja9imzKEYclWEVx66zkF6agMUTOI9oaSmGoWoCz7MhjHKZS4SBtP8RNoUkUgxCpa_cXofCNvmvUEaqIWx2sw"
+    },
+    {
+     "name": "MAPS.ME",
+     "cat": "maps",
+     "pkg": "com.mapswithme.maps.pro",
+     "note": "Offline Karten fuer Reisen abseits des Netzes",
+     "src": "https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro",
+     "ic": "5hxv4Qjfr3i_vZW3Ex9Slvv56U7IgksXjnMFnprTMAJ_BFu_zCUKzUUPlsMuRqRsVItqXlye9Kt1K1QG1Rhmvw"
     }
    ],
    "cities": [],
@@ -152691,6 +152939,15 @@
      "src": "https://appgoblin.info/apps/net.bnpparibas.mescompteswallisfutuna",
      "ic": "Xt1aF50-huTTd-Q6WcmFkHhD3mIT_f3Kv-PMN-_DwXUKQASw139l6NofZ8OpSYG7PBeVR3W6h7on2t5anKy_2w",
      "ios": 6476218643
+    },
+    {
+     "name": "Météo-France",
+     "cat": "safety",
+     "pkg": "fr.meteo",
+     "note": "Wetter und Zyklonwarnung von Météo-France",
+     "src": "https://meteofrance.com/meteo-wallis-et-futuna",
+     "ios": 376197239,
+     "ic": "Re6Wdbe1MxCFvLbSmtr-J202tk969QcSFkdO3hGiQMmda1bUYpZFiAo5qLBirs3eLpVPWMKa6uBNL0mxq-gNiA"
     }
    ],
    "cities": [],
@@ -184607,6 +184864,32 @@
      "req": "SMaC-Karte nötig",
      "src": "https://www.bac.sm/wp-content/uploads/2022/10/2625004.ManualeAPPSMa.pdf",
      "ic": "2aYOyOMsGIWNn5qEMqheQWx_RpmwvXB9iSlaEuELng68FhyW2Z4cwu5OL9EX6B_JVnFQdd_XGn1lIxRYREYj"
+    },
+    {
+     "name": "San Marino RTV",
+     "cat": "misc",
+     "pkg": "sm.smtvsanmarino.tv",
+     "note": "Rundfunk aus San Marino, Nachrichten",
+     "src": "https://play.google.com/store/apps/details?id=sm.smtvsanmarino.tv&hl=en&gl=SM"
+    },
+    {
+     "name": "EasyPark",
+     "cat": "parking",
+     "pkg": "net.easypark.android",
+     "note": "Parken per App auch in Italien",
+     "src": "https://play.google.com/store/apps/details?id=net.easypark.android&hl=en&gl=SM",
+     "ios": 449594317,
+     "ic": "oynrl-CPadmiUoAh4tWftopFVF6U5C9U39UWuo-8cHMBNY5z9vB7JGGyJZkxwMlbN6ypgBQhe9cU_gRmbAO2",
+     "an": [
+      "NL"
+     ]
+    },
+    {
+     "name": "San Marino SmartGuide",
+     "cat": "tourism",
+     "pkg": "org.smart_guide.smartguide.sanmarino",
+     "note": "Audio Reisefuehrer durch San Marino",
+     "src": "https://play.google.com/store/apps/details?id=org.smart_guide.smartguide.sanmarino&hl=en&gl=SM"
     }
    ],
    "cities": [],
@@ -184910,6 +185193,15 @@
      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
      "nostore": true,
      "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+    },
+    {
+     "name": "Emergency Plus",
+     "cat": "safety",
+     "pkg": "com.threesixtyentertainment.nesn",
+     "note": "Offizielle Notruf-App (Triple Zero)",
+     "src": "https://www.emergencyapp.triplezero.gov.au/",
+     "ios": 691814685,
+     "ic": "uYJXXh9JPFVpX6lnjtMEbItSqouxNAmEVEEielCtrW90k6RrkGwWfQl_wGLWv1t2-pI2aoE8wZ989v0TgoE5"
     }
    ],
    "cities": [],
