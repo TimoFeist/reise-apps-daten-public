@@ -1,0 +1,46 @@
+# © 2026 Timo Feist. Alle Rechte vorbehalten.
+# Jeden Mittwoch: In welchen Ländern sind die Apps bei Google Play und im App Store erhältlich? (tools/region.py)
+# Neue Apps und Einträge älter als 30/60 Tage werden geprüft, dann data.json neu gebaut.
+name: Store-Regionen
+
+on:
+  schedule:
+    - cron: "23 3 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-data
+  cancel-in-progress: false
+
+jobs:
+  region:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pycountry
+      - name: Prüfen
+        run: timeout 240m python3 tools/region.py beide 2500 || true
+      - name: Hochladen
+        run: |
+          git config user.name "reise-apps-bot"
+          git config user.email "reise-apps-bot@users.noreply.github.com"
+          cp info/region.json /tmp/region.json
+          for i in 1 2 3 4 5; do
+            git reset -q --hard
+            git pull -q --rebase origin main
+            cp /tmp/region.json info/region.json
+            python3 merge_raw.py
+            git add info/region.json data.json
+            if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+            git commit -qm "Store-Regionen geprüft $(date +%F)"
+            if git push -q origin main; then echo "Hochgeladen"; exit 0; fi
+            sleep $((i*10))
+          done
+          exit 1

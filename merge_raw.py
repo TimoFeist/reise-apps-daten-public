@@ -458,6 +458,37 @@ def add_prides(data):
     data["prides_src"] = "Webseiten der Veranstalter"
 
 
+def add_region(data):
+    """Store-Regionen (info/region.json, erzeugt von tools/region.py): "pn" = Länder aus data["region_ref"], in denen
+    die App nicht bei Google Play steht, "an" = dasselbe für den Apple App Store. ["*"] = in keinem davon.
+    Nur gesetzt, wenn die App im Store ihres eigenen Landes erhältlich ist (sonst wäre der Hinweis falsch)."""
+    p = os.path.join(HERE, "info", "region.json")
+    reg = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    ref = reg.get("ref") or []
+    data["region_ref"] = ref
+    n = 0
+    for c in data["countries"]:
+        for lst in [c["apps"]] + [ci["apps"] for ci in c.get("cities", [])]:
+            for a in lst:
+                a.pop("pn", None)
+                a.pop("an", None)
+                if c["code"] == "WW":
+                    continue
+                for feld, quelle, schluessel in (("pn", "play", a.get("pkg")), ("an", "apple", str(a.get("ios") or ""))):
+                    if feld == "pn" and (a.get("dl") or a.get("nostore")):
+                        continue
+                    e = reg.get(quelle, {}).get(schluessel or "", {})
+                    no = set(e.get("no") or [])
+                    if not no or c["code"] in no:
+                        continue
+                    fehlt = sorted(no & set(ref) - {c["code"]})
+                    if not fehlt:
+                        continue
+                    a[feld] = ["*"] if set(fehlt) >= set(ref) - {c["code"]} else fehlt
+                    n += 1
+    return n
+
+
 def main():
     global VALID_CATS
     import datetime
@@ -481,6 +512,7 @@ def main():
     print("GBFS: +%s" % add_gbfs(data))
     add_continents_and_info(data)
     add_prides(data)
+    print("Store-Regionen: %s Hinweise" % add_region(data))
     if version:
         data["version"] = version
     # Grundprüfung
