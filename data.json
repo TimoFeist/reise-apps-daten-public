@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 17:45",
+ "version": "2026-11-30 19:24",
  "categories": [
   {
    "id": "entry",
@@ -6929,7 +6929,6 @@
        "auto": "gbfs",
        "src": "https://www.stella-sharing.de/",
        "note": "Leihräder und E-Scooter per App",
-       "ios": 1136698323,
        "ic": "2ni_9y9r03H4Fox9jKIToCf2VV8_kzP1Mxa_ogI3-5SjgGOLEW-B1OSbrnygbidRTul7bY46nBQk82-FTwZu"
       }
      ],
@@ -14237,8 +14236,8 @@
      "name": "TheFork",
      "cat": "delivery",
      "pkg": "com.lafourchette.lafourchette",
-     "note": "Restaurants reservieren mit Angeboten",
-     "src": "https://www.bento.travel/italy",
+     "note": "Restaurants reservieren, teils bis 50 % Rabatt",
+     "src": "https://www.thefork.it/blog/perche-conviene-prenotare-il-ristorante-sullapp-thefork",
      "ios": 424850908,
      "ic": "4Y6aeHJ14iRBkMV-fmR-vteyU5sYFZuRFq108Pb5-8gdBD1mIUqXvIcrNjmHOQJXx4hb_vB3jusYE3CRPclUbw"
     },
@@ -14258,7 +14257,7 @@
      "cat": "tourism",
      "pkg": "it.dgmusei.museitaliani",
      "note": "Offizielle Tickets für staatliche Museen",
-     "src": "https://www.bento.travel/italy",
+     "src": "https://ambottawa.esteri.it/en/news/dall_ambasciata/2024/07/launch-of-the-italian-museums-app/",
      "ios": 6450997120,
      "ic": "Ze_yineq2QAe2Ej8_EIK7Gnk5tM37GSWue0cEJ_OI-Kbkug6_KnSkFTmgvkiIOAJKqvdFL7AAma25C2G11LXnA"
     },
@@ -14266,8 +14265,8 @@
      "name": "112 Where ARE U",
      "cat": "safety",
      "pkg": "it.Beta80Group.whereareu",
-     "note": "Offizielle Notruf-App mit Standort",
-     "src": "https://www.bento.travel/italy",
+     "note": "Notruf 112 mit Standort und Notfallkontakten",
+     "src": "https://www.provincia.tn.it/en/Media/Classifications/Digital-channels/App-112-Where-Are-U",
      "ic": "Vpn9vroypc4z7mu9QhY-bbhEl5lIHSC2ViLzE2kbeecohZhPgeNADjBgtrdYqKJNpaPSCkfjH5pRhEGonezwLQ"
     },
     {
@@ -26505,13 +26504,15 @@
     },
     {
      "name": "Bolt Drive",
-     "cat": "taxi",
+     "cat": "carshare",
      "note": "Estnischer Fahrdienst, in vielen Städten",
-     "src": "https://bento.travel/estonia",
+     "src": "https://bolt.eu/en-ee/support/articles/360020685099/",
      "pkg": "ee.mtakso.client",
      "ios": 675033630,
      "ic": "iiEjUHqz2W3uHQ0wFchSGFYNMwBMazonXpq9e2j_P81Tbq32iJqsy1VzMmUhzfjnOrO4oTQLbD3ki7zXIOIihlM",
-     "ess": true
+     "ess": true,
+     "use": "limited",
+     "req": "Führerschein Klasse B, mind. 18 Jahre und 6 Monate Fahrpraxis"
     },
     {
      "name": "CityBee",
@@ -28333,13 +28334,15 @@
     },
     {
      "name": "Bolt Drive",
-     "cat": "taxi",
+     "cat": "carshare",
      "note": "Fahrdienst in den größeren Städten",
-     "src": "https://bento.travel/lithuania/ride-hailing",
+     "src": "https://bolt.eu/en-lt/legal/bolt-drive/tnc-bolt-drive/",
      "pkg": "ee.mtakso.client",
      "ios": 675033630,
      "ic": "iiEjUHqz2W3uHQ0wFchSGFYNMwBMazonXpq9e2j_P81Tbq32iJqsy1VzMmUhzfjnOrO4oTQLbD3ki7zXIOIihlM",
-     "ess": true
+     "ess": true,
+     "use": "limited",
+     "req": "Ausweis und Führerschein in der App hochladen"
     },
     {
      "name": "UNIPARK",
@@ -47475,7 +47478,6 @@
      "note": "Supermarktkette mit Angeboten",
      "url": "https://play.google.com/store/apps/details?id=com.soriana.appsoriana",
      "src": "https://play.google.com/store/apps/details?id=com.soriana.appsoriana",
-     "ios": 1469594088,
      "ic": "w_9CLPz1iv_mVodGdd_kS0LIDMdRaDV6LF0gZz9V8Ldp1zT9fU_GCdofc_kUfN_1Te2E0pDrofQBxT_UTxtAj7M",
      "pn": [
       "AL",
@@ -48279,7 +48281,6 @@
        "note": "Stadtbusse Oaxaca mit Liveposition, staatlich",
        "url": "https://play.google.com/store/apps/details?id=mx.gob.oaxaca.ios.binnibus",
        "src": "https://play.google.com/store/apps/details?id=mx.gob.oaxaca.ios.binnibus",
-       "ios": 6752256141,
        "ic": "-0MA4yQr5bOw5OVyU_hbBW20S2PBBDYKEGjwx5fTVUO3qW8MYDhWI2Ibtw61ZCE2o9fKY3C5e-iZAAb52gDXZw",
        "pn": [
         "*"
@@ -48292,7 +48293,6 @@
        "note": "Offizielle App des Bundesstaats Oaxaca",
        "url": "https://play.google.com/store/apps/details?id=mx.gob.oaxaca.android.app_oaxaca",
        "src": "https://play.google.com/store/apps/details?id=mx.gob.oaxaca.android.app_oaxaca",
-       "ios": 6749909798,
        "ic": "fuUbTwkUVEBkGSH-wD73IwnHCaUDGR38KU185vpQ_nMEDF9hv-twa8jjAmOcCDhYAzvItGP2339yogLpPvSZXA",
        "pn": [
         "AL",
@@ -51115,7 +51115,6 @@
      "cat": "delivery",
      "pkg": "com.oddleeatsapp",
      "mine": true,
-     "ios": 1577743213,
      "ic": "tngV9GwXabgw7udz7uzpFAwK1KS9u21ONSbxrvxhdJs1Nu5ruefgFQwVfXWefeca_eFZy_yqlAn1yacu9xgF",
      "pn": [
       "*"
@@ -51488,7 +51487,6 @@
      "use": "limited",
      "req": "Führerscheinprüfung, ggf. Internationaler Führerschein",
      "src": "https://www.singsaver.com.sg/page/blog/car-sharing-options-in-singapore",
-     "ios": 1225093248,
      "ic": "F9nbpG2NmIJsnJLhpjcCcL6QXObIleo6JVX_JrxG28lh52LAG_0a5RHbSenN44yXXbiBItmM82eeh-NOSWU3yQ",
      "pn": [
       "*"
@@ -51588,7 +51586,6 @@
      "note": "Taxi-App von Trans-cab",
      "url": "https://play.google.com/store/apps/details?id=com.smile.passenger",
      "src": "https://play.google.com/store/apps/details?id=com.smile.passenger",
-     "ios": 6743422789,
      "ic": "-ZJRjW9mQHv4iFYeXERq3dsEYnvky7aAndYV1b1YosE5w6HFuzBpxGCfOzwQ66oRFf3u_Dzh0AvE79uwGOi7",
      "pn": [
       "*"
@@ -51603,7 +51600,6 @@
      "use": "no",
      "req": "Anmeldung nur mit Singpass",
      "src": "https://play.google.com/store/apps/details?id=sg.com.flexar.user",
-     "ios": 6758372852,
      "ic": "89ODreDVCi8rE1AsmX1RmCtH4n4FLQSWSvgRZCI0_lu3V2k2wi2ucThI8KsNnkMAtS8wdOJZ9F7n9RK0dgsAPA",
      "pn": [
       "*"
@@ -53440,7 +53436,6 @@
      "pkg": "za.co.intercape.app",
      "note": "Fernbusse in Südafrika und Nachbarländern buchen",
      "src": "https://www.bento.travel/south-africa",
-     "ios": 6636494573,
      "ic": "Ee_wEj2vlz6on3VQj5LgEWxCCUMQ5i7XvO2CA_LUoS4yC_FIlf3B_06bqS6GMRYadMcOQRzHbTs7q75YS5kxbtY",
      "pn": [
       "*"
@@ -53563,7 +53558,6 @@
      "pkg": "com.prasa.connect",
      "note": "Fahrplanauskunft der Metrorail Vorortzüge",
      "src": "https://play.google.com/store/apps/details?id=com.prasa.connect",
-     "ios": 6828607678,
      "ic": "x8q1DcQqOFTM6_7TOV6sHcv1E8aGVCcxDI3IjwRyR1v3hTqAciK7AIAKQ02s8bjDMOzUBRRDA4cJRruM-FuEpuM",
      "pn": [
       "*"
@@ -53575,7 +53569,6 @@
      "pkg": "com.greyhound",
      "note": "Fernbus Tickets zwischen den großen Städten",
      "src": "https://www.greyhound.co.za",
-     "ios": 6741858434,
      "ic": "3IpKYGdC6mKZZSP1r0pT6rs9q4_ybCKDI6riJGGP6pyXjEp046EPWoESGfik5oQY6d7qDjHHxIlj6HOjwu660ek",
      "pn": [
       "*"
@@ -55120,7 +55113,6 @@
        "pkg": "com.super_metro.passenger",
        "note": "Matatu Betreiber, Fahrten buchen und bargeldlos zahlen",
        "src": "https://play.google.com/store/apps/details?id=com.super_metro.passenger",
-       "ios": 6738750115,
        "ic": "F6Y_kfFbc9RgZPAeM9e_JClJvJgycIETth3dmGPvg6I35fmGG58y0lOd4I68SeDYZZ6QzMEOWkTMuKfK4Ytp9w",
        "pn": [
         "*"
@@ -59879,9 +59871,9 @@
      "name": "MÁVPlusz",
      "cat": "rail",
      "pkg": "hu.mav.emmapp",
-     "note": "Offizielle App für Zug- und Fernbustickets",
+     "note": "Bahn- und Überlandbustickets, Tages- und Pässe",
      "ess": true,
-     "src": "https://www.bento.travel/hungary",
+     "src": "https://www.bento.travel/hungary/transit",
      "ios": 6739560957,
      "ic": "gFU2tl4AA0dXCUNA9oEKtyzKz27zPnPZD94mVsVayU80Bqg6bTSzQR64Q7F8SzoszeDFZ9DhDKk3VW7yOykbZg"
     },
@@ -66893,7 +66885,6 @@
      "pkg": "com.baum.adobe",
      "note": "Mietwagen beim lokalen Vermieter Adobe buchen",
      "src": "https://www.adobecar.com/",
-     "ios": 1468305549,
      "ic": "uB7_Lxd_-Vfcgw3bwEJ2Srw6Fm37LbPuvuPAahU6n2dwyFbMRmU8-7_vwJcDxFF-opfdt6AzctO6qSD5OnxzUVo",
      "pn": [
       "*"
@@ -68097,7 +68088,6 @@
      "use": "limited",
      "req": "Absenderland muss unterstützt sein, Reisepass nötig",
      "src": "https://www.bento.travel/fr/argentina",
-     "ios": 1148512210,
      "ic": "SZJYwdUiRIQIbUBny09J4FFUgTk46DpGeqwQp-KWrhl19Tcc8RYTPFBabCLXEVOpSwtsuqY-Q78zx460M_aWRus"
     },
     {
@@ -68349,7 +68339,6 @@
      "note": "Fernbusse ab Buenos Aires ins Landesinnere",
      "url": "https://play.google.com/store/apps/details?id=com.chevallierapp&hl=en&gl=AR",
      "src": "https://play.google.com/store/apps/details?id=com.chevallierapp&hl=en&gl=AR",
-     "ios": 1315242166,
      "ic": "l5p6NM6oL77SibA2iCTruD61kLpriueWvtBNBh_XbztAfNOafQJ9Rlyccgzhe5atGAxERJbe2SHc48bfzLMgfjI",
      "pn": [
       "*"
@@ -68564,7 +68553,6 @@
      "use": "no",
      "req": "DNI nötig",
      "src": "https://play.google.com/store/apps/details?id=com.tarjetanaranja.ncuenta&hl=en&gl=AR",
-     "ios": 1452691757,
      "ic": "lDssqct02HgtRGf7W4n3INAWjhNI2claILZrO6baFOUsxAAlWpVnTw8Ql8e1zVHaXsHn9YQ7zFrT5iZ3P9kk-g",
      "pn": [
       "*"
@@ -68858,7 +68846,6 @@
      "note": "Discounter mit Angeboten in der App",
      "url": "https://play.google.com/store/apps/details?id=ar.com.supermercadosdia.customers&hl=en&gl=AR",
      "src": "https://play.google.com/store/apps/details?id=ar.com.supermercadosdia.customers&hl=en&gl=AR",
-     "ios": 1326760433,
      "ic": "LOrpr0JrFT4TB-aRpOV0D8jf3jNHgFmXpoHP_YZFPVXRlcS9seJeqrKTp3w3EqMAH0MaguzXRC3WIajxgTqkCg",
      "pn": [
       "*"
@@ -68871,7 +68858,6 @@
      "note": "Supermarktkette im Raum Buenos Aires",
      "url": "https://play.google.com/store/apps/details?id=com.coto.superapp&hl=en&gl=AR",
      "src": "https://play.google.com/store/apps/details?id=com.coto.superapp&hl=en&gl=AR",
-     "ios": 6742652651,
      "ic": "mprWtQKIPXFObcgKG4csGgoUaPhnFOnleeUxcTrNryn6fTf0s-JvFy18E4R3-T_22oExoMsTDd-flZSkXUf3WnM",
      "pn": [
       "*"
@@ -69626,7 +69612,6 @@
        "note": "Stadtbusse Salta mit Ankunftszeiten",
        "url": "https://play.google.com/store/apps/details?id=com.red_bus.salta&hl=en&gl=AR",
        "src": "https://play.google.com/store/apps/details?id=com.red_bus.salta&hl=en&gl=AR",
-       "ios": 6738705808,
        "ic": "c9RPnlJL5AHMiy_D4FxFwr5AilGQicNPkG4EWmKYQbWdslyzCd8SV2gutVOkPL1t_OJKgEjRxgW-1lNyN12DhF0",
        "pn": [
         "*"
@@ -72654,7 +72639,6 @@
      "pkg": "com.efe_mobile",
      "note": "Staatsbahn: Tickets und Fahrpläne, auch Tren Valparaíso",
      "src": "https://www.efe.cl",
-     "ios": 1612686997,
      "ic": "D9asgWsWJRmE4NIRaESZ3Oj-cEmISfL_o7ozlWoapakm4GrVr735rg0gwa2_yuoBVBWTBQ7upDHE_HfnpX7wFK4",
      "pn": [
       "*"
@@ -72793,7 +72777,6 @@
      "pkg": "cl.walmart.liderapp",
      "note": "Walmart-Supermärkte: Angebote, Filialen, Lieferung",
      "src": "https://www.lider.cl",
-     "ios": 1418000624,
      "ic": "B7Ti1jDK-lm7znnUGV_-jrHlrfqacP5QIRcuJdAxonrwMW9aBwr3x_oGaNa8Fjgrl_R8-h9j1PGd75BOz7nYpg",
      "pn": [
       "AL",
@@ -74241,7 +74224,6 @@
        "pkg": "net.touchsf.taxitel.cliente",
        "note": "Taxizentrale für Arequipa und den Süden",
        "src": "https://play.google.com/store/apps/details?id=net.touchsf.taxitel.cliente",
-       "ios": 1212592031,
        "ic": "DwXu3dlrhlpZaA29rniHwYmaUt1VQQdTVe0_g8ox0lpEKf39GJS37rgE672V2j5U9_xFOmM2_p5rdqTsdfPb",
        "pn": [
         "*"
@@ -74571,7 +74553,6 @@
        "pkg": "pe.gob.munlima.limasegura",
        "note": "Notfallmeldung der Stadt Lima",
        "src": "https://play.google.com/store/apps/details?id=pe.gob.munlima.limasegura",
-       "ios": 6462470450,
        "ic": "Ptxc3-40HLnheYEaiMdfYWhpOmmSDmxVk6_2asYoK_KObO5KELt5CABzXt68Yp9hjEKN40YC8MX354dI5aJeKg",
        "pn": [
         "*"
@@ -76054,16 +76035,6 @@
        "src": "https://www.cooptaxi.co.nz",
        "ios": 740336897,
        "ic": "LhVntmnlfZqq82cVSe554jOIk3G6Lr-Da58hU-fnsSEVbOkpO0E2IxBGORkWDKrMLal5XfeNj26CVpn94GF0"
-      },
-      {
-       "name": "Auckland Airport",
-       "cat": "flights",
-       "pkg": "nz.co.aucklandairport.AucklandAirport",
-       "note": "Offizielle App Flughafen Auckland",
-       "url": "https://www.aucklandairport.co.nz",
-       "src": "https://www.aucklandairport.co.nz",
-       "ios": 634177907,
-       "ic": "LhLl4ug3hLhsDY3NfaUpb3RwK5tXhWf2xZ6-EWf7qS8NQdrZt1fydw7mvyt7aaYufoWO5tXJ2bcOBjL2HlwG3w"
       },
       {
        "name": "Fullers360",
@@ -78020,9 +77991,9 @@
     },
     {
      "name": "Yassir Food",
-     "cat": "taxi",
-     "note": "Fahrten, Essen und Einkäufe aus einer App",
-     "src": "https://yassir.com/tunisia/faq",
+     "cat": "delivery",
+     "note": "Essenslieferung in der Yassir App (früher Kool)",
+     "src": "https://www.leconomistemaghrebin.com/2024/06/22/yassir-acquiert-la-start-up-tunisienne-kool/",
      "pkg": "com.yatechnologies.yassir_rider",
      "ios": 1239926325,
      "ic": "UWItOHgrsONCssd30Sk2Gc0Jz8ZcXTz3hT6zoud3EI9RQfT2tscUEluLWGVIuDz5aCwHbRBezYOJBbRqG-ogJA",
@@ -78766,7 +78737,6 @@
      "use": "no",
      "req": "Mobile-Money-Konto mit tansanischer SIM nötig",
      "src": "https://play.google.com/store/apps/details?id=tz.tigo.mfsapp",
-     "ios": 825924072,
      "ic": "d6Cw-um5JEbkFhg6u-ieYVFzLEO96GHcIh6lNTLI8gH50niufKfkw-3LzqN3yIsfYLuUR_0fSF8SQmeG3uiR"
     },
     {
@@ -80095,17 +80065,19 @@
      "url": "https://www.apklis.cu/application/cu.todus.android",
      "use": "no",
      "req": "Kubanische Mobilnummer nötig",
-     "src": "https://todus.cu/"
+     "src": "https://todus.cu/",
+     "nostore": true
     },
     {
      "name": "Apklis",
      "cat": "misc",
      "pkg": "cu.uci.android.apklis",
      "note": "Kubanischer App-Store, viele Landes-Apps gibt es nur hier",
-     "url": "https://www.apklis.cu/",
+     "url": "https://www.apklis.cu",
      "use": "limited",
      "req": "APK von apklis.cu, Zahl-Apps nur mit kubanischem Konto",
-     "src": "https://www.apklis.cu/"
+     "src": "https://www.apklis.cu/",
+     "nostore": true
     },
     {
      "name": "Meliá",
@@ -81240,7 +81212,6 @@
      "use": "limited",
      "req": "Versand nur aus unterstützten Ländern",
      "src": "https://www.bento.travel/bolivia",
-     "ios": 1148512210,
      "ic": "SZJYwdUiRIQIbUBny09J4FFUgTk46DpGeqwQp-KWrhl19Tcc8RYTPFBabCLXEVOpSwtsuqY-Q78zx460M_aWRus"
     },
     {
@@ -81834,7 +81805,6 @@
        "url": "https://play.google.com/store/apps/details?id=com.gams.mitaxisegurogams",
        "src": "https://play.google.com/store/apps/details?id=com.gams.mitaxisegurogams",
        "ic": "E64LC0Hl1qQI_M8y7F1JFOe3rKpjpK8GgA55IupT1uRO4sOD8m3jqNO_wzZRLy6h147DlmKvcb6UGy4A4CSf",
-       "ios": 6744294196,
        "pn": [
         "*"
        ]
@@ -82615,7 +82585,6 @@
      "url": "https://play.google.com/store/apps/details?id=co.com.copetran&hl=en&gl=CO",
      "src": "https://www.copetran.com.co",
      "ic": "-ggNrZ3pFE66Y12rFHOd6ADo_7HYw7UH1Qf6LcEFAw24UyGmu28b2NR1f-UyopzuHpL0D0RNXxOU-tYWkW5q",
-     "ios": 6698895274,
      "pn": [
       "*"
      ]
@@ -82641,7 +82610,6 @@
      "url": "https://play.google.com/store/apps/details?id=br.com.easytaxi&hl=en&gl=CO",
      "src": "https://play.google.com/store/apps/details?id=br.com.easytaxi&hl=en&gl=CO",
      "ic": "fVoMomMatMm3BdUG-QOQBAWMx2AkPvRrgZUBrdx36xlVm3UV44PAsPm6QSkwRLRi6wf41z5KelRYL5wN5fMYiA",
-     "ios": 567264775,
      "pn": [
       "*"
      ]
@@ -82654,7 +82622,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.parkindigo.co&hl=en&gl=CO",
      "src": "https://play.google.com/store/apps/details?id=com.parkindigo.co&hl=en&gl=CO",
      "ic": "_yTYiARKFYi-h5Mkai3ayKesDlOvJVRIeHahNs-KjS0Ozsj25nPTEt5HoQxL7SqgLgD6twZiZAwgJ_AKVjAJMA",
-     "ios": 6745214510,
      "pn": [
       "*"
      ]
@@ -82754,7 +82721,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.cencosud.co.clientes&hl=en&gl=CO",
      "src": "https://play.google.com/store/apps/details?id=com.cencosud.co.clientes&hl=en&gl=CO",
      "ic": "gJGDzHGgk33fW5cB--voYZQe3TDrOfMLq8bCFwxtdzNJGcELJzzYse6LEZK6Q1Ste8d0nCoqm7K2H55631FW",
-     "ios": 1594190515,
      "pn": [
       "AL",
       "AT",
@@ -82855,7 +82821,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.jeronimomartins.ara&hl=en&gl=CO",
      "src": "https://play.google.com/store/apps/details?id=com.jeronimomartins.ara&hl=en&gl=CO",
      "ic": "sfKdZPGvpQF5bWF1CYQNWxw38nL9-pbLOX3AGV1eOGaOObvSupz3ws1cX2tT8NPZLf2JiCEAA_LAg7lEjuhr",
-     "ios": 6745302527,
      "pn": [
       "*"
      ]
@@ -83105,7 +83070,6 @@
        "cat": "transit",
        "note": "Offizielle App des MIO: Echtzeit, Saldo, Aufladepunkte",
        "src": "https://www.cali.gov.co/movilidad/publicaciones/144513/el-mio-lanza-su-propia-aplicacion-movil-con-informacion-de-rutas-en-tiempo-real-y-otros-servicios/",
-       "ios": 1437647799,
        "pkg": "co.gov.metrocalitransporte.mio_app",
        "ic": "bfQ9BsujaZdhaipz0vkMsagWDx-iLgLNbC8Q1TEILG9-0ydfv_3gl_MxJtmd4i-XM2iDgx8ycEmjcMEZCKUayg",
        "pn": [
@@ -83201,7 +83165,6 @@
        "pkg": "br.com.m2m.meuonibus.transcaribe",
        "note": "Offizielle Transcaribe-App: Busse live, Saldo, Routenplaner",
        "src": "https://www.eluniversal.com.co/cartagena/2025/04/24/mibus-transcaribe-consulte-rutas-saldos-y-tiempos-desde-su-celular/",
-       "ios": 6740913227,
        "ic": "EJd-AnfiwZraR4fevEQ2mwioDIO44vJOvp8NSBDJJAs_x0o5Dh7KYNf1695TAsGxytO9MaCAEOgySSKQ-r78cg",
        "pn": [
         "AL",
@@ -84353,7 +84316,6 @@
        "use": "limited",
        "req": "Benutzerkonto nötig, Anmeldung für Ausländer nicht belegt",
        "src": "https://apps.apple.com/ec/app/appsert/id1444755840",
-       "ios": 1444755840,
        "pkg": "io.sert.apparquear",
        "ic": "a1fUy6E0uA3h1bxpjqnSW4iKkJiuagQz0wXjZX-hJZZN2jM1IFj7Watcy-yglWIwR7DAvmRpBONG10MwFHvBbhE",
        "pn": [
@@ -84404,7 +84366,6 @@
        "note": "Stadtbusse Cuenca: Haltestellen, Ankunft",
        "src": "https://elmercurio.com.ec/?p=1203131",
        "ic": "OVJf5jk2SquBdkMhwUWAdOIVR2jbtFRcaDn4aBZ3-GLOUr8gTdeQqjLqB_j9-nHdSZIWxnTZ18bnb4uTM5_UOg",
-       "ios": 6449713435,
        "pn": [
         "*"
        ]
@@ -84572,7 +84533,6 @@
        "note": "Fahrkarte Metrovía und Busse Guayaquil",
        "src": "https://tarjetalaguayaca.com/",
        "ic": "wFjdi-Q4wOW-FHKi_um5svJCFl44hkQLIrL1VYl-Okj-qyZuWBdGrSU37pBXp0lYc2_kdSdSmVmqJIr_GICl2w",
-       "ios": 6746375556,
        "pn": [
         "*"
        ]
@@ -85887,7 +85847,6 @@
      "use": "limited",
      "req": "Nur Android mit NFC, Buskarte separat bei Vodafone oder Agenten kaufen",
      "src": "https://www.bento.travel/fiji",
-     "ios": 6745053940,
      "ic": "RIUQwkwQJZMLrHNhuXbLSXMzAE3l8fiH1kejjavlomsAgVBaq09NGHveEHzc0TazAsR5fP6E95jczIUbDkLMEA",
      "pn": [
       "AL",
@@ -87377,7 +87336,6 @@
      "use": "limited",
      "req": "Japanische Telefonnummer nötig",
      "src": "https://play.google.com/store/apps/details?id=jp.ne.paypay.android.app&hl=en",
-     "ios": 1435783608,
      "pkg": "jp.ne.paypay.android.app",
      "ic": "8gZ9WtwcqI32SKw_xOpWvqcvFPflU1d1-jsTfA1TabRGZKWecETvvgsfngatb7NYKI5AW4Odn1K59t-YSiPzrA",
      "pn": [
@@ -87560,7 +87518,6 @@
      "note": "Offizielle App von JR West, Fahrplan und Tickets",
      "src": "https://www.westjr.co.jp/",
      "ic": "E7dXkkJRugKQYs91oJ7EEDTrVEp-AWHX3qVX6jaST9pjhasLFt4KNGvPTrPblral9lllYB4KSKvDvhCjreVroQ",
-     "ios": 1528917792,
      "pn": [
       "*"
      ]
@@ -87596,7 +87553,6 @@
      "note": "Betriebsinfos von Kintetsu, Osaka Nara Kyoto",
      "src": "https://play.google.com/store/apps/details?id=jp.co.kintetsu.portal",
      "ic": "uj-SW5pPRozUaGqF3RfTIbVolmeh-c9DZihwgATSEHQg1mqEKS2veTg446uL0XSCH22xrRYG9vJ8EcXygmEbVA",
-     "ios": 1170982988,
      "pn": [
       "*"
      ]
@@ -87619,7 +87575,6 @@
      "note": "Fernbusse und Nachtbusse buchen",
      "src": "https://travel.willer.co.jp/",
      "ic": "SOZQDT8iHYMK-kseoBZJ7TOABDVDXIYRidbmHH9F6fMEGkUvKJnJEXPW2LWXKK33Dip6iVWiwjM9TgHl-pkpoQ",
-     "ios": 6472978090,
      "pn": [
       "*"
      ]
@@ -87845,7 +87800,6 @@
      "note": "Großer japanischer Autovermieter",
      "src": "https://play.google.com/store/apps/details?id=jp.co.nipponrentacar.nrapp.prd",
      "ic": "f1yd_AlZPolEHpy9MtVdnrAEr3jd8ZxMniMmpxBFi-L-V2wgfbroDz5AJbNoTNvlPgB3HT-OMXpAWauYZgHxWw",
-     "ios": 1546700564,
      "pn": [
       "*"
      ]
@@ -87884,7 +87838,6 @@
      "note": "Lieferung aus 7 Eleven Läden",
      "src": "https://play.google.com/store/apps/details?id=jp.co.sej.sevennow.app",
      "ic": "rShK6ArudJwEOa-IQUmOz9UMqpoVVyWQFX0hs8IMM_irfdgkvh7L0btHKIrT_L-HSSINth3SwzW4SpSy4FvIhQ",
-     "ios": 1672881483,
      "pn": [
       "*"
      ]
@@ -87915,7 +87868,6 @@
      "note": "Nachrichten und Katastrophenwarnungen der NHK",
      "src": "https://play.google.com/store/apps/details?id=nhk.app.nwa",
      "ic": "4kUOokDYV08ryQ_JL33GHxekVIwPA8aZmJ-5XEFpiWUM9LxtX1kJR6fF7ucBf6ZByBWkSHwmpYiqD4xa-cQjlzw",
-     "ios": 6746427272,
      "pn": [
       "*"
      ]
@@ -87947,7 +87899,6 @@
      "note": "Japanische Karte mit Navigation und ÖPNV",
      "src": "https://play.google.com/store/apps/details?id=jp.co.yahoo.android.apps.map",
      "ic": "WTA70V3inK7RTsJesUs0liKEGZ9JJgKXadT9iSJw6-H3wkinzw9beX0WfVWOHIBYFQbCwpjc3bX4zri_jSfLUA",
-     "ios": 289567151,
      "pn": [
       "*"
      ]
@@ -87977,7 +87928,6 @@
      "note": "Japanische Billigairline",
      "src": "https://play.google.com/store/apps/details?id=com.flypeach.flypeach",
      "ic": "ODvKY9rJzQKrlX2Qw4reC7wnIBoeJyfgcG_p4HUGlrePpUYU6kHjC22vFT8utmuz_SpY-Usoo6H-cyY4kZjBAw",
-     "ios": 1235958304,
      "pn": [
       "*"
      ]
@@ -88124,7 +88074,6 @@
      "note": "Kleidung, Laden und Online",
      "src": "https://play.google.com/store/apps/details?id=com.uniqlo.ja.catalogue",
      "ic": "gHsjFHQ4uaBb5JQ6PbPkxXNTTo-LcQwovaKvNHMj7ec5ofIrBWuv6JumS9aXWyXA5prOcb4wpffku0vWl4fxYC0",
-     "ios": 460989014,
      "pn": [
       "*"
      ]
@@ -88136,7 +88085,6 @@
      "note": "Muji Läden, Angebote und Punkte",
      "src": "https://play.google.com/store/apps/details?id=net.muji.passport.android",
      "ic": "dv0l66vhO-McMUMh4EYI3OIfCWvrTjykbVoqamPvZFQLTd7sLCivXoSvJHhNfOfqbgzBqYucg8RN6K_6IWZD98M",
-     "ios": 631993791,
      "pn": [
       "*"
      ]
@@ -88195,7 +88143,6 @@
        "req": "Digitale Version nur für Besucher aus Korea, Taiwan und Thailand, sonst Papierpass",
        "src": "https://gofukuoka.jp/citypass.html",
        "pkg": "jp.co.toyota.myroute",
-       "ios": 1437356534,
        "ic": "pOcQhzHOOq-h_wTpZ8pyiJTEeqXVu_m46HBoWCreIgvp1K1piAJ9ABMcSooIBped3gmk1rw0dAoZ34xYXL2MOg",
        "pn": [
         "*"
@@ -88683,7 +88630,6 @@
        "note": "Offizielle App der Osaka Metro, digitale Tickets",
        "src": "https://subway.osakametro.co.jp/",
        "ic": "Ushtzr9k7QVnUtap3PgvXmIOtNJKJLM6EWwivDtW401xOThArI9hFbBdlEFkBL95iVQzT9xTlmpFH3NhteoYhg",
-       "ios": 1645752142,
        "pn": [
         "*"
        ]
@@ -88909,7 +88855,6 @@
        "note": "Offizielle App des Flughafens Tokio Haneda",
        "src": "https://play.google.com/store/apps/details?id=li.yapp.appFB3BFC33",
        "ic": "oKsl13kk-zQTwvn6xSpP_3EQAv_8a-xIlKey0kQgioPgBXNSp09AnMRNWJMSfer87TgS8tG1M9Ak3iAxxbOMqg",
-       "ios": 1558641926,
        "pn": [
         "*"
        ]
@@ -89003,7 +88948,6 @@
        "pkg": "jp.co.toyota.myroute",
        "note": "Digitale Tagespässe für U-Bahn und Bus Yokohama",
        "src": "https://www.city.yokohama.lg.jp/lang/residents/en/bus-subway/bus/fares-bus/my-route.html",
-       "ios": 1437356534,
        "ic": "pOcQhzHOOq-h_wTpZ8pyiJTEeqXVu_m46HBoWCreIgvp1K1piAJ9ABMcSooIBped3gmk1rw0dAoZ34xYXL2MOg",
        "pn": [
         "*"
@@ -92220,10 +92164,10 @@
     },
     {
      "name": "Yassir Express",
-     "cat": "taxi",
-     "note": "Algerische Super-App für Fahrten, Essen und Einkäufe",
+     "cat": "delivery",
+     "note": "Essens- und Lebensmittellieferung über die Yassir-App",
      "use": "limited",
-     "req": "Registrierung mit Handynummer, ob eine ausländische Nummer reicht, ist nicht belegt; Fahrten meist bar",
+     "req": "Lieferdienst ist Teil der Yassir-App, Zahlung mit ausländischer Karte nicht belegt",
      "src": "https://appgoblin.info/apps/com.yatechnologies.yassir_rider",
      "pkg": "com.yatechnologies.yassir_rider",
      "ios": 1239926325,
@@ -92433,7 +92377,6 @@
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM, Linien und Fahrplan",
        "src": "https://setram.dz",
-       "ios": 6753708937,
        "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew",
        "pn": [
         "*"
@@ -92539,7 +92482,6 @@
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM für Constantine",
        "src": "https://setram.dz",
-       "ios": 6753708937,
        "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew",
        "pn": [
         "*"
@@ -92563,7 +92505,6 @@
        "pkg": "dz.setram.AppEtwassel",
        "note": "Offizielle Tram-App der SETRAM für Oran",
        "src": "https://setram.dz",
-       "ios": 6753708937,
        "ic": "kHqoNhDExZdYfy16y0fENsYMmFb9IwHISgWE0Sm437WfXJOa5BZ6kkHIkOEMajdvLhuxiPuH-wXKMMyfgUrgew",
        "pn": [
         "*"
@@ -97451,7 +97392,6 @@
      "req": "Paraguayische Nummer nötig",
      "src": "https://www.personal.com.py",
      "ic": "TM0PUsPRcyEOF0-QFhmk8JATs5-_pUYE92lDzPRQR0NBuqGTYDMS1fOZ60Oks3fxAH5iIbDmx0GdqIjPjMnZhc0",
-     "ios": 1180597558,
      "pn": [
       "*"
      ]
@@ -99163,7 +99103,6 @@
      "req": "Aufwendige Einrichtung, ausländische Karten werden teils abgelehnt",
      "src": "https://www.bento.travel/indonesia/food-delivery",
      "ic": "9Oxfnd5HZoVKPoInhIYaPx9iflQ9I1i9PlTn1DOh4neUa-SXXgjcGWyqdOWbpobZ4QR5W3kUbUYaABZUJd4IMw",
-     "ios": 959841443,
      "pn": [
       "*"
      ]
@@ -99220,7 +99159,6 @@
      "req": "Bestätigung per SMS Code kann scheitern",
      "src": "https://www.bento.travel/fr/indonesia",
      "ic": "TclHXBjdRhqTQEZDml9ZhQioo074x75j6XQrpJpfszDewY2lsTOO9FzR_PoMqCQRUZcSkPL4KNnCBJTY_hIHh_8",
-     "ios": 6450940965,
      "pn": [
       "*"
      ]
@@ -99241,7 +99179,6 @@
      "note": "Fährtickets für Personen und Fahrzeuge",
      "src": "https://www.bento.travel/fr/indonesia",
      "ic": "T3I0NNjky9LUqc9PrmOcOiFRrF1l0JbTyqRl2txy7ux7HtAN0cjAQkrsBLiwBY_5psZstrfMFrTLaOB6ISVN4MQ",
-     "ios": 1545329702,
      "pn": [
       "*"
      ]
@@ -99333,7 +99270,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.simadamri.damriapps",
      "src": "https://damri.co.id",
      "ic": "alXbvT0c_9ZJynzsNqz5YamxlLPVuH2j-i5ObsD7OkRiRdO2h9wglGuB47Y8Z-hAnlz6PqE8ZFXrrK6_KIVFaQ",
-     "ios": 6443452294,
      "pn": [
       "AL",
       "AT",
@@ -99382,7 +99318,6 @@
      "url": "https://play.google.com/store/apps/details?id=air.com.cititrans.birdev02",
      "src": "https://www.cititrans.co.id",
      "ic": "HcWKbsRcnnlIAFvEHOttdKYam7LWF27RUewcWWVJgOyxtrNZyfWMYfQWS3dt-PGlQRWCoTEca0gx-7Su0lZ8lDQ",
-     "ios": 1471091239,
      "pn": [
       "*"
      ]
@@ -99395,7 +99330,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.rosalia.indah",
      "src": "https://www.rosalia-indah.co.id/web/",
      "ic": "35XUoHbFmy9JEE4xv4JhcsUzedlt6iZFLDXlLCmSog-jqu6AnCy1F2oXfXYTFhwZvNUI9WpHsZ0OjLK6kl5I0g",
-     "ios": 1308119309,
      "pn": [
       "*"
      ]
@@ -99473,7 +99407,6 @@
      "req": "indonesische Nummer nötig",
      "src": "https://shopeepay.co.id",
      "ic": "TwrKtwhbq3qgO8ydyTYEmY-eNsjgZ4WODS-MrheYWext4EHon7u5ZuDLrm826tG6Wk6pL40j3hkiDHdmAXrt",
-     "ios": 6455990519,
      "pn": [
       "*"
      ]
@@ -99528,8 +99461,7 @@
      "note": "Billigtochter von Garuda, viele Inlandsflüge",
      "url": "https://play.google.com/store/apps/details?id=id.co.m.citilink.tras",
      "src": "https://www.citilink.co.id",
-     "ic": "NSzQFVBGEbWs-jnz4i_Ynq-JMQmgCggL0wr54BRWsUJzYbNRTxdlhTqHXscZIvbpKT2cKmLJZvgZBUUeBkSr2w",
-     "ios": 1483779543
+     "ic": "NSzQFVBGEbWs-jnz4i_Ynq-JMQmgCggL0wr54BRWsUJzYbNRTxdlhTqHXscZIvbpKT2cKmLJZvgZBUUeBkSr2w"
     },
     {
      "name": "Batik Air",
@@ -100892,8 +100824,7 @@
      "req": "Koreanische Identität, Mobilfunkvertrag oder Bankkonto nötig",
      "src": "https://www.bento.travel/south-korea/payments",
      "pkg": "com.naverfin.payapp",
-     "ic": "U4lNxoXf3aRdxvLk72gNiLgs0K1Sqq9U3S6FRfCOSQEw095iVB5SZalqtKIhyMoMRVygP4YmkQNUAw3Zc1HPvt0",
-     "ios": 1554807824
+     "ic": "U4lNxoXf3aRdxvLk72gNiLgs0K1Sqq9U3S6FRfCOSQEw095iVB5SZalqtKIhyMoMRVygP4YmkQNUAw3Zc1HPvt0"
     },
     {
      "name": "GoHanpass",
@@ -102474,7 +102405,6 @@
      "note": "Staatliche Fernbusse, Tickets online",
      "src": "https://play.google.com/store/apps/details?id=th.co.transport.thaitransport",
      "ic": "OR6f3kXaQNaGdmACSSpR2VnB4tN2N42NSb-PpHmWYsxwZNu-b8j3xZ7c2dgiSwHRiP3pCnpCqGrjV1Gzf0mazi0",
-     "ios": 1565984807,
      "pn": [
       "*"
      ]
@@ -102740,7 +102670,6 @@
      "note": "7-Eleven Angebote, Lieferung, Punkte",
      "src": "https://play.google.com/store/apps/details?id=asuk.com.android.app",
      "ic": "IjlTJO0X5NTz21qIe488EvUyaxrEebwfvyd5Lkk4av6yfgtXnigJn9hrSk4F4z4tmxULjEuRg01UWCo0dJOj4Q",
-     "ios": 514262377,
      "pn": [
       "*"
      ]
@@ -103507,8 +103436,7 @@
      "pkg": "ml.online.passenger",
      "note": "Große Taxifirma mit Netz in vielen Provinzen",
      "src": "https://www.bento.travel/vietnam/ride-hailing",
-     "ic": "lYiqHBjNXgYEz7d_kILu1MNUFpB01IoFNQuObcaabZJTSCyciRf9v4v3M_aNlm7YlJsAbkGrkRYkYBBJ5zDt1w",
-     "ios": 1227478889
+     "ic": "lYiqHBjNXgYEz7d_kILu1MNUFpB01IoFNQuObcaabZJTSCyciRf9v4v3M_aNlm7YlJsAbkGrkRYkYBBJ5zDt1w"
     },
     {
      "name": "Vinasun Taxi",
@@ -103534,20 +103462,20 @@
     },
     {
      "name": "GrabFood",
-     "cat": "taxi",
-     "note": "Autos und Mopeds landesweit, Auslandskarte mit 4% Gebühr",
-     "src": "https://www.bento.travel/vietnam/ride-hailing",
+     "cat": "delivery",
+     "note": "Essenslieferung in der Grab-App, Barzahlung möglich",
+     "src": "https://www.bento.travel/vietnam/food-delivery",
      "pkg": "com.grabtaxi.passenger",
      "ios": 647268330,
      "ic": "aJZQVKfrmo-Kl7G3m-_8CrnqEQAsiojdE5yKcUTa8uKUZtcNWagCJJIFrTe1Vl64FvIcAJSZY4ynLsbJG4wa5xg"
     },
     {
      "name": "beFood",
-     "cat": "taxi",
-     "note": "Vietnamesischer Fahrdienst in vielen Städten",
+     "cat": "delivery",
+     "note": "Lieferdienst in der Be-App, vor allem Hanoi und Saigon",
      "use": "limited",
-     "req": "Anmeldung als Besucher und ausländische Karten klappen nicht immer",
-     "src": "https://www.bento.travel/vietnam/ride-hailing",
+     "req": "Ausländische Karten und SMS-Anmeldung nicht geprüft",
+     "src": "https://www.bento.travel/vietnam/food-delivery",
      "pkg": "xyz.be.customer",
      "ic": "IbASTpjZkBl5TncXji8ecZ7s5F_bpD2QTf05uYUKlBTHhbixlxrWKVyRXOHDdA6Kzcyl8L0WfsUY0IjtrIdebw",
      "ios": 1440565902
@@ -103759,7 +103687,6 @@
      "note": "Vietnamesische Navigation mit Blitzern",
      "src": "https://play.google.com/store/apps/details?id=vn.vietmap.live",
      "ic": "yvm9yS6eizrmcvrLxkywRHzypoYAnyOfEjxtPntl0DK3AYrqfT52Y92sPFWPXfaOyWuiolrMeyQ0jAcQeau5pIg",
-     "ios": 1574847851,
      "pn": [
       "*"
      ]
@@ -103942,7 +103869,6 @@
      "note": "Circle K Vietnam, Angebote und Punkte",
      "src": "https://play.google.com/store/apps/details?id=com.app.ckvietnam",
      "ic": "QE9NV1mxYxpOQMbI0GcCkgQQAR8gCnfQSe3TMxzJrE4BLsr0RfZ1QncsaxPAwG3Lwme_uwqU86aZ186TVpix3V0",
-     "ios": 1552191628,
      "pn": [
       "*"
      ]
@@ -105937,8 +105863,8 @@
      "name": "Journi",
      "cat": "taxi",
      "pkg": "com.BTOA_Connect",
-     "note": "Taxi-App des Taxiverbands, Zahlung per App oder bar",
-     "src": "https://bernews.com/2025/08/btoa-launches-connect-customer-app",
+     "note": "Taxi- und Fahrtenbuchung mit Fahrerverfolgung",
+     "src": "https://www.gotobermuda.com/plan/inspiration/article/bermuda-ride-share-guide-apps-rules-new-legislation",
      "ic": "RXyBrIhFCRgujz-rix_GGzf4jxQZZpC8V52MCPmjrEGDIWktzXWPuJosNIDd6wZ8j2hrpvDOFfiwAFXi3rAt"
     },
     {
@@ -108338,7 +108264,6 @@
      "pkg": "trescruces.com.seguitubus",
      "note": "Fernbusse ab Terminal Tres Cruces live verfolgen",
      "src": "https://play.google.com/store/apps/details?id=trescruces.com.seguitubus",
-     "ios": 1562898602,
      "ic": "vHjHEsr8hIksiQKtduT2ZEOj9nrJ8e_PrJizY-FT06swrnk_eDaMr2WPaJNjJpomW9C3TN17-eVlEGTkjbe6gg"
     },
     {
@@ -116047,7 +115972,6 @@
      "note": "Parkhäuser mit freien Plätzen, Preisen und Navigation",
      "src": "https://www.wilsonparking.com.hk/",
      "ic": "UoOgvuVsp_Ik5_VKeMgu5fAImbW15cA6agOU-V-cC6zmA2Rqi_pprUYs-MlJ2YEVAIkpU3J2Kyt1Y7fUU2r0",
-     "ios": 1234893685,
      "pn": [
       "*"
      ]
@@ -116561,7 +116485,6 @@
      "src": "https://www.bento.travel/malaysia/food-delivery",
      "pkg": "com.shopee.my",
      "ic": "eSReZMJe7JWuMSZwu9ULfK2IbCbTm5S08nAj5wYJmuroOMKlHHWbUFC3bWumKY2QC7tuY_AE14FB5lqLhndk",
-     "ios": 959841113,
      "pn": [
       "*"
      ]
@@ -116698,7 +116621,6 @@
      "req": "Registrierung verlangt Foto der malaysischen MyKad",
      "src": "https://says.com/my/tech/how-set-up-saveme999-latest-app-report-emergencies-malaysia",
      "ic": "MIaLZ5QtVpseyHPUkQMNQegvEO6bQ8TfPprSt2PyCEqvnPKkg3oTMEWXdfMMwaFeqxHRskgh-mLk7ljRVYdU",
-     "ios": 6748721853,
      "pn": [
       "*"
      ]
@@ -116710,7 +116632,6 @@
      "src": "https://www.malaymail.com/amp/news/malaysia/2026/04/24/nadma-launches-mydims-app-for-realtime-disaster-alerts-and-reporting/217562",
      "pkg": "my.gov.onegovappstore.mydims",
      "ic": "6y-nlJpt-reuHoEMzDJmzRAcf18J_qx5ZTQcHnd1CI4wxX0KfWXS2FZcDf7XXZYB0mbBIJDhagrbqydn9EVdUg",
-     "ios": 6755872161,
      "pn": [
       "*"
      ]
@@ -116944,7 +116865,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.lotuss.oneapp.my&hl=en&gl=MY",
      "src": "https://play.google.com/store/apps/details?id=com.lotuss.oneapp.my&hl=en&gl=MY",
      "ic": "3_Zyh2DmNrLf3uqXvA60urAmWlYunboOF0G-PmHHrK28P4vVO7wOCEjvsD63fRSztfVUUIqp5QXGKb4SStF2Sg",
-     "ios": 1551754541,
      "pn": [
       "*"
      ]
@@ -116967,7 +116887,6 @@
      "url": "https://play.google.com/store/apps/details?id=my.mydin.meriah&hl=en&gl=MY",
      "src": "https://play.google.com/store/apps/details?id=my.mydin.meriah&hl=en&gl=MY",
      "ic": "t9webAWc1kqcU1Wj7w_ZMvyrveWoa5YD_j9DeCQu2Vhy6fs4FIsp1Tn1QC0qS03FHt3rPqmrLmxQHkPvhneZ",
-     "ios": 6478905253,
      "pn": [
       "*"
      ]
@@ -116980,7 +116899,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.maxincome.fmcrm&hl=en&gl=MY",
      "src": "https://play.google.com/store/apps/details?id=com.maxincome.fmcrm&hl=en&gl=MY",
      "ic": "rHRqCkzWDlkg2vD_-gv9U8nJZnWDmRLNu3myShHfFxazKsJjXe5Wjf6Xbg3Ij_Wc0SvZ5RcPKZ6ObPXcvoDkbts",
-     "ios": 1447073062,
      "pn": [
       "*"
      ]
@@ -116993,7 +116911,6 @@
      "url": "https://play.google.com/store/apps/details?id=my.kkmart.app&hl=en&gl=MY",
      "src": "https://play.google.com/store/apps/details?id=my.kkmart.app&hl=en&gl=MY",
      "ic": "Pg0vnTo8LOVWKFSgJOYnW9myyvjVsy_LRDsJsNsTnTw9NhlZHnmrE9sBkxod2G6FjP-9gAPfGaCa3V3DvLqcHuE",
-     "ios": 1661763350,
      "pn": [
       "*"
      ]
@@ -117267,7 +117184,6 @@
        "url": "https://play.google.com/store/apps/details?id=my.com.southmax.parkmax&hl=en&gl=MY",
        "src": "https://play.google.com/store/apps/details?id=my.com.southmax.parkmax&hl=en&gl=MY",
        "ic": "t0s4HAoqESU2vgPgrpprIDPh8BOQ61Kq7fZrr0GSS_PcH0FEa5JdIbCSCLoAqCpm23AGn1wsWjG8PJwpZcHc6Q",
-       "ios": 6474522003,
        "pn": [
         "*"
        ]
@@ -117404,7 +117320,6 @@
        "src": "https://paultan.org/2025/01/03/dbkl-no-longer-accepting-jomparking-for-payment-in-2025-six-other-apps-retained-for-public-parking/",
        "pkg": "com.ezsmartpark",
        "ic": "TmJuAZmfUBmSlv1ymveMQUS68-TiYDJyxe_y4YHCGHEo1JHk0QI2qWe7Tv8ujb5I_8VTMSqVXWQbHOrVM-Gw",
-       "ios": 1532829632,
        "pn": [
         "*"
        ]
@@ -117519,7 +117434,6 @@
        "url": "https://play.google.com/store/apps/details?id=bsmart.technology.journery.planner.biaramas&hl=en&gl=MY",
        "src": "https://play.google.com/store/apps/details?id=bsmart.technology.journery.planner.biaramas&hl=en&gl=MY",
        "ic": "gWIbVWXi_380v6hqT7QRI5uNMX7_ty5vrznqHRmiglYAY78-KRqfV-wBSB9TU8WQNDvuItmolwWI9Bu4mgEldw",
-       "ios": 6746957412,
        "pn": [
         "*"
        ]
@@ -118008,7 +117922,6 @@
      "note": "Autos, Motorradtaxis und Toyota-Mietwagen",
      "src": "https://www.bento.travel/philippines",
      "ic": "IhbXzsqykIgrzOQ-c4fN5HnIP_WrKFV7op-bUPckoUGwDQ3u4k7lmLlhkufCejyaX-6AadE14W6kWmioI38AzXU",
-     "ios": 1482083123,
      "pn": [
       "*"
      ]
@@ -118029,7 +117942,6 @@
      "note": "Elektrotaxis, vor allem in Metro Manila",
      "src": "https://www.bento.travel/philippines",
      "ic": "NaCsG_f3MxIjK1BAx5aa02NfvQoQxmHWih_n46yC67zSm--zhLaiD5ChtyCTfDTLyGB4pJvxxrD0XvZ2QHKT_Og",
-     "ios": 6745076175,
      "pn": [
       "*"
      ]
@@ -118191,7 +118103,6 @@
      "ess": true,
      "src": "https://www.bento.travel/philippines",
      "ic": "_cISxgotziQWj1mitzyNNyYeMSkYjqKHeH4Dt6bJBka6By48RDsH_c32zrXcsM42Ro2TqN3yKrHaanpQ0CTm",
-     "ios": 6761808753,
      "pn": [
       "*"
      ]
@@ -118403,7 +118314,6 @@
      "note": "SM Malls, Geschäfte und Angebote",
      "src": "https://play.google.com/store/apps/details?id=com.smsupermalls.smmallsonline",
      "ic": "zLms-B5MlF92qzLXsCo040I3SNvzHnl7Ei_WBp1oaf0ZMovYwtWfP0dut4d_t0029sz5ALyiuGDbbxkjG-j6",
-     "ios": 1524596778,
      "pn": [
       "*"
      ]
@@ -118682,7 +118592,6 @@
        "note": "Fahrten und Transfers in Cebu buchen",
        "src": "https://play.google.com/store/apps/details?id=com.topline.travelapp",
        "ic": "6n-CpmPev8o45qImNnwC64JbqqGnyxv1-Rj6S5L8WUcmnOIt8vZKopTcnUv3RHZYwIh4D-BlQ9lu82bukLswzA",
-       "ios": 1589018904,
        "pn": [
         "*"
        ]
@@ -122834,7 +122743,6 @@
      "req": "Guatemaltekisches Konto nötig",
      "src": "https://newsinamerica.com/pdcc/noticias/gerenciales/2026/indrive-y-zigi-aceleran-la-digitalizacion-de-la-movilidad-en-guatemala/",
      "ic": "gb0geujqaC6Vp4_mgdUAjHLUEShjesB0YxDWrYKV_73-P69SpRAXnm66cx4zU2ZGZj5Hf6A8nkv__fHbMwPYGw",
-     "ios": 6450487993,
      "pn": [
       "AL",
       "AT",
@@ -124362,7 +124270,6 @@
      "req": "Identifizierung mit Pass und Selfie, SIM der Nummer im Gerät nötig",
      "src": "https://moncashdfs.com/complete-the-identification-process",
      "ic": "gh5vciO93wEDR2OvjkZk62Pdbn9PODYI7QXRSLl6MBIo8qE898cj8hcmmDqgbTOMGMselKMkeF1KZvHoGZ48bQ",
-     "ios": 1498332907,
      "pn": [
       "AL",
       "AT",
@@ -126098,8 +126005,7 @@
      "use": "limited",
      "req": "Anmeldung mit ausländischer Nummer kann scheitern",
      "src": "https://www.bento.travel/india/ride-hailing",
-     "ic": "XPdC40rgVImxYhcr_ge7Pt35CU2ohqO3vad75e87qthJ3NqEpSQuNZEnoefYk4X5FHgV2nwzprBrkq8onD6TIAY",
-     "ios": 6755764004
+     "ic": "XPdC40rgVImxYhcr_ge7Pt35CU2ohqO3vad75e87qthJ3NqEpSQuNZEnoefYk4X5FHgV2nwzprBrkq8onD6TIAY"
     },
     {
      "name": "Zomato",
@@ -126203,7 +126109,6 @@
      "src": "https://www.bento.travel/blog/how-to-pay-in-india",
      "pkg": "com.google.android.apps.nbu.paisa.user",
      "ic": "Wbik2RoUSGgWEg8ybAhFaMJO2fE7x9gqCXfwbmW0YPjh6TKcjKzecth8GaYkbUBYtLZXhyfVMpqkIuJgTM8p",
-     "ios": 1193357041,
      "pn": [
       "*"
      ]
@@ -126334,8 +126239,7 @@
      "name": "Highway Delite",
      "cat": "tourism",
      "note": "Tickets für ASI Denkmäler wie das Taj Mahal",
-     "src": "https://www.theweek.in/wire-updates/national/2026/01/06/tourists-visiting-asi-monuments-can-now-book-tickets-online-through-various-digital-platforms.html",
-     "ios": 1438380461
+     "src": "https://www.theweek.in/wire-updates/national/2026/01/06/tourists-visiting-asi-monuments-can-now-book-tickets-online-through-various-digital-platforms.html"
     },
     {
      "name": "Mappls",
@@ -126352,7 +126256,6 @@
      "note": "Live-Bustracking und Tickets in Städten",
      "src": "https://www.bento.travel/india",
      "ic": "JZhiUN7D0V4hXLOcH23L5eM3x0qJ4Jdsqema4XpA3L7jLA6TUugwRBsvXzaTr1kE7BpW2_jn64VPVPqeTsFujw",
-     "ios": 1607824800,
      "pn": [
       "*"
      ]
@@ -126402,7 +126305,6 @@
      "req": "Gültiges IRCTC-Konto nötig",
      "src": "https://www.bento.travel/india",
      "ic": "7XxvSU3Kzy0cfDKCPwHi3z6c8MG2HGklycjrfRR8OpujqdlV_5FbymMKSm3QNFvagNtoDcGAViKD-cEoZZPq-Q",
-     "ios": 6473384334,
      "pn": [
       "*"
      ]
@@ -126477,7 +126379,6 @@
      "req": "Indische Handynummer für OTP nötig",
      "src": "https://zeebiz.com/technology/apps/news-park-plus-fastag-recharge-offer-parking-lot-app-for-android-ios-car-owners-218316",
      "ic": "w2N18HzREzw9-eDO2mTXq7U0Wpr3L0dTV-kDGeizMOrJt_Jolqmmh72gzzdyhEuN4N0FrdiQ2qJDRMLkp482",
-     "ios": 1538546356,
      "pn": [
       "*"
      ]
@@ -126560,13 +126461,11 @@
      "ios": 6443502058
     },
     {
-     "name": "Meru Cabs",
+     "name": "Alyte Chauffeur",
      "cat": "taxi",
-     "pkg": "com.winit.merucab",
-     "note": "Taxis und Flughafentransfers in Großstädten",
-     "src": "https://play.google.com/store/apps/details?id=com.winit.merucab",
-     "ic": "ihznI5qJ4vNE-GpjAInXsevYGzomY_Jtj7_aQlzZuIUvN1q-FBdJyz7f04HyLwveo4uNePcDaiEF4coi2RVFGsY",
-     "ios": 673009740
+     "pkg": "com.meru.merumobile",
+     "note": "Fahrdienst von MLL Mobility, früher Meru Cabs",
+     "src": "https://play.google.com/store/apps/details?id=com.meru.merumobile"
     },
     {
      "name": "Revv",
@@ -127040,7 +126939,6 @@
      "note": "Onlinehandel mit schneller Lieferung",
      "src": "https://play.google.com/store/apps/details?id=in.amazon.mShop.android.shopping",
      "ic": "E2Nyw1kSrYFvi5DFOznWOR2iXY9mwxwfYHXV37aLHmuKtEW3gs7StIvVptoV2x8_ykiHQQmliwpfDsFm0Quuwbk",
-     "ios": 1478350915,
      "pn": [
       "*"
      ]
@@ -127052,7 +126950,6 @@
      "note": "Supermarktkette DMart, online bestellen",
      "src": "https://play.google.com/store/apps/details?id=in.dmart",
      "ic": "pWAHM-8Qq1ddjik0AHFD4BLG1yBHb7irh2p6Nh_KgmSy_rLqtOrROtDnH_s5AduzHa2zQPOD_tCR8rS7DvtD6A",
-     "ios": 1121933197,
      "pn": [
       "*"
      ]
@@ -127074,7 +126971,6 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://play.google.com/store/apps/details?id=com.upmetrorail.agradigitalticketing&hl=en&gl=IN",
        "ic": "BBPozydPoL8xkfYKq8xHKTH09fHRrF9Pg5iO_xtEKhK4SyHSuPqSwHn6luSrDEZUVFUA8cWdZK8VryMcjiqR",
-       "ios": 6758450037,
        "pn": [
         "*"
        ]
@@ -127166,7 +127062,6 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://deshgujarat.com/2025/01/18/gmrc-launches-ahmedabad-metro-mobile-app-for-ios-users-for-online-ticket-booking",
        "ic": "GIU4aV4lKsbmNEiGzJ91CA5QZrhSGrYNMk6G3HTPICp8X33mYG0vNPaT8-FsAVEZWjiAU9plr8HrJjf9Au5KRA",
-       "ios": 6670203895,
        "pn": [
         "*"
        ]
@@ -127261,7 +127156,6 @@
        "note": "Offizielle Metro App mit QR Tickets",
        "src": "https://apps.apple.com/in/app/namma-metro-bmrcl-official-app/id6740857835",
        "ic": "2UBDc5dO-SdpPjIL0y-CYOZYlGJkbNMbxE3TeWQs5sYiEDJuBAFTa8sAooCCMevNkpLkaqHQIECOiHwwACfs",
-       "ios": 6740857835,
        "pn": [
         "*"
        ]
@@ -127273,7 +127167,6 @@
        "note": "Offizielle Bus App für Bengaluru mit Live Ortung",
        "src": "https://mybmtc.karnataka.gov.in/",
        "ic": "llv7ZTsFpQht7xt2upg0LNg_Z9VjIET59MzVD8JgyT2RZHGEAIqBxtTNARd-qZcDVn4fatikzrVnOfNCy0YlmOM",
-       "ios": 1658748467,
        "pn": [
         "AT",
         "AU",
@@ -127411,7 +127304,6 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://www.capitalregiontransport.in/know-moreriders-services",
        "ic": "BbP2eMXdMqdnF9oG5HHJNhYFFWPnakqED6gFlzCquvVYLhC1a61FARtCIdo6b9TU8sBYs2v49THYrHcfGDLB_Q4",
-       "ios": 6477328031,
        "pn": [
         "*"
        ]
@@ -127959,8 +127851,7 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://a2622016.axisbank.com/docs/default-source/default-document-library/kmrl-axis-bank-kochi1-app-faqs.pdf",
        "pkg": "com.transitfe",
-       "ic": "YMAxgUXNIaaEsN3lo1p-4Gv0f8yLyd6o7RCE7rAVd3W-EGVAzetzkAekomAVuPvEynr3edeRtlCzioU6ut8MVGg",
-       "ios": 1573540630
+       "ic": "YMAxgUXNIaaEsN3lo1p-4Gv0f8yLyd6o7RCE7rAVd3W-EGVAzetzkAekomAVuPvEynr3edeRtlCzioU6ut8MVGg"
       }
      ],
      "ll": [
@@ -128185,7 +128076,6 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://www.indiatvnews.com/uttar-pradesh/lucknow-metro-launches-qr-based-ticketing-system-know-how-it-works-and-other-details-2026-02-16-1030520",
        "ic": "2dAROTVItU67plcgK5SdDw7ctwhq_un_Hnvr4zC8SFh7IGns-EwxFJ8-q0cD-C6otXhTfHmwz7ptI9agmMGo6WY",
-       "ios": 6758917762,
        "pn": [
         "*"
        ]
@@ -128275,7 +128165,6 @@
        "note": "Ein QR Ticket für Metro, Vorortzüge und Busse",
        "src": "https://www.theweek.in/wire-updates/national/2025/10/08/bes22-mh-app-mumbai-one.html",
        "ic": "8m91iufmv2kDRrj0L26Q2LDzN1jQBz2NcnNdMc1QhG8MkAyMPxQ1b-GXnxkZLWcKe5JELqbBApETGsSBaNHZuDU",
-       "ios": 6478221525,
        "pn": [
         "*"
        ]
@@ -128393,7 +128282,6 @@
        "req": "Anmeldung per OTP, meist indische Nummer nötig",
        "src": "https://www.punemetrorail.org/download/Maha-Metros-Pune-Metro-Mobile-App-For-Seamless-Travel-And-Contactless-Ticketing.pdf",
        "ic": "iKBrE2GeAQmrIEm6hQTXc26v9HBS7sRw2t-T_5qCg10sOGcC26OUvuZVJE80mUtozDU8AhR54lndeY67TdPh",
-       "ios": 1571012648,
        "pn": [
         "*"
        ]
@@ -128683,7 +128571,6 @@
      "ess": true,
      "src": "https://www.bento.travel/apps/sri-lanka-railways",
      "ic": "Dnq-pRKSuKdQA8mT5iqYZxTwUfnLWnSh0tvEQLOPP9TchY1bRZUMfW82HYqZ4Xjlq7BdcQB-UoeNvstyIV90Xw",
-     "ios": 6744923512,
      "pn": [
       "*"
      ]
@@ -128782,7 +128669,6 @@
      "pkg": "lk.bhasha.helago.passenger",
      "note": "Fahrdienst, bei dem Fahrer Preisangebote abgeben",
      "src": "https://play.google.com/store/apps/details?id=lk.bhasha.helago.passenger",
-     "ios": 6755774618,
      "ic": "VA-C8VteIFHnxp5-JQJcpCTvzsyYQRI58pKi9GZFhxmiea07ZFIrQMWwnZ5if-ujpN7YZR0X8m17RDKtK-c8Sw"
     },
     {
@@ -130249,7 +130135,6 @@
      "src": "https://www.justaiwantour.com/riding-scooter-in-taiwan/",
      "pkg": "com.gogoro.goshare",
      "ic": "mk2avLY2XbsSEQv5Fq0emA90jhvtLTejwQ1OUki4U_15uLx9i-JLOA2mdX3e_PjLtEsOiYZfr5lzBmWDiYp1",
-     "ios": 1441601829,
      "pn": [
       "*"
      ]
@@ -130378,7 +130263,6 @@
      "req": "Taiwanische Nummer und Konto nötig",
      "src": "https://play.google.com/store/apps/details?id=com.linepaytw.upay",
      "ic": "OcTUI09EckyEnw62agQuA5SL27ITi5E5MXdfQSTH5T_06cqxDMZmr97TTeMrBAcdPW4oDc1DorW61p4bN5Bj",
-     "ios": 1563230455,
      "pn": [
       "*"
      ]
@@ -130502,7 +130386,6 @@
      "url": "https://play.google.com/store/apps/details?id=com.alfred.parkinglot&hl=en&gl=TW",
      "src": "https://play.google.com/store/apps/details?id=com.alfred.parkinglot&hl=en&gl=TW",
      "ic": "YrHqjLjzkLW-34__QB6I0BXSHo9vLaA7wuAEd3R32t4tfiUmmr6p5M-EXW89IABNFaaDy38QOsknxYyvg7K9",
-     "ios": 994821169,
      "pn": [
       "AL",
       "AT",
@@ -130611,7 +130494,6 @@
      "url": "https://play.google.com/store/apps/details?id=tw.com.park24.parkingapp&hl=en&gl=TW",
      "src": "https://play.google.com/store/apps/details?id=tw.com.park24.parkingapp&hl=en&gl=TW",
      "ic": "kdTuTVxE6kPj4dMWFlLGCdY_aM9ks1fLxqo4HUYL8LXR7VX5sCmbW4iXGhizItRGG3IkCeYlxCXKR1k5_jaq",
-     "ios": 6738642067,
      "pn": [
       "*"
      ]
@@ -130664,7 +130546,6 @@
      "req": "Taiwanisches Bankkonto nötig",
      "src": "https://play.google.com/store/apps/details?id=tw.com.twmp.twhcewallet&hl=en&gl=TW",
      "ic": "P03srXBIxxAkVqGCWMOgNP388-OwRXU0PzXbR5cZgsOWX334viMDUdGYoMDh5D9y4zEoFxB6t10Twe4Nj7Oq",
-     "ios": 1375232040,
      "pn": [
       "*"
      ]
@@ -131059,7 +130940,6 @@
        "url": "https://play.google.com/store/apps/details?id=com.bitcontrol.wujiangshipticket&hl=en&gl=TW",
        "src": "https://play.google.com/store/apps/details?id=com.bitcontrol.wujiangshipticket&hl=en&gl=TW",
        "ic": "thNfP7gZmRSd4pancXXmBlEb7eMWROat0kva8kRTMXzdHxjQ8t0Hqfjkth_868TGyT_KccyepSpiZsIZAU1W",
-       "ios": 6468900269,
        "pn": [
         "*"
        ]
@@ -137069,8 +136949,7 @@
      "use": "limited",
      "req": "Lokale Nummer empfohlen",
      "src": "https://www.nyasatimes.com/?p=152448",
-     "ic": "wG8h3ZgSKu3xdKMvw51DM8M9jel1gQ2GsfVzqCzMnis3TTGt9GZATOmmbTKgt0dkvrr3c-nkT_dEcHVDD5VASA",
-     "ios": 6764668342
+     "ic": "wG8h3ZgSKu3xdKMvw51DM8M9jel1gQ2GsfVzqCzMnis3TTGt9GZATOmmbTKgt0dkvrr3c-nkT_dEcHVDD5VASA"
     },
     {
      "name": "DCCMS Wetterdienst",
@@ -137423,8 +137302,7 @@
      "cat": "rail",
      "note": "Fähre nach Saint Martin, Buchung über die Website",
      "ess": true,
-     "src": "https://www.saintbarth-tourisme.com/travel",
-     "ios": 6467978038
+     "src": "https://www.saintbarth-tourisme.com/travel"
     },
     {
      "name": "Great Bay Express",
@@ -138872,7 +138750,6 @@
        "src": "https://www.telemetro.com/nacionales/nueva-aplicacion-a2-20-consulta-el-saldo-y-recarga-tu-tarjeta-del-metro-y-metrobus-n6091339",
        "pkg": "com.tarjetametrobus.app.a2_20",
        "ic": "IVkdyotSvHOJ9kWfPsD-9A9bawk4hy0kKIooldIoZfMpiNacuYgyz6EDBD6BWm2vW5ZpoVUV4CbUSWjy_qKb",
-       "ios": 1576223353,
        "pn": [
         "*"
        ]
@@ -141660,8 +141537,7 @@
      "pkg": "com.tenbis.tbapp",
      "note": "Große israelische Lieferapp, Firmenzuschüsse nicht für Gäste",
      "src": "https://www.bento.travel/israel/food-delivery",
-     "ic": "Nz57qMMWuX-OXhVYKR6xi0ekUWpGQUYrVxPBzaoLtspvmM6xS3bCWW2cQSMWO7s5REI8Zfx5NQ3Zo3HyT99fYg",
-     "ios": 6449245464
+     "ic": "Nz57qMMWuX-OXhVYKR6xi0ekUWpGQUYrVxPBzaoLtspvmM6xS3bCWW2cQSMWO7s5REI8Zfx5NQ3Zo3HyT99fYg"
     },
     {
      "name": "Mishloha",
@@ -141850,7 +141726,6 @@
      "src": "https://play.google.com/store/apps/details?id=com.payboxapp&hl=en",
      "pkg": "com.payboxapp",
      "ic": "6XVOiwqZT3MY0SfcOF9-pF4pJwe-xO6GxxvkbaatFiOqWbo4Q3xWv3faWW-YEOD8a9TZ8CmovrI9hHV3PvB59A",
-     "ios": 895491053,
      "pn": [
       "US"
      ]
@@ -141948,7 +141823,6 @@
      "note": "Schnelle Lebensmittellieferung in Städten",
      "src": "https://play.google.com/store/apps/details?id=com.yandex.yangodeli",
      "ic": "B_eN5PWHe75pNj2SjTeF5zL_yfgIaylfaTh2cSz-5Q4s0i64IiJK-0UYkkeV6DPjTUHZo3KgGsSTk6dxSR_rElI",
-     "ios": 1538123744,
      "pn": [
       "*"
      ]
@@ -142135,8 +142009,7 @@
      "pkg": "il.org.osm.israelhiking",
      "note": "Offline Wanderkarte für ganz Israel",
      "src": "https://play.google.com/store/apps/details?id=il.org.osm.israelhiking",
-     "ic": "qTNU621DX0G8vGS_aaWyJ_it8eptr7y_7tFr_wuLRcAUDmifbQYRxfGs9AjPxB6KjDIpu2I_TJTeETLiyOQn",
-     "ios": 1451300509
+     "ic": "qTNU621DX0G8vGS_aaWyJ_it8eptr7y_7tFr_wuLRcAUDmifbQYRxfGs9AjPxB6KjDIpu2I_TJTeETLiyOQn"
     },
     {
      "name": "Isrotel",
@@ -143302,17 +143175,6 @@
      "src": "https://www.bento.travel/qatar/payments"
     },
     {
-     "name": "QNB Pay Wallet",
-     "cat": "payment",
-     "note": "Digitale Geldbörse der QNB",
-     "use": "limited",
-     "req": "Katarische Nummer von Ooredoo oder Vodafone, Reisepass und Besuchervisum nötig, Identitätsprüfung",
-     "src": "https://www.bento.travel/qatar/payments",
-     "pkg": "com.qnb.digitalpay.consumer",
-     "ic": "WcAT2aQl5eI-DOoEJm1RSV_neOoquCxHsimdiZ2nqOWO-YE3mH-cNzwb6OlBjkeFgAnmTD3oX458Lq7-VzlPdw",
-     "ios": 1621014635
-    },
-    {
      "name": "Ooredoo Money",
      "cat": "payment",
      "note": "Lokales Mobile Money für Rechnungen und Überweisungen",
@@ -144322,7 +144184,6 @@
      "note": "Treueprogramm der Othaim Supermärkte",
      "src": "https://play.google.com/store/apps/details?id=com.othaim.Iktissab",
      "ic": "SwSUPQham9zYxapAybZkjVaLUv_ka6pR8kmqHjoFkfZ0HNg0ec2vebVkkxodMEyeedN-nwXHXo9vV4rECby5Bw",
-     "ios": 590381344,
      "pn": [
       "*"
      ]
@@ -145618,7 +145479,6 @@
      "note": "Fernbus Maputo nach Johannesburg und Pretoria",
      "url": "https://play.google.com/store/apps/details?id=za.co.intercape.app",
      "src": "https://www.intercape.co.za",
-     "ios": 6636494573,
      "ic": "Ee_wEj2vlz6on3VQj5LgEWxCCUMQ5i7XvO2CA_LUoS4yC_FIlf3B_06bqS6GMRYadMcOQRzHbTs7q75YS5kxbtY",
      "pn": [
       "*"
@@ -145997,7 +145857,6 @@
      "src": "https://www.standardbank.com.na/static_file/Namibia/Personal/pdfs/PayPulse%20Step-By-Step%20Guide.pdf",
      "pkg": "com.paypulse.mobipay",
      "ic": "GTb8SYDJoJUbUFekuTFyGCE_1k90zR2XHyva-wfC261KmFGV40pHumBBoSgA3ov8Pd85lVTsOkPfZlufezfVwKs",
-     "ios": 1344166607,
      "pn": [
       "*"
      ]
@@ -146092,7 +145951,6 @@
      "note": "Fernbus ab Windhoek nach Südafrika und Nachbarländer",
      "url": "https://play.google.com/store/apps/details?id=za.co.intercape.app",
      "src": "https://www.intercape.co.za",
-     "ios": 6636494573,
      "ic": "Ee_wEj2vlz6on3VQj5LgEWxCCUMQ5i7XvO2CA_LUoS4yC_FIlf3B_06bqS6GMRYadMcOQRzHbTs7q75YS5kxbtY",
      "pn": [
       "*"
@@ -148580,7 +148438,6 @@
      "src": "https://techpoint.africa/2023/12/18/opay-palmpay-enforce-bvn-nin/",
      "pkg": "com.transsnet.palmpay",
      "ic": "pT-RdPoKxq_JRizBJsS99SgrtF9qeQ4Oq3gyhl4TSmK6w7GI_7x2OC9pQOSGo52b1yWBOugQv4w27QDA8mhzZg",
-     "ios": 1479656820,
      "pn": [
       "AL",
       "AT",
@@ -148927,7 +148784,6 @@
      "pkg": "com.appcrunk.npf",
      "note": "Offizielle Notfall-App der Polizei mit Panikknopf",
      "src": "https://guardian.ng/news/police-upgrade-rescue-me-mobile-application/",
-     "ios": 1492796816,
      "ic": "0B7HxUGGL2QDa6NQ4lqml3OBO_EuXAeQWjuBzycPyzo6Pu5EqsKEgG-VNhR1z9BZfQFfA4vB63QAswycUq_KNg",
      "pn": [
       "*"
@@ -150083,8 +149939,7 @@
      "use": "limited",
      "req": "Physische Tap&Go-Karte nötig, Aufladen am Terminal oder bei Agenten",
      "src": "https://www.bento.travel/rwanda",
-     "ic": "BLlwqf_on2zQdsG7cRD9n3uNGGcL1vRrwnQnDGqw3J1cR496uCojI_I9wJCOgfXe4lm0JQy_caaCWSdkdzYOcOc",
-     "ios": 6746742179
+     "ic": "BLlwqf_on2zQdsG7cRD9n3uNGGcL1vRrwnQnDGqw3J1cR496uCojI_I9wJCOgfXe4lm0JQy_caaCWSdkdzYOcOc"
     },
     {
      "name": "RITCO",
@@ -157805,16 +157660,6 @@
      "pkg": "com.jetscooters",
      "ic": "agD1aLXYl-6v_n1rmnOWRP4Wwe8KQ2PedUvX-xvSe01twDcSQ6-yiMyr-DygzYnp67qdQFvHyPCzncwX_7G28A",
      "ios": 6747077366
-    },
-    {
-     "name": "Scroll",
-     "cat": "micro",
-     "note": "E-Scooter in Partnerschaft mit Bird",
-     "use": "limited",
-     "req": "Registrierung mit Telefonnummer oder E-Mail, Bankkarte und mindestens 20 GEL Guthaben",
-     "src": "https://madloba.info/en/blog/transport-in-georgia/guide-to-scooter-and-e-scooter-rentals-in-tbilisi-and-batumi-prices-tips-and-more",
-     "pkg": "eco.scroll",
-     "ic": "9dt3rVAeTy6nXsQdXlLbDEMQV0Dm-mElvTows19bn6hqlaU5lJb_VscqKb8wic5WKWcKLGHWebVQR10E-oml"
     },
     {
      "name": "Georgia Travel",
@@ -169062,8 +168907,7 @@
        "req": "Anmeldung nur per SMS, viele ausländische Nummern erhalten sie nicht; Wohnsitznachweis, Mindestalter 21 und 2 Jahre Fahrpraxis nötig",
        "src": "https://getmancar.com/blogs/eco-drive-carsharing-erevan",
        "pkg": "com.ecodriveplus.usuario",
-       "ic": "zaAyeImi990TSxE7rdkkf0DHSiN4LpqZ1RNhhpGqMT0z_Tadi-n66kUdmnsk175hOaYfe2gcCLR84LYFiWHJ",
-       "ios": 1670684418
+       "ic": "zaAyeImi990TSxE7rdkkf0DHSiN4LpqZ1RNhhpGqMT0z_Tadi-n66kUdmnsk175hOaYfe2gcCLR84LYFiWHJ"
       },
       {
        "name": "Zvartnots Airport",
@@ -174139,7 +173983,6 @@
      "pkg": "uz.wildberries.taxi.client",
      "note": "Taxi-Dienst von Wildberries in Belarus",
      "src": "https://play.google.com/store/apps/details?id=uz.wildberries.taxi.client",
-     "ios": 6755240054,
      "ic": "VEsfzCD-RTkKlZsLlooH7QCLtzZhkvvTsE8PIAS9h2XZM3JUiubPOQe2sr42Xh5TDWIDw2GbNvc9EVKfUaLwSQ",
      "pn": [
       "*"
@@ -186193,7 +186036,8 @@
      "url": "https://cafebazaar.ir/app/com.ghasedk24.ghasedak24train",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.ghasedk24.ghasedak24train"
+     "src": "https://cafebazaar.ir/app/com.ghasedk24.ghasedak24train",
+     "nostore": true
     },
     {
      "name": "MrBilit",
@@ -186203,7 +186047,8 @@
      "url": "https://cafebazaar.ir/app/com.mrbilit.app",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.mrbilit.app"
+     "src": "https://cafebazaar.ir/app/com.mrbilit.app",
+     "nostore": true
     },
     {
      "name": "Payaneh",
@@ -186224,7 +186069,8 @@
      "url": "https://cafebazaar.ir/app/ir.flytoday",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/ir.flytoday"
+     "src": "https://cafebazaar.ir/app/ir.flytoday",
+     "nostore": true
     },
     {
      "name": "Safarmarket",
@@ -186234,7 +186080,8 @@
      "url": "https://cafebazaar.ir/app/com.safarmarket.app",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.safarmarket.app"
+     "src": "https://cafebazaar.ir/app/com.safarmarket.app",
+     "nostore": true
     },
     {
      "name": "SnappMarket",
@@ -186244,7 +186091,8 @@
      "url": "https://cafebazaar.ir/app/com.snappmarket",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.snappmarket"
+     "src": "https://cafebazaar.ir/app/com.snappmarket",
+     "nostore": true
     },
     {
      "name": "Okala",
@@ -186254,7 +186102,8 @@
      "url": "https://cafebazaar.ir/app/com.okala",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.okala"
+     "src": "https://cafebazaar.ir/app/com.okala",
+     "nostore": true
     },
     {
      "name": "Jabama",
@@ -186284,7 +186133,8 @@
      "url": "https://cafebazaar.ir/app/com.pintapin.pintapin",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.pintapin.pintapin"
+     "src": "https://cafebazaar.ir/app/com.pintapin.pintapin",
+     "nostore": true
     },
     {
      "name": "Shab",
@@ -186304,7 +186154,8 @@
      "pkg": "ir.balad",
      "note": "Führende Karten- und Navi-App mit Verkehr (Cafe Bazaar)",
      "url": "https://cafebazaar.ir/app/ir.balad",
-     "src": "https://cafebazaar.ir/app/ir.balad"
+     "src": "https://cafebazaar.ir/app/ir.balad",
+     "nostore": true
     },
     {
      "name": "Digikala",
@@ -186314,7 +186165,8 @@
      "url": "https://cafebazaar.ir/app/com.digikala",
      "use": "no",
      "req": "iranische Bankkarte und Nummer nötig",
-     "src": "https://cafebazaar.ir/app/com.digikala"
+     "src": "https://cafebazaar.ir/app/com.digikala",
+     "nostore": true
     },
     {
      "name": "Ofogh Kourosh (OK Club)",
@@ -186324,7 +186176,8 @@
      "url": "https://cafebazaar.ir/app/com.golrang.ok",
      "use": "limited",
      "req": "iranische Handynummer nötig",
-     "src": "https://cafebazaar.ir/app/com.golrang.ok"
+     "src": "https://cafebazaar.ir/app/com.golrang.ok",
+     "nostore": true
     },
     {
      "name": "Avayar Iran Audio Guide",
@@ -186342,7 +186195,8 @@
      "url": "https://cafebazaar.ir/app/app.rbmain.a",
      "use": "limited",
      "req": "iranische Handynummer nötig",
-     "src": "https://cafebazaar.ir/app/app.rbmain.a"
+     "src": "https://cafebazaar.ir/app/app.rbmain.a",
+     "nostore": true
     },
     {
      "name": "Eitaa",
@@ -186352,7 +186206,8 @@
      "url": "https://cafebazaar.ir/app/ir.eitaa.messenger",
      "use": "limited",
      "req": "iranische Handynummer nötig",
-     "src": "https://cafebazaar.ir/app/ir.eitaa.messenger"
+     "src": "https://cafebazaar.ir/app/ir.eitaa.messenger",
+     "nostore": true
     },
     {
      "name": "Mah Card",
@@ -186380,7 +186235,8 @@
        "url": "https://cafebazaar.ir/app/ir.isfahan.app.twa",
        "use": "limited",
        "req": "iranische Handynummer nötig",
-       "src": "https://cafebazaar.ir/app/ir.isfahan.app.twa"
+       "src": "https://cafebazaar.ir/app/ir.isfahan.app.twa",
+       "nostore": true
       }
      ]
     },
@@ -186398,7 +186254,8 @@
        "url": "https://cafebazaar.ir/app/shahreman.mashhad.app",
        "use": "no",
        "req": "iranische Bankkarte und Nummer nötig",
-       "src": "https://cafebazaar.ir/app/shahreman.mashhad.app"
+       "src": "https://cafebazaar.ir/app/shahreman.mashhad.app",
+       "nostore": true
       }
      ],
      "ll": [
@@ -186420,7 +186277,8 @@
        "url": "https://cafebazaar.ir/app/ir.shiraz.sarv",
        "use": "no",
        "req": "iranische Bankkarte und Nummer nötig",
-       "src": "https://cafebazaar.ir/app/ir.shiraz.sarv"
+       "src": "https://cafebazaar.ir/app/ir.shiraz.sarv",
+       "nostore": true
       }
      ],
      "ll": [
@@ -186453,7 +186311,8 @@
        "url": "https://cafebazaar.ir/app/gov.shahrzad",
        "use": "no",
        "req": "iranische Bankkarte und Nummer nötig",
-       "src": "https://cafebazaar.ir/app/gov.shahrzad"
+       "src": "https://cafebazaar.ir/app/gov.shahrzad",
+       "nostore": true
       }
      ],
      "ll": [
@@ -186921,7 +186780,6 @@
      "note": "Zug und Flugtickets innerhalb Kasachstans",
      "src": "https://play.google.com/store/apps/details?id=kz.tickets.avia",
      "ic": "C9xPsPhOvrTV1Tx5mwqjJtpW1cY1PKJH-PpBi0vwRjXshIDxwNY2WBmArZfBs58gAJphQ7070nSoSyxxmyio",
-     "ios": 1143123304,
      "pn": [
       "*"
      ]
@@ -187412,7 +187270,6 @@
        "note": "Städtisches Parken Astana des Verkehrszentrums",
        "src": "https://play.google.com/store/apps/details?id=kz.uims.parking.mobile",
        "ic": "SrsDn8VLPZKGE_6mjgVhwv_eHBX2a3ypCSeGqsKE8HiVaYDvEMivrojhcf2X-o6tIy7iA8WdqPWleayh2wRL",
-       "ios": 6792999765,
        "pn": [
         "*"
        ]
@@ -192391,16 +192248,6 @@
      ],
      "apps": [
       {
-       "name": "Electro Taxi",
-       "cat": "taxi",
-       "pkg": "com.vega.electro",
-       "note": "Elektrotaxis in Damaskus, auch Überlandfahrten",
-       "use": "no",
-       "req": "Syrische Telefonnummer nötig, Zahlung bar",
-       "src": "https://discoversyria.store/en/travel-guide/?c=taxi_ride",
-       "ic": "7zVYYwJz_8N4zcXq-lG1epY-axOFmJpCLFz5EWM0fdR6vE5St56JJWX4Nd4ucVrh-He040kdOf3q30k8_e196g"
-      },
-      {
        "name": "My Syria",
        "cat": "tourism",
        "note": "Hotels, Mietwagen und Erlebnisse buchen, Karten möglich",
@@ -194007,7 +193854,6 @@
      "req": "Nur Zahlung per hinterlegter Karte, ausländische Karten unklar",
      "src": "https://www.bento.travel/uzbekistan/ride-hailing",
      "ic": "VEsfzCD-RTkKlZsLlooH7QCLtzZhkvvTsE8PIAS9h2XZM3JUiubPOQe2sr42Xh5TDWIDw2GbNvc9EVKfUaLwSQ",
-     "ios": 6755240054,
      "pn": [
       "*"
      ]
@@ -194252,11 +194098,11 @@
     },
     {
      "name": "Yandex Go Scooter",
-     "cat": "taxi",
-     "note": "Wichtigste Taxi-App, auch in vielen Regionalstädten",
+     "cat": "micro",
+     "note": "E-Scooter in Samarkand und Buchara über die Yandex-Go-App",
      "use": "limited",
-     "req": "SMS-Code an ausländische Nummer scheitert teils, Barzahlung möglich",
-     "src": "https://www.bento.travel/uzbekistan/ride-hailing",
+     "req": "Ab 18 Jahren, Konto in Yandex Go nötig",
+     "src": "https://www.uzdaily.uz/en/yandex-uzbekistan-launches-e-scooter-rental-service-in-samarkand-and-bukhara/",
      "pkg": "ru.yandex.taxi",
      "ic": "cAO85g8yzIS2Q-lOYHEJMaJWzGCMaFhmYOoPicsEjR0uCJrKzYrwAk_ZjsK7jxgDse0elB6UZ289gJq-A6wj-g",
      "ess": true,
