@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 08:37",
+ "version": "2026-11-30 11:41",
  "categories": [
   {
    "id": "entry",
@@ -59023,9 +59023,46 @@
      "src": "https://play.google.com/store/apps/details?id=com.mcbsy.juice",
      "ic": "K3c_Tc4l7nE1a_YfhGp9Icx0rri-jNbJD5maVQCQjRE1mBYo27hr1Naw69kEqashFzV3Z3mvrfFzbqLGeoAo",
      "ios": 1636618805
+    },
+    {
+     "name": "CWS MyCare",
+     "cat": "misc",
+     "pkg": "com.cwseychelles.selfservice",
+     "note": "Datenpakete für Cable & Wireless SIM kaufen",
+     "use": "limited",
+     "req": "nur mit Seychellen-SIM von CWS",
+     "src": "https://play.google.com/store/apps/details?id=com.cwseychelles.selfservice"
+    },
+    {
+     "name": "My Airtel",
+     "cat": "misc",
+     "pkg": "com.airtel.africa.selfcare",
+     "note": "Guthaben und Datenpakete für Airtel Seychellen",
+     "use": "limited",
+     "req": "nur mit Seychellen-SIM von Airtel",
+     "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare",
+     "ios": 1462268018,
+     "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Praslin",
+     "match": [
+      "Praslin"
+     ],
+     "apps": [
+      {
+       "name": "SPTC",
+       "cat": "transit",
+       "pkg": "sg.emsystem.eM_USR_Android_SPTC",
+       "note": "Staatsbusse auch auf Praslin, Fahrkarte und Guthaben",
+       "src": "https://play.google.com/store/apps/details?id=sg.emsystem.eM_USR_Android_SPTC",
+       "ios": 1524913069
+      }
+     ]
+    }
+   ],
    "note": "Vor Abflug die Travel Authorisation über seychelles.govtas.com oder die E-Border-App beantragen; Uber und Bolt gibt es nicht.",
    "src": "https://www.auswaertiges-amt.de/de/service/laender/seychellen-node/seychellensicherheit-226912",
    "lgbtq_note": "Homosexuelle Handlungen sind auf den Seychellen nicht strafbar.",
@@ -75458,6 +75495,31 @@
      "url": "https://www.auswaertiges-amt.de/de/service/laender/mikronesien-node/mikronesiensicherheit/220678",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/service/laender/mikronesien-node/mikronesiensicherheit/220678"
+    },
+    {
+     "name": "Disaster Alert",
+     "cat": "safety",
+     "pkg": "disasterAlert.PDC",
+     "note": "Warnungen des Pacific Disaster Center",
+     "url": "https://play.google.com/store/apps/details?id=disasterAlert.PDC",
+     "src": "https://play.google.com/store/apps/details?id=disasterAlert.PDC"
+    },
+    {
+     "name": "Pacific Tides",
+     "cat": "safety",
+     "pkg": "com.anujdivesh.PacificTides",
+     "note": "Gezeiten für Pazifikinseln, gut zum Tauchen",
+     "url": "https://play.google.com/store/apps/details?id=com.anujdivesh.PacificTides",
+     "src": "https://play.google.com/store/apps/details?id=com.anujdivesh.PacificTides"
+    },
+    {
+     "name": "MAPS.ME",
+     "cat": "maps",
+     "pkg": "com.mapswithme.maps.pro",
+     "note": "Offlinekarten für die Inseln",
+     "url": "https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro",
+     "src": "https://www.milehacker.com/travel/micronesia/pohnpei/pohnpei-travel-resources-apps-maps-emergency-conta/",
+     "ic": "5hxv4Qjfr3i_vZW3Ex9Slvv56U7IgksXjnMFnprTMAJ_BFu_zCUKzUUPlsMuRqRsVItqXlye9Kt1K1QG1Rhmvw"
     }
    ],
    "cities": [
@@ -81753,6 +81815,15 @@
      "url": "https://evisa.td/",
      "nostore": true,
      "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774"
+    },
+    {
+     "name": "Sicher Reisen",
+     "cat": "safety",
+     "pkg": "com.aa_app.ui",
+     "note": "Reisewarnungen des Auswärtigen Amts, Teilreisewarnung",
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+     "ios": 582341229,
+     "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
     }
    ],
    "cities": [
@@ -86819,6 +86890,52 @@
      "url": "https://www.frs-express.com/",
      "nostore": true,
      "src": "https://www.frs-express.com/"
+    },
+    {
+     "name": "American Airlines",
+     "cat": "flights",
+     "pkg": "com.aa.android",
+     "note": "Direktflüge Miami nach Dominica",
+     "url": "https://play.google.com/store/apps/details?id=com.aa.android",
+     "src": "https://discoverdominica.com/en/airlines",
+     "ios": 382698565,
+     "ic": "wsBp-T8M8injiMCa2ZCbG2s3Q_xSa4mPommV0e0_OPsv2CSx4PxK6AYh1-aa_fa8wg2b9zdKssnpMYG8aMwf"
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Flüge in der Karibik, auch nach Dominica",
+     "url": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app",
+     "src": "https://flights.caribbean-airlines.com/en/flights-to-dominica",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
+    },
+    {
+     "name": "Liat Air",
+     "cat": "flights",
+     "pkg": "com.hititcs.liat20",
+     "note": "Inselflüge über Antigua und Barbados",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.liat20",
+     "src": "https://www.flightconnections.com/flights-to-dominica-dm",
+     "ios": 6760295434,
+     "ic": "Bj_MOJ45wdmWDlEWJVPVHgOZkLlpoXx59PjTPgKarqOQ8sCziUeNPGA4uziI5J2pp01A9JK--pqSx4rAmu5Y"
+    },
+    {
+     "name": "Contour Airlines",
+     "cat": "flights",
+     "pkg": "com.hitit.contourair",
+     "note": "Direktflüge Trinidad nach Dominica seit Okt. 2026",
+     "url": "https://play.google.com/store/apps/details?id=com.hitit.contourair",
+     "src": "https://www.caribbeannationalweekly.com/posts/contour-airlines-to-launch-direct-dominica-trinidad-flights-in-october"
+    },
+    {
+     "name": "KFC Dominica",
+     "cat": "delivery",
+     "pkg": "com.kfc.dominica",
+     "note": "Bestellen zum Abholen oder Liefern",
+     "url": "https://play.google.com/store/apps/details?id=com.kfc.dominica",
+     "src": "https://play.google.com/store/apps/details?id=com.kfc.dominica"
     }
    ],
    "cities": [],
@@ -87108,6 +87225,36 @@
      "url": "https://www.puregrenada.com/",
      "nostore": true,
      "src": "https://www.puregrenada.com/"
+    },
+    {
+     "name": "Grenada Lime & Dine",
+     "cat": "tourism",
+     "pkg": "com.grenada.limedine",
+     "note": "Restaurants, Bars und Ausflüge auf Grenada und Carriacou",
+     "src": "https://play.google.com/store/apps/details?id=com.grenada.limedine"
+    },
+    {
+     "name": "Real Value IGA",
+     "cat": "shopping",
+     "pkg": "io.localexpress.realvalueiga",
+     "note": "Größter Supermarkt Grenadas, Onlineshop und Angebote",
+     "src": "https://play.google.com/store/apps/details?id=io.localexpress.realvalueiga"
+    },
+    {
+     "name": "RentMe GD",
+     "cat": "carshare",
+     "pkg": "com.rentmegd",
+     "note": "Privat-Mietwagen auf Grenada buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.rentmegd"
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Flüge ab Grenada nach Trinidad, Barbados und USA",
+     "src": "https://www.caribbean-airlines.com",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
     }
    ],
    "cities": [],
@@ -97029,9 +97176,103 @@
      "url": "https://copeco.gob.hn",
      "nostore": true,
      "src": "https://www.laprensa.hn/honduras/alertas-hn-sistema-alerta-emergencias-celulares-HE32144210"
+    },
+    {
+     "name": "Bip Bip",
+     "cat": "delivery",
+     "pkg": "hn.cit.gccustomerapp",
+     "note": "Essenslieferung großer Restaurantketten",
+     "src": "https://play.google.com/store/apps/details?id=hn.cit.gccustomerapp"
+    },
+    {
+     "name": "Yuuju",
+     "cat": "delivery",
+     "pkg": "com.yuuju.intur.albatros",
+     "note": "Lieferung von Essen und Getränken",
+     "src": "https://play.google.com/store/apps/details?id=com.yuuju.intur.albatros"
+    },
+    {
+     "name": "911 Conecta",
+     "cat": "safety",
+     "pkg": "com.torostudio.conecta911",
+     "note": "Offizielle Notruf App des Systems 911",
+     "src": "https://play.google.com/store/apps/details?id=com.torostudio.conecta911"
+    },
+    {
+     "name": "CM Airlines",
+     "cat": "flights",
+     "pkg": "com.cmairlines.app",
+     "note": "Honduranische Fluglinie, Inlandsflüge nach Roatán",
+     "src": "https://play.google.com/store/apps/details?id=com.cmairlines.app"
+    },
+    {
+     "name": "Copa Airlines",
+     "cat": "flights",
+     "pkg": "com.mttnow.android.copa.production",
+     "note": "Wichtigste Verbindung über Panama",
+     "src": "https://play.google.com/store/apps/details?id=com.mttnow.android.copa.production",
+     "ic": "rwgZCR1m_lRU_R1MHkG1IA7lwqVAiyLJ5KhDimXcODwugUAKNOUXtSVyUPOcaI0MN4EFdwY7nobi5feXAYurXQ"
+    },
+    {
+     "name": "Avianca",
+     "cat": "flights",
+     "pkg": "areamovil.aviancataca",
+     "note": "Viele Flüge über San Salvador",
+     "src": "https://play.google.com/store/apps/details?id=areamovil.aviancataca",
+     "ic": "2qLwxi8EJ9qwDFjVQrSWjFo5gSAbRFgcm_65AatToV9aqqYCAkDmxpw9gqD6w8Z1RqTxnhcT0nde86cWtlbHaQ"
+    },
+    {
+     "name": "Walmart Centroamérica",
+     "cat": "shopping",
+     "pkg": "com.walmart.cam.walmart",
+     "note": "Walmart, Paiz und Despensa Familiar",
+     "src": "https://play.google.com/store/apps/details?id=com.walmart.cam.walmart",
+     "ios": 6502963335,
+     "ic": "OszbOMjoQw73HjpKWQdFUebO3lbAIbuGs6i8wp89JU3a8QI4uDF0r6rmTgDDO7Adk3OiAoRBwwvHZe5tyM0GMA"
+    },
+    {
+     "name": "Farmacias Kielsa",
+     "cat": "shopping",
+     "pkg": "com.kielsaecommerce",
+     "note": "Größte Apothekenkette des Landes",
+     "src": "https://play.google.com/store/apps/details?id=com.kielsaecommerce"
+    },
+    {
+     "name": "PriceSmart",
+     "cat": "shopping",
+     "pkg": "com.pricesmart.psmtmobileapp",
+     "note": "Großmarkt mit Filialen in Tegucigalpa und SPS",
+     "use": "limited",
+     "req": "Mitgliedschaft nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.pricesmart.psmtmobileapp",
+     "ios": 1488023959,
+     "ic": "o1dtpN5Jr1oHIqTacc0iWGlMaw7kNhB8aWxbMlNw5QfD5s2q7AFWUKjz9f3aaipcE5_thIt-4AH83fuvstp9PQ"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Roatan",
+     "match": [
+      "Roatan"
+     ],
+     "apps": [
+      {
+       "name": "Roatan Runner",
+       "cat": "delivery",
+       "pkg": "com.customer.roatanrunner",
+       "note": "Liefer- und Bestellapp auf Roatán",
+       "src": "https://play.google.com/store/apps/details?id=com.customer.roatanrunner"
+      },
+      {
+       "name": "Bay Islands Car Share",
+       "cat": "carshare",
+       "pkg": "com.bicsapp",
+       "note": "Carsharing auf den Bay Islands",
+       "src": "https://play.google.com/store/apps/details?id=com.bicsapp"
+      }
+     ]
+    }
+   ],
    "note": "Taxis nicht am Straßenrand heranwinken, Radiotaxis bevorzugen und bei Flugreisen die digitale Zollerklärung ausfüllen.",
    "src": "https://www.auswaertiges-amt.de/de/service/laender/honduras-node/hondurassicherheit-221078",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind seit 1899 legal, die Verfassung verbietet aber die gleichgeschlechtliche Ehe und Gewalt gegen LGBTQ+ Menschen ist häufig.",
@@ -104154,6 +104395,24 @@
      "pkg": "com.ecocash.ecocashapp",
      "ic": "gJHvfCett0JvmugojIwQYDyAMI-Y1qzZc2pihW_nYVq34Gygc2DHpOs0HCPLfkwAwZzXRq5C_ayBPHn9HGvyrvg",
      "ios": 6476985469
+    },
+    {
+     "name": "FlyAirlink",
+     "cat": "flights",
+     "pkg": "com.flyairlink.airlink4z",
+     "note": "Einzige Linienflüge Johannesburg nach Maseru",
+     "src": "https://www.flyairlink.com",
+     "ios": 1542740232,
+     "ic": "uX1_fdozUSd-rv61K9flDUSOwUsKF-tN35Ax4sYrS7tNAdVvLQny9jx7zCrOe3Vo7N3W7DWr_ccTflqE01dV"
+    },
+    {
+     "name": "Econet App Lesotho",
+     "cat": "misc",
+     "pkg": "com.econet.applesotho",
+     "note": "Guthaben und Datenpakete für Econet-SIM verwalten",
+     "use": "limited",
+     "req": "nur mit lesothischer Econet-SIM",
+     "src": "https://play.google.com/store/apps/details?id=com.econet.applesotho"
     }
    ],
    "cities": [
@@ -104191,6 +104450,13 @@
        "src": "https://www.europcar.co.uk/en-gb/stations/lesotho/maseru-moshoeshoe-airport",
        "ic": "9rJRiA1bqOMhRRwKha_0HVxATK7l3MNsJkRfm1myYWE5yZYnHl9_Te376VPEpUxu8wsd9pm_A7rGXD2BbNoU6A",
        "ios": 6476929609
+      },
+      {
+       "name": "KFC Lesotho",
+       "cat": "delivery",
+       "pkg": "com.kfc.lesotho",
+       "note": "KFC bestellen und abholen oder liefern lassen",
+       "src": "https://play.google.com/store/apps/details?id=com.kfc.lesotho"
       }
      ],
      "ll": [
@@ -107770,6 +108036,65 @@
      "note": "Taxi auf St. Barth buchen, Preis vorab",
      "src": "https://play.google.com/store/apps/details?id=com.needtaxi.stbarth",
      "ic": "7K3wzY-lfCUHVLGwv3Vn_5o-bvrmAAHoi99RzASKrk3uTQJUxKVZid5euu0KnZzjUeMFJUDh7kvS88teJPq_"
+    },
+    {
+     "name": "Saint-Barthélemy",
+     "cat": "tourism",
+     "pkg": "fr.neocity.saintbarthelemy",
+     "note": "App der Collectivité: News, Alarme, Infos für Gäste",
+     "src": "https://play.google.com/store/apps/details?id=fr.neocity.saintbarthelemy"
+    },
+    {
+     "name": "My Tradewind",
+     "cat": "flights",
+     "pkg": "com.kal_soft.Tradewind",
+     "note": "Linienflüge nach St. Barth buchen",
+     "src": "https://www.tradewindaviation.com/"
+    },
+    {
+     "name": "Météo-France",
+     "cat": "safety",
+     "pkg": "fr.meteo",
+     "note": "Wetter und Vigilance Warnungen auch für St. Barth",
+     "src": "https://meteofrance.com/",
+     "ios": 376197239,
+     "ic": "Re6Wdbe1MxCFvLbSmtr-J202tk969QcSFkdO3hGiQMmda1bUYpZFiAo5qLBirs3eLpVPWMKa6uBNL0mxq-gNiA"
+    },
+    {
+     "name": "Avis",
+     "cat": "carshare",
+     "pkg": "com.avis.androidapp",
+     "note": "Mietwagen am Flughafen Saint-Jean",
+     "src": "https://www.avis.com/en/locations/lat/by/saint-jean/sbh",
+     "ios": 308342527,
+     "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw"
+    },
+    {
+     "name": "Hertz",
+     "cat": "carshare",
+     "pkg": "com.hertz.android.digital",
+     "note": "Mietwagenschalter im Flughafenterminal",
+     "src": "https://www.hertz.com/",
+     "ios": 352114300,
+     "ic": "QC8Af5GvLRvfBYc-XHkN6S6DJC_w7W8GgVN6elZMY8USWLFGcViNe37C7NgiQI5aBE8T2B-tiG_ocdNHIhn4"
+    },
+    {
+     "name": "Budget",
+     "cat": "carshare",
+     "pkg": "com.budget.androidapp",
+     "note": "Mietwagenschalter im Flughafenterminal",
+     "src": "https://www.budget.com/",
+     "ios": 6460258044,
+     "ic": "ZIsV13izTckN14wJjHmljofcILjhsYfgykMizNVwH4sFujjPXkseHLFcFrFTI6bkch-g4AFDsPvDyP7L3ljoNQ"
+    },
+    {
+     "name": "Enterprise",
+     "cat": "carshare",
+     "pkg": "com.ehi.enterprise.android",
+     "note": "Mietwagen am Flughafen SBH",
+     "src": "https://www.enterprise.com/en/car-rental-locations/bl/saint-barthelemy-airport-kr09.html",
+     "ios": 1020641417,
+     "ic": "K8Y64lfbDfgPM66izJL0WiNfbjYHATOGKhL5p94O-Ndnz90-76mx_R30AEz_klVvglsVNWFIHnvPyOmR5lzT"
     }
    ],
    "cities": [],
@@ -118147,6 +118472,50 @@
      "req": "Führerschein und Kreditkarte nötig",
      "src": "https://www.alamo.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt06.html",
      "ios": 1434891109
+    },
+    {
+     "name": "SIXT",
+     "cat": "carshare",
+     "pkg": "com.sixt.reservation",
+     "note": "Mietwagen mit Station am Flughafen SXM",
+     "src": "https://www.sixt.com/car-rental/sint-maarten/",
+     "ios": 295079411,
+     "ic": "dirhuxbXhFds-2TQEw51a2M66bDwtP_DdshPFk8yjNHYIy_AJF5oN3pZkG4kgF08wW2qRpucdWZAHg5cL9Mqmw"
+    },
+    {
+     "name": "Avis",
+     "cat": "carshare",
+     "pkg": "com.avis.androidapp",
+     "note": "Mietwagen am Flughafen Princess Juliana",
+     "src": "https://www.avis.com/",
+     "ios": 308342527,
+     "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw"
+    },
+    {
+     "name": "Hertz",
+     "cat": "carshare",
+     "pkg": "com.hertz.android.digital",
+     "note": "Mietwagen mit Abholung am Flughafen SXM",
+     "src": "https://www.hertz.com/",
+     "ios": 352114300,
+     "ic": "QC8Af5GvLRvfBYc-XHkN6S6DJC_w7W8GgVN6elZMY8USWLFGcViNe37C7NgiQI5aBE8T2B-tiG_ocdNHIhn4"
+    },
+    {
+     "name": "National",
+     "cat": "carshare",
+     "pkg": "com.ehi.national.mobile",
+     "note": "Mietwagenschalter am Flughafen SXM",
+     "src": "https://www.nationalcar.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt05.html",
+     "ios": 675304115,
+     "ic": "Xw_sKIBRj1DaTMcI48cgFTcci7il-y_oJA0cbPMRa-3pOjmH3LcFNS2m0ByTRUmdzX1In0ZsNcXQabo5TFN_"
+    },
+    {
+     "name": "Great Bay Express",
+     "cat": "rail",
+     "note": "Fähre Philipsburg nach St. Barth, Buchung online",
+     "url": "https://www.greatbayexpress.com/",
+     "nostore": true,
+     "src": "https://www.greatbayexpress.com/"
     }
    ],
    "cities": [],
@@ -142627,6 +142996,65 @@
      "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
      "ios": 319881193,
      "ic": "YVkgJlX5rQcEY3umoiPIPKrBhDF_DxjhtirMk4-sBzGDUTVxg3qXlADIU_C8JcUtMXx1Jrg0hcwMj6IAEdmK"
+    },
+    {
+     "name": "marKoub.ma",
+     "cat": "rail",
+     "pkg": "com.marKoub.app",
+     "note": "Busfahrkarten nach Laayoune und Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.marKoub.app",
+     "src": "https://www.markoub.ma/fr/bus/agadir-laayoune",
+     "ic": "ffPyuZ9f8_jh8riMsLUSqewDf4tYsmq8Bp8RpakDoYRl3tSioMteSKcGHIoaWRwSedDI_kOCeosfyVxj2UWgdg"
+    },
+    {
+     "name": "Royal Air Maroc",
+     "cat": "flights",
+     "pkg": "com.royalairmaroc.app",
+     "note": "Nationale Airline, fliegt Laayoune und Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.royalairmaroc.app",
+     "src": "https://www.flightsfrom.com/VIL",
+     "ios": 1302059210,
+     "ic": "SAmOMuadhKStiSCojPU74tWCAxadpybaFuABcIZeAW667PJ9dbYvBLhCYNoC8QuNeulEp5_lo6RJpZ98jcslJg"
+    },
+    {
+     "name": "Binter",
+     "cat": "flights",
+     "pkg": "com.bintercanarias.binterApp",
+     "note": "Flüge Gran Canaria nach Laayoune und Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.bintercanarias.binterApp",
+     "src": "https://roame.travel/flightmap/flights-to-vil",
+     "ios": 929074339,
+     "ic": "lSBc9MnhHyUoo60BIYFqG-09Ybgc0kubWWBJjaXnGZBjF8K3gcVFa-XOBAG7HcvoLOK_I5JbrNZZssTfHlyDVw"
+    },
+    {
+     "name": "Ryanair",
+     "cat": "flights",
+     "pkg": "com.ryanair.cheapflights",
+     "note": "Direktflüge Madrid nach Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.ryanair.cheapflights",
+     "src": "https://www.moroccoworldnews.com/2024/11/366332/ryanair-connects-dakhla-to-madrid-canary-islands-with-new-direct-routes",
+     "ios": 504270602,
+     "ic": "ME2bMGbY9qVfbWtfc5G-BWR7L_Hr_QuxmpTHI8TDO0VAAOAm8xWlhgI8rwK-sK_S5tOGAG9ZPOTerUQnfTZc"
+    },
+    {
+     "name": "Transavia",
+     "cat": "flights",
+     "pkg": "com.mttnow.droid.transavia",
+     "note": "Direktflüge Paris Orly nach Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.mttnow.droid.transavia",
+     "src": "https://roame.travel/flightmap/flights-to-vil",
+     "ios": 582302037,
+     "ic": "RMFBDgKz0v9dXy1xWnHidRlvjP1etA_ipGFcwdEwCB607UpP-X1nYZMPPqeaFPNryBeJBjatz3FbBNcRbyzEQg"
+    },
+    {
+     "name": "Marjane",
+     "cat": "shopping",
+     "pkg": "com.marjane.app",
+     "note": "Hypermärkte in Laayoune und Dakhla",
+     "url": "https://play.google.com/store/apps/details?id=com.marjane.app",
+     "src": "https://fr.le360.ma/economie/marjane-inaugure-son-45eme-hypermarche-a-dakhla_CZWQM7EBXRGS3PMC275ISBIGQE/",
+     "ios": 1479977535,
+     "ic": "0RkSQiqm1wu9zn0oz5PRv5gHW2unE695bss41nDEpwrsnx19jp5uDE67JVDdC8ZpdWpfhnKkTRie7fNPIh59YoI"
     }
    ],
    "cities": [
@@ -144322,6 +144750,22 @@
      "src": "https://weather.metoffice.gov.uk/forecast/gby1kb68z",
      "ios": 1068146838,
      "ic": "1eL1rADF42FSXiX2012HuLZvCb2uLHDwZ7EvgnYU9A67p0Qf973pRTnHTSW_pOE40HuCOVze-7EF9Wm_XXHC"
+    },
+    {
+     "name": "Coop Mobile Channel Islands",
+     "cat": "shopping",
+     "pkg": "coop.channelislands.mobile",
+     "note": "Coop Supermärkte der Kanalinseln, Angebote und Filialen",
+     "src": "https://www.channelislands.coop"
+    },
+    {
+     "name": "Waitrose & Partners",
+     "cat": "shopping",
+     "pkg": "com.waitrose.groceries",
+     "note": "Supermarkt mit Filialen auf Guernsey",
+     "src": "https://play.google.com/store/apps/details?id=com.waitrose.groceries",
+     "ios": 1346064128,
+     "ic": "oMHvakj4n3QHlXfVDAhEJWYNxcBWwg8v3y9bIzpDH7hZnAepn80ETVQpIiIPuv7KKQCuuVg_i3Q3Ve7riwuU2pQ"
     }
    ],
    "cities": [],
@@ -144943,6 +145387,31 @@
      "url": "https://www.gov.je/weather",
      "nostore": true,
      "src": "https://www.gov.je/News/2026/Pages/MovingWeatherWarnings.aspx"
+    },
+    {
+     "name": "Condor Ferries",
+     "cat": "rail",
+     "pkg": "com.condorferries.mobile",
+     "note": "Fähren nach Frankreich, England und Guernsey",
+     "src": "https://www.condorferries.co.uk",
+     "ios": 1451504867,
+     "ic": "TBn5q39-VmWMGD0HSYeFjNoKDLteDdGOsSit2OjbFKfINj-kYyEvwb06nzx1QFMn1qs1ru_w2zD1zCKaxvjFFw"
+    },
+    {
+     "name": "Coop Mobile Channel Islands",
+     "cat": "shopping",
+     "pkg": "coop.channelislands.mobile",
+     "note": "Coop Supermärkte der Kanalinseln, Angebote und Filialen",
+     "src": "https://www.channelislands.coop"
+    },
+    {
+     "name": "Waitrose & Partners",
+     "cat": "shopping",
+     "pkg": "com.waitrose.groceries",
+     "note": "Supermarkt mit Filialen auf Jersey",
+     "src": "https://play.google.com/store/apps/details?id=com.waitrose.groceries",
+     "ios": 1346064128,
+     "ic": "oMHvakj4n3QHlXfVDAhEJWYNxcBWwg8v3y9bIzpDH7hZnAepn80ETVQpIiIPuv7KKQCuuVg_i3Q3Ve7riwuU2pQ"
     }
    ],
    "cities": [],
