@@ -120,6 +120,48 @@
    "note": "Offizielle Wetter-App des Wetterdienstes Brunei",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.bdmd.bruneiweather"
+  },
+  {
+   "name": "Royal Brunei Airlines",
+   "cat": "flights",
+   "pkg": "com.amadeus.merci.bi",
+   "note": "Nationale Airline, Buchung und Check-in",
+   "use": "ok",
+   "src": "https://www.flyroyalbrunei.com"
+  },
+  {
+   "name": "iFlyBrunei",
+   "cat": "flights",
+   "pkg": "bn.gov.mincom.iflybrunei",
+   "note": "Offizielle App des Flughafens Brunei",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=bn.gov.mincom.iflybrunei"
+  },
+  {
+   "name": "Pocket",
+   "cat": "payment",
+   "pkg": "pocket.com.bn",
+   "note": "QR-Bezahlen mit hinterlegter Visa oder Mastercard",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=pocket.com.bn"
+  },
+  {
+   "name": "MyDST",
+   "cat": "misc",
+   "pkg": "com.dst.mydst",
+   "note": "Guthaben und Datenpakete beim Anbieter DST",
+   "use": "limited",
+   "req": "Nur mit SIM von DST",
+   "src": "https://www.dst.com.bn/mydst"
+  },
+  {
+   "name": "Progresif Care+",
+   "cat": "misc",
+   "pkg": "com.progresif.careplus",
+   "note": "Guthaben und Tarife beim Anbieter Progresif",
+   "use": "limited",
+   "req": "Nur mit SIM von Progresif",
+   "src": "https://progresif.com/careplus/"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 07:23",
+ "version": "2026-11-30 08:37",
  "categories": [
   {
    "id": "entry",
@@ -60547,6 +60547,54 @@
      "url": "https://www.visitantiguabarbuda.com",
      "nostore": true,
      "src": "https://www.visitantiguabarbuda.com"
+    },
+    {
+     "name": "Geotourist",
+     "cat": "tourism",
+     "pkg": "com.geotourist.geotourist",
+     "note": "Audiotouren zu historischen Orten, mit Tourismusbehörde",
+     "url": "https://play.google.com/store/apps/details?id=com.geotourist.geotourist",
+     "src": "https://www.caribbeannewsglobal.com/antigua-barbuda-tourism-authority-launches-app-to-help-cultural-explorers"
+    },
+    {
+     "name": "British Airways",
+     "cat": "flights",
+     "pkg": "com.ba.mobile",
+     "note": "Direktflüge London nach Antigua",
+     "url": "https://play.google.com/store/apps/details?id=com.ba.mobile",
+     "src": "https://play.google.com/store/apps/details?id=com.ba.mobile",
+     "ios": 284793089,
+     "ic": "3pgRRA6P2XXcmqaTiNBVi1Znc176FOr09rZChTdsqcQw-Qy9YDh0heJOUQeg5ri2yoGrbNFoGaZz6Daoc04WkQ"
+    },
+    {
+     "name": "Virgin Atlantic",
+     "cat": "flights",
+     "pkg": "com.virginatlantic.app",
+     "note": "Direktflüge London nach Antigua",
+     "url": "https://play.google.com/store/apps/details?id=com.virginatlantic.app",
+     "src": "https://play.google.com/store/apps/details?id=com.virginatlantic.app",
+     "ios": 6755313143,
+     "ic": "Zp4MS0HwivSwovGY6Lyv9i0xpbLcz-7xI6ZOLu8AFasats_GXF5KI_x3K6tjFZfWp_lraePif-qLZIXEZrFC"
+    },
+    {
+     "name": "American Airlines",
+     "cat": "flights",
+     "pkg": "com.aa.android",
+     "note": "Flüge aus den USA nach Antigua",
+     "url": "https://play.google.com/store/apps/details?id=com.aa.android",
+     "src": "https://play.google.com/store/apps/details?id=com.aa.android",
+     "ios": 382698565,
+     "ic": "wsBp-T8M8injiMCa2ZCbG2s3Q_xSa4mPommV0e0_OPsv2CSx4PxK6AYh1-aa_fa8wg2b9zdKssnpMYG8aMwf"
+    },
+    {
+     "name": "Caribbean Airlines",
+     "cat": "flights",
+     "pkg": "com.caribbeanairlines.app",
+     "note": "Regionalflüge in der Karibik ab Antigua",
+     "url": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app",
+     "src": "https://play.google.com/store/apps/details?id=com.caribbeanairlines.app",
+     "ios": 1469028823,
+     "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
     }
    ],
    "cities": [],
@@ -64861,6 +64909,15 @@
      "src": "https://www.auswaertiges-amt.de/de/service/laender/cookinseln-node/cookinselnsicherheit/226552",
      "ios": 582341229,
      "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
+    },
+    {
+     "name": "E-Moni",
+     "cat": "payment",
+     "pkg": "com.vodafone.emoni.wallet",
+     "note": "Handy Wallet von Vodafone Cook Islands",
+     "use": "limited",
+     "req": "Vodafone Cook Islands Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.vodafone.emoni.wallet"
     }
    ],
    "cities": [
@@ -69828,6 +69885,24 @@
      "url": "https://benintourisme.bj/",
      "nostore": true,
      "src": "https://benintourisme.bj/"
+    },
+    {
+     "name": "Moov Money BJ",
+     "cat": "payment",
+     "pkg": "com.digitalpayment.benin.customer",
+     "note": "Mobile Money von Moov Bénin",
+     "use": "limited",
+     "req": "Moov SIM aus Benin und Registrierung nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.digitalpayment.benin.customer"
+    },
+    {
+     "name": "Waa (Celtiis Cash)",
+     "cat": "payment",
+     "pkg": "bj.sbin.mobilemoney.customer",
+     "note": "Wallet von Celtiis für Zahlungen und Rechnungen",
+     "use": "limited",
+     "req": "Celtiis SIM aus Benin nötig",
+     "src": "https://play.google.com/store/apps/details?id=bj.sbin.mobilemoney.customer"
     }
    ],
    "cities": [
@@ -69868,6 +69943,13 @@
        "src": "https://apps.apple.com/bj/app/kangoo-benin-food-delivery/id6738387504",
        "ios": 6738387504,
        "ic": "qZZQ2DWUHZbcCMPsGHvwZF1WzJwcyIT1S13lAahgLjysDYK3150KRvT4Bu4IUP9DcdVoxDNwTGsuO3bnvJPfuQ"
+      },
+      {
+       "name": "BéninRestoo",
+       "cat": "delivery",
+       "pkg": "com.project.oneplace.beninrestoo",
+       "note": "Essen von Restaurants in Cotonou liefern lassen",
+       "src": "https://play.google.com/store/apps/details?id=com.project.oneplace.beninrestoo"
       }
      ],
      "ll": [
@@ -71570,6 +71652,15 @@
      "url": "https://www.igebu.bi/",
      "nostore": true,
      "src": "https://www.igebu.bi/"
+    },
+    {
+     "name": "LumiPAY",
+     "cat": "payment",
+     "pkg": "bi.lumitel.bepay",
+     "note": "Mobile Wallet von Lumitel zum bargeldlosen Bezahlen",
+     "use": "limited",
+     "req": "Lumitel SIM und Registrierung vor Ort nötig",
+     "src": "https://play.google.com/store/apps/details?id=bi.lumitel.bepay"
     }
    ],
    "cities": [
@@ -82476,9 +82567,43 @@
      "url": "https://makanaferryservice.com/",
      "nostore": true,
      "src": "https://www.sabatourism.com/getting-here"
+    },
+    {
+     "name": "miFlow (ex Topup Chippie)",
+     "cat": "misc",
+     "pkg": "com.chippie.topup",
+     "note": "Guthaben und Pakete bei Flow (ehem. Chippie)",
+     "use": "limited",
+     "req": "Nur mit SIM von Flow",
+     "src": "https://www.topupchippie.com/"
+    },
+    {
+     "name": "MyDigicel",
+     "cat": "misc",
+     "pkg": "com.digicel.selfcare.mobile",
+     "note": "Guthaben und Datenpakete bei Digicel",
+     "use": "limited",
+     "req": "Nur mit SIM von Digicel",
+     "src": "http://www.digicelgroup.com"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Kralendijk",
+     "match": [
+      "Kralendijk"
+     ],
+     "apps": [
+      {
+       "name": "Taxi Booker (bonaire-taxi.com)",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.container",
+       "note": "Taxi auf Bonaire buchen, Firma bonaire-taxi.com wählen",
+       "src": "https://bonaire-taxi.com"
+      }
+     ]
+    }
+   ],
    "note": "Einreise nur mit Reisepass, nicht mit Personalausweis; auf Bonaire die Visitor Entry Tax von 75 USD vorab online zahlen.",
    "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/niederlandesicherheit-211084",
    "lgbtq_note": "Laut Auswärtigem Amt gibt es keine Hinweise auf besondere Schwierigkeiten für LGBTQ+-Reisende und keine strafrechtlichen Einschränkungen.",
@@ -109315,6 +109440,22 @@
      "url": "https://www.visitsolomons.com.sb",
      "nostore": true,
      "src": "https://www.visitsolomons.com.sb"
+    },
+    {
+     "name": "SSH Shipping Schedule Hub",
+     "cat": "rail",
+     "pkg": "ssh.com.mobile.ferry",
+     "note": "Fährpläne aller Häfen, Wetter, von der Hafenbehörde",
+     "src": "https://play.google.com/store/apps/details?id=ssh.com.mobile.ferry"
+    },
+    {
+     "name": "Our Telekom",
+     "cat": "misc",
+     "pkg": "sb.com.ourtelekom.app",
+     "note": "Guthaben und Datenpakete für Our Telekom SIM",
+     "use": "limited",
+     "req": "Our Telekom SIM nötig",
+     "src": "https://play.google.com/store/apps/details?id=sb.com.ourtelekom.app"
     }
    ],
    "cities": [
@@ -109949,6 +110090,31 @@
      "pkg": "com.digicelpacific.selfcare.mobile",
      "ic": "k8o_Lky5cKzO-RzgviIBKDE02ymdU3CBYhjnFDrvdmGaLJlFkqADTKiIl1zR5LstSsMwhGR1rH3hmDPaONr9",
      "ios": 6745426520
+    },
+    {
+     "name": "Pineapple Samoa",
+     "cat": "micro",
+     "pkg": "pineapple.app",
+     "note": "Verleih von E-Scootern und E-Bikes in Samoa",
+     "src": "https://play.google.com/store/apps/details?id=pineapple.app"
+    },
+    {
+     "name": "My Vodafone Samoa",
+     "cat": "misc",
+     "pkg": "com.twinkle.MyVodafoneSamoa",
+     "note": "Guthaben und Datenpakete bei Vodafone Samoa",
+     "use": "limited",
+     "req": "Nur mit SIM von Vodafone Samoa",
+     "src": "https://vodafone.com.ws"
+    },
+    {
+     "name": "Fiji Airways",
+     "cat": "flights",
+     "pkg": "com.tvptdigital.fijiairways",
+     "note": "Wichtige Verbindung nach Apia über Nadi",
+     "src": "https://www.fijiairways.com/",
+     "ios": 1372740237,
+     "ic": "mWoPyufcoTNZ7xpwjV7vT5iLLQp6h38pAnfh0ZIwel40ZBKPuWwS_BI9X1c83QLcuJ9OXr1rfdaok-tC_6YKWA"
     }
    ],
    "cities": [],
@@ -114543,6 +114709,24 @@
      "pkg": "com.airaustral.uuapp",
      "ic": "Zf7tUuSdHJzv38--Sc9OCgvmloJhn8fjUBflfQFodmfBrFeTfS1XBzrY__oLNZi6wCCpJW4qyJkPlo_DwUcplQ",
      "ios": 1369158515
+    },
+    {
+     "name": "Bon'app Mayotte",
+     "cat": "delivery",
+     "pkg": "com.ewa976.BonApp",
+     "note": "Essen bei Restaurants auf Mayotte bestellen",
+     "url": "https://play.google.com/store/apps/details?id=com.ewa976.BonApp",
+     "src": "https://play.google.com/store/apps/details?id=com.ewa976.BonApp"
+    },
+    {
+     "name": "Météo-France",
+     "cat": "safety",
+     "pkg": "fr.meteo",
+     "note": "Wetter und Zyklonwarnungen, auch für Mayotte",
+     "url": "https://play.google.com/store/apps/details?id=fr.meteo",
+     "src": "https://meteofrance.com",
+     "ios": 376197239,
+     "ic": "Re6Wdbe1MxCFvLbSmtr-J202tk969QcSFkdO3hGiQMmda1bUYpZFiAo5qLBirs3eLpVPWMKa6uBNL0mxq-gNiA"
     }
    ],
    "cities": [
@@ -114562,6 +114746,14 @@
        "src": "https://outremers360.com/bassin-indien-appli/transports-a-mayotte-une-application-gratuite-pour-geolocaliser-son-bus",
        "ic": "K848FT7qKADS6AIk_jj8v-5q_qa5NtwvrLMX4KPy_jLpQ1AbzycTv-V9v-JQ6wNCGDaseZSOpce1s-S6UCyE",
        "ios": 957756384
+      },
+      {
+       "name": "jéjé livraison",
+       "cat": "delivery",
+       "pkg": "com.jejelivraison.app",
+       "note": "Mahorischer Lieferdienst für Essen und Pakete",
+       "url": "https://play.google.com/store/apps/details?id=com.jejelivraison.app",
+       "src": "https://play.google.com/store/apps/details?id=com.jejelivraison.app"
       }
      ],
      "kunde": [
@@ -115916,6 +116108,24 @@
      "pkg": "com.grindrapp.android",
      "ios": 319881193,
      "ic": "YVkgJlX5rQcEY3umoiPIPKrBhDF_DxjhtirMk4-sBzGDUTVxg3qXlADIU_C8JcUtMXx1Jrg0hcwMj6IAEdmK"
+    },
+    {
+     "name": "MyNITA",
+     "cat": "payment",
+     "pkg": "com.iisoft.tm.myNita",
+     "note": "Geldtransfer und Wallet von NITA im ganzen Land",
+     "use": "limited",
+     "req": "Konto mit nigrischer Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.iisoft.tm.myNita"
+    },
+    {
+     "name": "AmanaTa",
+     "cat": "payment",
+     "pkg": "com.iisoft.tm.appamana",
+     "note": "Geldtransfer von Amana Transfert innerhalb Nigers",
+     "use": "limited",
+     "req": "Konto mit nigrischer Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.iisoft.tm.appamana"
     }
    ],
    "cities": [
@@ -115943,6 +116153,13 @@
        "note": "Taxi per App, Preis vorab, bar oder Karte",
        "src": "https://apps.apple.com/us/app/salam-taxi/id6449077196",
        "ic": "eXVtcrAVByvBK7eCe0rRvEmfWCJ12XAYPNFtiD5xeh8sXFPlGHdbsKSpBw4gsVfeKiaLdYl8cfe2ENlaC8hZ"
+      },
+      {
+       "name": "Direct GO",
+       "cat": "delivery",
+       "pkg": "com.cds.directresto",
+       "note": "Essen, Supermärkte und Läden mit Lieferung in Niamey",
+       "src": "https://play.google.com/store/apps/details?id=com.cds.directresto"
       }
      ],
      "ll": [
@@ -137602,6 +137819,36 @@
      "pkg": "com.grindrapp.android",
      "ios": 319881193,
      "ic": "YVkgJlX5rQcEY3umoiPIPKrBhDF_DxjhtirMk4-sBzGDUTVxg3qXlADIU_C8JcUtMXx1Jrg0hcwMj6IAEdmK"
+    },
+    {
+     "name": "Ethiopian Airlines",
+     "cat": "flights",
+     "pkg": "com.ethiopianairlines.ethiopianairlines",
+     "note": "Wichtigste Verbindung nach Juba über Addis Abeba",
+     "url": "https://play.google.com/store/apps/details?id=com.ethiopianairlines.ethiopianairlines",
+     "src": "https://play.google.com/store/apps/details?id=com.ethiopianairlines.ethiopianairlines",
+     "ios": 1326734477,
+     "ic": "gQzX6fEUDZ6u95inuKykuQUpy5OoLX1WOmp1yLju1wCI9ltUFXoDk8uEMuJ37l3mJpc4COd31jh0_m1n6g-fsg"
+    },
+    {
+     "name": "Kenya Airways",
+     "cat": "flights",
+     "pkg": "com.kenyaairways.prodapp",
+     "note": "Flüge nach Juba über Nairobi",
+     "url": "https://play.google.com/store/apps/details?id=com.kenyaairways.prodapp",
+     "src": "https://play.google.com/store/apps/details?id=com.kenyaairways.prodapp",
+     "ios": 6745785228,
+     "ic": "98AEVFMmX2xS0oASPP5T6KjThl1DRS7h0PnfzgyEMPaTSFxeql7b_1kChgBQbKkk2eAyefRC10FsKOqHHfZVIA"
+    },
+    {
+     "name": "flydubai",
+     "cat": "flights",
+     "pkg": "com.flydubai.booking",
+     "note": "Flüge nach Juba über Dubai",
+     "url": "https://play.google.com/store/apps/details?id=com.flydubai.booking",
+     "src": "https://play.google.com/store/apps/details?id=com.flydubai.booking",
+     "ios": 1329565660,
+     "ic": "i_9nrscox5tokDVEZBLv0VUG3yqQjya3RJySB1MwgPGwToKQbrnia6HQCv3oVpxc-BBs_frMoezxcszdvqUm"
     }
    ],
    "cities": [
@@ -139942,6 +140189,13 @@
        "url": "https://parking.gibcarparks.com",
        "nostore": true,
        "src": "https://www.gibraltar.gov.gi/press-releases/launch-of-new-pay-display-pay-by-phone-qr-code-2222022-7824"
+      },
+      {
+       "name": "Fortress Attractions Gibraltar",
+       "cat": "tourism",
+       "pkg": "com.fortressattractions.fa",
+       "note": "Tickets und Infos zu den Land of Empires Attraktionen",
+       "src": "https://fortressattractions.gi/"
       }
      ],
      "ll": [
@@ -145498,6 +145752,45 @@
      "src": "https://play.google.com/store/apps/details?id=com.bdmd.bruneiweather",
      "ic": "jpivtDAsGC0dqigqqbQvoVVaD7Qlgjf-DU-H9tEWqzF5JUmL3BKuRVbdXfb6p2gfF6biZuUwlt_WAMmhvXt57UY",
      "ios": 1241748390
+    },
+    {
+     "name": "Royal Brunei Airlines",
+     "cat": "flights",
+     "pkg": "com.amadeus.merci.bi",
+     "note": "Nationale Airline, Buchung und Check-in",
+     "src": "https://www.flyroyalbrunei.com"
+    },
+    {
+     "name": "iFlyBrunei",
+     "cat": "flights",
+     "pkg": "bn.gov.mincom.iflybrunei",
+     "note": "Offizielle App des Flughafens Brunei",
+     "src": "https://play.google.com/store/apps/details?id=bn.gov.mincom.iflybrunei"
+    },
+    {
+     "name": "Pocket",
+     "cat": "payment",
+     "pkg": "pocket.com.bn",
+     "note": "QR-Bezahlen mit hinterlegter Visa oder Mastercard",
+     "src": "https://play.google.com/store/apps/details?id=pocket.com.bn"
+    },
+    {
+     "name": "MyDST",
+     "cat": "misc",
+     "pkg": "com.dst.mydst",
+     "note": "Guthaben und Datenpakete beim Anbieter DST",
+     "use": "limited",
+     "req": "Nur mit SIM von DST",
+     "src": "https://www.dst.com.bn/mydst"
+    },
+    {
+     "name": "Progresif Care+",
+     "cat": "misc",
+     "pkg": "com.progresif.careplus",
+     "note": "Guthaben und Tarife beim Anbieter Progresif",
+     "use": "limited",
+     "req": "Nur mit SIM von Progresif",
+     "src": "https://progresif.com/careplus/"
     }
    ],
    "cities": [],

@@ -133,6 +133,33 @@
    "url": "https://makanaferryservice.com/",
    "nostore": true,
    "src": "https://www.sabatourism.com/getting-here"
+  },
+  {
+   "name": "Taxi Booker (bonaire-taxi.com)",
+   "cat": "taxi",
+   "pkg": "com.taxicaller.container",
+   "note": "Taxi auf Bonaire buchen, Firma bonaire-taxi.com wählen",
+   "city": "Kralendijk",
+   "use": "ok",
+   "src": "https://bonaire-taxi.com"
+  },
+  {
+   "name": "miFlow (ex Topup Chippie)",
+   "cat": "misc",
+   "pkg": "com.chippie.topup",
+   "note": "Guthaben und Pakete bei Flow (ehem. Chippie)",
+   "use": "limited",
+   "req": "Nur mit SIM von Flow",
+   "src": "https://www.topupchippie.com/"
+  },
+  {
+   "name": "MyDigicel",
+   "cat": "misc",
+   "pkg": "com.digicel.selfcare.mobile",
+   "note": "Guthaben und Datenpakete bei Digicel",
+   "use": "limited",
+   "req": "Nur mit SIM von Digicel",
+   "src": "http://www.digicelgroup.com"
   }
  ]
 }

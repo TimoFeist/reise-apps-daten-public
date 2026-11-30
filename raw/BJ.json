@@ -82,6 +82,33 @@
    "url": "https://benintourisme.bj/",
    "nostore": true,
    "src": "https://benintourisme.bj/"
+  },
+  {
+   "name": "Moov Money BJ",
+   "cat": "payment",
+   "pkg": "com.digitalpayment.benin.customer",
+   "note": "Mobile Money von Moov Bénin",
+   "use": "limited",
+   "req": "Moov SIM aus Benin und Registrierung nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.digitalpayment.benin.customer"
+  },
+  {
+   "name": "Waa (Celtiis Cash)",
+   "cat": "payment",
+   "pkg": "bj.sbin.mobilemoney.customer",
+   "note": "Wallet von Celtiis für Zahlungen und Rechnungen",
+   "use": "limited",
+   "req": "Celtiis SIM aus Benin nötig",
+   "src": "https://play.google.com/store/apps/details?id=bj.sbin.mobilemoney.customer"
+  },
+  {
+   "name": "BéninRestoo",
+   "cat": "delivery",
+   "pkg": "com.project.oneplace.beninrestoo",
+   "note": "Essen von Restaurants in Cotonou liefern lassen",
+   "city": "Cotonou",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.project.oneplace.beninrestoo"
   }
  ]
 }
