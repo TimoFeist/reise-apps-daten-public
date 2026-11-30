@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 19:46",
+ "version": "2026-11-30 20:40",
  "categories": [
   {
    "id": "entry",
@@ -42854,6 +42854,115 @@
      ]
     },
     {
+     "name": "Yelp",
+     "cat": "misc",
+     "pkg": "com.yelp.android",
+     "note": "Restaurants und Lokale suchen mit Bewertungen",
+     "src": "https://play.google.com/store/apps/details?id=com.yelp.android"
+    },
+    {
+     "name": "OpenTable",
+     "cat": "misc",
+     "pkg": "com.opentable",
+     "note": "Tische in Restaurants reservieren",
+     "src": "https://play.google.com/store/apps/details?id=com.opentable",
+     "ios": 296581815,
+     "ic": "WYPQ36lk3qp1Y42L-QTQqsiZIgWQnZvIL1K2QSX6Sa9yjm6OVfd4g2MPq0pVdZBfldOr-K7aWpzW2POTaDDz"
+    },
+    {
+     "name": "Resy",
+     "cat": "misc",
+     "pkg": "com.resy.android.prod",
+     "note": "Tischreservierung in Grossstadt Restaurants",
+     "src": "https://play.google.com/store/apps/details?id=com.resy.android.prod",
+     "ios": 866163372,
+     "ic": "c5y0SBbvfJ6fsxuJXvJhWoWQIkZBTacaxrpjkE82gC_q7J9_j7r_VLk8j2dWGwrQp933CYvOthzfkWLJL9oiQw"
+    },
+    {
+     "name": "PayPal",
+     "cat": "payment",
+     "pkg": "com.paypal.android.p2pmobile",
+     "note": "Bezahlen und Geld senden",
+     "src": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile",
+     "ios": 283646709,
+     "ic": "9SeHb3IaNFm7sXRQmWZaL5MHqVn4qcBGz12sPgjBisZCFMyZPOCXUFOZIttUu-CiTqQz3alXL7jxxGW1Y4fn",
+     "an": [
+      "RS"
+     ]
+    },
+    {
+     "name": "Google Wallet",
+     "cat": "payment",
+     "pkg": "com.google.android.apps.walletnfcrel",
+     "note": "Karten und Tickets im Handy",
+     "src": "https://play.google.com/store/apps/details?id=com.google.android.apps.walletnfcrel",
+     "ios": 284815942,
+     "ic": "zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA"
+    },
+    {
+     "name": "Starbucks",
+     "cat": "payment",
+     "pkg": "com.starbucks.mobilecard",
+     "note": "Kaffee vorbestellen und per App zahlen",
+     "src": "https://play.google.com/store/apps/details?id=com.starbucks.mobilecard"
+    },
+    {
+     "name": "CBP Link",
+     "cat": "entry",
+     "pkg": "gov.dhs.cbp.cbpone",
+     "note": "US Grenzschutz Ankunft und I 94 Status",
+     "src": "https://play.google.com/store/apps/details?id=gov.dhs.cbp.cbpone"
+    },
+    {
+     "name": "World of Hyatt",
+     "cat": "hotels",
+     "pkg": "com.Hyatt.hyt",
+     "note": "Hyatt Hotels buchen und Punkte sammeln",
+     "src": "https://play.google.com/store/apps/details?id=com.Hyatt.hyt"
+    },
+    {
+     "name": "Best Western To Go",
+     "cat": "hotels",
+     "pkg": "com.bestwestern.android",
+     "note": "Best Western Hotels buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.bestwestern.android"
+    },
+    {
+     "name": "Vrbo",
+     "cat": "hotels",
+     "pkg": "com.vrbo.android",
+     "note": "Ferienhaeuser und Ferienwohnungen mieten",
+     "src": "https://play.google.com/store/apps/details?id=com.vrbo.android"
+    },
+    {
+     "name": "HotelTonight",
+     "cat": "hotels",
+     "pkg": "com.hoteltonight.android.prod",
+     "note": "Last Minute Hotelangebote",
+     "src": "https://play.google.com/store/apps/details?id=com.hoteltonight.android.prod"
+    },
+    {
+     "name": "Allegiant",
+     "cat": "flights",
+     "pkg": "com.lixar.allegiant",
+     "note": "US Billigflieger Ferienorte",
+     "src": "https://play.google.com/store/apps/details?id=com.lixar.allegiant"
+    },
+    {
+     "name": "NJ TRANSIT Mobile",
+     "cat": "rail",
+     "pkg": "com.njtransit.njtapp",
+     "note": "Bus und Bahn in New Jersey bis NYC",
+     "src": "https://play.google.com/store/apps/details?id=com.njtransit.njtapp"
+    },
+    {
+     "name": "AllTrails",
+     "cat": "tourism",
+     "pkg": "com.alltrails.alltrails",
+     "note": "Wanderwege und Radwege mit Karten",
+     "src": "https://play.google.com/store/apps/details?id=com.alltrails.alltrails"
+    },
+    {
      "name": "Bird",
      "cat": "micro",
      "pkg": "co.bird.android",
@@ -44906,6 +45015,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Indego",
+       "cat": "micro",
+       "pkg": "com.bicycletransit.indego",
+       "note": "Leihfahrraeder in Philadelphia",
+       "src": "https://play.google.com/store/apps/details?id=com.bicycletransit.indego"
       }
      ],
      "ll": [
@@ -75009,6 +75125,13 @@
      "src": "https://prod.antarctica21.com/journal/introducing-the-antarctica21-app",
      "ios": 1668689173,
      "ic": "X4IUmfxWkp2abmHiFLaz7qIkktpdPv7l1FAXoBw4piaBfyCapc9WwdwA_5Jrc4zoF3czvywx0D8i7DKXRGveKA"
+    },
+    {
+     "name": "Antarctic Treaty",
+     "cat": "tourism",
+     "pkg": "aq.ats.mobile",
+     "note": "Regeln und Infos zum Antarktis-Vertrag",
+     "src": "https://www.ats.aq/"
     }
    ],
    "cities": [],
@@ -75081,6 +75204,55 @@
      "url": "https://www.weather.gov/ppg",
      "nostore": true,
      "src": "https://www.weather.gov/ppg"
+    },
+    {
+     "name": "FEMA",
+     "cat": "safety",
+     "pkg": "gov.fema.mobile.android",
+     "note": "US-Bundeskatastrophenwarnung, gilt im US-Aussengebiet",
+     "src": "https://fema.gov",
+     "ios": 474807486,
+     "ic": "SpHNsTxIGUOZN2rghOEcJFCHc2vOFMI6GqiIp6zfSEvi-1sGRRPm0tTRDa9oGFgfPjW99VrpCTF2b_Ua2Yi8744",
+     "pn": [
+      "AL",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     }
    ],
    "cities": [],
@@ -84983,6 +85155,15 @@
      "url": "https://workboat.co.fk/concordia-bay/full-schedule",
      "nostore": true,
      "src": "https://www.falklandislands.com/plan-your-trip/getting-around"
+    },
+    {
+     "name": "LATAM: Flights, Hotels, Cars",
+     "cat": "flights",
+     "pkg": "com.latam.xp",
+     "note": "Woechentlicher Fluege Punta Arenas Stanley",
+     "src": "https://latamairlines.com",
+     "ios": 1497908631,
+     "ic": "pcsb/AEecphZoWFZRZR8JtOoXc-w3b3pnUwE6b0HaF7RzidUKmzG8BI5vxNqe2y3oBG3G3xFK9b5aYEnXZ9WyvvCl09rFmTcKy8Vhd24"
     }
    ],
    "cities": [],
@@ -119214,6 +119395,15 @@
      "pkg": "com.aa_app.ui",
      "ios": 582341229,
      "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
+    },
+    {
+     "name": "Ethiopian Airlines",
+     "cat": "flights",
+     "pkg": "com.ethiopianairlines.ethiopianairlines",
+     "note": "Groesster Anbieter nach Asmara",
+     "src": "https://ethiopianairlines.com",
+     "ios": 1326734477,
+     "ic": "gQzX6fEUDZ6u95inuKykuQUpy5OoLX1WOmp1yLju1wCI9ltUFXoDk8uEMuJ37l3mJpc4COd31jh0_m1n6g-fsg"
     }
    ],
    "cities": [],
@@ -132328,6 +132518,15 @@
      "pkg": "de.diplo.elefand",
      "ic": "KTel2ZIof3oGBD7DnqMv8hyh7QwptizcU4txJ9oDAxU8QtgG1vvyzuNPQMV5m47EEHVJobCHdyecUeq5K27Qiw",
      "ios": 6479429326
+    },
+    {
+     "name": "ASKY Airlines",
+     "cat": "flights",
+     "pkg": "com.askymobileapp.askyairlines",
+     "note": "Regionalairline fliegt Lome nach Bissau",
+     "src": "https://flyasky.com",
+     "ios": 6738847568,
+     "ic": "X8RnyHpXX0c1Qdve8t6L_78WdzOY8vDfK2RUIWovHy_wsT1ES6KyDpwxhuzfiwEdF_bZYVj6YHTNxbKwxum10Q"
     }
    ],
    "cities": [],
@@ -161266,6 +161465,15 @@
      "src": "https://apps.apple.com/us/app/popgostp-ride-taxi-sao-tome/id6800326858",
      "ic": "XKpBtghdbV52UdJUfYn87UyOxMcV_zu5oO8eqJgyI_c_F4-s9jpTqwX76wCjSxQ97y5R8nu3CkaLT3pUheNL",
      "ios": 6800326606
+    },
+    {
+     "name": "TAAG Angola Airlines",
+     "cat": "flights",
+     "pkg": "com.flytaag.app",
+     "note": "Flug nach Sao Tome ueber Luanda",
+     "src": "https://www.flytaag.com/",
+     "ios": 6752293651,
+     "ic": "yjNdYwIBMGdvRNZlzJLI5pm7Nn2u0s5uUPvufiSYV6Vx_lkoACjFvAyHWs2cwCJbSor0ybiQxpnShGm3vr0t0A"
     }
    ],
    "cities": [],

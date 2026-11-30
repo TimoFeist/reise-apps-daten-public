@@ -48,6 +48,14 @@
    "url": "https://www.weather.gov/ppg",
    "nostore": true,
    "src": "https://www.weather.gov/ppg"
+  },
+  {
+   "name": "FEMA",
+   "cat": "safety",
+   "pkg": "gov.fema.mobile.android",
+   "note": "US-Bundeskatastrophenwarnung, gilt im US-Aussengebiet",
+   "use": "ok",
+   "src": "https://fema.gov"
   }
  ],
  "replace": [
