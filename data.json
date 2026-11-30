@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-11-30 19:24",
+ "version": "2026-11-30 19:28",
  "categories": [
   {
    "id": "entry",
@@ -8963,7 +8963,10 @@
      "note": "Verbreitete Schweizer Bezahl-App",
      "use": "limited",
      "req": "Nur TWINT Prepaid mit Wohnsitz und Handynummer in CH, DE, AT oder LI, Identifizierung nötig",
-     "src": "https://www.bento.travel/blog/how-to-pay-in-switzerland"
+     "src": "https://www.bento.travel/blog/how-to-pay-in-switzerland",
+     "pkg": "ch.twint.payment",
+     "ios": 989192632,
+     "ic": "AaiEm0VG9WHp-T6zG5RCShCuFtJjTl2WFq8A-lYGA5zeRph9LBDBBJg1yF-ZCdkx8lyKbIq0LANlPFi59W7L3Q"
     },
     {
      "name": "Uber",
@@ -48194,7 +48197,8 @@
        "name": "Pasaporte Nuevo León",
        "cat": "tourism",
        "note": "Staatliche Tourismus-App mit Routen und Events",
-       "src": "https://www.nl.gob.mx/es/boletines/lanzan-samuel-y-mariana-pasaporte-nuevo-leon-rumbo-al-mundial-2026"
+       "src": "https://www.nl.gob.mx/es/boletines/lanzan-samuel-y-mariana-pasaporte-nuevo-leon-rumbo-al-mundial-2026",
+       "pkg": "com.turismonl.pasaportenle"
       }
      ],
      "ll": [
@@ -50017,7 +50021,10 @@
        "name": "Neuron Mobility",
        "cat": "micro",
        "note": "Leih-E-Scooter, ab 16 und mit Helm",
-       "src": "https://www.cityofadelaide.com.au/transport-parking/public-transport/e-scooters/"
+       "src": "https://www.cityofadelaide.com.au/transport-parking/public-transport/e-scooters/",
+       "pkg": "com.hhyu.neuron",
+       "ios": 1240649186,
+       "ic": "vDVscThu1BugK8gWVPcElAZhC1NBJ1dLGMTcPPifSqltN8zgJnqIKKsUpEsAWBbHh9Qf5wwWMwq3_u1lBh_5b6Q"
       },
       {
        "name": "UPark",
@@ -52311,7 +52318,10 @@
      "note": "Kontaktlos mit der eigenen Karte zahlen, Karte als Reserve",
      "use": "limited",
      "req": "Heimische Bank muss das Wallet unterstützen, ausländische Karten werden teils abgelehnt",
-     "src": "https://www.bento.travel/united-arab-emirates/payments"
+     "src": "https://www.bento.travel/united-arab-emirates/payments",
+     "pkg": "com.google.android.apps.walletnfcrel",
+     "ios": 284815942,
+     "ic": "zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA"
     },
     {
      "name": "Aani",
@@ -52330,7 +52340,8 @@
      "note": "Lokale Bezahl- und Wallet-App",
      "use": "no",
      "req": "Für Einwohner gedacht, VAE-Telefonnummer oder Emirates ID nötig",
-     "src": "https://www.bento.travel/united-arab-emirates/payments"
+     "src": "https://www.bento.travel/united-arab-emirates/payments",
+     "pkg": "com.payit.wallet"
     },
     {
      "name": "ekar Car Rental",
@@ -60148,7 +60159,8 @@
        "name": "MVM Mobiliti",
        "cat": "parking",
        "note": "Park-App auf Englisch für Budapest",
-       "src": "https://budappest.com/budapest-parking-just-went-fully-digital-what-tourists-need-to-know/"
+       "src": "https://budappest.com/budapest-parking-just-went-fully-digital-what-tourists-need-to-know/",
+       "pkg": "com.tbdb.toltopont"
       },
       {
        "name": "Budapest Card",
@@ -71646,7 +71658,8 @@
        "name": "Passeio Carioca",
        "cat": "tourism",
        "note": "Karte mit Kultur und Geschichte, von Riotur empfohlen",
-       "src": "https://riotur.rio/editorial/aplicativo-passeio-carioca-transforma-o-rio-em-uma-experiencia-interativa-de-cultura-e-historia/"
+       "src": "https://riotur.rio/editorial/aplicativo-passeio-carioca-transforma-o-rio-em-uma-experiencia-interativa-de-cultura-e-historia/",
+       "pkg": "com.passeio_carioca.app"
       },
       {
        "name": "SuperVia",
@@ -75333,7 +75346,8 @@
      "name": "NZTA Journey Planner",
      "cat": "maps",
      "note": "Offizielle Straßenlage und Sperrungen prüfen",
-     "src": "https://www.bento.travel/new-zealand"
+     "src": "https://www.bento.travel/new-zealand",
+     "pkg": "com.nzta.consumerhub.android.prod"
     },
     {
      "name": "Transit App",
@@ -82296,7 +82310,10 @@
      "cat": "carshare",
      "note": "Mietwagen per App buchen, inklusive digitaler Fahrzeugabnahme",
      "req": "Ab 21 Jahren, Reisepass, Führerschein und Kreditkarte nötig",
-     "src": "https://colombiamove.com/blog/es/how-to-rent-car-colombia-localiza-guide/"
+     "src": "https://colombiamove.com/blog/es/how-to-rent-car-colombia-localiza-guide/",
+     "pkg": "com.localiza.mobile",
+     "ios": 429739212,
+     "ic": "lmqw6rrfEpHdx7jBia2gVPYvWOr9uHKzS0HxlYdjaIbrdwK9_kEhZPqVtl0tDfUolY_vuJS3uMZvQz_3M-y8JA"
     },
     {
      "name": "Nequi",
@@ -88331,7 +88348,8 @@
        "name": "MOBIRY",
        "cat": "transit",
        "note": "Digitale Tickets für Straßenbahn, Bus und Fähre, nur Webseite",
-       "src": "https://www.pref.hiroshima.lg.jp/site/hiroshima-summit-de/useful-information.html"
+       "src": "https://www.pref.hiroshima.lg.jp/site/hiroshima-summit-de/useful-information.html",
+       "pkg": "jp.mobirydays"
       }
      ],
      "ll": [
@@ -90417,7 +90435,8 @@
        "note": "Digitale Fahrkarte per QR für Bus, Metro, Fähre und İZBAN",
        "use": "limited",
        "req": "Ob die Anmeldung mit ausländischer Nummer klappt, ist nicht belegt",
-       "src": "https://www.izmir.bel.tr/tr/Haberler/toplu-ulasimda-dijital-izmirim-kart-rahatligi/52466/156"
+       "src": "https://www.izmir.bel.tr/tr/Haberler/toplu-ulasimda-dijital-izmirim-kart-rahatligi/52466/156",
+       "pkg": "com.asis.izmirimkart"
       }
      ],
      "ll": [
@@ -98440,7 +98459,8 @@
      "name": "SunSmart",
      "cat": "safety",
      "note": "UV Index der WHO als Hilfe zum Sonnenschutz",
-     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/kiribatisicherheit/220364"
+     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/kiribatisicherheit/220364",
+     "pkg": "au.org.cancervic.globaluv"
     },
     {
      "name": "MAPS.ME",
@@ -112694,7 +112714,44 @@
      "note": "Mietwagen am Flughafen San Salvador buchen",
      "use": "limited",
      "req": "Mindestalter 21, Kreditkarte auf eigenen Namen und Reisepass",
-     "src": "https://www.enterprise.com/es/alquiler-de-autos/oficinas/el-salvador/s-salvador-apto-int-de-el-salvador-k5e1.html"
+     "src": "https://www.enterprise.com/es/alquiler-de-autos/oficinas/el-salvador/s-salvador-apto-int-de-el-salvador-k5e1.html",
+     "pkg": "com.ehi.enterprise.android",
+     "ios": 1020641417,
+     "ic": "K8Y64lfbDfgPM66izJL0WiNfbjYHATOGKhL5p94O-Ndnz90-76mx_R30AEz_klVvglsVNWFIHnvPyOmR5lzT",
+     "an": [
+      "AL",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CH",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "GR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     },
     {
      "name": "Chivo Wallet",
@@ -113866,7 +113923,8 @@
      "name": "SunSmart",
      "cat": "safety",
      "note": "UV Index der WHO als Hilfe zum Sonnenschutz",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/nauru-node/naurusicherheit-220416"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/nauru-node/naurusicherheit-220416",
+     "pkg": "au.org.cancervic.globaluv"
     },
     {
      "name": "MAPS.ME",
@@ -114116,7 +114174,8 @@
      "name": "SunSmart",
      "cat": "safety",
      "note": "UV Index der WHO als Hilfe zum Sonnenschutz",
-     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/niuesicherheit/2753126"
+     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/niuesicherheit/2753126",
+     "pkg": "au.org.cancervic.globaluv"
     },
     {
      "name": "Telecom Niue",
@@ -126239,7 +126298,8 @@
      "name": "Highway Delite",
      "cat": "tourism",
      "note": "Tickets für ASI Denkmäler wie das Taj Mahal",
-     "src": "https://www.theweek.in/wire-updates/national/2026/01/06/tourists-visiting-asi-monuments-can-now-book-tickets-online-through-various-digital-platforms.html"
+     "src": "https://www.theweek.in/wire-updates/national/2026/01/06/tourists-visiting-asi-monuments-can-now-book-tickets-online-through-various-digital-platforms.html",
+     "pkg": "com.highwaydelite.highwaydelite"
     },
     {
      "name": "Mappls",
@@ -127628,7 +127688,8 @@
        "note": "Staatliche Taxi-App, am Flughafen Mopa und Bahnhof Margao",
        "use": "limited",
        "req": "Ob eine ausländische Nummer und Karte gehen, ist unklar",
-       "src": "https://www.storyboard18.com/brand-marketing/govt-of-goa-urges-taxi-operators-to-join-app-based-platforms-to-enhance-tourist-mobility-and-livelihood-opportunities-68686.htm"
+       "src": "https://www.storyboard18.com/brand-marketing/govt-of-goa-urges-taxi-operators-to-join-app-based-platforms-to-enhance-tourist-mobility-and-livelihood-opportunities-68686.htm",
+       "pkg": "com.gel.goataxi"
       }
      ],
      "ll": [
@@ -130033,7 +130094,8 @@
      "note": "Carsharing per App",
      "use": "no",
      "req": "Taiwanischer Führerschein und ARC nötig",
-     "src": "https://foreignersintaiwan.com/blog/scooter-and-car-rental-in-taiwan"
+     "src": "https://foreignersintaiwan.com/blog/scooter-and-car-rental-in-taiwan",
+     "pkg": "gamma.zipcartw.android"
     },
     {
      "name": "WeMo Scooter",
@@ -133501,7 +133563,8 @@
      "name": "PICA Enter Jamaica",
      "cat": "entry",
      "note": "Kostenlose Pflicht-Registrierung vor der Reise, nur offizielle Seite",
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jamaikasicherheit-226490"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jamaikasicherheit-226490",
+     "pkg": "jm.gov.jca.enterja"
     },
     {
      "name": "Grindr",
@@ -135429,7 +135492,8 @@
      "name": "Hafelati",
      "cat": "transit",
      "note": "Buslinien, Fahrpläne und Verkaufsstellen von Al Sahm",
-     "src": "https://apps.apple.com/us/app/hafelati/id1548463465?uo=4"
+     "src": "https://apps.apple.com/us/app/hafelati/id1548463465?uo=4",
+     "pkg": "hafelati.sogral.mobile.com"
     },
     {
      "name": "Luna Scooter Libya",
@@ -136919,7 +136983,10 @@
      "note": "Guthaben, Datenpakete und Airtel Money verwalten",
      "use": "no",
      "req": "Registrierte Airtel Malawi Nummer nötig, SIM Registrierung mit Ausweis",
-     "src": "https://www.maraviexpress.com/?p=37154"
+     "src": "https://www.maraviexpress.com/?p=37154",
+     "pkg": "com.airtel.africa.selfcare",
+     "ios": 1462268018,
+     "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
     },
     {
      "name": "Visit Malawi",
@@ -141017,7 +141084,8 @@
      "note": "Neue samoanische Taxi-App, seit 2026 im Testbetrieb",
      "use": "limited",
      "req": "Erst im Testbetrieb, Abdeckung und Bezahlung unklar",
-     "src": "https://samoanewshub.com/2026/08/06/samoan-software-engineering-graduate-launches-cab-hailing-app/"
+     "src": "https://samoanewshub.com/2026/08/06/samoan-software-engineering-graduate-launches-cab-hailing-app/",
+     "pkg": "app.uilo.rider"
     },
     {
      "name": "SekiEats",
@@ -143172,7 +143240,10 @@
      "note": "Kontaktlos mit der eigenen Karte zahlen, Bargeld als Reserve",
      "use": "limited",
      "req": "Heimische Bank muss das Wallet unterstützen",
-     "src": "https://www.bento.travel/qatar/payments"
+     "src": "https://www.bento.travel/qatar/payments",
+     "pkg": "com.google.android.apps.walletnfcrel",
+     "ios": 284815942,
+     "ic": "zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA"
     },
     {
      "name": "Ooredoo Money",
@@ -143872,7 +143943,10 @@
      "note": "Kontaktlos mit eigener Karte zahlen, Karte als Reserve",
      "use": "limited",
      "req": "Heimische Bank und Kartennetz müssen das Wallet unterstützen",
-     "src": "https://www.bento.travel/saudi-arabia/payments"
+     "src": "https://www.bento.travel/saudi-arabia/payments",
+     "pkg": "com.google.android.apps.walletnfcrel",
+     "ios": 284815942,
+     "ic": "zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA"
     },
     {
      "name": "STC Bank",
@@ -145875,7 +145949,8 @@
      "name": "Etosha App - Namibia",
      "cat": "tourism",
      "note": "Offline-Karte der Wasserlöcher und Tierführer für Etosha",
-     "src": "https://apps.apple.com/app/id1582052099"
+     "src": "https://apps.apple.com/app/id1582052099",
+     "pkg": "com.etosha"
     },
     {
      "name": "Tracks4Africa Guide",
@@ -146420,7 +146495,8 @@
      "name": "I.R.M Info Route Mayotte",
      "cat": "safety",
      "note": "Live-Meldungen zu Straßensperren, Staus und Steinwürfen",
-     "src": "https://www.mayottehebdo.com/actualite/transport/votre-trajet-a-mayotte-signale-en-direct/"
+     "src": "https://www.mayottehebdo.com/actualite/transport/votre-trajet-a-mayotte-signale-en-direct/",
+     "pkg": "com.ewa976.info_route_may"
     },
     {
      "name": "Sortir à Mayotte",
@@ -148427,7 +148503,8 @@
      "note": "Verbreitete lokale Wallet für Überweisungen und Zahlungen",
      "use": "no",
      "req": "Nigerianische BVN oder NIN zur Kontoeröffnung nötig",
-     "src": "https://techpoint.africa/2023/12/18/opay-palmpay-enforce-bvn-nin/"
+     "src": "https://techpoint.africa/2023/12/18/opay-palmpay-enforce-bvn-nin/",
+     "pkg": "team.opay.pay"
     },
     {
      "name": "PalmPay",
@@ -148885,7 +148962,84 @@
        "note": "Mietwagen mit Station in Apapa, Lagos",
        "use": "limited",
        "req": "Führerschein und Kreditkarte; Fahreralter ab 25 in der Buchung",
-       "src": "https://www.avis.com/en/locations/af/ng/lagos/p8h"
+       "src": "https://www.avis.com/en/locations/af/ng/lagos/p8h",
+       "pkg": "com.avis.androidapp",
+       "ios": 308342527,
+       "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw",
+       "pn": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ],
+       "an": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ]
       },
       {
        "name": "Sixt",
@@ -148893,7 +149047,10 @@
        "note": "Mietwagen, Übergabe durch Personal in der Ankunftshalle",
        "use": "limited",
        "req": "Führerschein nötig, Mindestalter 18; kein Schalter vor Ort",
-       "src": "https://www.sixt.co.uk/car-hire/nigeria/lagos/"
+       "src": "https://www.sixt.co.uk/car-hire/nigeria/lagos/",
+       "pkg": "com.sixt.reservation",
+       "ios": 295079411,
+       "ic": "dirhuxbXhFds-2TQEw51a2M66bDwtP_DdshPFk8yjNHYIy_AJF5oN3pZkG4kgF08wW2qRpucdWZAHg5cL9Mqmw"
       },
       {
        "name": "MyLagosApp",
@@ -149223,7 +149380,8 @@
      "name": "Pup",
      "cat": "delivery",
      "note": "Essen von Imbiss bis Hausmannskost liefern lassen",
-     "src": "https://apps.apple.com/be/app/pup/id6741674344"
+     "src": "https://apps.apple.com/be/app/pup/id6741674344",
+     "pkg": "re.pupapp.mobile"
     },
     {
      "name": "EasyMove VTC/Taxi à La Réunion",
@@ -149902,7 +150060,8 @@
      "note": "Staatliches Portal irembo.gov.rw für den Visumantrag",
      "ess": true,
      "req": "Gebühr rund 50 USD per Visa oder Mastercard, Pass sechs Monate über die Reise hinaus gültig",
-     "src": "https://support.irembo.gov.rw/en/support/solutions/articles/47001155415-how-to-apply-for-visa"
+     "src": "https://support.irembo.gov.rw/en/support/solutions/articles/47001155415-how-to-apply-for-visa",
+     "pkg": "rw.irembo.irembo_super_mobile_app"
     },
     {
      "name": "Vuba Vuba",
@@ -150387,7 +150546,44 @@
      "note": "Mietwagen am Flughafen Princess Juliana",
      "use": "limited",
      "req": "Führerschein und Kreditkarte nötig",
-     "src": "https://www.enterprise.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt09.html"
+     "src": "https://www.enterprise.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt09.html",
+     "pkg": "com.ehi.enterprise.android",
+     "ios": 1020641417,
+     "ic": "K8Y64lfbDfgPM66izJL0WiNfbjYHATOGKhL5p94O-Ndnz90-76mx_R30AEz_klVvglsVNWFIHnvPyOmR5lzT",
+     "an": [
+      "AL",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CH",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "GR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     },
     {
      "name": "Alamo",
@@ -150835,7 +151031,84 @@
      "note": "Mietwagen am Flughafen Providenciales, Linksverkehr",
      "use": "limited",
      "req": "Führerschein und Kreditkarte nötig, meist ab 25 Jahren",
-     "src": "https://www.avis.com/en/locations/lat/tc/turks-caicos/p7l"
+     "src": "https://www.avis.com/en/locations/lat/tc/turks-caicos/p7l",
+     "pkg": "com.avis.androidapp",
+     "ios": 308342527,
+     "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ],
+     "an": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     },
     {
      "name": "Visit Turks and Caicos",
@@ -151299,7 +151572,84 @@
      "note": "Mietwagen am Flughafen Piarco mit Abholservice",
      "use": "limited",
      "req": "Führerschein und Kreditkarte nötig",
-     "src": "https://www.avis.com/en/locations/tt/piarco/pos"
+     "src": "https://www.avis.com/en/locations/tt/piarco/pos",
+     "pkg": "com.avis.androidapp",
+     "ios": 308342527,
+     "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ],
+     "an": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     },
     {
      "name": "Enterprise",
@@ -151797,7 +152147,84 @@
      "note": "Mietwagen am Flughafen Beef Island und in Road Town",
      "use": "limited",
      "req": "Befristete lokale Fahrerlaubnis für 10 USD beim Vermieter nötig",
-     "src": "https://avis.com/amp/en/locations/tl/roadtown/eis"
+     "src": "https://avis.com/amp/en/locations/tl/roadtown/eis",
+     "pkg": "com.avis.androidapp",
+     "ios": 308342527,
+     "ic": "B5FaWHdGzODu1oujjLvigS_URvUXaLiN3CSEBxrzq-pnaNGtU7P20T712-CWxolmr-S6I4QisBH-ufNwM3yw",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ],
+     "an": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
     },
     {
      "name": "Hertz",
@@ -151805,7 +152232,8 @@
      "note": "Mietwagen auf Tortola",
      "use": "limited",
      "req": "Befristete lokale Fahrerlaubnis für 10 USD beim Vermieter nötig",
-     "src": "https://www.hertz.com/us/en/location/britishvirginislands/tortola"
+     "src": "https://www.hertz.com/us/en/location/britishvirginislands/tortola",
+     "pkg": "com.hertz"
     },
     {
      "name": "Uber",
@@ -153131,7 +153559,10 @@
      "name": "Getmancar",
      "cat": "carshare",
      "note": "Mietwagen per App, auch in Brașov und Sibiu",
-     "src": "https://economedia.ro/?p=267251"
+     "src": "https://economedia.ro/?p=267251",
+     "pkg": "ua.com.getmancar",
+     "ios": 1444755215,
+     "ic": "OBNAA4J2-vmwIyr5zhdd7T54nFEw8H7hCfrBkDLBMQz5UbbR_79OuIj-7yb-0i4ETVmRzxOBM1qA3u93itHg"
     },
     {
      "name": "BT Pay",
@@ -157615,7 +158046,10 @@
      "note": "Handy Wallet klappt oft, ersetzt aber nicht Karte und Bargeld",
      "use": "limited",
      "req": "Heimische Bank muss das Wallet unterstützen, Lari als Reserve mitnehmen",
-     "src": "https://www.bento.travel/georgia/payments"
+     "src": "https://www.bento.travel/georgia/payments",
+     "pkg": "com.google.android.apps.walletnfcrel",
+     "ios": 284815942,
+     "ic": "zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA"
     },
     {
      "name": "Bank of Georgia",
@@ -159093,7 +159527,8 @@
      "name": "Oman Ministry of Foreign Affairs",
      "cat": "misc",
      "note": "Offizielle App des Außenministeriums mit Reisetipps für Besucher",
-     "src": "https://gov.om/en/w/ministry-of-foreign-affairs-launches-official-app-for-omanis-visitors"
+     "src": "https://gov.om/en/w/ministry-of-foreign-affairs-launches-official-app-for-omanis-visitors",
+     "pkg": "com.omnfm.app"
     },
     {
      "name": "ROP eVisa",
@@ -170833,7 +171268,8 @@
      "cat": "entry",
      "note": "Offizielles E-Visum online, zwei Wochen vorher beantragen",
      "ess": true,
-     "src": "https://www.bento.travel/cambodia"
+     "src": "https://www.bento.travel/cambodia",
+     "pkg": "com.ptel.cambodia_evisa"
     },
     {
      "name": "Grab",
@@ -170861,7 +171297,8 @@
      "name": "WowNow",
      "cat": "taxi",
      "note": "Weitere App für Fahrten, vom Flughafen Techo empfohlen",
-     "src": "https://www.techoairport.com.kh/transportation/car-rental-taxi"
+     "src": "https://www.techoairport.com.kh/transportation/car-rental-taxi",
+     "pkg": "com.chaos.superapp"
     },
     {
      "name": "Foodpanda",
@@ -176809,7 +177246,8 @@
      "cat": "entry",
      "note": "Offizielles Portal für E-Visum und Antrag vor Ankunft, keine App",
      "ess": true,
-     "src": "https://discover.passportindex.org/policy-and-regulations/nepal-prepares-to-fully-launch-its-e-visa-system-on-august-17-2026/"
+     "src": "https://discover.passportindex.org/policy-and-regulations/nepal-prepares-to-fully-launch-its-e-visa-system-on-august-17-2026/",
+     "pkg": "com.govnp.doi"
     },
     {
      "name": "FNMIS (Foreign Nationals Management Information System)",
@@ -184296,7 +184734,8 @@
      "name": "Norgeskart outdoors",
      "cat": "maps",
      "note": "Offline Karten für Touren, iOS und Android",
-     "src": "https://www.unis.no/facilities/operations-and-field/trip-planning-and-hazard-resources/"
+     "src": "https://www.unis.no/facilities/operations-and-field/trip-planning-and-hazard-resources/",
+     "pkg": "no.avinet.norgeskart"
     },
     {
      "name": "Here and there Svalbard",
@@ -189716,7 +190155,8 @@
      "name": "Aomi",
      "cat": "delivery",
      "note": "Zweiter Lieferdienst, Angebot meist auf Chinesisch",
-     "src": "https://www.bento.travel/macau"
+     "src": "https://www.bento.travel/macau",
+     "pkg": "com.mem.MacaoLife"
     },
     {
      "name": "OpenRice",
