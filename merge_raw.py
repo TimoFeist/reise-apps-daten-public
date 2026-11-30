@@ -106,6 +106,11 @@ def merge(data, code, raw):
     if raw.get("fetched"):
         country["checked"] = raw["fetched"]
     added = 0
+    # Wie oft jeder Name je Ort in raw steht (Korrekturen nur bei eindeutigem Namen übernehmen)
+    namen = {}
+    for a in raw.get("apps", []):
+        nk = ((a.get("city") or "").strip(), a["name"].strip().lower())
+        namen[nk] = namen.get(nk, 0) + 1
     for a in raw.get("apps", []):
         app = clean_app(a, src)
         if code == "WW" and a.get("countries"):
@@ -151,6 +156,11 @@ def merge(data, code, raw):
                 same_name["pkg"] = app["pkg"]
             if app.get("ess"):
                 same_name["ess"] = True
+            # Paketname kam später (info/pkg.json): Korrekturen aus raw trotzdem übernehmen
+            if not same_name.get("mine") and "pkg" not in app and namen.get((city_name, app["name"].lower())) == 1:
+                for f in ("cat", "note", "src", "use", "req"):
+                    if f in app:
+                        same_name[f] = app[f]
             continue
         target.append(app)
         added += 1
@@ -175,7 +185,8 @@ def merge(data, code, raw):
         new = (rep.get("pkg") or "").strip()
         for lst in [country["apps"]] + [ci["apps"] for ci in country["cities"]]:
             for x in list(lst):
-                if (x.get("pkg") or "").lower() != old and not (not x.get("pkg") and x["name"].strip().lower() == old):
+                # Auch per Name, wenn der Eintrag seinen Paketnamen erst später bekam (info/pkg.json)
+                if (x.get("pkg") or "").lower() != old and x["name"].strip().lower() != old:
                     continue
                 if "city" in rep and not rep["city"] and lst is not country["apps"]:
                     continue  # "city": "" = nur der Landes-Eintrag
@@ -305,12 +316,16 @@ def add_continents_and_info(data):
     # iPhone-Version (info/ios.json, erzeugt von tools/ios_ids.py): App-Store-ID je Paket oder Name|Land
     p = os.path.join(HERE, "info", "ios.json")
     ios = json.load(open(p, encoding="utf-8")).get("apps", {}) if os.path.exists(p) else {}
+    # IDs, die laut tools/region.py in keinem geprüften Land mehr im App Store stehen, nicht anzeigen
+    p = os.path.join(HERE, "info", "region.json")
+    ios_weg = {k for k, e in (json.load(open(p, encoding="utf-8")).get("apple", {}) if os.path.exists(p) else {}).items()
+               if e.get("weg")}
     for c in data["countries"]:
         for lst in [c["apps"]] + [ci["apps"] for ci in c.get("cities", [])]:
             for a in lst:
                 key = a.get("pkg") or (a["name"] + "|" + c["code"])
                 i = ios.get(key, {}).get("id", 0) or ios.get(a["name"] + "|" + c["code"], {}).get("id", 0)
-                if i:
+                if i and str(i) not in ios_weg:
                     a["ios"] = i
                 else:
                     a.pop("ios", None)
