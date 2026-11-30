@@ -715,6 +715,28 @@
      "nostore": true
     },
     {
+     "name": "F-Droid",
+     "pkg": "org.fdroid.fdroid",
+     "cat": "misc",
+     "mine": true,
+     "where": "all",
+     "note": "Freier App-Store nur mit Open-Source-Apps, APK direkt von f-droid.org",
+     "url": "https://f-droid.org",
+     "dl": "https://f-droid.org/F-Droid.apk",
+     "nostore": true
+    },
+    {
+     "name": "Aurora Store",
+     "pkg": "com.aurora.store",
+     "cat": "misc",
+     "mine": true,
+     "where": "all",
+     "note": "Freie App, lädt Apps als Originaldatei direkt von Google Play, hilft bei Apps, die es nur in anderen Ländern gibt",
+     "url": "https://auroraoss.com",
+     "dl": "https://f-droid.org/packages/com.aurora.store/",
+     "nostore": true
+    },
+    {
      "name": "Dott",
      "cat": "micro",
      "pkg": "com.ridedott.rider",
