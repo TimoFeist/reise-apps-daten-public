@@ -94,6 +94,66 @@
    "use": "ok",
    "req": "",
    "src": "https://play.google.com/store/apps/details?id=com.spitzbergenreisenas.svalbardaudio&hl=en&gl=NO"
+  },
+  {
+   "name": "SAS",
+   "cat": "flights",
+   "pkg": "se.sas.android",
+   "note": "Flüge Oslo und Tromsø nach Longyearbyen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=se.sas.android"
+  },
+  {
+   "name": "Norwegian",
+   "cat": "flights",
+   "pkg": "com.norwegian.travelassistant",
+   "note": "Flüge Oslo und Tromsø nach Longyearbyen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.norwegian.travelassistant"
+  },
+  {
+   "name": "Hurtigruten",
+   "cat": "rail",
+   "pkg": "com.hurtigrutenapp",
+   "note": "Schiffsreisen in Norwegen und nach Svalbard",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.hurtigrutenapp"
+  },
+  {
+   "name": "Coop medlem",
+   "cat": "shopping",
+   "pkg": "no.coop.members",
+   "note": "Coop Mitglied, Svalbardbutikken gehört zu Coop",
+   "city": "Longyearbyen",
+   "use": "limited",
+   "req": "Coop-Mitgliedschaft nötig",
+   "src": "https://play.google.com/store/apps/details?id=no.coop.members"
+  },
+  {
+   "name": "Vipps",
+   "cat": "payment",
+   "pkg": "no.dnb.vipps",
+   "note": "Norwegens Standard zum Bezahlen und Überweisen",
+   "use": "no",
+   "req": "norwegische BankID nötig",
+   "src": "https://play.google.com/store/apps/details?id=no.dnb.vipps"
+  },
+  {
+   "name": "Hjelp 113",
+   "cat": "safety",
+   "pkg": "com.favouritesystems.android.emergencyapp.nla113",
+   "note": "Notruf mit Standortübermittlung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.favouritesystems.android.emergencyapp.nla113"
+  },
+  {
+   "name": "TopoSvalbard",
+   "cat": "maps",
+   "note": "Offizielle Topokarte des Polarinstituts im Browser",
+   "use": "ok",
+   "url": "https://toposvalbard.npolar.no/",
+   "nostore": true,
+   "src": "https://toposvalbard.npolar.no/"
   }
  ]
 }

@@ -91,6 +91,55 @@
    "note": "Dänischer Wetterdienst, zuständig auch für Färöer",
    "use": "ok",
    "src": "https://www.dmi.dk/"
+  },
+  {
+   "name": "Smyril Line Travel",
+   "cat": "rail",
+   "pkg": "com.smyrilline.smlinfo",
+   "note": "Fähre Norröna nach Dänemark und Island",
+   "use": "ok",
+   "src": "https://smyrilline.com"
+  },
+  {
+   "name": "MobilePay",
+   "cat": "payment",
+   "pkg": "dk.danskebank.mobilepay",
+   "note": "Verbreitete Bezahl-App auf den Färöern",
+   "use": "limited",
+   "req": "Nordisches Bankkonto meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=dk.danskebank.mobilepay"
+  },
+  {
+   "name": "Bónus+",
+   "cat": "shopping",
+   "pkg": "fo.sms.app.bonus",
+   "note": "Angebote der Supermarktkette Bónus",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=fo.sms.app.bonus"
+  },
+  {
+   "name": "MIKLAPLUSS",
+   "cat": "shopping",
+   "pkg": "fo.sms.app.miklagardur",
+   "note": "Angebote vom Einkaufszentrum Miklagarður",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=fo.sms.app.miklagardur"
+  },
+  {
+   "name": "Effo",
+   "cat": "shopping",
+   "pkg": "fo.effo.ionic",
+   "note": "Tankstellenkette Effo mit Preisen und Angeboten",
+   "use": "ok",
+   "src": "https://effo.fo"
+  },
+  {
+   "name": "Faroe Islands Live",
+   "cat": "tourism",
+   "pkg": "live.foroyar.app",
+   "note": "Webcams und Live-Bilder von den Inseln",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=live.foroyar.app"
   }
  ],
  "replace": [
