@@ -1,1 +1,119 @@
-{"src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080", "updated": "", "note": "Laut Auswärtigem Amt wird von Reisen dringend abgeraten; nur die Hauptstrecke Laayoune, Dakhla, mauretanische Grenze nutzen.", "lgbtq_note": "Gleichgeschlechtliche Handlungen sind nach marokkanischem Recht strafbar, auch Ausländer können verfolgt werden.", "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080", "apps": [{"name": "Glovo", "cat": "delivery", "pkg": "com.glovo", "ess": true, "note": "Essen und Einkäufe liefern lassen in Laayoune und Dakhla", "city": "", "use": "ok", "req": "", "src": "https://glovoapp.com/en/ma/laayoune"}, {"name": "Omio", "cat": "rail", "pkg": "", "ess": false, "note": "Fernbusse von CTM zwischen Laayoune und Dakhla", "city": "", "use": "limited", "req": "Buchbarkeit der Strecke in der App vorab prüfen", "src": "https://www.omio.co.uk/coaches/laayoune/dakhla-bzvu1"}, {"name": "DiscoverCars", "cat": "carshare", "pkg": "", "ess": false, "note": "Mietwagenangebote in Dakhla vergleichen und buchen", "city": "Dakhla", "use": "limited", "req": "Führerschein nötig, Mietbedingungen je Vermieter prüfen", "src": "https://www.discovercars.com/morocco/dakhla"}, {"name": "Sicher Reisen", "cat": "safety", "pkg": "", "ess": false, "note": "Reise- und Sicherheitshinweise des Auswärtigen Amts", "city": "", "use": "ok", "req": "", "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"}, {"name": "Grindr", "cat": "lgbtq", "pkg": "com.grindrapp.android", "ess": false, "note": "Dating App, Nutzung wegen Strafbarkeit riskant", "city": "", "use": "no", "req": "Gleichgeschlechtliche Handlungen strafbar, Nutzung nicht empfohlen", "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"}], "fetched": "2026-11-20"}
+{
+ "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
+ "updated": "",
+ "note": "Laut Auswärtigem Amt wird von Reisen dringend abgeraten; nur die Hauptstrecke Laayoune, Dakhla, mauretanische Grenze nutzen.",
+ "lgbtq_note": "Gleichgeschlechtliche Handlungen sind nach marokkanischem Recht strafbar, auch Ausländer können verfolgt werden.",
+ "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080",
+ "apps": [
+  {
+   "name": "Glovo",
+   "cat": "delivery",
+   "pkg": "com.glovo",
+   "ess": true,
+   "note": "Essen und Einkäufe liefern lassen in Laayoune und Dakhla",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://glovoapp.com/en/ma/laayoune"
+  },
+  {
+   "name": "Omio",
+   "cat": "rail",
+   "pkg": "",
+   "ess": false,
+   "note": "Fernbusse von CTM zwischen Laayoune und Dakhla",
+   "city": "",
+   "use": "limited",
+   "req": "Buchbarkeit der Strecke in der App vorab prüfen",
+   "src": "https://www.omio.co.uk/coaches/laayoune/dakhla-bzvu1"
+  },
+  {
+   "name": "DiscoverCars",
+   "cat": "carshare",
+   "pkg": "",
+   "ess": false,
+   "note": "Mietwagenangebote in Dakhla vergleichen und buchen",
+   "city": "Dakhla",
+   "use": "limited",
+   "req": "Führerschein nötig, Mietbedingungen je Vermieter prüfen",
+   "src": "https://www.discovercars.com/morocco/dakhla"
+  },
+  {
+   "name": "Sicher Reisen",
+   "cat": "safety",
+   "pkg": "",
+   "ess": false,
+   "note": "Reise- und Sicherheitshinweise des Auswärtigen Amts",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+  },
+  {
+   "name": "Grindr",
+   "cat": "lgbtq",
+   "pkg": "com.grindrapp.android",
+   "ess": false,
+   "note": "Dating App, Nutzung wegen Strafbarkeit riskant",
+   "city": "",
+   "use": "no",
+   "req": "Gleichgeschlechtliche Handlungen strafbar, Nutzung nicht empfohlen",
+   "src": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit-224080"
+  },
+  {
+   "name": "marKoub.ma",
+   "cat": "rail",
+   "pkg": "com.marKoub.app",
+   "note": "Busfahrkarten nach Laayoune und Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.marKoub.app",
+   "src": "https://www.markoub.ma/fr/bus/agadir-laayoune"
+  },
+  {
+   "name": "Royal Air Maroc",
+   "cat": "flights",
+   "pkg": "com.royalairmaroc.app",
+   "note": "Nationale Airline, fliegt Laayoune und Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.royalairmaroc.app",
+   "src": "https://www.flightsfrom.com/VIL"
+  },
+  {
+   "name": "Binter",
+   "cat": "flights",
+   "pkg": "com.bintercanarias.binterApp",
+   "note": "Flüge Gran Canaria nach Laayoune und Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.bintercanarias.binterApp",
+   "src": "https://roame.travel/flightmap/flights-to-vil"
+  },
+  {
+   "name": "Ryanair",
+   "cat": "flights",
+   "pkg": "com.ryanair.cheapflights",
+   "note": "Direktflüge Madrid nach Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.ryanair.cheapflights",
+   "src": "https://www.moroccoworldnews.com/2024/11/366332/ryanair-connects-dakhla-to-madrid-canary-islands-with-new-direct-routes"
+  },
+  {
+   "name": "Transavia",
+   "cat": "flights",
+   "pkg": "com.mttnow.droid.transavia",
+   "note": "Direktflüge Paris Orly nach Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.mttnow.droid.transavia",
+   "src": "https://roame.travel/flightmap/flights-to-vil"
+  },
+  {
+   "name": "Marjane",
+   "cat": "shopping",
+   "pkg": "com.marjane.app",
+   "note": "Hypermärkte in Laayoune und Dakhla",
+   "use": "ok",
+   "url": "https://play.google.com/store/apps/details?id=com.marjane.app",
+   "src": "https://fr.le360.ma/economie/marjane-inaugure-son-45eme-hypermarche-a-dakhla_CZWQM7EBXRGS3PMC275ISBIGQE/"
+  }
+ ],
+ "fetched": "2026-11-20"
+}

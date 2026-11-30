@@ -2,92 +2,27 @@
  "stand": "2026-11-30",
  "laender": [
   {
-   "cc": "SS",
-   "name": "Südsudan",
-   "staedte": [
-    "Juba"
-   ],
+   "cc": "GD",
+   "name": "Grenada",
+   "staedte": [],
    "vorhanden": {
     "transit": [],
     "rail": [],
     "taxi": [
-     "Shilu ANA (Juba)",
-     "Tolo SuperApp (Juba)"
-    ],
-    "carshare": [],
-    "micro": [],
-    "parking": [],
-    "delivery": [
-     "Karibu App (Juba)"
-    ],
-    "payment": [
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "mGurush"
-    ],
-    "tourism": [
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "ELEFAND",
-     "Sicher Reisen"
-    ],
-    "entry": [
-     "South Sudan eVisa"
-    ],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "YT",
-   "name": "Mayotte",
-   "staedte": [
-    "Mamoudzou"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Pysae (Mamoudzou)"
-    ],
-    "rail": [
-     "Barge de Mayotte"
-    ],
-    "taxi": [
-     "GariCo Mobilités à Mayotte"
+     "Dash GND",
+     "Haylup",
+     "Kiwitaxi",
+     "Ryde Grenada",
+     "Uber"
     ],
     "carshare": [
-     "Avis"
+     "DiscoverCars",
+     "Enterprise"
     ],
     "micro": [],
     "parking": [],
     "delivery": [
-     "ChronoCourse"
+     "KariBites"
     ],
     "payment": [
      "PinRate (weltweit)",
@@ -96,20 +31,21 @@
     "tourism": [
      "GetYourGuide (weltweit)",
      "Klook (weltweit)",
-     "Sortir à Mayotte",
+     "Pure Grenada",
      "Tiqets (weltweit)",
      "Viator (weltweit)"
     ],
     "safety": [
-     "I.R.M Info Route Mayotte"
+     "Sicher Reisen"
     ],
-    "entry": [],
+    "entry": [
+     "Grenada Online ED Card"
+    ],
     "maps": [
      "Google Maps (weltweit)",
      "Rome2Rio (weltweit)"
     ],
     "flights": [
-     "AIR AUSTRAL",
      "Flightradar24 (weltweit)",
      "Kiwi.com (weltweit)",
      "Lufthansa (weltweit)",
@@ -132,24 +68,155 @@
    }
   },
   {
-   "cc": "AG",
-   "name": "Antigua und Barbuda",
-   "staedte": [],
+   "cc": "LS",
+   "name": "Lesotho",
+   "staedte": [
+    "Maseru"
+   ],
    "vorhanden": {
     "transit": [],
-    "rail": [
-     "Ferryhopper"
-    ],
+    "rail": [],
     "taxi": [
-     "AllMart Rides",
-     "Swyft Taxi"
+     "PickMeUp Cab Lesotho (Maseru)"
     ],
-    "carshare": [],
+    "carshare": [
+     "Europcar (Maseru)"
+    ],
     "micro": [],
     "parking": [],
     "delivery": [
-     "AllMart",
-     "Subway Antigua"
+     "LocalBites (Maseru)"
+    ],
+    "payment": [
+     "EcoCash App Lesotho",
+     "My M-Pesa Lesotho",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)"
+    ],
+    "safety": [
+     "Sicher Reisen"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "SC",
+   "name": "Seychellen",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [
+     "SPTC"
+    ],
+    "rail": [],
+    "taxi": [
+     "KOEK"
+    ],
+    "carshare": [
+     "GetRentacar"
+    ],
+    "micro": [],
+    "parking": [],
+    "delivery": [
+     "Knock Knock Delivery",
+     "WOW Delivery"
+    ],
+    "payment": [
+     "MCB Juice Seychelles",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "Spark by Absa"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "Visit Seychelles"
+    ],
+    "safety": [
+     "Seychelles Meteorological Authority"
+    ],
+    "entry": [
+     "Seychelles E-Border"
+    ],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Air Seychelles",
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "SX",
+   "name": "Saint-Martin (Niederländischer Teil)",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [],
+    "rail": [],
+    "taxi": [
+     "Bolt",
+     "SXM Taxi",
+     "Uber"
+    ],
+    "carshare": [
+     "Alamo",
+     "Enterprise"
+    ],
+    "micro": [],
+    "parking": [],
+    "delivery": [
+     "Orders.sx",
+     "SXM2GO"
     ],
     "payment": [
      "PinRate (weltweit)",
@@ -160,15 +227,14 @@
      "Klook (weltweit)",
      "Tiqets (weltweit)",
      "Viator (weltweit)",
-     "Visit Antigua and Barbuda"
+     "We Are SXM"
     ],
     "safety": [
      "Elefand",
-     "National Hurricane Center",
      "Sicher Reisen"
     ],
     "entry": [
-     "ArriveAntigua"
+     "Sint Maarten ED Form (entry.sx)"
     ],
     "maps": [
      "Google Maps (weltweit)",
@@ -177,7 +243,6 @@
     "flights": [
      "Flightradar24 (weltweit)",
      "Kiwi.com (weltweit)",
-     "Liat Air",
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
      "Priority Pass (weltweit)",
@@ -194,300 +259,41 @@
      "QList (weltweit)",
      "Rangr (weltweit)",
      "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Antigua Eats"
     ]
    }
   },
   {
-   "cc": "BI",
-   "name": "Burundi",
+   "cc": "TD",
+   "name": "Tschad",
    "staedte": [
-    "Bujumbura"
+    "N'Djamena"
    ],
    "vorhanden": {
     "transit": [],
     "rail": [],
     "taxi": [
-     "Wasili (Bujumbura)"
+     "Allons-y (N'Djamena)"
     ],
-    "carshare": [
-     "GetRentacar (Bujumbura)"
-    ],
-    "micro": [],
-    "parking": [],
-    "delivery": [
-     "Baza Burundi"
-    ],
-    "payment": [
-     "Lumicash Channel",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)"
-    ],
-    "tourism": [
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "IGEBU Wetterdienst"
-    ],
-    "entry": [
-     "Burundi Visa online"
-    ],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "BJ",
-   "name": "Benin",
-   "staedte": [
-    "Cotonou"
-   ],
-   "vorhanden": {
-    "transit": [],
-    "rail": [],
-    "taxi": [
-     "Gozem (Cotonou)",
-     "Yango (Cotonou)",
-     "Yango (weltweit)",
-     "inDrive (weltweit)"
-    ],
-    "carshare": [],
-    "micro": [],
-    "parking": [],
-    "delivery": [
-     "Kangoo (Cotonou)"
-    ],
-    "payment": [
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "myMTN BN"
-    ],
-    "tourism": [
-     "Bénin Tourisme",
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "Sicher Reisen"
-    ],
-    "entry": [
-     "Bénin e-Visa"
-    ],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "CK",
-   "name": "Cookinseln",
-   "staedte": [
-    "Rarotonga"
-   ],
-   "vorhanden": {
-    "transit": [
-     "TransportMe Passenger (Rarotonga)"
-    ],
-    "rail": [],
-    "taxi": [],
     "carshare": [],
     "micro": [],
     "parking": [],
     "delivery": [],
     "payment": [
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Smartie Super App (Rarotonga)"
-    ],
-    "tourism": [
-     "Cook Islands' Best",
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)",
-     "VisitRaro (Rarotonga)"
-    ],
-    "safety": [
-     "Sicher Reisen"
-    ],
-    "entry": [],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Air NZ",
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "My Vodafone Cook Islands"
-    ]
-   }
-  },
-  {
-   "cc": "GI",
-   "name": "Gibraltar",
-   "staedte": [
-    "Gibraltar"
-   ],
-   "vorhanden": {
-    "transit": [],
-    "rail": [],
-    "taxi": [
-     "Gibraltar Taxi Association App (Gibraltar)"
-    ],
-    "carshare": [],
-    "micro": [
-     "Hoppy (Gibraltar)"
-    ],
-    "parking": [
-     "Gibraltar Pay & Display (Gibraltar)"
-    ],
-    "delivery": [
-     "Hungry Monkey Gibraltar (Gibraltar)",
-     "NomNoms (Gibraltar)"
-    ],
-    "payment": [
+     "Moov Money Tchad",
+     "My Airtel Africa",
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)",
-     "Visit Gibraltar"
-    ],
-    "safety": [],
-    "entry": [],
-    "maps": [
-     "Gibraltar Upper Rock Paths (Gibraltar)",
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "NE",
-   "name": "Niger",
-   "staedte": [
-    "Niamey"
-   ],
-   "vorhanden": {
-    "transit": [],
-    "rail": [],
-    "taxi": [
-     "Salam-Taxi (Niamey)",
-     "SiDrive"
-    ],
-    "carshare": [
-     "Avis (Niamey)"
-    ],
-    "micro": [],
-    "parking": [],
-    "delivery": [],
-    "payment": [
-     "Airtel Money",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)"
-    ],
-    "tourism": [
-     "Garinmou",
      "GetYourGuide (weltweit)",
      "Klook (weltweit)",
      "Tiqets (weltweit)",
      "Viator (weltweit)"
     ],
     "safety": [],
-    "entry": [],
+    "entry": [
+     "Tchad e-Visa"
+    ],
     "maps": [
      "Google Maps (weltweit)",
      "Rome2Rio (weltweit)"
@@ -498,134 +304,6 @@
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
      "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "MyMoov Niger"
-    ]
-   }
-  },
-  {
-   "cc": "SB",
-   "name": "Salomoninseln",
-   "staedte": [
-    "Honiara"
-   ],
-   "vorhanden": {
-    "transit": [],
-    "rail": [],
-    "taxi": [],
-    "carshare": [
-     "Avis (Honiara)"
-    ],
-    "micro": [],
-    "parking": [],
-    "delivery": [],
-    "payment": [
-     "M-Selen",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)"
-    ],
-    "tourism": [
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)",
-     "Visit Solomons"
-    ],
-    "safety": [
-     "Sicher Reisen"
-    ],
-    "entry": [],
-    "maps": [
-     "Google Maps (weltweit)",
-     "MAPS.ME",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Solomon Airlines",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com",
-     "Booking.com (weltweit)"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "WS",
-   "name": "Samoa",
-   "staedte": [],
-   "vorhanden": {
-    "transit": [],
-    "rail": [],
-    "taxi": [
-     "Maua Taxi",
-     "Uilo"
-    ],
-    "carshare": [],
-    "micro": [],
-    "parking": [],
-    "delivery": [
-     "My Samoa",
-     "SekiEats"
-    ],
-    "payment": [
-     "M-Tala",
-     "MyCash Digicel",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)"
-    ],
-    "tourism": [
-     "Discover Samoa",
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "Sicher Reisen",
-     "Va'aitau o Samoa"
-    ],
-    "entry": [],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Samoa Airways",
      "Star Alliance (weltweit)",
      "TripIt (weltweit)"
     ],
@@ -634,7 +312,73 @@
      "Booking.com (weltweit)"
     ],
     "shopping": [
-     "Maua"
+     "Mossosouk Shopping"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "BL",
+   "name": "Saint-Barthélemy",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [],
+    "rail": [
+     "Great Bay Express",
+     "Voyager"
+    ],
+    "taxi": [
+     "St Barth Ride",
+     "Uber"
+    ],
+    "carshare": [
+     "SIXT"
+    ],
+    "micro": [],
+    "parking": [],
+    "delivery": [
+     "DeliBarth"
+    ],
+    "payment": [
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Saint Barth Tourisme",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)"
+    ],
+    "safety": [
+     "FR-Alert",
+     "Sicher Reisen"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Fly SBC",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -642,52 +386,47 @@
      "QList (weltweit)",
      "Rangr (weltweit)",
      "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "MyDigicel"
     ]
    }
   },
   {
-   "cc": "BN",
-   "name": "Brunei Darussalam",
+   "cc": "DM",
+   "name": "Dominica",
    "staedte": [],
    "vorhanden": {
-    "transit": [
-     "TransportBN"
+    "transit": [],
+    "rail": [
+     "FRS Express des Îles"
     ],
-    "rail": [],
     "taxi": [
-     "Dart"
+     "Ride767",
+     "Shaufa"
     ],
     "carshare": [
      "Avis"
     ],
     "micro": [],
     "parking": [],
-    "delivery": [
-     "GoMamam",
-     "heydomo"
-    ],
+    "delivery": [],
     "payment": [
-     "BIBD Mobile",
+     "MLajan Wallet",
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "Brunei Tourism",
+     "Explore Dominica",
      "GetYourGuide (weltweit)",
      "Klook (weltweit)",
      "Tiqets (weltweit)",
      "Viator (weltweit)"
     ],
     "safety": [
-     "Brunei WX"
+     "Elefand",
+     "National Hurricane Center",
+     "Sicher Reisen"
     ],
     "entry": [
-     "BruHealth",
-     "Brunei e-Arrival Card",
-     "customs.bn"
+     "ED Card Dominica"
     ],
     "maps": [
      "Google Maps (weltweit)",
@@ -716,45 +455,99 @@
    }
   },
   {
-   "cc": "BQ",
-   "name": "Bonaire, Sint Eustatius und Saba",
-   "staedte": [],
+   "cc": "EH",
+   "name": "Westsahara",
+   "staedte": [
+    "Dakhla"
+   ],
    "vorhanden": {
     "transit": [],
     "rail": [
-     "Makana Ferry"
+     "Omio"
     ],
-    "taxi": [
-     "Zeli"
-    ],
+    "taxi": [],
     "carshare": [
-     "Enterprise"
+     "DiscoverCars (Dakhla)"
     ],
     "micro": [],
     "parking": [],
-    "delivery": [],
+    "delivery": [
+     "Glovo"
+    ],
     "payment": [
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "Bonaire Cruisers",
      "GetYourGuide (weltweit)",
      "Klook (weltweit)",
      "Tiqets (weltweit)",
      "Viator (weltweit)"
     ],
     "safety": [
-     "Elefand",
-     "National Hurricane Center",
+     "Sicher Reisen"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "FM",
+   "name": "Mikronesien, Föderierte Staaten von",
+   "staedte": [
+    "Yap"
+   ],
+   "vorhanden": {
+    "transit": [],
+    "rail": [],
+    "taxi": [],
+    "carshare": [],
+    "micro": [],
+    "parking": [],
+    "delivery": [],
+    "payment": [
+     "BFSM",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Mogethin Yap (Yap)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)"
+    ],
+    "safety": [
      "Sicher Reisen"
     ],
     "entry": [
-     "Bonaire Visitor Entry Tax",
-     "STINAPA Nature Fee"
+     "Einreise Mikronesien (AA)"
     ],
     "maps": [
-     "Bonaire Map",
      "Google Maps (weltweit)",
      "Rome2Rio (weltweit)"
     ],
@@ -766,7 +559,208 @@
      "Priority Pass (weltweit)",
      "Star Alliance (weltweit)",
      "TripIt (weltweit)",
-     "Winair"
+     "United Airlines"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "GG",
+   "name": "Guernsey",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [
+     "Buses gg"
+    ],
+    "rail": [
+     "Condor Ferries"
+    ],
+    "taxi": [
+     "Guernsey Taxi App"
+    ],
+    "carshare": [
+     "EVie"
+    ],
+    "micro": [],
+    "parking": [],
+    "delivery": [
+     "Food.gg",
+     "Snappy Shopper",
+     "Takeout.gg"
+    ],
+    "payment": [
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "VisitGuernsey"
+    ],
+    "safety": [
+     "Met Office Weather"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Aurigny",
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "HN",
+   "name": "Honduras",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [],
+    "rail": [
+     "Dream Ferries",
+     "Galaxy Wave App"
+    ],
+    "taxi": [
+     "Uber",
+     "Uber (weltweit)",
+     "inDrive",
+     "inDrive (weltweit)"
+    ],
+    "carshare": [
+     "Rentcars"
+    ],
+    "micro": [],
+    "parking": [],
+    "delivery": [
+     "PedidosYa"
+    ],
+    "payment": [
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "TENGO App"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Honduras Travel",
+     "Klook (weltweit)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)"
+    ],
+    "safety": [
+     "COPECO"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Mi Tigo Honduras"
+    ]
+   }
+  },
+  {
+   "cc": "JE",
+   "name": "Jersey",
+   "staedte": [],
+   "vorhanden": {
+    "transit": [
+     "Jersey Bus Tracker",
+     "LibertyBus"
+    ],
+    "rail": [],
+    "taxi": [
+     "Jersey Taxiapp",
+     "Ryde"
+    ],
+    "carshare": [
+     "EVie"
+    ],
+    "micro": [],
+    "parking": [
+     "PayByPhone"
+    ],
+    "delivery": [
+     "Food.je",
+     "Snappy Shopper"
+    ],
+    "payment": [
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Jersey Zoo",
+     "Klook (weltweit)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)"
+    ],
+    "safety": [
+     "Jersey Met"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
     ],
     "hotels": [
      "Airbnb (weltweit)",

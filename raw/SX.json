@@ -127,6 +127,47 @@
    "use": "limited",
    "req": "Führerschein und Kreditkarte nötig",
    "src": "https://www.alamo.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt06.html"
+  },
+  {
+   "name": "SIXT",
+   "cat": "carshare",
+   "pkg": "com.sixt.reservation",
+   "note": "Mietwagen mit Station am Flughafen SXM",
+   "use": "ok",
+   "src": "https://www.sixt.com/car-rental/sint-maarten/"
+  },
+  {
+   "name": "Avis",
+   "cat": "carshare",
+   "pkg": "com.avis.androidapp",
+   "note": "Mietwagen am Flughafen Princess Juliana",
+   "use": "ok",
+   "src": "https://www.avis.com/"
+  },
+  {
+   "name": "Hertz",
+   "cat": "carshare",
+   "pkg": "com.hertz.android.digital",
+   "note": "Mietwagen mit Abholung am Flughafen SXM",
+   "use": "ok",
+   "src": "https://www.hertz.com/"
+  },
+  {
+   "name": "National",
+   "cat": "carshare",
+   "pkg": "com.ehi.national.mobile",
+   "note": "Mietwagenschalter am Flughafen SXM",
+   "use": "ok",
+   "src": "https://www.nationalcar.com/en/car-rental-locations/sx/princess-juliana-international-airport-kt05.html"
+  },
+  {
+   "name": "Great Bay Express",
+   "cat": "rail",
+   "note": "Fähre Philipsburg nach St. Barth, Buchung online",
+   "use": "ok",
+   "url": "https://www.greatbayexpress.com/",
+   "nostore": true,
+   "src": "https://www.greatbayexpress.com/"
   }
  ]
 }
