@@ -641,6 +641,234 @@
    "use": "ok",
    "url": "https://telegram.org",
    "src": "https://telegram.org"
+  },
+  {
+   "name": "Aeroflot",
+   "cat": "flights",
+   "pkg": "ru.aeroflot",
+   "note": "Staatliche Airline, App nur im RuStore",
+   "use": "ok",
+   "url": "https://www.rustore.ru/catalog/app/ru.aeroflot",
+   "src": "https://www.rustore.ru/catalog/app/ru.aeroflot"
+  },
+  {
+   "name": "Pobeda",
+   "cat": "flights",
+   "pkg": "aero.pobeda.twa",
+   "note": "Billigflieger von Aeroflot, App im RuStore",
+   "use": "ok",
+   "url": "https://www.rustore.ru/catalog/app/aero.pobeda.twa",
+   "src": "https://www.rustore.ru/catalog/app/aero.pobeda.twa"
+  },
+  {
+   "name": "Ural Airlines",
+   "cat": "flights",
+   "pkg": "pro.bacca.uralairlines",
+   "note": "Fluggesellschaft aus Jekaterinburg, im RuStore",
+   "use": "ok",
+   "url": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines",
+   "src": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines"
+  },
+  {
+   "name": "Utair (Уютное небо)",
+   "cat": "flights",
+   "pkg": "ru.uutnoenebo.android",
+   "note": "Buchung und Check in bei Utair",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.uutnoenebo.android&hl=en&gl=RU"
+  },
+  {
+   "name": "Moscow Domodedovo Airport",
+   "cat": "flights",
+   "pkg": "ru.dme.mobile",
+   "note": "Offizielle App des Flughafens Domodedovo",
+   "city": "Moskau",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.dme.mobile&hl=en&gl=RU"
+  },
+  {
+   "name": "Yandex Trains",
+   "cat": "rail",
+   "pkg": "ru.yandex.rasp",
+   "note": "Fahrpläne für Züge, Elektritschkas und Busse",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.yandex.rasp&hl=en&gl=RU"
+  },
+  {
+   "name": "Busfor",
+   "cat": "rail",
+   "pkg": "com.busfor.Busfor",
+   "note": "Fernbustickets in ganz Russland",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=com.busfor.Busfor&hl=en&gl=RU"
+  },
+  {
+   "name": "Tutu Bus",
+   "cat": "rail",
+   "pkg": "ru.tutu.tutu_bus",
+   "note": "Busfahrpläne und Bustickets von Tutu",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=ru.tutu.tutu_bus&hl=en&gl=RU"
+  },
+  {
+   "name": "ЦППК Расписание и билеты",
+   "cat": "rail",
+   "pkg": "io.itforces.android.timetable",
+   "note": "Vorortzüge und MCD rund um Moskau",
+   "city": "Moskau",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=io.itforces.android.timetable&hl=en&gl=RU"
+  },
+  {
+   "name": "Market Delivery",
+   "cat": "delivery",
+   "pkg": "com.deliveryclub",
+   "note": "Essen und Lebensmittel, früher Delivery Club",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=com.deliveryclub&hl=en&gl=RU"
+  },
+  {
+   "name": "Kuper",
+   "cat": "delivery",
+   "pkg": "ru.instamart",
+   "note": "Lebensmittel aus Supermärkten, im RuStore",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "url": "https://www.rustore.ru/catalog/app/ru.instamart",
+   "src": "https://www.rustore.ru/catalog/app/ru.instamart"
+  },
+  {
+   "name": "Dodo Pizza",
+   "cat": "delivery",
+   "pkg": "ru.dodopizza.app",
+   "note": "Große Pizzakette mit Lieferung",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=ru.dodopizza.app&hl=en&gl=RU"
+  },
+  {
+   "name": "Вкусно и точка",
+   "cat": "delivery",
+   "pkg": "com.apegroup.mcdonaldsrussia",
+   "note": "Burgerkette, Nachfolger von McDonalds",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=com.apegroup.mcdonaldsrussia&hl=en&gl=RU"
+  },
+  {
+   "name": "Парковки Санкт-Петербурга",
+   "cat": "parking",
+   "pkg": "ru.spb.parking",
+   "note": "Städtisches Parken in Sankt Petersburg",
+   "city": "Sankt Petersburg",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=ru.spb.parking&hl=en&gl=RU"
+  },
+  {
+   "name": "Казанский паркинг",
+   "cat": "parking",
+   "pkg": "com.kazanparking.app",
+   "note": "Städtisches Parken in Kasan",
+   "city": "Kazan",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=com.kazanparking.app&hl=en&gl=RU"
+  },
+  {
+   "name": "Tripster",
+   "cat": "tourism",
+   "pkg": "ru.tripster.tripster",
+   "note": "Ausflüge und Audioguides mit Ortsführern",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.tripster.tripster&hl=en&gl=RU"
+  },
+  {
+   "name": "Sputnik8",
+   "cat": "tourism",
+   "pkg": "com.sputnik8.android",
+   "note": "Stadtführungen und Ausflüge buchen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.sputnik8.android&hl=en&gl=RU"
+  },
+  {
+   "name": "Курорт Красная Поляна",
+   "cat": "tourism",
+   "pkg": "ru.krasnayapolyanaresort",
+   "note": "Skigebiet Krasnaja Poljana, Skipass und Lifte",
+   "city": "Sochi",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=ru.krasnayapolyanaresort&hl=en&gl=RU"
+  },
+  {
+   "name": "Rosa Khutor",
+   "cat": "tourism",
+   "pkg": "com.rosakhutor.mobile",
+   "note": "Skigebiet Rosa Chutor, Skipass und Pistenplan",
+   "city": "Sochi",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=com.rosakhutor.mobile&hl=en&gl=RU"
+  },
+  {
+   "name": "EKARTA",
+   "cat": "transit",
+   "pkg": "net.payiq.ekarta",
+   "note": "Fahrkarte für Bus und Metro in Jekaterinburg",
+   "city": "Yekaterinburg",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=net.payiq.ekarta&hl=en&gl=RU"
+  },
+  {
+   "name": "Siticard",
+   "cat": "transit",
+   "pkg": "ru.novacard.siticard",
+   "note": "Fahrkarte für den Nahverkehr in Nowosibirsk",
+   "city": "Novosibirsk",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://play.google.com/store/apps/details?id=ru.novacard.siticard&hl=en&gl=RU"
+  },
+  {
+   "name": "Dixy",
+   "cat": "shopping",
+   "pkg": "com.ru.dixy",
+   "note": "Supermarktkette mit Angeboten und Bonuskarte",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.ru.dixy&hl=en&gl=RU"
+  },
+  {
+   "name": "O'KEY",
+   "cat": "shopping",
+   "pkg": "ru.reksoft.okey",
+   "note": "Hypermärkte mit Angeboten und Lieferung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.reksoft.okey&hl=en&gl=RU"
+  },
+  {
+   "name": "VK",
+   "cat": "misc",
+   "pkg": "com.vkontakte.android",
+   "note": "Größtes russisches Netzwerk, im RuStore",
+   "use": "ok",
+   "url": "https://www.rustore.ru/catalog/app/com.vkontakte.android",
+   "src": "https://www.rustore.ru/catalog/app/com.vkontakte.android"
+  },
+  {
+   "name": "MAX",
+   "cat": "misc",
+   "pkg": "ru.oneme.app",
+   "note": "Staatlich geförderter Messenger, im RuStore",
+   "use": "limited",
+   "req": "russische Nummer nötig",
+   "url": "https://www.rustore.ru/catalog/app/ru.oneme.app",
+   "src": "https://www.rustore.ru/catalog/app/ru.oneme.app"
   }
  ]
 }

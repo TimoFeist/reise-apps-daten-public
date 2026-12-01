@@ -2,218 +2,277 @@
  "stand": "2026-12-01",
  "laender": [
   {
-   "cc": "ES",
-   "name": "Spanien",
+   "cc": "SA",
+   "name": "Saudi-Arabien",
    "staedte": [
-    "Alicante",
-    "Barcelona",
-    "Bilbao",
-    "Granada",
-    "Ibiza",
-    "Las Palmas de Gran Canaria",
-    "Madrid",
-    "Malaga",
-    "Palma",
-    "Sevilla",
-    "Tenerife",
-    "Valencia"
+    "AlUla",
+    "Dammam",
+    "Jeddah",
+    "Madinah",
+    "Makkah",
+    "Riyadh"
    ],
    "vorhanden": {
     "transit": [
-     "AMB Mobilitat (Barcelona)",
-     "Alicante Bus (Alicante)",
-     "Alsa Mobi4U (Ibiza)",
-     "AppTUSSAM (Sevilla)",
-     "Barik (Bilbao)",
-     "Bilbobus (Bilbao)",
-     "EMT Madrid (Madrid)",
-     "EMT Málaga (Malaga)",
-     "EMT Palma (Palma)",
-     "EMT Valencia (Valencia)",
-     "Euskotren (Bilbao)",
-     "FGC (Barcelona)",
-     "GuaguasLPA (Las Palmas de Gran Canaria)",
-     "Madrid Mobility360 (Madrid)",
-     "Metro de Madrid (Madrid)",
-     "Metro de Málaga (Malaga)",
-     "Metro de Sevilla (Sevilla)",
-     "Metrobus (Valencia)",
-     "Metrovalencia (Valencia)",
-     "Mi Tarjeta Transporte (Madrid)",
-     "T-mobilitat (Barcelona)",
-     "TIB Mallorca (Palma)",
-     "TITSA (Tenerife)",
-     "TMB App (Barcelona)",
-     "TRAM d'Alacant (Alicante)",
-     "Transporte Urbano de Granada (Granada)",
-     "ten+móvil (Tenerife)"
+     "Eastern Region Bus (Dammam)",
+     "Jeddah Buses (Jeddah)",
+     "Madinah Bus (Madinah)",
+     "Makkah Bus (Makkah)",
+     "darb (Riyadh)"
     ],
     "rail": [
-     "ALSA",
-     "Adif",
-     "Armas Trasmediterránea",
-     "Baleària",
-     "BlaBlaCar",
-     "FlixBus (weltweit)",
-     "Fred. Olsen Express",
-     "OUIGO España",
-     "Omio (weltweit)",
-     "Renfe",
-     "Renfe Cercanías",
-     "Trainline",
-     "Trasmed",
-     "iryo"
+     "HHR Train",
+     "SAR North East",
+     "SAT Transportation"
     ],
     "taxi": [
-     "1Taxi!",
+     "Bolt",
      "Bolt (weltweit)",
-     "Cabify",
-     "Cabify (weltweit)",
-     "FREE NOW",
-     "Freenow (weltweit)",
-     "Gett",
-     "Mallorcab (Palma)",
-     "PideTaxi",
-     "Radio TeleTaxi (Madrid)",
-     "Taxi Barcelona: Yellow (Barcelona)",
-     "Taxi Malaga (Malaga)",
-     "TaxiClick",
-     "TxMad (Madrid)",
+     "Careem",
+     "Careem (weltweit)",
+     "Jeeny",
+     "Kaiian",
+     "Taxi أجرة",
      "Uber",
-     "Uber (weltweit)"
+     "Uber (weltweit)",
+     "inDrive (weltweit)"
     ],
     "carshare": [
-     "Amovens",
-     "Centauro",
-     "Europcar",
-     "Europcar On Demand",
-     "Free2Move",
-     "Getaround",
-     "Goldcar",
-     "OK Mobility",
+     "Budget Saudi",
+     "Key Car Rental",
+     "Lumi",
      "SIXT",
-     "Voltio (Madrid)",
-     "WiBle (Madrid)",
-     "Yescapa",
-     "Zity by Mobilize (Madrid)",
-     "guppy (Madrid)"
+     "Theeb Rent a Car",
+     "Udrive (Riyadh)",
+     "Yelo",
+     "ekar Car Rental"
     ],
     "micro": [
-     "Acciona",
-     "Ambici (Barcelona)",
-     "Bicipalma (Palma)",
-     "Bilbaobizi (Bilbao)",
-     "Bird",
-     "Bizkaibizi (Bilbao)",
-     "Cooltra",
-     "Donkey Republic (Barcelona)",
-     "Dott (weltweit)",
-     "Ganxeta",
-     "Lime (weltweit)",
-     "Lovesharing bikes",
-     "MOXSI (Las Palmas de Gran Canaria)",
-     "SEVICI (Sevilla)",
-     "Superpedestrian",
-     "VALENBISI (Valencia)",
-     "Voi (weltweit)",
-     "YEGO Mobility",
-     "bicimad (Madrid)",
-     "felyx",
-     "nextbike"
+     "Careem Bike (Madinah)",
+     "Dott (weltweit)"
     ],
     "parking": [
-     "Apparkya",
-     "Blinkay",
-     "EasyPark (weltweit)",
-     "ElParking",
-     "LPA Park (Las Palmas de Gran Canaria)",
-     "Madrid DUM 360 (Madrid)",
-     "Parclick",
-     "Parking Saba",
-     "PayByPhone",
-     "Smou (Barcelona)",
-     "Telpark"
+     "Mawgif",
+     "Riyadh Parking (Riyadh)"
     ],
     "delivery": [
-     "Burger King®",
-     "Glovo",
-     "Glovo (weltweit)",
-     "Just Eat",
-     "Just Eat ES",
-     "Taco Bell",
-     "Takeaway",
-     "TheFork",
-     "Too Good To Go",
-     "Uber Eats",
-     "Uber Eats (weltweit)"
+     "HungerStation",
+     "Jahez",
+     "Keeta",
+     "Mrsool",
+     "Nana",
+     "Ninja",
+     "ToYou"
     ],
     "payment": [
-     "Bizum",
+     "Apple Pay, Google Pay, Samsung Wallet",
      "PinRate (weltweit)",
-     "Revolut (weltweit)"
+     "Revolut (weltweit)",
+     "STC Bank",
+     "urpay"
     ],
     "tourism": [
-     "Audioguía Oficial Alhambra (Granada)",
+     "Experience AlUla (AlUla)",
      "GetYourGuide (weltweit)",
-     "Go City",
-     "Hola Barcelona (Barcelona)",
      "Klook (weltweit)",
-     "Madrid Móvil (Madrid)",
-     "Parques Nacionales",
-     "Sagrada Família (Barcelona)",
-     "The Prado Guide (Madrid)",
+     "Nusuk",
+     "Riyadh Season (Riyadh)",
+     "Saudi Events",
      "Tiqets (weltweit)",
      "Viator (weltweit)",
-     "Visit València (Valencia)"
+     "Visit Red Sea",
+     "Visit Saudi",
+     "webook.com"
     ],
     "safety": [
-     "112 SOS Deiak (Bilbao)",
-     "AEMET",
-     "AlertCops",
-     "GVA 112 Avisos (Valencia)",
-     "METEOCAT (Barcelona)",
-     "My112"
+     "Anwaa",
+     "Sicher Reisen"
     ],
-    "entry": [],
+    "entry": [
+     "Saudi eVisa (Visit Saudi)"
+    ],
     "maps": [
-     "Citymapper",
      "Google Maps (weltweit)",
+     "HudHud",
      "Rome2Rio (weltweit)",
-     "Waze",
-     "Wikiloc"
+     "Waze"
     ],
     "flights": [
-     "Aena",
-     "Air Europa",
-     "Binter",
      "Flightradar24 (weltweit)",
-     "Iberia",
      "Kiwi.com (weltweit)",
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
      "Priority Pass (weltweit)",
-     "Ryanair",
+     "Riyadh Air",
+     "Saudia",
      "Star Alliance (weltweit)",
      "TripIt (weltweit)",
-     "Volotea",
-     "Vueling"
+     "flyadeal",
+     "flynas"
     ],
     "hotels": [
      "Airbnb (weltweit)",
-     "Barceló Hotel Group",
+     "Almosafer",
      "Booking.com (weltweit)",
-     "Iberostar",
-     "Meliá",
-     "Paradores",
-     "park4night"
+     "Gathern",
+     "almatar"
     ],
     "shopping": [
-     "Dia",
-     "EROSKI",
-     "El Corte Inglés",
+     "Carrefour MAF",
+     "Danube",
+     "Jarir Bookstore",
+     "LuLu Hypermarket",
+     "Othaim Iktissab",
+     "Panda",
+     "Tamimi Markets",
+     "noon"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "PL",
+   "name": "Polen",
+   "staedte": [
+    "Gdansk",
+    "Krakau",
+    "Poznan",
+    "Warschau",
+    "Wroclaw"
+   ],
+   "vorhanden": {
+    "transit": [
+     "Jakdojade",
+     "PEKA (Poznan)",
+     "System FALA (Gdansk)",
+     "URBANCARD (Wroclaw)",
+     "iMKA (Krakau)",
+     "moBILET",
+     "mobiWAWA (Warschau)",
+     "zbiletem"
+    ],
+    "rail": [
+     "BILKOM",
+     "FlixBus (weltweit)",
+     "Koleje Mazowieckie (Warschau)",
+     "Koleo",
+     "PKP Intercity",
+     "POLREGIO",
+     "Polferries",
+     "Portal Pasażera",
+     "RegioJet",
+     "SKM KomPas (Gdansk)",
+     "Stena Line",
+     "e-podróżnik.pl"
+    ],
+    "taxi": [
+     "Bolt",
+     "Bolt (weltweit)",
+     "FREENOW",
+     "Freenow (weltweit)",
+     "Glob Taxi Warszawa (Warschau)",
+     "Uber",
+     "Uber (weltweit)",
+     "iCAR TAXI Kraków (Krakau)",
+     "iTaxi"
+    ],
+    "carshare": [
+     "4Mobility",
+     "Bolt Drive (Warschau)",
+     "SIXT",
+     "Traficar"
+    ],
+    "micro": [
+     "Dott",
+     "Dott (weltweit)",
+     "Lime",
+     "Lime (weltweit)",
+     "Mevo (Gdansk)",
+     "ROOVEE",
+     "Veturilo (Warschau)",
+     "Wrocławski Rower Miejski",
+     "nextbike"
+    ],
+    "parking": [
+     "AnyPark",
+     "Autopay",
+     "Skycash Parking",
+     "mPay"
+    ],
+    "delivery": [
+     "Bolt Food",
+     "Frisco",
+     "Glovo (weltweit)",
+     "Lisek",
+     "Pyszne.pl",
+     "Uber Eats (weltweit)",
+     "Wolt",
+     "Wolt (weltweit)",
+     "Żabka Jush"
+    ],
+    "payment": [
+     "BLIK",
+     "PKO Bank Polski (BLIK)",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Poznań City Card (Poznan)",
+     "Szlaki Małopolski",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "Warsawpolis Guide (Warschau)"
+    ],
+    "safety": [
+     "Alarm112",
+     "IMGW Meteo",
+     "RSO Regionalny System Ostrzegania"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Mapa Turystyczna",
+     "Rome2Rio (weltweit)",
+     "Yanosik"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Kraków Airport (Krakau)",
+     "LOT Polish Airlines",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)",
+     "Nocowanie.pl"
+    ],
+    "shopping": [
+     "Biedronka",
+     "InPost Mobile",
+     "Kaufland",
      "Lidl Plus",
-     "Mercadona",
-     "Mi Carrefour"
+     "Mój Carrefour",
+     "ORLEN VITAY",
+     "Rossmann PL",
+     "Żappka"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -229,626 +288,136 @@
    }
   },
   {
-   "cc": "DE",
-   "name": "Deutschland",
+   "cc": "AT",
+   "name": "Österreich",
    "staedte": [
-    "Berlin",
-    "Dresden",
-    "Düsseldorf",
-    "Frankfurt",
-    "Hamburg",
-    "Hanover",
-    "Köln",
-    "Leipzig",
-    "München",
-    "Nordrhein-Westfalen",
-    "Nürnberg",
-    "Rust (Europa-Park)",
-    "Stuttgart"
+    "Graz",
+    "Innsbruck",
+    "Linz",
+    "Salzburg",
+    "Wien"
    ],
    "vorhanden": {
     "transit": [
-     "BVG Jelbi (Berlin)",
-     "BVG Tickets (Berlin)",
-     "DVB mobil (Dresden)",
-     "Fahrinfo Berlin (Berlin)",
-     "KVB (Köln)",
-     "LeipzigMOVE (Leipzig)",
-     "MVGO (München)",
-     "MVV-App (München)",
-     "NürnbergMOBIL (Nürnberg)",
-     "RMVgo (Frankfurt)",
-     "Rheinbahn App & eezy.nrw (Düsseldorf)",
-     "VGN Fahrplan & Tickets (Nürnberg)",
-     "VRS (Köln)",
-     "VVS Mobil (Stuttgart)",
-     "hvv (Hamburg)",
-     "hvv hop (Hamburg)",
-     "hvv switch (Hamburg)",
-     "mobil.nrw (Nordrhein-Westfalen)",
-     "ÜSTRA (Hanover)"
+     "BusBahnBim (Graz)",
+     "FAIRTIQ (Linz)",
+     "GrazMobil (Graz)",
+     "IVB Tickets (Innsbruck)",
+     "LinzMobil (Linz)",
+     "OÖVV Ticket-App (Linz)",
+     "Sbg Verkehr (Salzburg)",
+     "VOR AnachB (Wien)",
+     "VVT Tickets (Innsbruck)",
+     "WienMobil (Wien)",
+     "wegfinder"
     ],
     "rail": [
-     "BahnBonus",
-     "BlaBlaCar",
-     "DB Navigator",
-     "FRS Travel",
-     "FlixBus",
      "FlixBus (weltweit)",
      "Omio (weltweit)",
-     "Scandlines",
+     "WESTbahnApp",
+     "ÖBB Scotty",
      "ÖBB Tickets"
     ],
     "taxi": [
+     "Bolt",
      "Bolt (weltweit)",
-     "Freenow",
+     "FREENOW",
      "Freenow (weltweit)",
-     "Rhein-Taxi 212121 (Düsseldorf)",
-     "Taxi 211 211 (Hamburg)",
-     "Taxi Berlin (Berlin)",
-     "Taxi Deutschland",
-     "Taxi.de",
+     "Taxi 31300 (Wien)",
+     "Taxi 40100 (Wien)",
+     "Taxi 5311 (Innsbruck)",
+     "Taxi 8111 (Salzburg)",
+     "Taxi Graz 878 (Graz)",
      "Uber",
-     "Uber (weltweit)",
-     "taxi.eu"
+     "Uber (weltweit)"
     ],
     "carshare": [
-     "ADAC Autovermietung",
      "Avis",
-     "Carsharing Deutschland",
-     "DB Flinkster",
-     "Enterprise",
      "Europcar",
-     "Ford Carsharing",
-     "Free2move",
+     "Free2move (Wien)",
      "Getaround",
      "Hertz",
-     "MILES",
-     "PaulCamper",
-     "SIXT share",
-     "Yescapa",
-     "billiger-mietwagen.de",
-     "book-n-drive (Frankfurt)",
-     "cambio CarSharing",
-     "scouter",
-     "stadtmobil",
-     "teilAuto",
-     "zeo Sharing"
+     "SIXT",
+     "ÖBB Rail&Drive"
     ],
     "micro": [
      "Bird",
-     "Bolt",
-     "DB Call a Bike",
-     "Donkey Republic",
-     "Dott",
      "Dott (weltweit)",
-     "Hopp",
-     "Lime",
+     "Lime (Wien)",
      "Lime (weltweit)",
-     "MOQO",
-     "MV-Rad",
-     "RegioRadStuttgart (Stuttgart)",
-     "StadtRAD Hamburg (Hamburg)",
-     "Voi",
      "Voi (weltweit)",
-     "Yoio E-Scooter Sharing",
-     "Zeus Deutschland",
      "nextbike",
-     "stella sharing (Stuttgart)"
+     "nextbike (Wien)"
     ],
     "parking": [
      "APCOA FLOW",
      "EasyPark",
      "EasyPark (weltweit)",
-     "HandyParken München (München)",
-     "PARCO",
-     "Parkster",
-     "PayByPhone (weltweit)",
-     "Q-Park",
-     "ampido",
-     "mobilet.de"
+     "HANDYPARKEN",
+     "bmove"
     ],
     "delivery": [
-     "Flink",
-     "Knuspr",
-     "Lieferando.de",
-     "Picnic",
+     "Alfies (Wien)",
+     "Gurkerl.at",
+     "Lieferando.at",
      "Too Good To Go",
-     "Uber Eats",
-     "Uber Eats (weltweit)",
      "Wolt",
-     "Wolt (weltweit)"
+     "Wolt (weltweit)",
+     "foodora"
     ],
     "payment": [
-     "Mobiles Bezahlen Sparkasse",
-     "PayPal",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Wero"
-    ],
-    "tourism": [
-     "Berlin WelcomeCard (Berlin)",
-     "Dresden App (Dresden)",
-     "EP & Rulantica (Rust (Europa-Park))",
-     "Explore Leipzig (Leipzig)",
-     "GetYourGuide (weltweit)",
-     "Hamburg Erleben & Sparen (Hamburg)",
-     "Klook (weltweit)",
-     "Schlösserland erleben (Dresden)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "BIWAPP",
-     "KATWARN",
-     "NINA",
-     "WarnWetter",
-     "WetterOnline",
-     "nora Notruf"
-    ],
-    "entry": [],
-    "maps": [
-     "Bikemap",
-     "Google Maps (weltweit)",
-     "Komoot",
-     "Outdooractive",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "BER Airport (Berlin)",
-     "Cologne Bonn Airport (Köln)",
-     "Condor",
-     "Eurowings",
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Passngr (München)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "Stuttgart Airport (Stuttgart)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "AlpacaCamping",
-     "Booking.com (weltweit)",
-     "CHECK24",
-     "HRS",
-     "HolidayCheck",
-     "Landvergnügen",
-     "PiNCAMP",
-     "camping.info",
-     "park4night",
-     "trivago"
-    ],
-    "shopping": [
-     "ALDI Nord",
-     "ALDI SÜD",
-     "EDEKA",
-     "Kaufland",
-     "Lidl Plus",
-     "Mein dm",
-     "Netto plus",
-     "PAYBACK",
-     "PENNY",
-     "REWE",
-     "Rossmann"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "DeepL",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "FR",
-   "name": "Frankreich",
-   "staedte": [
-    "Bordeaux",
-    "Lille",
-    "Lyon",
-    "Marseille",
-    "Montpellier",
-    "Nantes",
-    "Nice",
-    "Paris",
-    "Strasbourg",
-    "Toulouse"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Bonjour RATP (Paris)",
-     "CTS Transports Strasbourg (Strasbourg)",
-     "Lignes d'Azur (Nice)",
-     "M'Ticket TaM (Montpellier)",
-     "Naolib (Nantes)",
-     "RTM (Marseille)",
-     "TBM mobilités (Bordeaux)",
-     "TCL (Lyon)",
-     "TCL E-Ticket (Lyon)",
-     "Tisséo (Toulouse)",
-     "ilévia (Lille)",
-     "Île-de-France Mobilités (Paris)"
-    ],
-    "rail": [
-     "BlaBlaCar",
-     "Brittany Ferries",
-     "Corsica Ferries",
-     "Eurostar",
-     "FlixBus (weltweit)",
-     "Kombo",
-     "OUIGO",
-     "Omio (weltweit)",
-     "SNCF Connect",
-     "Trainline"
-    ],
-    "taxi": [
-     "Allocab",
-     "Bolt",
-     "Bolt (weltweit)",
-     "Freenow (weltweit)",
-     "G7 Taxi",
-     "G7 Taxi (Paris)",
-     "Heetch",
-     "LeCab",
-     "Taxi Lyon TL (Lyon)",
-     "Taxi Nice Riviera (Nice)",
-     "Taxi Radio Marseille (Marseille)",
-     "Taxi Toulouse (Toulouse)",
-     "Uber",
-     "Uber (weltweit)"
-    ],
-    "carshare": [
-     "Avis",
-     "Citiz",
-     "Communauto (Paris)",
-     "Europcar",
-     "Free2move (Paris)",
-     "Getaround",
-     "Hertz",
-     "Leo&Go (Lyon)",
-     "Mobilize Share",
-     "SIXT",
-     "Toosla (Paris)",
-     "Turo",
-     "Virtuo",
-     "Yescapa"
-    ],
-    "micro": [
-     "Auch velo'c",
-     "Bird",
-     "Calivélo",
-     "Donkey Republic",
-     "Dott",
-     "Dott (weltweit)",
-     "Le Marcel à vélo",
-     "Lime",
-     "Lime (weltweit)",
-     "Naolib vélo (Nantes)",
-     "Pony",
-     "Voi",
-     "Voi (weltweit)",
-     "Vélhop libre-service (Strasbourg)",
-     "Vélib' (Paris)",
-     "Vélo Modalis",
-     "Vélo'v officiel (Lyon)",
-     "Vélopartage par Green On",
-     "Vélopop'",
-     "YEGO Mobility",
-     "alterVélo libre service",
-     "levélo (Marseille)",
-     "nextbike",
-     "vélôToulouse officiel (Toulouse)"
-    ],
-    "parking": [
-     "EasyPark",
-     "EasyPark (weltweit)",
-     "Flowbird",
-     "Indigo Neo",
-     "Onepark",
-     "PayByPhone",
-     "PayByPhone (weltweit)",
-     "Q-Park",
-     "Yespark",
-     "Zenpark"
-    ],
-    "delivery": [
-     "Deliveroo",
-     "Just Eat",
-     "McDo France",
-     "Monoprix Courses",
-     "TheFork",
-     "Too Good To Go",
-     "Uber Eats",
-     "Uber Eats (weltweit)"
-    ],
-    "payment": [
-     "Lyf Pay",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Wero"
-    ],
-    "tourism": [
-     "Château de Versailles (Paris)",
-     "GetYourGuide (weltweit)",
-     "Go City",
-     "Go City (Paris)",
-     "Klook (weltweit)",
-     "Lyon City Card (Lyon)",
-     "Mes Calanques (Marseille)",
-     "Notre-Dame de Paris (Paris)",
-     "Paris je t'aime (Paris)",
-     "Pass tourisme Toulouse (Toulouse)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "Bison Futé",
-     "Météo-France",
-     "Urgence 114",
-     "Vigicrues"
-    ],
-    "entry": [],
-    "maps": [
-     "Cartes IGN",
-     "Coyote",
-     "Google Maps (weltweit)",
-     "Mappy",
-     "Rome2Rio (weltweit)",
-     "ViaMichelin",
-     "Visorando",
-     "Waze"
-    ],
-    "flights": [
-     "Air Corsica",
-     "Air France",
-     "Aéroport Marseille Provence (Marseille)",
-     "Aéroport Nice (Nice)",
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Lyon Aéroport (Lyon)",
-     "Miles & More (weltweit)",
-     "Paris Aéroport (Paris)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "Toulouse Blagnac Airport (Toulouse)",
-     "Transavia",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "ALL Accor",
-     "Airbnb (weltweit)",
-     "B&B HOTELS",
-     "Booking.com (weltweit)",
-     "CAMPING-CAR PARK",
-     "Logis Hotels",
-     "Yelloh! Village",
-     "park4night"
-    ],
-    "shopping": [
-     "Auchan",
-     "Carrefour",
-     "Courses U",
-     "Decathlon",
-     "Intermarché",
-     "Lidl Plus",
-     "M' Monoprix",
-     "My E.Leclerc",
-     "Picard"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "Doctolib",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "GB",
-   "name": "Großbritannien",
-   "staedte": [
-    "Belfast",
-    "Birmingham",
-    "Edinburgh",
-    "Glasgow",
-    "Liverpool",
-    "London",
-    "Manchester",
-    "Oxford"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Arriva Bus (Liverpool)",
-     "Bee Network (Manchester)",
-     "Citymapper",
-     "First Bus (Glasgow)",
-     "Lothian Buses Edinburgh Trams (Edinburgh)",
-     "Merseyrail (Liverpool)",
-     "Oxford Bus (Oxford)",
-     "Stagecoach Bus",
-     "TfL Go (London)",
-     "TfWM (Birmingham)",
-     "Translink Planner",
-     "Translink mLink (Belfast)",
-     "WM Bus mTicket (Birmingham)",
-     "West Midlands Metro (Birmingham)"
-    ],
-    "rail": [
-     "Avanti West Coast",
-     "BlaBlaCar",
-     "Calmac Ferries",
-     "FlixBus (weltweit)",
-     "GWR",
-     "Gatwick Express (London)",
-     "Heathrow Express (London)",
-     "LNER",
-     "Megabus",
-     "National Express",
-     "National Rail",
-     "Northern",
-     "Omio (weltweit)",
-     "Red Funnel",
-     "ScotRail Trains",
-     "Stena Line",
-     "Thames Clippers (London)",
-     "Trainline"
-    ],
-    "taxi": [
-     "Addison Lee (London)",
-     "Bolt",
-     "Bolt (weltweit)",
-     "City Cabs Edinburgh (Edinburgh)",
-     "Delta Taxis Merseyside (Liverpool)",
-     "FREE NOW",
-     "Freenow (weltweit)",
-     "Gett",
-     "Glasgow Taxis (Glasgow)",
-     "Street Cars Manchester (Manchester)",
-     "Uber",
-     "Uber (weltweit)",
-     "Value Cabs (Belfast)",
-     "Veezu",
-     "fonaCAB (Belfast)"
-    ],
-    "carshare": [
-     "Co Wheels",
-     "Enterprise",
-     "Enterprise CarShare",
-     "Hertz",
-     "SIXT",
-     "Turo",
-     "Yescapa",
-     "Zipcar"
-    ],
-    "micro": [
-     "Beryl",
-     "Donkey Republic",
-     "Dott (weltweit)",
-     "Forest (London)",
-     "Lime",
-     "Lime (weltweit)",
-     "Santander Cycles (London)",
-     "Starling Bikes (Manchester)",
-     "Voi",
-     "Voi (weltweit)",
-     "nextbike"
-    ],
-    "parking": [
-     "APCOA Connect",
-     "AppyParking+",
-     "JustPark",
-     "NCP",
-     "PayByPhone",
-     "PayByPhone (weltweit)",
-     "RingGo",
-     "TfL Pay to Drive (London)",
-     "YourParkingSpace"
-    ],
-    "delivery": [
-     "Deliveroo",
-     "Dojo",
-     "Foodhub",
-     "Gopuff",
-     "Just Eat",
-     "McDonald's",
-     "Ocado",
-     "OpenTable",
-     "Resy",
-     "Resy (London)",
-     "Taco Bell UK",
-     "Tesco Grocery & Clubcard",
-     "TheFork",
-     "Too Good To Go",
-     "Uber Eats",
-     "Uber Eats (weltweit)",
-     "Wetherspoon"
-    ],
-    "payment": [
+     "Bluecode",
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "Edinburgh Bus Tours (Edinburgh)",
-     "Eventim UK",
-     "Fever",
+     "Erlebnis Nationalpark",
      "GetYourGuide (weltweit)",
      "Go City",
-     "Historic Houses",
      "Klook (weltweit)",
-     "National Trust",
-     "Stonehenge Audio Guide",
-     "TicketSwap",
-     "Ticketmaster",
+     "Schönbrunn (Wien)",
      "Tiqets (weltweit)",
-     "TodayTix",
-     "Viator (weltweit)"
+     "Viator (weltweit)",
+     "ivie (Wien)"
     ],
     "safety": [
-     "BBC Weather",
-     "Met Office Weather",
-     "what3words"
+     "DEC112 2.0",
+     "GeoSphere Austria Wetterwarnungen",
+     "SnowSafe",
+     "UWZ Österreich",
+     "ZIVA Zivilschutz Österreich"
     ],
-    "entry": [
-     "UK ETA"
-    ],
+    "entry": [],
     "maps": [
      "Google Maps (weltweit)",
-     "OS Maps",
+     "Outdooractive",
      "Rome2Rio (weltweit)",
-     "Traveline Scotland"
+     "alpenvereinaktiv",
+     "bergfex Touren",
+     "ÖAMTC"
     ],
     "flights": [
-     "British Airways",
+     "Austrian Airlines",
      "Flightradar24 (weltweit)",
-     "Glasgow Airport (Glasgow)",
-     "Holiday Extras",
      "Kiwi.com (weltweit)",
-     "LHR Heathrow (London)",
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
      "Priority Pass (weltweit)",
      "Star Alliance (weltweit)",
-     "TripIt (weltweit)",
-     "Virgin Atlantic",
-     "easyJet"
+     "TripIt (weltweit)"
     ],
     "hotels": [
      "Airbnb (weltweit)",
      "Booking.com (weltweit)",
-     "Campsites.co.uk",
-     "Hipcamp",
-     "Premier Inn",
-     "Travelodge",
-     "park4night"
+     "camping.info"
     ],
     "shopping": [
-     "ASDA",
-     "Boots",
-     "Co-op",
+     "BILLA",
+     "HOFER",
      "Lidl Plus",
-     "M&S",
-     "Morrisons",
-     "Nectar",
-     "Sainsbury's",
-     "Superdrug",
-     "Waitrose"
+     "MPREIS (Innsbruck)",
+     "PENNY Österreich",
+     "SPAR"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -858,352 +427,285 @@
      "Spartacus (weltweit)"
     ],
     "misc": [
+     "ASFINAG",
      "Aurora Store (weltweit)",
-     "F-Droid (weltweit)",
-     "JOOS"
+     "F-Droid (weltweit)"
     ]
    }
   },
   {
-   "cc": "IT",
-   "name": "Italien",
+   "cc": "TR",
+   "name": "Türkei",
    "staedte": [
-    "Bari",
-    "Bologna",
-    "Catania",
-    "Florenz",
-    "Genua",
-    "Mailand",
-    "Neapel",
-    "Palermo",
-    "Rom",
-    "Turin",
-    "Venedig",
-    "Verona"
+    "Ankara",
+    "Antalya",
+    "Bursa",
+    "Istanbul",
+    "Izmir"
    ],
    "vorhanden": {
     "transit": [
-     "AMT Genova (Genua)",
-     "AMTS Smart Ticketing (Catania)",
-     "ANM GO (Neapel)",
-     "ATAC ROMA (Rom)",
-     "ATM Milano (Mailand)",
-     "AVM Venezia (Venedig)",
-     "GTT TO Move (Turin)",
-     "MUVT (Bari)",
-     "MooneyGo",
-     "MyAMAT (Palermo)",
-     "Roger (Bologna)",
-     "Roma Mobilità (Rom)",
-     "Ticket Bus Verona (Verona)",
-     "UnicoCampania (Neapel)",
-     "at bus (Florenz)"
+     "Antalya Kart (Antalya)",
+     "BursaKart Mobil (Bursa)",
+     "EGO Cep'te (Ankara)",
+     "Havaist (Istanbul)",
+     "Havaş Mobile",
+     "Metro İstanbul (Istanbul)",
+     "İstanbulkart Mobil (Istanbul)",
+     "İzmirim Kart Mobil (Izmir)"
     ],
     "rail": [
-     "Caronte & Tourist",
+     "BUDO BBBUS Bilet (Bursa)",
+     "Biletall",
+     "E-Bilet",
      "FlixBus (weltweit)",
-     "GO Eav (Neapel)",
-     "Itabus",
-     "Italo",
-     "Moby Ferries",
-     "Omio (weltweit)",
-     "SNAV",
-     "Trenitalia",
-     "Trenord"
+     "Kamil Koç",
+     "Metro Turizm",
+     "Obilet",
+     "Pamukkale Turizm",
+     "İDO Mobile (Istanbul)"
     ],
     "taxi": [
-     "BTaxi (Bologna)",
-     "Bolt (weltweit)",
-     "Chiama Taxi (Rom)",
-     "FREE NOW",
-     "Freenow (weltweit)",
-     "RadioTaxi Verona (Verona)",
-     "TaxiMilano (Mailand)",
+     "BiTaksi",
      "Uber",
      "Uber (weltweit)",
-     "Wetaxi (Turin)",
-     "Your Taxi 5966 (Genua)",
-     "appTaxi",
-     "inTaxi",
-     "itTaxi",
-     "itTaxi (Florenz)"
-    ],
-    "carshare": [
-     "Car Sharing Roma (Rom)",
-     "Corrente (Bologna)",
-     "E-VAI (Mailand)",
-     "Enjoy (Mailand)",
-     "Europcar",
-     "Free2move",
-     "Hertz",
-     "SIXT",
-     "Yescapa"
-    ],
-    "micro": [
-     "BikeMi (Mailand)",
-     "Bird",
-     "Cooltra (Rom)",
-     "Dott",
-     "Dott (weltweit)",
-     "Lime",
-     "Lime (weltweit)",
-     "RideMovi",
-     "VAIMOO (Bari)",
-     "Verona Bike (Verona)",
-     "Voi (weltweit)",
-     "felyx",
-     "nextbike"
-    ],
-    "parking": [
-     "EasyPark",
-     "EasyPark (weltweit)",
-     "ParkingMyCar",
-     "Telepass",
-     "easy Parking ADR (Rom)"
-    ],
-    "delivery": [
-     "BurgerKingIT",
-     "Cortilia",
-     "Deliveroo",
-     "Esselunga OnLine",
-     "Everli",
-     "Glovo",
-     "Glovo (weltweit)",
-     "Just Eat",
-     "TheFork",
-     "Uber Eats (weltweit)"
-    ],
-    "payment": [
-     "BANCOMAT",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Satispay",
-     "coffee cApp"
-    ],
-    "tourism": [
-     "Abbonamento Musei",
-     "BigBusTours",
-     "Firenzecard (Florenz)",
-     "GetYourGuide (weltweit)",
-     "Go City",
-     "Klook (weltweit)",
-     "Musei Italiani",
-     "Musei Vaticani (Rom)",
-     "MyColosseum (Rom)",
-     "MyPompeii (Neapel)",
-     "Roma Pass (Rom)",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)"
-    ],
-    "safety": [
-     "112 Where ARE U",
-     "3B Meteo",
-     "allertaLOM",
-     "iLMeteo"
-    ],
-    "entry": [],
-    "maps": [
-     "Autostrade per l'Italia",
-     "Google Maps (weltweit)",
-     "Moovit",
-     "Rome2Rio (weltweit)"
-    ],
-    "flights": [
-     "BLQ Bologna Airport (Bologna)",
-     "Flightradar24 (weltweit)",
-     "FlyNapoliSalerno (Neapel)",
-     "ITA Airways",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Milan Airports (Mailand)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)",
-     "Volotea"
-    ],
-    "hotels": [
-     "Agricamper Italia",
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)"
-    ],
-    "shopping": [
-     "Carrefour Italia",
-     "Coop",
-     "Esselunga",
-     "Eurospin Family",
-     "HeyConad",
-     "Lidl Plus",
-     "Pam Perte Plus"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "F-Droid (weltweit)",
-     "OnePass"
-    ]
-   }
-  },
-  {
-   "cc": "IN",
-   "name": "Indien",
-   "staedte": [
-    "Agra",
-    "Ahmedabad",
-    "Bengaluru",
-    "Bhubaneswar",
-    "Chennai",
-    "Delhi",
-    "Goa",
-    "Hyderabad",
-    "Kochi",
-    "Kolkata",
-    "Lucknow",
-    "Mumbai",
-    "Pune"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Aamar Kolkata Metro (Kolkata)",
-     "Agra Metro (Official) (Agra)",
-     "Ahmedabad Metro (Official) (Ahmedabad)",
-     "Apli PMPML (Pune)",
-     "BEST Prawas (Mumbai)",
-     "CRUT Ama Bus (Bhubaneswar)",
-     "Chalo",
-     "Chennai One (Chennai)",
-     "Kochi1 (Kochi)",
-     "Lucknow Metro (Official) (Lucknow)",
-     "Momentum 2.0 Delhi Sarthi (Delhi)",
-     "Mumbai One (Mumbai)",
-     "Namma BMTC (Bengaluru)",
-     "Namma Metro BMRCL (Bengaluru)",
-     "One Delhi (Delhi)",
-     "Pune Metro (Official App) (Pune)",
-     "TGSRTC Gamyam (Hyderabad)",
-     "TSavaari (Hyderabad)",
-     "m-Indicator (Mumbai)"
-    ],
-    "rail": [
-     "AbhiBus",
-     "ConfirmTkt",
-     "FlixBus (weltweit)",
-     "IRCTC Rail Connect",
-     "IntrCity SmartBus",
-     "KSRTC AWATAR",
-     "MSRTC Bus Reservation",
-     "RailOne",
-     "TNSTC",
-     "UP RAAHI",
-     "Where is My Train",
-     "ixigo Trains",
-     "redBus"
-    ],
-    "taxi": [
-     "Alyte Chauffeur",
-     "Bharat Taxi",
-     "Goa Taxi App (Goa)",
-     "GoaMiles (Goa)",
-     "Namma Yatri",
-     "Ola",
-     "Rapido",
-     "Uber",
-     "Uber (weltweit)",
-     "inDrive",
+     "Yango (weltweit)",
+     "iTaksi (Istanbul)",
      "inDrive (weltweit)"
     ],
     "carshare": [
-     "MyChoize",
-     "Myles",
-     "Revv",
-     "Zoomcar"
+     "Avis Türkiye",
+     "Budget Türkiye",
+     "Enterprise Türkiye",
+     "Garenta",
+     "GetirAraç",
+     "Yolcu360"
     ],
     "micro": [
-     "Freedo Rentals",
-     "Yulu"
+     "BinBin",
+     "HOP",
+     "Martı"
     ],
     "parking": [
-     "Park+"
+     "İSPARK (Istanbul)",
+     "İspark Mobil"
     ],
     "delivery": [
-     "Blinkit",
-     "District",
-     "EazyDiner",
-     "JioMart",
-     "Swiggy",
-     "Zepto",
-     "Zomato",
-     "bigbasket"
+     "Getir",
+     "Migros",
+     "Trendyol Go",
+     "Tıkla Gelsin",
+     "Uber Eats (weltweit)",
+     "Yemeksepeti"
     ],
     "payment": [
-     "BHIM",
-     "Cheq",
-     "Google Pay India",
-     "Mony",
-     "Paytm",
-     "PhonePe",
+     "Papara",
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "Delhi Tourism Official (Delhi)",
      "GetYourGuide (weltweit)",
-     "Highway Delite",
-     "IRCTC Tourism",
-     "Incredible India",
-     "Kerala Tourism",
+     "GoTürkiye",
      "Klook (weltweit)",
-     "OBMS Rajasthan",
+     "Müzekart",
      "Tiqets (weltweit)",
-     "Viator (weltweit)"
+     "Viator (weltweit)",
+     "İstanbul Senin (Istanbul)"
     ],
     "safety": [
-     "112 India",
-     "Damini",
-     "MAUSAM",
-     "SACHET"
+     "Afad Acil Çağrı",
+     "Deprem AFAD",
+     "Meteoroloji Hava Durumu",
+     "Rasathane"
     ],
-    "entry": [
-     "Su-Swagatam"
-    ],
+    "entry": [],
     "maps": [
      "Google Maps (weltweit)",
-     "Mappls",
-     "Rome2Rio (weltweit)"
+     "Rome2Rio (weltweit)",
+     "Yandex Maps"
     ],
     "flights": [
-     "Adani OneApp",
-     "Air India",
-     "Air India Express",
-     "Akasa Air",
-     "BLR Airport (Bengaluru)",
+     "AJet",
+     "Antalya Airport (Antalya)",
+     "DHMİ Uçuş Rehberim",
      "Flightradar24 (weltweit)",
-     "IndiGo",
      "Kiwi.com (weltweit)",
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
+     "Pegasus",
      "Priority Pass (weltweit)",
+     "Sabiha Gökçen (Istanbul)",
      "Star Alliance (weltweit)",
+     "SunExpress",
+     "TAV Mobile",
+     "TripIt (weltweit)",
+     "Turkish Airlines",
+     "İstanbul Airport (Istanbul)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)",
+     "ENUYGUN",
+     "Etstur",
+     "Jolly Tur",
+     "Tatilbudur",
+     "tatilsepeti"
+    ],
+    "shopping": [
+     "A101",
+     "BİM",
+     "CarrefourSA",
+     "Cepte Şok",
+     "Hepsiburada",
+     "Trendyol"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "SE",
+   "name": "Schweden",
+   "staedte": [
+    "Göteborg",
+    "Malmö",
+    "Stockholm",
+    "Uppsala"
+   ],
+   "vorhanden": {
+    "transit": [
+     "SL (Stockholm)",
+     "Skånetrafiken (Malmö)",
+     "UL (Uppsala)",
+     "Västtrafik (Göteborg)"
+    ],
+    "rail": [
+     "Arlanda Express (Stockholm)",
+     "Destination Gotland",
+     "FlixBus (weltweit)",
+     "Mälardalstrafik",
+     "Omio (weltweit)",
+     "SJ",
+     "Stena Line",
+     "Tallink Silja Line",
+     "Trainline",
+     "Viking Line",
+     "Vy",
+     "Vy flygbussarna",
+     "Øresundsbron (Malmö)"
+    ],
+    "taxi": [
+     "Bolt",
+     "Bolt (weltweit)",
+     "Svea Taxi",
+     "Sverigetaxi",
+     "Taxi Cabonline",
+     "Taxi Kurir",
+     "Taxi Sthlm (Stockholm)",
+     "Uber",
+     "Uber (weltweit)"
+    ],
+    "carshare": [
+     "GoMore",
+     "Hertz",
+     "SIXT",
+     "Volvo On Demand"
+    ],
+    "micro": [
+     "Donkey Republic",
+     "Dott",
+     "Lime (weltweit)",
+     "Lundahoj Official",
+     "Voi",
+     "Voi (weltweit)",
+     "nextbike (Göteborg)"
+    ],
+    "parking": [
+     "Aimo",
+     "Autopay",
+     "EasyPark",
+     "EasyPark (weltweit)",
+     "Mobill Parking",
+     "Parkering Göteborg (Göteborg)",
+     "Parkster",
+     "ePARK"
+    ],
+    "delivery": [
+     "Taco Bar",
+     "Uber Eats",
+     "Uber Eats (weltweit)",
+     "Wolt",
+     "Wolt (weltweit)",
+     "foodora"
+    ],
+    "payment": [
+     "BankID",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "Swish"
+    ],
+    "tourism": [
+     "AuroraReach",
+     "GetYourGuide (weltweit)",
+     "Go City",
+     "Klook",
+     "Klook (weltweit)",
+     "Liseberg (Göteborg)",
+     "Tiqets (weltweit)",
+     "Viator",
+     "Viator (weltweit)"
+    ],
+    "safety": [
+     "1177",
+     "Brandrisk Ute",
+     "Krisinformation.se",
+     "SMHI Väder",
+     "SOS Alarm 112"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Hitta.se",
+     "Naturkartan",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Norwegian",
+     "Priority Pass (weltweit)",
+     "SAS",
+     "Star Alliance (weltweit)",
+     "Swedavia Airports",
      "TripIt (weltweit)"
     ],
     "hotels": [
      "Airbnb (weltweit)",
      "Booking.com (weltweit)",
-     "Cleartrip",
-     "Goibibo",
-     "MakeMyTrip",
-     "OYO"
+     "FirstCamp",
+     "STF",
+     "Scandic Hotels",
+     "Strawberry"
     ],
     "shopping": [
-     "Amazon India",
-     "DMart Ready",
-     "Flipkart"
+     "Coop",
+     "Hemköp",
+     "ICA",
+     "Lidl Plus",
+     "Systembolaget",
+     "Willys"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -1214,153 +716,281 @@
     ],
     "misc": [
      "Aurora Store (weltweit)",
-     "F-Droid (weltweit)",
-     "Sameer"
+     "F-Droid (weltweit)"
     ]
    }
   },
   {
-   "cc": "JP",
-   "name": "Japan",
+   "cc": "AE",
+   "name": "Vereinigte Arabische Emirate",
    "staedte": [
-    "Fukuoka",
-    "Hakone",
-    "Hiroshima",
-    "Kyoto",
-    "Naha",
-    "Osaka",
-    "Sapporo",
-    "Tokio",
-    "Yokohama"
+    "Abu Dhabi",
+    "Ajman",
+    "Dubai",
+    "Ras Al Khaimah",
+    "Sharjah"
    ],
    "vorhanden": {
     "transit": [
-     "Arukumachi KYOTO (Kyoto)",
-     "EMot Online Tickets (Hakone)",
-     "Japan Transit Planner (Naha)",
-     "MOBIRY (Hiroshima)",
-     "Mobile Suica",
-     "NAVITIME Transit",
-     "NNR BusNavi (Fukuoka)",
-     "Sapporo Ekibus Navi (Sapporo)",
-     "Toei Transportation (Tokio)",
-     "Tokyo Metro my! App (Tokio)",
-     "Welcome Suica Mobile",
-     "e METRO (Osaka)",
-     "my route (Yokohama)"
+     "Abu Dhabi Link (Abu Dhabi)",
+     "Darbi (Abu Dhabi)",
+     "Dubai Bus on Demand (Dubai)",
+     "Masaar Travel (Ajman)",
+     "RTA Dubai (Dubai)",
+     "RTA Sharjah (Sharjah)",
+     "S'hail (Dubai)",
+     "Sayr by RAKTA (Ras Al Khaimah)",
+     "nol Pay (Dubai)"
     ],
     "rail": [
-     "Eki Net",
-     "Hassha Orai Net",
-     "JR Central Shinkansen Fahrplan",
-     "JR East App",
-     "JR Kyushu App",
-     "Kintetsu App",
-     "Kousoku Bus",
-     "Odakyu App",
-     "Shin Nihonkai Ferry",
-     "SmartEX",
-     "WESTER",
-     "WILLER TRAVEL"
+     "Etihad Rail"
     ],
     "taxi": [
-     "DiDi",
-     "GO",
-     "NearMe",
-     "S.RIDE",
-     "Tokyo Musen Taxi (Tokio)",
+     "Abu Dhabi Taxi (Abu Dhabi)",
+     "Bolt",
+     "Bolt (weltweit)",
+     "Careem",
+     "Careem (weltweit)",
      "Uber",
-     "Uber (weltweit)"
+     "Uber (weltweit)",
+     "Yango",
+     "Yango (weltweit)",
+     "Zed (Dubai)"
     ],
     "carshare": [
-     "Nippon Rent A Car",
-     "Nissan Rent a Car",
-     "Tabirai Rental Car",
-     "Times Car",
-     "Toyota Rent a Car"
+     "SIXT",
+     "Selfdrive",
+     "Udrive",
+     "Yaldi",
+     "eZhire",
+     "ekar Car Rental",
+     "invygo"
     ],
     "micro": [
-     "Charichari (Fukuoka)",
-     "CyclOcity Toyama",
-     "Docomo Bike Share",
-     "HELLO CYCLING",
-     "LUUP",
-     "Lime (weltweit)"
+     "Dott (Dubai)",
+     "Dott (weltweit)",
+     "Lime (Dubai)",
+     "Lime (weltweit)",
+     "Skurrt (Dubai)"
     ],
     "parking": [
-     "Times Parkplatzsuche",
-     "akippa"
+     "Darb (Abu Dhabi)",
+     "Mawqef (Sharjah)",
+     "Parkin (Dubai)"
     ],
     "delivery": [
-     "7NOW",
-     "Demae-can",
-     "Rocket Now",
-     "Tabelog",
-     "Uber Eats",
-     "Uber Eats (weltweit)",
-     "Wolt"
+     "Deliveroo",
+     "Keeta",
+     "Smiles",
+     "Spinneys",
+     "instashop",
+     "talabat"
     ],
     "payment": [
-     "PayPay",
+     "Aani",
+     "Apple Pay, Google Pay, Samsung Wallet",
+     "Payit",
      "PinRate (weltweit)",
      "Revolut (weltweit)"
     ],
     "tourism": [
-     "FUKUOKA TOURIST CITY PASS (my route) (Fukuoka)",
+     "Dubai Calendar (Dubai)",
+     "Experience Abu Dhabi (Abu Dhabi)",
      "GetYourGuide (weltweit)",
+     "Global Village (Dubai)",
+     "Go City",
      "Klook (weltweit)",
-     "Osaka Amazing Pass (Digital) (Osaka)",
-     "Sapporo Gourmet Coupon (Sapporo)",
+     "Louvre Abu Dhabi (Abu Dhabi)",
      "Tiqets (weltweit)",
-     "Viator (weltweit)"
+     "Viator (weltweit)",
+     "Visit Dubai (Dubai)",
+     "Yas Island (Abu Dhabi)"
     ],
     "safety": [
-     "Disaster Preparedness Tokyo (Tokio)",
-     "NERV Disaster Prevention",
-     "NHK ONE News and Disaster Info",
-     "NHK WORLD-JAPAN",
-     "Safety tips",
-     "Yahoo Bousai Sokuhou",
-     "Yurekuru Call",
-     "tenki.jp"
+     "Dubai Police (Dubai)",
+     "MOI UAE",
+     "UAE Weather"
     ],
-    "entry": [
-     "Visit Japan Web"
-    ],
+    "entry": [],
     "maps": [
      "Google Maps (weltweit)",
-     "Japan Travel by NAVITIME",
      "Rome2Rio (weltweit)",
-     "Yahoo Map"
+     "Waze"
     ],
     "flights": [
-     "ANA",
+     "AUH Guest (Abu Dhabi)",
+     "Air Arabia",
+     "Emirates",
+     "Etihad",
      "Flightradar24 (weltweit)",
-     "HANEDA AIRPORT (Tokio)",
-     "Japan Airlines",
      "Kiwi.com (weltweit)",
      "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
-     "Peach",
      "Priority Pass (weltweit)",
      "Star Alliance (weltweit)",
      "TripIt (weltweit)",
-     "ZIPAIR"
+     "flydubai"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Almosafer",
+     "Booking.com (weltweit)",
+     "Wego"
+    ],
+    "shopping": [
+     "Amazon Shopping",
+     "Carrefour UAE",
+     "Dubai Mall (Dubai)",
+     "LuLu Hypermarket",
+     "Noon"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)",
+     "botim"
+    ]
+   }
+  },
+  {
+   "cc": "BE",
+   "name": "Belgien",
+   "staedte": [
+    "Antwerpen",
+    "Brüssel",
+    "Gent",
+    "Liège"
+   ],
+   "vorhanden": {
+    "transit": [
+     "De Lijn",
+     "STIB-MIVB (Brüssel)",
+     "TEC",
+     "TEC (Liège)"
+    ],
+    "rail": [
+     "BlaBlaCar",
+     "Eurostar",
+     "FlixBus (weltweit)",
+     "Omio (weltweit)",
+     "SNCB/NMBS",
+     "flibco"
+    ],
+    "taxi": [
+     "Antwerp Tax (Antwerpen)",
+     "Bolt",
+     "Bolt (weltweit)",
+     "Collecto (Brüssel)",
+     "Heetch (Brüssel)",
+     "Taxi222Gent (Gent)",
+     "Taxis Autolux Brussels (Brüssel)",
+     "Taxis Verts (Brüssel)",
+     "Uber",
+     "Uber (weltweit)",
+     "Victor Cab (Brüssel)"
+    ],
+    "carshare": [
+     "Avis",
+     "Cambio",
+     "Europcar",
+     "Getaround (Brüssel)",
+     "Hertz",
+     "Poppy (Brüssel)",
+     "SIXT"
+    ],
+    "micro": [
+     "Bird (Antwerpen)",
+     "Blue-bike",
+     "Donkey Republic (Gent)",
+     "Dott",
+     "Dott (weltweit)",
+     "Felyx (Brüssel)",
+     "Li Bia Velo",
+     "Lime (weltweit)",
+     "Velo Antwerpen (Antwerpen)",
+     "Villo! (Brüssel)",
+     "Voi (weltweit)",
+     "nextbike"
+    ],
+    "parking": [
+     "4411",
+     "EasyPark (weltweit)",
+     "INDIGO Neo",
+     "Interparking Pcard",
+     "Q-Park",
+     "Seety",
+     "Yellowbrick",
+     "handyPark (Antwerpen)",
+     "parking.brussels (Brüssel)"
+    ],
+    "delivery": [
+     "Deliveroo",
+     "Takeaway",
+     "Takeaway.com",
+     "Too Good To Go",
+     "Uber Eats",
+     "Uber Eats (weltweit)"
+    ],
+    "payment": [
+     "Bancontact Pay",
+     "KBC Brussels Mobile",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "Wero"
+    ],
+    "tourism": [
+     "Antwerp City Pass (Antwerpen)",
+     "Brussels Card (Brüssel)",
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Liège walks (Liège)",
+     "Tiqets (weltweit)",
+     "Tomorrowland",
+     "Viator (weltweit)",
+     "Visit Bruges",
+     "museumPASSmusées"
+    ],
+    "safety": [
+     "112 BE"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Brussels Airlines",
+     "Brussels Airport (Brüssel)",
+     "CRL Airport",
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TUI fly",
+     "TripIt (weltweit)"
     ],
     "hotels": [
      "Airbnb (weltweit)",
      "Booking.com (weltweit)",
-     "Jalan",
-     "Rakuten Travel"
+     "Campercontact",
+     "park4night"
     ],
     "shopping": [
-     "7 Eleven Japan",
-     "FamilyMart FamiPay",
-     "Lawson",
-     "MUJI",
-     "UNIQLO",
-     "iAEON",
-     "majica Don Quijote"
+     "ALDI België",
+     "Albert Heijn",
+     "Carrefour België",
+     "Colruyt Xtra",
+     "Lidl Plus",
+     "My Delhaize"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -1371,103 +1001,220 @@
     ],
     "misc": [
      "Aurora Store (weltweit)",
-     "F-Droid (weltweit)",
-     "Japan Wi Fi auto connect",
-     "LINE",
-     "OMOTENASHI GUIDE",
-     "VoiceTra"
+     "F-Droid (weltweit)"
     ]
    }
   },
   {
-   "cc": "CA",
-   "name": "Kanada",
+   "cc": "NO",
+   "name": "Norwegen",
    "staedte": [
-    "Banff",
-    "Calgary",
-    "Halifax",
-    "Montreal",
-    "Quebec City",
-    "Toronto",
-    "Vancouver",
-    "Victoria",
-    "Whistler"
+    "Bergen",
+    "Oslo",
+    "Stavanger",
+    "Tromsø",
+    "Trondheim"
    ],
    "vorhanden": {
     "transit": [
-     "Calgary Transit My Fare (Calgary)",
-     "Chrono (Montreal)",
-     "HFXGO (Halifax)",
-     "PRESTO",
-     "RTC Nomade paiement (Quebec City)",
-     "RTC Nomade temps réel (Quebec City)",
-     "Token Transit (Banff)",
-     "Transit App",
-     "Umo Mobility (Victoria)",
-     "Umo Mobility (Whistler)"
+     "AtB (Trondheim)",
+     "Entur",
+     "Kolumbus Billett (Stavanger)",
+     "Ruter (Oslo)",
+     "Skyss (Bergen)",
+     "Svipper (Tromsø)"
     ],
     "rail": [
-     "BC Ferries",
+     "Color Line",
      "FlixBus (weltweit)",
-     "Marine Atlantic",
-     "Omio (weltweit)",
-     "Orléans Express",
-     "Via Rail"
+     "Flytoget (Oslo)",
+     "Go-Ahead Nordic",
+     "Hurtigruten",
+     "NOR-WAY Bussekspress",
+     "SJ",
+     "Vy",
+     "Vy Flybussen",
+     "VærnesEkspressen (Trondheim)"
     ],
     "taxi": [
-     "Beck Taxi (Toronto)",
-     "Checker Cabs Calgary (Calgary)",
-     "Lyft",
-     "Taxi Coop Montréal (Montreal)",
-     "Taxi Coop Québec (Quebec City)",
-     "Téo Taxi (Montreal)",
+     "07000 Taxi (Bergen)",
+     "Bolt",
+     "Bolt (weltweit)",
+     "Din Taxi (Tromsø)",
+     "Norgestaxi",
+     "Ryde",
+     "TrønderTaxi (Trondheim)",
      "Uber",
-     "Uber (weltweit)",
-     "Yellow Cab Vancouver (Vancouver)",
-     "Yellow Cab of Victoria (Victoria)"
+     "Uber (weltweit)"
     ],
     "carshare": [
-     "Alamo",
      "Avis",
-     "Budget",
-     "Communauto",
-     "Enterprise",
-     "Evo Car Share (Vancouver)",
+     "Bilkollektivet (Oslo)",
+     "Getaround",
      "Hertz",
-     "Modo (Vancouver)",
-     "National",
-     "Turo"
+     "Hyre",
+     "SIXT"
     ],
     "micro": [
-     "BIXI (Montreal)",
-     "Bike Share Toronto (Toronto)",
-     "Bird",
-     "Lime",
-     "Lime (weltweit)",
-     "Mobi (Vancouver)",
-     "Neuron",
-     "àVélo"
+     "Bergen City Bike (Bergen)",
+     "Bysykkel Lillestrom",
+     "Dott (weltweit)",
+     "Oslo Bysykkel (Oslo)",
+     "Trondheim City Bike (Trondheim)",
+     "Voi (Oslo)",
+     "Voi (weltweit)"
     ],
     "parking": [
-     "Green P (Toronto)",
-     "HotSpot (Vancouver)",
-     "Indigo Neo",
-     "Mobicité (Montreal)",
-     "MyParking (Calgary)",
-     "Park'N Fly",
-     "ParkVictoria (Victoria)",
-     "PayByPhone (Vancouver)",
-     "PayByPhone (weltweit)"
+     "APCOA FLOW",
+     "Aimo Park",
+     "Bane NOR Parkering",
+     "EasyPark",
+     "EasyPark (weltweit)",
+     "SmartPark (Trondheim)"
     ],
     "delivery": [
-     "DoorDash",
-     "Instacart",
-     "PC Express",
-     "Skip",
-     "Tim Hortons",
+     "Bolt Food",
+     "Oda",
      "Uber Eats",
      "Uber Eats (weltweit)",
-     "Voilà"
+     "Wolt",
+     "Wolt (weltweit)",
+     "foodora"
+    ],
+    "payment": [
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "Vipps"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Oslo Pass (Oslo)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "visitnorway.com"
+    ],
+    "safety": [
+     "Hjelp 113",
+     "Varsom",
+     "Yr"
+    ],
+    "entry": [],
+    "maps": [
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)",
+     "UT"
+    ],
+    "flights": [
+     "Avinor",
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Norwegian",
+     "Priority Pass (weltweit)",
+     "SAS",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)",
+     "Widerøe"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)",
+     "Scandic Hotels",
+     "Strawberry",
+     "Thon Hotels"
+    ],
+    "shopping": [
+     "Coop medlem",
+     "KIWI PLUSS",
+     "MENY",
+     "REMA 1000",
+     "Trumf",
+     "Vinmonopolet"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)"
+    ]
+   }
+  },
+  {
+   "cc": "NZ",
+   "name": "Neuseeland",
+   "staedte": [
+    "Auckland",
+    "Christchurch",
+    "Queenstown",
+    "Rotorua",
+    "Wellington"
+   ],
+   "vorhanden": {
+    "transit": [
+     "AT Mobile (Auckland)",
+     "Metlink (Wellington)",
+     "Snapper (Wellington)",
+     "Transit App",
+     "Transit App (Christchurch)",
+     "Transit App (Queenstown)"
+    ],
+    "rail": [
+     "Bluebridge Cook Strait Ferries",
+     "Fullers360 (Auckland)",
+     "InterCity",
+     "Interislander"
+    ],
+    "taxi": [
+     "Auckland Co-op Taxis (Auckland)",
+     "Bolt (Auckland)",
+     "Bolt (weltweit)",
+     "DiDi",
+     "DiDi (weltweit)",
+     "Gold Band Taxis (Christchurch)",
+     "Hutt and City Taxis (Wellington)",
+     "Uber",
+     "Uber (weltweit)",
+     "YourRide"
+    ],
+    "carshare": [
+     "Avis",
+     "Cityhop",
+     "Mevo (Wellington)",
+     "SIXT"
+    ],
+    "micro": [
+     "Beam (Wellington)",
+     "Flamingo (Auckland)",
+     "Flamingo (Wellington)",
+     "JOLT",
+     "Lime (Auckland)",
+     "Lime (Christchurch)",
+     "Lime (Wellington)",
+     "Lime (weltweit)"
+    ],
+    "parking": [
+     "AC Parking (Auckland)",
+     "ParkMate",
+     "Parkable",
+     "PayMyPark (Christchurch)",
+     "PayMyPark (Queenstown)",
+     "PayMyPark (Wellington)",
+     "PayStay (Rotorua)"
+    ],
+    "delivery": [
+     "Delivereasy",
+     "DoorDash",
+     "First Table",
+     "Uber Eats",
+     "Uber Eats (weltweit)",
+     "Woolworths NZ"
     ],
     "payment": [
      "PinRate (weltweit)",
@@ -1475,496 +1222,36 @@
      "Wise"
     ],
     "tourism": [
+     "Bookme",
+     "DOC Booking Service",
      "GetYourGuide (weltweit)",
-     "Go Whistler Tours (Whistler)",
+     "Hobbiton Tour Companion",
      "Klook (weltweit)",
-     "Parks Canada App",
      "Tiqets (weltweit)",
      "Viator (weltweit)"
     ],
     "safety": [
-     "Alberta Emergency Alert",
-     "Alertable",
-     "Avalanche Canada",
-     "The Weather Network",
-     "WeatherCAN"
+     "GeoNet Quakes",
+     "MetService"
     ],
     "entry": [
-     "ArriveCAN"
+     "NZTD",
+     "NZeTA"
     ],
     "maps": [
+     "CamperMate",
      "Google Maps (weltweit)",
-     "Québec 511",
+     "NZTA Journey Planner",
+     "Plan My Walk",
+     "Rankers Camping NZ",
      "Rome2Rio (weltweit)"
     ],
     "flights": [
-     "Air Canada",
-     "Flair Airlines",
-     "Flightradar24 (weltweit)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Porter Airlines",
-     "Priority Pass (weltweit)",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)",
-     "WestJet"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)",
-     "Hipcamp"
-    ],
-    "shopping": [
-     "Canadian Tire",
-     "Costco",
-     "Flipp",
-     "IGA",
-     "LCBO",
-     "PC Optimum",
-     "SAQ",
-     "SCENE+",
-     "Shoppers Drug Mart",
-     "Sobeys",
-     "Walmart Canada"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "AU",
-   "name": "Australien",
-   "staedte": [
-    "Adelaide",
-    "Brisbane",
-    "Canberra",
-    "Gold Coast",
-    "Melbourne",
-    "Perth",
-    "Sydney"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Adelaide Metro Buy & Go (Adelaide)",
-     "Metro Tasmania",
-     "My G: (Gold Coast)",
-     "MyWay+ (Canberra)",
-     "NT Bus Tracker",
-     "NaviLens GO",
-     "Opal Travel (Sydney)",
-     "Public Transport Victoria app (Melbourne)",
-     "Translink (Brisbane)",
-     "Transperth (Perth)"
-    ],
-    "rail": [
-     "FlixBus (weltweit)",
-     "Go SeaLink Ferries",
-     "Rome2Rio",
-     "V/Line"
-    ],
-    "taxi": [
-     "13cabs",
-     "Black & White Cabs (Brisbane)",
-     "DiDi",
-     "DiDi (weltweit)",
-     "Shebah",
-     "Silver Service",
-     "Uber",
-     "Uber (weltweit)"
-    ],
-    "carshare": [
-     "Avis",
-     "Budget",
-     "Camplify",
-     "Flexicar",
-     "GoGet",
-     "Hertz",
-     "Popcar Car Share",
-     "SIXT",
-     "Uber Carshare"
-    ],
-    "micro": [
-     "Beam (Adelaide)",
-     "Lime",
-     "Lime (weltweit)",
-     "Neuron Mobility (Adelaide)"
-    ],
-    "parking": [
-     "CellOPark (Brisbane)",
-     "EasyPark",
-     "EasyPark (Melbourne)",
-     "EasyPark (Perth)",
-     "ParknPay (Sydney)",
-     "PayStay (Brisbane)",
-     "Times PARKING",
-     "UPark (Adelaide)",
-     "Wilson Parking"
-    ],
-    "delivery": [
-     "DoorDash",
-     "EatClub",
-     "HungryPanda",
-     "OpenTable",
-     "Uber Eats",
-     "Uber Eats (weltweit)"
-    ],
-    "payment": [
-     "Afterpay",
-     "Beem",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)"
-    ],
-    "tourism": [
-     "Brisbane (Brisbane)",
-     "Discover Tasmania",
-     "Fever",
-     "GetYourGuide (weltweit)",
-     "Go City",
-     "Klook (weltweit)",
-     "NSW National Parks",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)",
-     "WikiCamps Australia"
-    ],
-    "safety": [
-     "Alert SA",
-     "BOM Weather",
-     "Emergency Plus",
-     "Emergency WA",
-     "Hazards Near Me NSW",
-     "TasALERT",
-     "VicEmergency"
-    ],
-    "entry": [
-     "AustralianETA",
-     "Tourist Refund Scheme",
-     "eVisitor (ImmiAccount, Web)"
-    ],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Hema 4WD Maps",
-     "Live Traffic NSW",
-     "QLDTraffic",
-     "Rome2Rio (weltweit)",
-     "Waze"
-    ],
-    "flights": [
+     "Air NZ",
      "Flightradar24 (weltweit)",
      "Jetstar",
      "Kiwi.com (weltweit)",
      "Lufthansa (weltweit)",
-     "Melbourne Airport (Melbourne)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "Qantas",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)",
-     "Virgin Australia"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)",
-     "CAMPS Australia Wide",
-     "G'day Parks",
-     "Hipcamp",
-     "Wotif"
-    ],
-    "shopping": [
-     "ALDI Australia",
-     "Chemist Warehouse",
-     "Coles",
-     "Kmart",
-     "Woolworths"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "CH",
-   "name": "Schweiz",
-   "staedte": [
-    "Basel",
-    "Bern",
-    "Genf",
-    "Interlaken",
-    "Lucerne",
-    "Zürich"
-   ],
-   "vorhanden": {
-    "transit": [
-     "Basel & Regio (Basel)",
-     "Basel Go! (Basel)",
-     "FAIRTIQ",
-     "ZVV (Zürich)",
-     "tpg (Genf)",
-     "öV Plus (Bern)"
-    ],
-    "rail": [
-     "BlaBlaCar",
-     "CGN Tours",
-     "FlixBus (weltweit)",
-     "Omio (weltweit)",
-     "SBB Mobile",
-     "Trainline"
-    ],
-    "taxi": [
-     "33er Taxi Basel (Basel)",
-     "Bolt",
-     "Bolt (weltweit)",
-     "Taxi 444 Zürich (Zürich)",
-     "Taxiphone Genève (Genf)",
-     "Uber",
-     "Uber (weltweit)",
-     "mini-cab Basel (Basel)",
-     "taxi.eu"
-    ],
-    "carshare": [
-     "Avis",
-     "Europcar",
-     "Getaround",
-     "Hertz",
-     "Mobility Carsharing",
-     "PaulCamper",
-     "QuickRent",
-     "SIXT"
-    ],
-    "micro": [
-     "Bird",
-     "Donkey Republic",
-     "Dott",
-     "Dott (weltweit)",
-     "Lime",
-     "Lime (weltweit)",
-     "Pick-e-Bike",
-     "PubliBike Velospot",
-     "Voi",
-     "Voi (weltweit)",
-     "carvelo",
-     "nextbike"
-    ],
-    "parking": [
-     "EasyPark (Zürich)",
-     "EasyPark (weltweit)",
-     "P+Rail",
-     "Parkingpay (Zürich)",
-     "PayByPhone (weltweit)"
-    ],
-    "delivery": [
-     "Coop Online",
-     "Just Eat CH",
-     "Too Good To Go",
-     "Uber Eats",
-     "Uber Eats (weltweit)"
-    ],
-    "payment": [
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "TWINT"
-    ],
-    "tourism": [
-     "Basel City Guide (Basel)",
-     "Bern Welcome (Bern)",
-     "GetYourGuide (weltweit)",
-     "Go City",
-     "Grand Tour of Switzerland",
-     "Grand Train Tour",
-     "Hello Geneva (Genf)",
-     "Interlaken Guide (Interlaken)",
-     "Klook (weltweit)",
-     "Museums-PASS-Musées",
-     "Official Audio Tour Lucerne (Lucerne)",
-     "SAC",
-     "Swiss National Museum (Zürich)",
-     "Swiss Snow",
-     "Tiqets (weltweit)",
-     "Viator (weltweit)",
-     "Zürich City Guide (Zürich)"
-    ],
-    "safety": [
-     "Alertswiss",
-     "EchoSOS",
-     "MeteoSwiss",
-     "Rega",
-     "SRF Meteo",
-     "TCS",
-     "White Risk",
-     "meteoblue"
-    ],
-    "entry": [],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)",
-     "SwitzerlandMobility",
-     "swisstopo"
-    ],
-    "flights": [
-     "Flightradar24 (weltweit)",
-     "GVApp (Genf)",
-     "Kiwi.com (weltweit)",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "SWISS",
-     "Star Alliance (weltweit)",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)",
-     "Campercontact",
-     "camping.info",
-     "park4night"
-    ],
-    "shopping": [
-     "ALDI SUISSE",
-     "Coop Supercard",
-     "Denner",
-     "Lidl Plus",
-     "Migros",
-     "migrolino"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "BR",
-   "name": "Brasilien",
-   "staedte": [
-    "Belo Horizonte",
-    "Brasilia",
-    "Curitiba",
-    "Florianopolis",
-    "Rio de Janeiro",
-    "Salvador",
-    "São Paulo"
-   ],
-   "vorhanden": {
-    "transit": [
-     "BHBUS+ (Belo Horizonte)",
-     "CPTM Oficial (São Paulo)",
-     "Cittamobi",
-     "Curitiba App (Curitiba)",
-     "DF no Ponto (Brasilia)",
-     "Floripa no Ponto (Florianopolis)",
-     "Jaé (Rio de Janeiro)",
-     "Metrô DF (Brasilia)",
-     "Metrô SP (São Paulo)",
-     "MetrôRio (Rio de Janeiro)",
-     "Moovit (Rio de Janeiro)",
-     "Motiva Trilhos (Salvador)",
-     "SuperVia (Rio de Janeiro)",
-     "TOP (São Paulo)"
-    ],
-    "rail": [
-     "Busbud",
-     "Buser",
-     "Buson",
-     "ClickBus",
-     "FlixBus (weltweit)",
-     "Guanabara",
-     "Omio (weltweit)"
-    ],
-    "taxi": [
-     "99",
-     "DiDi (weltweit)",
-     "Garupa",
-     "TAXI.RIO (Rio de Janeiro)",
-     "USE TAXI (São Paulo)",
-     "Uber",
-     "Uber (weltweit)",
-     "inDrive (weltweit)"
-    ],
-    "carshare": [
-     "Localiza",
-     "Movida",
-     "Rentcars",
-     "Turbi (São Paulo)",
-     "Unidas"
-    ],
-    "micro": [
-     "Bike Itaú",
-     "JET",
-     "Whoosh"
-    ],
-    "parking": [
-     "EstaR Curitiba FAZ Digital (Curitiba)",
-     "Estacionamento Digital",
-     "Estapar Zona Azul São Paulo (São Paulo)",
-     "Rotativo Digital PRODABEL (Belo Horizonte)",
-     "Zul+ Zona Azul Digital (São Paulo)"
-    ],
-    "delivery": [
-     "Get In",
-     "Keeta",
-     "Rappi",
-     "Zé Delivery",
-     "iFood"
-    ],
-    "payment": [
-     "Mercado Pago",
-     "PicPay",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Tucu"
-    ],
-    "tourism": [
-     "GetYourGuide (weltweit)",
-     "Klook (weltweit)",
-     "Passeio Carioca (Rio de Janeiro)",
-     "Tiqets (weltweit)",
-     "Trem do Corcovado (Rio de Janeiro)",
-     "Viator (weltweit)",
-     "Visit Rio (Rio de Janeiro)"
-    ],
-    "safety": [
-     "COR.Rio (Rio de Janeiro)",
-     "Climatempo",
-     "Fogo Cruzado",
-     "INMET"
-    ],
-    "entry": [],
-    "maps": [
-     "Google Maps (weltweit)",
-     "Rome2Rio (weltweit)",
-     "Waze"
-    ],
-    "flights": [
-     "Azul",
-     "Flightradar24 (weltweit)",
-     "GOL",
-     "Kiwi.com (weltweit)",
-     "LATAM",
-     "Lufthansa (weltweit)",
      "Miles & More (weltweit)",
      "Priority Pass (weltweit)",
      "Star Alliance (weltweit)",
@@ -1972,163 +1259,17 @@
     ],
     "hotels": [
      "Airbnb (weltweit)",
+     "Bookabach",
      "Booking.com (weltweit)",
-     "CVC",
-     "Decolar"
+     "Campable",
+     "TOP 10 Holiday Parks"
     ],
     "shopping": [
-     "Americanas",
-     "Carrefour Brasil",
-     "Droga Raia",
-     "Drogasil",
-     "Mercado Livre",
-     "Meu Assaí",
-     "Pão de Açúcar Mais"
-    ],
-    "lgbtq": [
-     "Everywhere Is Queer (weltweit)",
-     "Grindr (weltweit)",
-     "QList (weltweit)",
-     "Rangr (weltweit)",
-     "Spartacus (weltweit)"
-    ],
-    "misc": [
-     "Aurora Store (weltweit)",
-     "F-Droid (weltweit)"
-    ]
-   }
-  },
-  {
-   "cc": "KR",
-   "name": "Korea, Republik",
-   "staedte": [
-    "Busan",
-    "Incheon",
-    "Jeju",
-    "Seoul"
-   ],
-   "vorhanden": {
-    "transit": [
-     "AREX Airport Railroad (Incheon)",
-     "Busan Metro (Humetro) (Busan)",
-     "KOREA TOUR CARD Tmoney",
-     "KakaoBus",
-     "KakaoMetro",
-     "MobileTmoney",
-     "Seoul Subway Official (Seoul)"
-    ],
-    "rail": [
-     "Bustago",
-     "Express Bus T-money",
-     "Gabogo sipeun seom",
-     "KORAIL+",
-     "SRT"
-    ],
-    "taxi": [
-     "Kakao T",
-     "T-money GO",
-     "TABA (Seoul)",
-     "TADA (Seoul)",
-     "Uber",
-     "Uber (weltweit)",
-     "k.ride"
-    ],
-    "carshare": [
-     "G car",
-     "SOCAR"
-    ],
-    "micro": [
-     "Beam",
-     "GCOO",
-     "Kickgoing",
-     "SWING",
-     "Seoul Bike (Ttareungyi) (Seoul)"
-    ],
-    "parking": [
-     "Modu Parking",
-     "Seoul Parking Info (Seoul)"
-    ],
-    "delivery": [
-     "Baemin",
-     "CATCHTABLE",
-     "Coupang Eats",
-     "Kurly",
-     "Shuttle Delivery",
-     "Yogiyo"
-    ],
-    "payment": [
-     "GoHanpass",
-     "Kakao Pay",
-     "Naver Pay",
-     "PinRate (weltweit)",
-     "Revolut (weltweit)",
-     "Toss",
-     "WOWPASS"
-    ],
-    "tourism": [
-     "Creatrip",
-     "Discover Seoul Pass (Seoul)",
-     "GetYourGuide (weltweit)",
-     "KNPS Tambang Allimi",
-     "Klook (weltweit)",
-     "Odii",
-     "Tiqets (weltweit)",
-     "VISIT JEJU (Jeju)",
-     "VISITKOREA",
-     "Viator (weltweit)",
-     "Visit Busan Pass (Busan)",
-     "Visit Seoul (Seoul)"
-    ],
-    "safety": [
-     "Emergency Ready App",
-     "KMA Weather",
-     "Safe Korea (Anjeon Didimdol)"
-    ],
-    "entry": [
-     "K-ETA",
-     "e-Arrival Card"
-    ],
-    "maps": [
-     "Google Maps (weltweit)",
-     "KakaoMap",
-     "Naver Map",
-     "Rome2Rio (weltweit)",
-     "TMAP"
-    ],
-    "flights": [
-     "Air Busan (Busan)",
-     "Asiana Airlines",
-     "Flightradar24 (weltweit)",
-     "ICN SMARTPASS (Incheon)",
-     "Incheon Airport+ (Incheon)",
-     "Jeju Air",
-     "Jin Air",
-     "Kiwi.com (weltweit)",
-     "Korean Air",
-     "Lufthansa (weltweit)",
-     "Miles & More (weltweit)",
-     "Priority Pass (weltweit)",
-     "SMART AIRPORT",
-     "Star Alliance (weltweit)",
-     "Trinity Airways",
-     "TripIt (weltweit)"
-    ],
-    "hotels": [
-     "Airbnb (weltweit)",
-     "Booking.com (weltweit)",
-     "NOL (Yanolja)",
-     "NOL World",
-     "Yeogi Eottae"
-    ],
-    "shopping": [
-     "Coupang",
-     "Daiso Mall",
-     "GS25",
-     "LOTTE DUTY FREE",
-     "Olive Young",
-     "Pocket CU",
-     "Shinsegae Duty Free",
-     "emart"
+     "Club+",
+     "Everyday Rewards",
+     "New World",
+     "PAK'nSAVE",
+     "The Warehouse"
     ],
     "lgbtq": [
      "Everywhere Is Queer (weltweit)",
@@ -2140,8 +1281,247 @@
     "misc": [
      "Aurora Store (weltweit)",
      "F-Droid (weltweit)",
-     "KakaoTalk",
-     "Papago"
+     "Facebook Messenger"
+    ]
+   }
+  },
+  {
+   "cc": "CN",
+   "name": "China",
+   "staedte": [
+    "Chengdu",
+    "Chongqing",
+    "Guangzhou",
+    "Peking",
+    "Shanghai",
+    "Shenzhen",
+    "Xi'an"
+   ],
+   "vorhanden": {
+    "transit": [
+     "Chengdu Metro (官方APP) (Chengdu)",
+     "Guangzhou Metro (Guangzhou)",
+     "Metro Daduhui (Shanghai)",
+     "Shenzhen Metro (官方APP) (Shenzhen)",
+     "SilkPass (Peking)",
+     "Suishenxing (SH MaaS) (Shanghai)",
+     "Xi'an Metro (官方App) (Xi'an)",
+     "Yutongxing (渝通行) (Chongqing)"
+    ],
+    "rail": [
+     "Railway 12306"
+    ],
+    "taxi": [
+     "DiDi China: Ride Hailing",
+     "Uber"
+    ],
+    "carshare": [
+     "CAR Inc. (Shenzhou Zuche)",
+     "eHi (Yihai Zuche)"
+    ],
+    "micro": [
+     "HelloBike",
+     "Meituan Bike"
+    ],
+    "parking": [],
+    "delivery": [
+     "Dianping",
+     "Meituan",
+     "Taobao Shangou"
+    ],
+    "payment": [
+     "Alipay",
+     "Nihao China",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "WeChat"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Klook (weltweit)",
+     "Shanghai Disney Resort (Shanghai)",
+     "SmartShanghai (Shanghai)",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "Visit Beijing (Peking)"
+    ],
+    "safety": [
+     "中国天气 weather.com.cn"
+    ],
+    "entry": [
+     "NIA 12367"
+    ],
+    "maps": [
+     "AMap Global",
+     "Baidu Maps",
+     "Google Maps (weltweit)",
+     "MetroMan China",
+     "Rome2Rio (weltweit)"
+    ],
+    "flights": [
+     "Air China",
+     "China Eastern",
+     "Flightradar24 (weltweit)",
+     "Hainan Airlines",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)",
+     "Trip.com",
+     "华住会 (H World)"
+    ],
+    "shopping": [
+     "JD.com",
+     "Taobao"
+    ],
+    "lgbtq": [
+     "Blued",
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)",
+     "Microsoft Translator",
+     "Pleco"
+    ]
+   }
+  },
+  {
+   "cc": "RU",
+   "name": "Russische Föderation",
+   "staedte": [
+    "Kazan",
+    "Moskau",
+    "Sankt Petersburg"
+   ],
+   "vorhanden": {
+    "transit": [
+     "Moscow Transport (Moskau)",
+     "Yandex Metro",
+     "Метро Москвы (Moskau)",
+     "Подорожник (Sankt Petersburg)",
+     "Транспортная карта Казани и РТ (Kazan)"
+    ],
+    "rail": [
+     "Aeroexpress (Moskau)",
+     "Russian Railways (RZD)",
+     "Tutu",
+     "Tutu Elektritschki",
+     "Yandex Travel"
+    ],
+    "taxi": [
+     "Citymobil",
+     "Maxim",
+     "Vezet",
+     "Wheely (Moskau)",
+     "Yandex Go"
+    ],
+    "carshare": [
+     "BelkaCar (Moskau)",
+     "Citydrive",
+     "Delimobil",
+     "Delimobil (Moskau)",
+     "Yandex Drive",
+     "Yandex Drive (Moskau)"
+    ],
+    "micro": [
+     "JET",
+     "Urent",
+     "Velobike (Moskau)",
+     "Whoosh"
+    ],
+    "parking": [
+     "Горпарковки",
+     "Парковки России (Moskau)"
+    ],
+    "delivery": [
+     "Samokat",
+     "VkusVill",
+     "Yandex Eats",
+     "Yandex Lavka",
+     "Перекрёсток",
+     "Пятёрочка"
+    ],
+    "payment": [
+     "Mir Pay",
+     "PinRate (weltweit)",
+     "Revolut (weltweit)",
+     "T-Bank",
+     "YooMoney"
+    ],
+    "tourism": [
+     "GetYourGuide (weltweit)",
+     "Hermitage Audioguide (Sankt Petersburg)",
+     "Klook (weltweit)",
+     "Russpass",
+     "Tiqets (weltweit)",
+     "Viator (weltweit)",
+     "Visit Petersburg (Sankt Petersburg)",
+     "Yandex Afisha"
+    ],
+    "safety": [
+     "Yandex Weather",
+     "МЧС России"
+    ],
+    "entry": [
+     "Russisches E-Visum"
+    ],
+    "maps": [
+     "2GIS",
+     "Google Maps (weltweit)",
+     "Rome2Rio (weltweit)",
+     "Yandex Maps",
+     "Yandex Navigator"
+    ],
+    "flights": [
+     "Aviasales",
+     "Flightradar24 (weltweit)",
+     "Kiwi.com (weltweit)",
+     "Lufthansa (weltweit)",
+     "Miles & More (weltweit)",
+     "Priority Pass (weltweit)",
+     "S7 Airlines",
+     "Star Alliance (weltweit)",
+     "TripIt (weltweit)"
+    ],
+    "hotels": [
+     "Airbnb (weltweit)",
+     "Booking.com (weltweit)",
+     "Ostrovok",
+     "Ozon Travel",
+     "Sutochno",
+     "ZenHotels"
+    ],
+    "shopping": [
+     "Fix Price",
+     "Ozon",
+     "Wildberries",
+     "Магнит"
+    ],
+    "lgbtq": [
+     "Everywhere Is Queer (weltweit)",
+     "Grindr",
+     "Grindr (weltweit)",
+     "QList (weltweit)",
+     "Rangr (weltweit)",
+     "Spartacus (weltweit)"
+    ],
+    "misc": [
+     "Aurora Store (weltweit)",
+     "F-Droid (weltweit)",
+     "Telegram",
+     "Yandex Translate"
     ]
    }
   }
