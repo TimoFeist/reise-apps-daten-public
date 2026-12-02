@@ -11,7 +11,10 @@ Gleicher Name + Stadt + cc ersetzt den alten Eintrag. Termine, die es schon als 
 info/prides.json gibt (gleiche Stadt, ähnlicher Name), werden nicht doppelt aufgenommen.
 
 Aufruf:  python tools/events_einspielen.py datei1.json [datei2.json …]
-         python tools/events_einspielen.py --aufraeumen   (vergangene Termine entfernen)
+         python tools/events_einspielen.py --faellig      (Vorjahres-Einträge, deren neue Termine noch fehlen, als JSON)
+         python tools/events_einspielen.py --aufraeumen   (Einträge entfernen, die seit über 400 Tagen vorbei sind)
+Vergangene Termine bleiben bis dahin stehen (merge_raw.py lässt sie in data.json weg): sie sind die
+Startliste für die nächste Saison und werden durch den neuen Termin (gleicher Name + Stadt) ersetzt.
 """
 import datetime as dt
 import json
@@ -77,9 +80,16 @@ def main(args):
     heute = dt.date.today().isoformat()
     ev = lade(ZIEL, {"updated": "", "src": "Webseiten der Städte, des Stadtmarketings und der Veranstalter; keine Daten aus Sammelseiten", "items": []})
     orte = lade(ORTE, {})
+    if args == ["--faellig"]:
+        f = [{k: e.get(k) for k in ("name", "city", "cc", "cat", "start", "end", "url", "src", "place") if e.get(k)}
+             for e in ev["items"] if (e.get("end") or e.get("start")) < heute]
+        print(json.dumps(f, ensure_ascii=False, indent=1))
+        print(len(f), "fällig", file=sys.stderr)
+        return 0
     if args == ["--aufraeumen"]:
         vor = len(ev["items"])
-        ev["items"] = [e for e in ev["items"] if (e.get("end") or e.get("start")) >= heute]
+        grenze = (dt.date.today() - dt.timedelta(days=400)).isoformat()
+        ev["items"] = [e for e in ev["items"] if (e.get("end") or e.get("start")) >= grenze]
         print("entfernt:", vor - len(ev["items"]))
         ev["updated"] = heute
         schreibe(ZIEL, ev)
