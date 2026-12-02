@@ -1,67 +1,2498 @@
 {
- "hinweis": "Weihnachtsmärkte ohne bestätigten Termin. Die Monatsaufgabe prüft sie im September, Oktober und November erneut. Gefundene Märkte mit tools/events_einspielen.py einspielen und hier streichen.",
+ "hinweis": "Weihnachtsmärkte ohne bestätigten Termin (Datum nur auf Sammelseiten, ohne Jahr, widersprüchlich oder Seite nicht lesbar). Die Monatsaufgabe prüft sie im September, Oktober und November erneut. Gefundene Märkte mit tools/events_einspielen.py einspielen und hier streichen.",
  "updated": "2026-12-02",
  "items": [
-  {"city": "Osnabrück", "name": "Historischer Weihnachtsmarkt", "grund": "Stadtseite blockt den Abruf"},
-  {"city": "Baden-Baden", "name": "Christkindelsmarkt", "grund": "Seite blockt den Abruf"},
-  {"city": "Schwäbisch Gmünd", "name": "Gmünder Weihnachtsmarkt", "grund": "Seite blockt den Abruf"},
-  {"city": "Moers", "name": "Moerser Weihnachtsmarkt", "grund": "Seite blockt den Abruf"},
-  {"city": "Xanten", "name": "Xantener Weihnachtsmarkt", "grund": "Seite blockt den Abruf"},
-  {"city": "Nordhausen", "name": "Weihnachtsmarkt", "grund": "Seite lieferte 404"},
-  {"city": "Mühldorf am Inn", "name": "Altstadtweihnacht", "grund": "widersprüchliche Termine"},
-  {"city": "Traben-Trarbach", "name": "Mosel-Wein-Nachts-Markt", "grund": "nur Wochenenden, Tage nicht als Text veröffentlicht"},
-  {"city": "Bedburg-Hau", "name": "Weihnachtsmarkt Schloss Moyland", "grund": "Ort von der Ortssuche nicht gefunden, Koordinaten fehlen"},
-  {"city": "Fürth", "name": "Weihnachtsmarkt", "grund": "kein Enddatum"},
-  {"city": "Kempten", "name": "Weihnachtsmarkt", "grund": "Seite zeigte noch Text vom Vorjahr"},
-  {"city": "Neumarkt in der Oberpfalz", "grund": "kein Startdatum"},
-  {"city": "Erding", "grund": "kein Enddatum"},
-  {"city": "Freising", "grund": "kein Datum"},
-  {"city": "Deggendorf", "grund": "kein Datum"},
-  {"city": "Fürstenfeldbruck", "grund": "kein Datum"},
-  {"city": "Neuburg an der Donau", "grund": "kein Datum"},
-  {"city": "Altötting", "grund": "kein Datum"},
-  {"city": "Göppingen", "grund": "nicht gefunden"},
-  {"city": "Tuttlingen", "grund": "nicht gefunden"},
-  {"city": "Albstadt", "grund": "nicht gefunden"},
-  {"city": "Balingen", "grund": "nicht gefunden"},
-  {"city": "Lahr", "grund": "Programm nicht veröffentlicht"},
-  {"city": "Singen", "grund": "nur veralteter Eintrag"},
-  {"city": "Schwetzingen", "name": "Kurfürstlicher Weihnachtsmarkt", "grund": "einzelne Tage nicht veröffentlicht"},
-  {"city": "Lichtenstein", "name": "Weihnachtsmarkt Schloss Lichtenstein", "grund": "nichts gefunden"},
-  {"city": "Wuppertal", "name": "Weihnachtsmarkt Elberfeld", "grund": "Beginn nicht bestätigt"},
-  {"city": "Hattingen", "grund": "Beginn nicht bestätigt"},
-  {"city": "Lünen", "grund": "Ende nicht bestätigt"},
-  {"city": "Bottrop", "grund": "Wochenendtage nicht veröffentlicht"},
-  {"city": "Leverkusen", "grund": "kein Datum"},
-  {"city": "Solingen", "grund": "kein Datum"},
-  {"city": "Remscheid", "grund": "kein Datum"},
-  {"city": "Ratingen", "grund": "kein Datum"},
-  {"city": "Detmold", "grund": "kein Datum"},
-  {"city": "Lippstadt", "grund": "kein Datum"},
-  {"city": "Rheine", "grund": "kein Datum"},
-  {"city": "Arnsberg", "grund": "kein Datum"},
-  {"city": "Wetzlar", "name": "Weihnachtsflair", "grund": "keine Termine auf der offiziellen Seite"},
-  {"city": "Landau in der Pfalz", "name": "Thomas-Nast-Nikolausmarkt", "grund": "kein Datum"},
-  {"city": "Bad Hersfeld", "grund": "nur Vorjahresdaten"},
-  {"city": "Andernach", "grund": "nur Adventswochenenden ohne Daten"},
-  {"city": "Mayen", "grund": "nur Adventswochenenden ohne Daten"},
-  {"city": "Cuxhaven", "grund": "keine Jahreszahl"},
-  {"city": "Itzehoe", "grund": "kein Datum"},
-  {"city": "Eckernförde", "grund": "nur Monat"},
-  {"city": "Bad Segeberg", "grund": "nur Vorjahresdaten"},
-  {"city": "Pinneberg", "grund": "nicht geprüft"},
-  {"city": "Peine", "grund": "nicht geprüft"},
-  {"city": "Verden (Aller)", "grund": "nicht geprüft"},
-  {"city": "Leer (Ostfriesland)", "grund": "nicht geprüft"},
-  {"city": "Falkensee", "name": "Angerweihnacht", "grund": "kein Datum"},
-  {"city": "Fürstenwalde/Spree", "grund": "kein Datum"},
-  {"city": "Schwedt/Oder", "grund": "kein Datum"},
-  {"city": "Neuruppin", "grund": "kein Datum"},
-  {"city": "Binz", "grund": "nur auf Sammelseiten"},
-  {"city": "Heringsdorf", "grund": "nur auf Sammelseiten"},
-  {"city": "Eisenach", "name": "Weihnachtsmarkt Marktplatz", "grund": "keine offizielle Seite mit Terminen"},
-  {"city": "Suhl", "grund": "kein Datum"},
-  {"city": "Torgau", "grund": "kein Datum"},
-  {"city": "Rudolstadt", "name": "Schillers Weihnacht", "grund": "kein Datum"}
+  {
+   "city": "Friolzheim",
+   "district": "Enzkreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt (neuer Name)",
+   "grund": "Gemeindemeldung ohne lesbares Datum"
+  },
+  {
+   "city": "Freiburg-Munzingen",
+   "district": "Freiburg im Breisgau",
+   "state": "Baden-Württemberg",
+   "name": "Munzinger Weihnachtsmarkt, Hotel Schloss Reinach (12.–13.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Freiburg-Waltershofen",
+   "district": "Freiburg im Breisgau",
+   "state": "Baden-Württemberg",
+   "name": "Christbaum- und Weihnachtsmarkt Waltershofen (11.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Dörzbach",
+   "district": "Hohenlohekreis",
+   "state": "Baden-Württemberg",
+   "name": "Dörzbacher Weihnachtsmarkt",
+   "grund": "nur 'jedes Jahr am dritten Adventssonntag', kein Termin 2026"
+  },
+  {
+   "city": "Öhringen",
+   "district": "Hohenlohekreis",
+   "state": "Baden-Württemberg",
+   "name": "Öhringer Weihnachtsmarkt",
+   "grund": "Stadtseite: 'an allen vier Adventswochenenden' ohne Tage/Jahr"
+  },
+  {
+   "city": "Öhringen",
+   "district": "Hohenlohekreis",
+   "state": "Baden-Württemberg",
+   "name": "Internationaler Kinderweihnachtsmarkt PEACEMAS",
+   "grund": "Stadtseite: '11. bis 13. Dezember' ohne Jahreszahl"
+  },
+  {
+   "city": "Warthausen",
+   "district": "Landkreis Biberach",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Ortsmitte",
+   "grund": "Gemeindehinweis nennt 'Donnerstag, 02.12.2026' (Wochentag passt nicht), Zeitraum unklar"
+  },
+  {
+   "city": "Renningen",
+   "district": "Landkreis Böblingen",
+   "state": "Baden-Württemberg",
+   "name": "Renninger Weihnachtsmarkt",
+   "grund": "Offizielle Seite nennt nur 'zweites Adventswochenende' ohne Tage/Datum"
+  },
+  {
+   "city": "Emmendingen",
+   "district": "Landkreis Emmendingen",
+   "state": "Baden-Württemberg",
+   "name": "Märchenhafte Weihnachten – Weihnachtsdorf am Marktplatz",
+   "grund": "Stadtseite nennt Eröffnung 27.11.2026, aber kein Enddatum des Weihnachtsdorfs (nur Eisbahn bis 10.01.)"
+  },
+  {
+   "city": "Malterdingen",
+   "district": "Landkreis Emmendingen",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtszauber / Weihnachtsmarkt (11.–12.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Rheinhausen (Oberhausen)",
+   "district": "Landkreis Emmendingen",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Oberhausen (5.–6.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Neckartailfingen",
+   "district": "Landkreis Esslingen",
+   "state": "Baden-Württemberg",
+   "name": "Adventsmarkt",
+   "grund": "Gemeindeseite nennt nur 'Freitag, 11.12.2026' ohne klaren Bezug (evtl. Ablaufdatum der Meldung)"
+  },
+  {
+   "city": "Bodman-Ludwigshafen",
+   "district": "Landkreis Konstanz",
+   "state": "Baden-Württemberg",
+   "name": "Kleiner Winterhafen / Kleine Schlossweihnacht Schloss Bodman (18.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Hilzingen-Riedheim",
+   "district": "Landkreis Konstanz",
+   "state": "Baden-Württemberg",
+   "name": "Himmlischer Weihnachtsmarkt Burg Riedheim",
+   "grund": "Gemeindekalender: Datum 10.12. oder 13.12.2026 nicht eindeutig zuzuordnen"
+  },
+  {
+   "city": "Konstanz-Litzelstetten",
+   "district": "Landkreis Konstanz",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Litzelstetten (11.–13.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Singen (Hohentwiel)",
+   "district": "Landkreis Konstanz",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Singen, Rathausplatz (ab 3.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Singen (Hohentwiel)",
+   "district": "Landkreis Konstanz",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt in Singen",
+   "grund": "erlebe.singen.de nennt Rathausplatz, aber kein Datum lesbar (Seite blockt/abgeschnitten)"
+  },
+  {
+   "city": "Benningen am Neckar",
+   "district": "Landkreis Ludwigsburg",
+   "state": "Baden-Württemberg",
+   "name": "Benninger Weihnachtsmarkt",
+   "grund": "nur 'alle zwei Jahre am 3. Advent', kein Jahr/Datum"
+  },
+  {
+   "city": "Freiberg am Neckar",
+   "district": "Landkreis Ludwigsburg",
+   "state": "Baden-Württemberg",
+   "name": "Freiberger Weihnachtsmarkt",
+   "grund": "Stadtseite nennt nur '2. Adventswochenende' (Sa+So) ohne Jahreszahl"
+  },
+  {
+   "city": "Tamm",
+   "district": "Landkreis Ludwigsburg",
+   "state": "Baden-Württemberg",
+   "name": "Tammer Weihnachtsmarkt",
+   "grund": "Stadtseite: Sa 05./So 06. Dezember ohne Jahreszahl"
+  },
+  {
+   "city": "Kandern",
+   "district": "Landkreis Lörrach",
+   "state": "Baden-Württemberg",
+   "name": "Kunsthandwerker- und Weihnachtsmarkt in der Alten Ziegelei (4.–5.12.) / Kanderner Weihnachtsstraße (10.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Kleines Wiesental (Wieslet)",
+   "district": "Landkreis Lörrach",
+   "state": "Baden-Württemberg",
+   "name": "Wiesleter Adventszauber (12.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Rheinfelden (Baden)-Nollingen",
+   "district": "Landkreis Lörrach",
+   "state": "Baden-Württemberg",
+   "name": "3. Nollinger Adventsfunkeln (19.–20.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Schönau im Schwarzwald",
+   "district": "Landkreis Lörrach",
+   "state": "Baden-Württemberg",
+   "name": "41. Weihnachtsmarkt rund ums Rathaus (5.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Weil am Rhein",
+   "district": "Landkreis Lörrach",
+   "state": "Baden-Württemberg",
+   "name": "Weiler Weihnachtsmarkt",
+   "grund": "Stadtseite erwähnt den Markt 2026, Datum nicht gefunden"
+  },
+  {
+   "city": "Gernsbach",
+   "district": "Landkreis Rastatt",
+   "state": "Baden-Württemberg",
+   "name": "Gernsbacher Weihnachtsmarkt",
+   "grund": "Stadtseite ohne Datum 2026"
+  },
+  {
+   "city": "Leutkirch im Allgäu",
+   "district": "Landkreis Ravensburg",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt / Winterzauber",
+   "grund": "Stadt: Weihnachtsmarkt eröffnet 26.11.2026 mit Eisbahn (Winterzauber bis 10.01.2027), eigenes Ende des Weihnachtsmarkts nicht angegeben"
+  },
+  {
+   "city": "Wangen im Allgäu",
+   "district": "Landkreis Ravensburg",
+   "state": "Baden-Württemberg",
+   "name": "Wangener Weihnachtsmarkt",
+   "grund": "Stadt: eröffnet 28.11.2026, Ende nicht gelesen (Sammelseite: bis 19.12.)"
+  },
+  {
+   "city": "Bad Urach",
+   "district": "Landkreis Reutlingen",
+   "state": "Baden-Württemberg",
+   "name": "Christkindlesmarkt Bad Urach (17.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Eningen unter Achalm",
+   "district": "Landkreis Reutlingen",
+   "state": "Baden-Württemberg",
+   "name": "Eninger Weihnachtsmarkt 2026",
+   "grund": "Gemeindemeldung 02.12.2026, Datum nicht gelesen"
+  },
+  {
+   "city": "Lichtenstein",
+   "district": "Landkreis Reutlingen",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Schloss Lichtenstein",
+   "grund": "am Schloss selbst kein Markt 2026 gefunden (nur Markt Bahnhof Honau erfasst)"
+  },
+  {
+   "city": "Metzingen",
+   "district": "Landkreis Reutlingen",
+   "state": "Baden-Württemberg",
+   "name": "Metzinger Weihnachtsdorf 2026 (Sieben-Keltern-Platz, ab 04.12.)",
+   "grund": "Enddatum nicht gelesen"
+  },
+  {
+   "city": "Lauterbach (Schwarzwald)",
+   "district": "Landkreis Rottweil",
+   "state": "Baden-Württemberg",
+   "name": "Lauterbacher Weihnachtsdorf",
+   "grund": "Gemeindemeldung vom 29.10.2026, Datum nicht gelesen"
+  },
+  {
+   "city": "Oberndorf am Neckar-Bochingen",
+   "district": "Landkreis Rottweil",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt in Bochingen (12.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Bad Saulgau",
+   "district": "Landkreis Sigmaringen",
+   "state": "Baden-Württemberg",
+   "name": "Sulgemer Advent im Oberamteihof",
+   "grund": "nur Sammelseite / alte Stadtseite"
+  },
+  {
+   "city": "Herbertingen",
+   "district": "Landkreis Sigmaringen",
+   "state": "Baden-Württemberg",
+   "name": "Advent am Krähenbach (05.12.2026)",
+   "grund": "Gemeindekalender, unklar ob Markt"
+  },
+  {
+   "city": "Mühlheim an der Donau",
+   "district": "Landkreis Tuttlingen",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt im Städtle",
+   "grund": "Stadtmeldung 27.11.2026, Datum nicht gelesen"
+  },
+  {
+   "city": "Tuttlingen",
+   "district": "Landkreis Tuttlingen",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt",
+   "grund": "nur Vorjahreseinträge auf tuttlingen.de, nichts für 2026"
+  },
+  {
+   "city": "Mössingen",
+   "district": "Landkreis Tübingen",
+   "state": "Baden-Württemberg",
+   "name": "Mössinger Weihnachtsmarkt",
+   "grund": "Stadtmeldung vorhanden, Datum nicht gelesen (Sammelseite: 4.–5.12.)"
+  },
+  {
+   "city": "Grafenhausen",
+   "district": "Landkreis Waldshut",
+   "state": "Baden-Württemberg",
+   "name": "Winterzauber an der kath. Kirche (12.12.2026)",
+   "grund": "Gemeindekalender, unklar ob Markt"
+  },
+  {
+   "city": "Waldshut-Tiengen",
+   "district": "Landkreis Waldshut",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Waldshut, Kaiserstraße (bis 22.12.)",
+   "grund": "Stadtseite: 'vom ersten Adventswochenende bis Weihnachten', keine Daten 2026 (Sammelseite: bis 22.12.); Tiengen Hauptstraße ebenfalls ohne Daten"
+  },
+  {
+   "city": "Wehr",
+   "district": "Landkreis Waldshut",
+   "state": "Baden-Württemberg",
+   "name": "50. Nikolausmarkt Innenstadt (5.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Großrinderfeld",
+   "district": "Main-Tauber-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt",
+   "grund": "nur 'jährlich am 3. Adventssonntag', kein Termin 2026"
+  },
+  {
+   "city": "Achern",
+   "district": "Ortenaukreis",
+   "state": "Baden-Württemberg",
+   "name": "42. Acherner Weihnachtsmarkt",
+   "grund": "Stadt bestätigt 2026 (Eröffnung, Termine 2./3.12.), aber Enddatum nicht gefunden (Sammelseite: bis 20.12.)"
+  },
+  {
+   "city": "Oberkirch",
+   "district": "Ortenaukreis",
+   "state": "Baden-Württemberg",
+   "name": "Oberkircher Weihnachtsmarkt (11.–13.12.) / Nikolaus-Jahrmarkt (3.12.)",
+   "grund": "Stadtkalender nicht lesbar, nur Sammelseite"
+  },
+  {
+   "city": "Renchen",
+   "district": "Ortenaukreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt 2026",
+   "grund": "Stadtmeldung vorhanden, Datum nicht gelesen"
+  },
+  {
+   "city": "Zell am Harmersbach",
+   "district": "Ortenaukreis",
+   "state": "Baden-Württemberg",
+   "name": "Nikolausmarkt (zwei Tage)",
+   "grund": "Stadtmeldung 02.12.2026 bestätigt zwei Tage, genaue Daten nicht lesbar (Sammelseite: 4.–5.12.)"
+  },
+  {
+   "city": "Heuchlingen",
+   "district": "Ostalbkreis",
+   "state": "Baden-Württemberg",
+   "name": "Reit- und Fahrverein, Weihnachtsmarkt",
+   "grund": "Gemeindekalender: '13. Dezember' ohne Jahreszahl"
+  },
+  {
+   "city": "Spraitbach",
+   "district": "Ostalbkreis",
+   "state": "Baden-Württemberg",
+   "name": "Adventszauber",
+   "grund": "Termine nur in PDF, nicht ausgewertet"
+  },
+  {
+   "city": "Aspach",
+   "district": "Rems-Murr-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Großaspach",
+   "grund": "Gemeindeseite ohne Termin 2026"
+  },
+  {
+   "city": "Leutenbach",
+   "district": "Rems-Murr-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt im Spatzenhof",
+   "grund": "Gemeindeseite nennt nur '2. Adventswochenende' ohne Tage/Jahr"
+  },
+  {
+   "city": "Walldorf",
+   "district": "Rhein-Neckar-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Walldorfer Weihnachtsmarkt",
+   "grund": "nur „erste beiden Adventswochenenden“ ab 27.11., Tage des 2. Wochenendes nicht genannt"
+  },
+  {
+   "city": "Bad Dürrheim-Öfingen",
+   "district": "Schwarzwald-Baar-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Öfinger Weihnachtszauber, Ponyhof (4.12.)",
+   "grund": "nur Sammelseite"
+  },
+  {
+   "city": "Villingen-Schwenningen",
+   "district": "Schwarzwald-Baar-Kreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Villingen (Münsterplatz)",
+   "grund": "Stadt nennt nur '01.–24.12.2026 Villingen' als Weihnachtsmomente-Zeitraum; Markttage nicht bestätigt (Sammelseite: 4.–13.12.)"
+  },
+  {
+   "city": "Ulm-Wiblingen",
+   "district": "Ulm",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsdorf Wiblingen (11.–13.12.)",
+   "grund": "nur Sammelseite, nicht offiziell bestätigt"
+  },
+  {
+   "city": "Jungingen",
+   "district": "Zollernalbkreis",
+   "state": "Baden-Württemberg",
+   "name": "Weihnachtsmarkt Jungingen",
+   "grund": "Gemeindemeldung 19.11.2026, Datum nicht gelesen"
+  },
+  {
+   "city": "Winterlingen",
+   "district": "Zollernalbkreis",
+   "state": "Baden-Württemberg",
+   "name": "Winterlinger Weihnachtsmarkt",
+   "grund": "Gemeinde: '2. Adventswochenende' ohne Tage (Sammelseite: 5.–6.12.)"
+  },
+  {
+   "city": "Augsburg",
+   "district": "Augsburg",
+   "state": "Bayern",
+   "name": "Winterfeuer-Markt im Grandhotel Cosmopolis",
+   "grund": "Eventseite augsburg-city.de nicht mehr erreichbar (404); Sammelseite: 26.11.-17.12.2026"
+  },
+  {
+   "city": "Kastl",
+   "district": "Landkreis Amberg-Sulzbach",
+   "state": "Bayern",
+   "name": "Adventsmarkt 2026 (Kastl, Marktplatz)",
+   "grund": "nur Sperrungs-Bekanntmachung 04.-07.12.2026, Markttage nicht genannt"
+  },
+  {
+   "city": "Leutershausen",
+   "district": "Landkreis Ansbach",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Leutershausen",
+   "grund": "Stadtseite nennt nur Straßensperrung 09.12.2026 7 Uhr bis 14.12.2026 13 Uhr wegen des Weihnachtsmarktes, keine Markttage"
+  },
+  {
+   "city": "Aretsried (Fischach)",
+   "district": "Landkreis Augsburg",
+   "state": "Bayern",
+   "name": "Dorfweihnacht Aretsried",
+   "grund": "Datum auf Gemeindeseite nicht gefunden; Sammelseite: 05.-06.12.2026"
+  },
+  {
+   "city": "Fischach",
+   "district": "Landkreis Augsburg",
+   "state": "Bayern",
+   "name": "Fischacher Weihnachtsmarkt",
+   "grund": "Gemeinde nennt nur Straßensperrung 07.-14.12.2026; Markttage nicht genannt (Sammelseite: 11.-13.12.2026)"
+  },
+  {
+   "city": "Königsbrunn",
+   "district": "Landkreis Augsburg",
+   "state": "Bayern",
+   "name": "Niklausmarkt Königsbrunn",
+   "grund": "Stadtseite nur 'zweites Adventswochenende Do-So' ohne Jahr; Sammelseite: 03.-06.12.2026"
+  },
+  {
+   "city": "Leitershofen (Stadtbergen)",
+   "district": "Landkreis Augsburg",
+   "state": "Bayern",
+   "name": "Leitershofer Dorfweihnacht",
+   "grund": "Stadtseite ohne Datum; Sammelseite: 05.-06.12.2026"
+  },
+  {
+   "city": "Ebrach",
+   "district": "Landkreis Bamberg",
+   "state": "Bayern",
+   "name": "Adventsmarkt Ebrach",
+   "grund": "6.12.2026 nur in Zeitung (infranken), Gemeindekalender nicht lesbar"
+  },
+  {
+   "city": "Trunstadt",
+   "district": "Landkreis Bamberg",
+   "state": "Bayern",
+   "name": "Adventsmarkt Trunstadt",
+   "grund": "Gemeindemeldung viereth-trunstadt.de ohne lesbares Datum (vermutlich nur im Bild)"
+  },
+  {
+   "city": "Freilassing",
+   "district": "Landkreis Berchtesgadener Land",
+   "state": "Bayern",
+   "name": "Freilassinger Christkindlmarkt",
+   "grund": "kein offizielles Datum 2026 gefunden (Stadtjournal-PDF nicht geprüft)"
+  },
+  {
+   "city": "Laufen",
+   "district": "Landkreis Berchtesgadener Land",
+   "state": "Bayern",
+   "name": "Laufener Christkindlmarkt",
+   "grund": "kein offizielles Datum 2026 gefunden"
+  },
+  {
+   "city": "Teisendorf",
+   "district": "Landkreis Berchtesgadener Land",
+   "state": "Bayern",
+   "name": "Christkindlmarkt Teisendorf",
+   "grund": "nicht gefunden/geprüft"
+  },
+  {
+   "city": "Falkenstein",
+   "district": "Landkreis Cham",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt auf Burg Falkenstein, angebl. 12.-13.12.2026",
+   "grund": "nur auf Aggregator gefunden, kein offizieller Termin"
+  },
+  {
+   "city": "Sattelbogen",
+   "district": "Landkreis Cham",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Altgemeinde Sattelbogen (Traitsching), angebl. 20.12.2026",
+   "grund": "nur auf Aggregator gefunden, kein offizieller Termin"
+  },
+  {
+   "city": "Seßlach",
+   "district": "Landkreis Coburg",
+   "state": "Bayern",
+   "name": "Seßlacher Adventsmarkt",
+   "grund": "Datum 5./6.12.2026 nur auf Sammelseite gefunden, sesslach.de ohne Termin"
+  },
+  {
+   "city": "Höhenrain",
+   "district": "Landkreis Deggendorf",
+   "state": "Bayern",
+   "name": "Höhenrainer Dorfweihnacht (Plattling), evtl. 19.12.2026",
+   "grund": "Zuordnung Datum/Titel im Plattlinger Flyer-PDF unklar"
+  },
+  {
+   "city": "Gundelfingen an der Donau",
+   "district": "Landkreis Dillingen an der Donau",
+   "state": "Bayern",
+   "name": "Gundelfinger Weihnachtsmarkt auf der Bleiche",
+   "grund": "keine offizielle Seite mit Datum gefunden; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Medlingen",
+   "district": "Landkreis Dillingen an der Donau",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Medlingen (FFW Obermedlingen)",
+   "grund": "Tourismusseite nur per JavaScript; Sammelseite: 05.12.2026"
+  },
+  {
+   "city": "Schwenningen",
+   "district": "Landkreis Dillingen an der Donau",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Schwenningen",
+   "grund": "Datum auf Gemeindeseite nicht gefunden; Sammelseite: 05.12.2026"
+  },
+  {
+   "city": "Wertingen",
+   "district": "Landkreis Dillingen an der Donau",
+   "state": "Bayern",
+   "name": "Wertinger Schlossweihnacht",
+   "grund": "Stadtseite zeigt nur Termine 2023; Sammelseite: 04.-13.12.2026"
+  },
+  {
+   "city": "Asbach-Bäumenheim",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Marktplatz-Weihnacht",
+   "grund": "Feuerwehrseite ohne lesbares Datum; Sammelseite: 12.12.2026"
+  },
+  {
+   "city": "Donauwörth",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Romantischer Weihnachtsmarkt (Altstadtinsel Ried)",
+   "grund": "Stadtseite nennt nur 'jedes Jahr am 4. Adventswochenende' (Do-So) ohne Jahr; Sammelseite: 17.-20.12.2026"
+  },
+  {
+   "city": "Hochaltingen (Fremdingen)",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Hochaltingen / Weihnachtsmarkt im Wappensaal Schloss Hochaltingen",
+   "grund": "Gemeindekalender nur per JavaScript; Sammelseite: 06.12. bzw. 13.12.2026"
+  },
+  {
+   "city": "Kaisheim",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Kaisheim",
+   "grund": "Gemeindekalender nur per JavaScript, Datum nicht lesbar; Sammelseite: 05.12.2026"
+  },
+  {
+   "city": "Mönchsdeggingen",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "FFW Adventsmarkt",
+   "grund": "Gemeindeseite ohne lesbares Datum; Sammelseite: 05.12.2026 Schafstadel"
+  },
+  {
+   "city": "Oettingen in Bayern",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Oettinger Christkindlesmarkt (Heimatmuseumshof)",
+   "grund": "Stadtseite ohne Datum/Jahr"
+  },
+  {
+   "city": "Tapfheim",
+   "district": "Landkreis Donau-Ries",
+   "state": "Bayern",
+   "name": "Bäuerlicher Adventszauber Hofgut Bäldleschwaige",
+   "grund": "Veranstalterseite ohne lesbares Datum; Sammelseite: 27.11.-20.12.2026"
+  },
+  {
+   "city": "Kirchseeon",
+   "district": "Landkreis Ebersberg",
+   "state": "Bayern",
+   "name": "Adventszauber am Marktplatz (19.12.2026)",
+   "grund": "Gemeindekalender beschreibt es nicht als Markt"
+  },
+  {
+   "city": "Igensdorf",
+   "district": "Landkreis Forchheim",
+   "state": "Bayern",
+   "name": "Igensdorfer Adventsmarkt",
+   "grund": "igensdorf.de nennt Samstag/Sonntag-Programm, aber kein Datum 2026 im Text"
+  },
+  {
+   "city": "Freising",
+   "district": "Landkreis Freising",
+   "state": "Bayern",
+   "name": "Freisinger Christkindlmarkt",
+   "grund": "Stadtseite nennt nur 'zum dritten Advent', kein Datum 2026"
+  },
+  {
+   "city": "Moosburg an der Isar",
+   "district": "Landkreis Freising",
+   "state": "Bayern",
+   "name": "Christkindlmarkt Moosburg",
+   "grund": "kein Termin 2026 auf Stadtseite gefunden"
+  },
+  {
+   "city": "Ringelai",
+   "district": "Landkreis Freyung-Grafenau",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Ringelai (Aggregator: 11.-13.12.2026)",
+   "grund": "offizielle Liste nennt nur 'Christkindlwallfahrt' 12.12., kein Markt bestätigt"
+  },
+  {
+   "city": "Bubesheim",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Dorfweihnacht (Gästehaus Kirchenbauerhof)",
+   "grund": "Veranstalterseite ohne Datum; Sammelseite: 19.12.2026"
+  },
+  {
+   "city": "Burgau",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Burgauer Schlossweihnacht",
+   "grund": "Datum auf Stadtseite nicht gefunden; Sammelseite: 11.-13.12.2026"
+  },
+  {
+   "city": "Burtenbach",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Burtenbach 2026",
+   "grund": "Gemeindeseite nennt Beitrag 'Weihnachtsmarkt Burtenbach 2026', Datum nicht lesbar; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Ebershausen",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Ebershauser Adventsleuchten",
+   "grund": "keine offizielle Seite; Sammelseite: 05.12.2026 Kirchplatz"
+  },
+  {
+   "city": "Hürben (Krumbach)",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Hürbener Weihnachtsmarkt beim Gasthof Munding",
+   "grund": "keine offizielle Seite; Sammelseite: 05.-06.12.2026"
+  },
+  {
+   "city": "Krumbach (Schwaben)",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt im Leitern-Outlet",
+   "grund": "keine offizielle Seite; Sammelseite: 18.-20.12.2026"
+  },
+  {
+   "city": "Leipheim",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Nikolausmarkt (DLRG) im Schlosshof",
+   "grund": "Stadtkalender nur per JavaScript; Sammelseite: 06.12.2026"
+  },
+  {
+   "city": "Memmenhausen (Ziemetshausen)",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt mit Nikolaus (TTC Memmenhausen)",
+   "grund": "Gemeindeseite technisch nicht abrufbar; Sammelseite: 04.12.2026"
+  },
+  {
+   "city": "Ziemetshausen",
+   "district": "Landkreis Günzburg",
+   "state": "Bayern",
+   "name": "Christkindlesmarkt Ziemetshausen",
+   "grund": "Gemeindeseite technisch nicht abrufbar (TLS-Fehler); Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Buchbrunn",
+   "district": "Landkreis Kitzingen",
+   "state": "Bayern",
+   "name": "Adventsmarkt 2026",
+   "grund": "buchbrunn.de nennt kein Datum im Text (nur Gemeindeblatt-PDF)"
+  },
+  {
+   "city": "Schloss Kaltenberg (Geltendorf)",
+   "district": "Landkreis Landsberg am Lech",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Schloss Kaltenberg",
+   "grund": "muenchen.de: 'vier Adventswochenenden', keine Termine 2026"
+  },
+  {
+   "city": "Ergolding",
+   "district": "Landkreis Landshut",
+   "state": "Bayern",
+   "name": "42. Ergoldinger Weihnachtsmarkt (Aggregator: 04.-06.12.2026)",
+   "grund": "Gemeindeseite zum Markt 2026 vorhanden, Datum nicht lesbar"
+  },
+  {
+   "city": "Lindenberg im Allgäu",
+   "district": "Landkreis Lindau (Bodensee)",
+   "state": "Bayern",
+   "name": "Lindenberger Adventslichter (Adventsmarkt)",
+   "grund": "Stadtseite nur 'immer am 2. Adventssamstag' ohne Jahr, Stadtplatz; Sammelseite: 05.12.2026"
+  },
+  {
+   "city": "Altenstadt (Iller)",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Altenstadt",
+   "grund": "Marktseite ohne Datum; Sammelseite: 05.-06.12.2026 Marktplatz"
+  },
+  {
+   "city": "Bellenberg",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Bellenberg",
+   "grund": "keine offizielle Seite mit Datum; Sammelseite: 05.-06.12.2026 Festplatz"
+  },
+  {
+   "city": "Buch",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Weihnachtszauber in Buch",
+   "grund": "keine offizielle Seite; Sammelseite: 13.12.2026 Dorfstadel"
+  },
+  {
+   "city": "Jedesheim (Illertissen)",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Jedesheimer Weihnachtsmarkt",
+   "grund": "Stadtkalender nur per JavaScript; Sammelseite: 12.-13.12.2026"
+  },
+  {
+   "city": "Senden",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt der Kirchen",
+   "grund": "Stadtkalender nur per JavaScript; Sammelseite: 05.12.2026 Kirchplatz Auferstehungskirche"
+  },
+  {
+   "city": "Senden",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Senden leuchtet",
+   "grund": "Stadtkalender nur per JavaScript; Sammelseite: 10.-13.12.2026 Marktplatz"
+  },
+  {
+   "city": "Vöhringen",
+   "district": "Landkreis Neu-Ulm",
+   "state": "Bayern",
+   "name": "Vöhringer Adventsmarkt",
+   "grund": "Stadtseite zeigt noch 05.-07.12.2025; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Happurg",
+   "district": "Landkreis Nürnberger Land",
+   "state": "Bayern",
+   "name": "Happurger Weihnachtsmarkt am Marktplatz (Weihnachtsmarkt-Serie)",
+   "grund": "Gemeindemeldung vom 13.11.2026 ohne lesbare Termine"
+  },
+  {
+   "city": "Lauf an der Pegnitz",
+   "district": "Landkreis Nürnberger Land",
+   "state": "Bayern",
+   "name": "Spitalhofweihnacht 2026 (Weihnachtsmarkt im Spitalhof)",
+   "grund": "Link auf lauf.de gefunden, Seite nicht abrufbar – Datum nicht bestätigt"
+  },
+  {
+   "city": "Haldenwang",
+   "district": "Landkreis Oberallgäu",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Haldenwang",
+   "grund": "Gemeindeseite technisch nicht abrufbar; Sammelseite: 19.12.2026 Gemeindeplatz"
+  },
+  {
+   "city": "Sonthofen",
+   "district": "Landkreis Oberallgäu",
+   "state": "Bayern",
+   "name": "Klausen- und Adventsmarkt (ASJ)",
+   "grund": "Veranstalterseite nur mit Terminen 2023; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Buchloe",
+   "district": "Landkreis Ostallgäu",
+   "state": "Bayern",
+   "name": "Christkindlmarkt Buchloe",
+   "grund": "Stadtseite nur '2. Adventswochenende (Fr-So)' ohne Jahr, Kirchparkplatz; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Lengenwang",
+   "district": "Landkreis Ostallgäu",
+   "state": "Bayern",
+   "name": "Bethlehemer Dorfweihnacht",
+   "grund": "Veranstalterseite ohne lesbares Datum; Sammelseite: 04.-06.12.2026"
+  },
+  {
+   "city": "Hennenkobel",
+   "district": "Landkreis Regen",
+   "state": "Bayern",
+   "name": "D'Weihnacht unterm Hennenkobel",
+   "grund": "arberland.de ohne Datum"
+  },
+  {
+   "city": "Kirchberg im Wald",
+   "district": "Landkreis Regen",
+   "state": "Bayern",
+   "name": "Christkindlmarkt Kirchberg im Wald",
+   "grund": "arberland.de nennt 'Fr 05.12. - Sa 06.12.2026' (Wochentage passen nicht zum Datum)"
+  },
+  {
+   "city": "Nittendorf",
+   "district": "Landkreis Regensburg",
+   "state": "Bayern",
+   "name": "35. Adventsmarkt 2026",
+   "grund": "Gemeindemeldung ohne Datum lesbar"
+  },
+  {
+   "city": "Pentling",
+   "district": "Landkreis Regensburg",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt am Rathausplatz (Aggregator: 12.12.2026)",
+   "grund": "Gemeindeseite ohne Datum"
+  },
+  {
+   "city": "Wolfsegg",
+   "district": "Landkreis Regensburg",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt Wolfsegg 2026",
+   "grund": "Gemeindemeldung vorhanden, Datum auf Seite nicht lesbar"
+  },
+  {
+   "city": "Wendelstein",
+   "district": "Landkreis Roth",
+   "state": "Bayern",
+   "name": "Wendelsteiner Weihnachtsmarkt",
+   "grund": "Gemeindeseite nennt nur '2. Adventswochenende' ohne Jahr/Tage"
+  },
+  {
+   "city": "Kirchroth",
+   "district": "Landkreis Straubing-Bogen",
+   "state": "Bayern",
+   "name": "Kirchrother Christkindlmarkt 2026",
+   "grund": "Gemeindeseite: 'immer am zweiten Adventswochenende', kein Datum"
+  },
+  {
+   "city": "Markt Wald",
+   "district": "Landkreis Unterallgäu",
+   "state": "Bayern",
+   "name": "Weihnachtsmarkt mit Nikolauseinzug",
+   "grund": "Gemeindeseite technisch nicht abrufbar; Sammelseite: 04.-05.12.2026"
+  },
+  {
+   "city": "Gelchsheim",
+   "district": "Landkreis Würzburg",
+   "state": "Bayern",
+   "name": "Nikolausmarkt",
+   "grund": "gelchsheim.de Einladung, Datum nur im Plakatbild"
+  },
+  {
+   "city": "Landshut",
+   "district": "Landshut",
+   "state": "Bayern",
+   "name": "Kunsthandwerkermarkt im Bauzunfthaus (2. Adventswochenende)",
+   "grund": "Stadtseite nennt nur '2. Adventswochenende' ohne Jahr/Datum"
+  },
+  {
+   "city": "München (Pasing)",
+   "district": "München",
+   "state": "Bayern",
+   "name": "Pasinger Christkindlmarkt",
+   "grund": "Veranstalterseite nennt nur 'vier Adventswochenenden 2026', keine Tage/Daten"
+  },
+  {
+   "city": "Nürnberg",
+   "district": "Nürnberg",
+   "state": "Bayern",
+   "name": "GOHO HOHO Adventszauber (Gostenhof)",
+   "grund": "Start 12.11.2026, Ende nicht genannt (nur 'rund fünf Wochen')"
+  },
+  {
+   "city": "Nürnberg",
+   "district": "Nürnberg",
+   "state": "Bayern",
+   "name": "Punschhausen im KulturGarten",
+   "grund": "ab 18.11.2026 Do-Sa, Ende nicht genannt"
+  },
+  {
+   "city": "Nürnberg",
+   "district": "Nürnberg",
+   "state": "Bayern",
+   "name": "Adventszeit der Noris Inklusion (Marktplatz Marienberg)",
+   "grund": "ab 19.11.2026, Ende nicht genannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Alt-Kaulsdorfer Weihnachtsmarkt",
+   "grund": "widersprüchlich: berlin.de nennt 5.12.2026, visitBerlin nennt 6.12.2026"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Glühwald am Uber Platz",
+   "grund": "widersprüchlich: berlin.de 6.11.-29.12.2026, visitBerlin 6.11.2026-3.1.2027 (Mi-So)"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weddingmarkt - Weihnachtsausgabe (Leopoldplatz)",
+   "grund": "widersprüchlich: berlin.de 29.11., 6., 13., 19., 20.12.2026; Senats-Marktliste nur 29.11.-06.12.2026"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt in der Bölschestraße (Friedrichshagen)",
+   "grund": "widersprüchlich: berlin.de 18.-20.12.2026, Senats-Marktliste/Veranstalter Hauptstadtkultur 27.-29.11.2026 (dann vorbei)"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsflohmarkt auf dem Kranoldplatz",
+   "grund": "berlin.de: 13.12.2026, aber nur \"voraussichtlich am dritten Advent\""
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Adventsmarkt Alt-Marzahn",
+   "grund": "Senats-Liste: 29.11.2026 (vorbei); berlin.de ohne Termin"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt rund um die Dorfkirche Marienfelde",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Friedenauer Engelmarkt",
+   "grund": "berlin.de: Termin noch nicht bekannt (traditionell 2. Advent, nicht bestätigt)"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Alt-Steglitzer Weihnachtsmarkt",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt rund um Schloss Biesdorf",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Biesdorfer Weihnachtsdorf",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt auf dem Naturhof Malchow",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Blankenburger Weihnachtsfest",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Nikolausmarkt auf dem Kinderbauernhof Pinke-Panke",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Fairer Weihnachtsmarkt in Lichtenberg",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt am Orankesee",
+   "grund": "berlin.de: kein Termin 2026"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "KiezWeihnacht (Samariterstraße)",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "CJD Adventsmarkt",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Adventsbasar an der Christuskirche (Kreuzberg)",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Weihnachtsmarkt vor dem Bröhan-Museum",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Japanischer Weihnachtsmarkt der Manufakturen (Potsdamer Straße)",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Wintermarkt in den Atelier Gardens",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "Designer Christmas Market (Am Flutgraben)",
+   "grund": "berlin.de: Termin noch nicht bekannt"
+  },
+  {
+   "city": "Berlin",
+   "district": "Berlin",
+   "state": "Berlin",
+   "name": "://glühweingarten (about blank)",
+   "grund": "Senat: 29.11., 6., 13., 21.12.; visitBerlin: 29.11., 6., 13., 20.12. - widersprüchlich, zudem eher Glühweingarten eines Clubs"
+  },
+  {
+   "city": "Dürrenhofe",
+   "district": "Landkreis Dahme-Spreewald",
+   "state": "Brandenburg",
+   "name": "Weihnachtszauber Dürrenhofe",
+   "grund": "Programm auf maerkische-heide.de angekündigt, Datum nicht lesbar"
+  },
+  {
+   "city": "Beiersdorf",
+   "district": "Landkreis Elbe-Elster",
+   "state": "Brandenburg",
+   "name": "Weihnachtsmarkt in Beiersdorf",
+   "grund": "18.12.2026 im Regionalkalender, Ort/Kreis nicht sicher zuzuordnen"
+  },
+  {
+   "city": "Herzberg (Elster)",
+   "district": "Landkreis Elbe-Elster",
+   "state": "Brandenburg",
+   "name": "Herzberger Weihnachtsmarkt",
+   "grund": "Amtlicher Kalender nennt nur Beginn 04.12.2026, Ende unbekannt (Detailseite nicht erreichbar)"
+  },
+  {
+   "city": "Müncheberg",
+   "district": "Landkreis Märkisch-Oderland",
+   "state": "Brandenburg",
+   "name": "Willes Winterwelt (Weihnachtsmarkt im Tierpark Willes Welt, Marienfeld)",
+   "grund": "Beginn 26.11.2026, Ende/Öffnungstage nicht angegeben"
+  },
+  {
+   "city": "Wulkow",
+   "district": "Landkreis Märkisch-Oderland",
+   "state": "Brandenburg",
+   "name": "Weihnachtsmarkt in Wulkow",
+   "grund": "20.12.2026 im Regionalkalender, aber unklar welches Wulkow (Lebus oder Frankfurt/Oder)"
+  },
+  {
+   "city": "Fürstenwalde/Spree",
+   "district": "Landkreis Oder-Spree",
+   "state": "Brandenburg",
+   "name": "Weihnachtsmarkt am Dom",
+   "grund": "Suchindex nennt 04.–13.12.2026 auf fuerstenwalde-spree.de/weihnachtsmarkt, Seite von hier nicht erreichbar (Verbindung scheitert)"
+  },
+  {
+   "city": "Niemegk",
+   "district": "Landkreis Potsdam-Mittelmark",
+   "state": "Brandenburg",
+   "name": "Niemegker Weihnachtsmarkt",
+   "grund": "Kein Datum 2026 auf offizieller Seite gefunden"
+  },
+  {
+   "city": "Darmstadt-Bessungen",
+   "district": "Darmstadt",
+   "state": "Hessen",
+   "name": "Bessunger Weihnachtsmarkt",
+   "grund": "Veranstalterseite bessunger-weihnachtsmarkt.de nicht lesbar (Zertifikat abgelaufen); Sammelseite: 27.11.–06.12.2026 Fr–So"
+  },
+  {
+   "city": "Darmstadt-Bessungen",
+   "district": "Darmstadt",
+   "state": "Hessen",
+   "name": "Waldweihnacht auf der Ludwigshöhe",
+   "grund": "nur Sammelseite nennt 13.12.2026"
+  },
+  {
+   "city": "Darmstadt-Eberstadt",
+   "district": "Darmstadt",
+   "state": "Hessen",
+   "name": "Eberstädter Weihnachtsmarkt / Sternenzauber",
+   "grund": "nur Sammelseite nennt 28.11.–20.12.2026"
+  },
+  {
+   "city": "Darmstadt-Wixhausen",
+   "district": "Darmstadt",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Wixhausen",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Frankfurt-Bonames",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Bonames",
+   "grund": "nur Sammelseite nennt 13.12.2026"
+  },
+  {
+   "city": "Frankfurt-Bornheim",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Bornheimer Nikolausmarkt im Lustigen Dorf",
+   "grund": "nur Sammelseite nennt 4.12.2026"
+  },
+  {
+   "city": "Frankfurt-Fechenheim",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Fechenheimer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Frankfurt-Heddernheim",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Heddernheim (Karl-Perott-Platz)",
+   "grund": "nur Sammelseite nennt 13.12.2026"
+  },
+  {
+   "city": "Frankfurt-Nied",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt in Nied (Neumarkt)",
+   "grund": "nur Sammelseite nennt 5.12.2026"
+  },
+  {
+   "city": "Frankfurt-Nordend",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt im Nordend (Glauburgplatz)",
+   "grund": "nur Sammelseite nennt 6.12.2026, frankfurt.de nicht abrufbar"
+  },
+  {
+   "city": "Frankfurt-Oberrad",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Oberräder Weihnachtsmarkt (Buchrainplatz)",
+   "grund": "nur Sammelseite nennt 13.12.2026"
+  },
+  {
+   "city": "Frankfurt-Riedberg",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Riedberger Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 11.–13.12.2026"
+  },
+  {
+   "city": "Frankfurt-Sachsenhausen",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Sachsenhäuser Weihnachtsmarkt am Goetheturm",
+   "grund": "nur Sammelseite nennt 16.11.–20.12.2026"
+  },
+  {
+   "city": "Frankfurt-Schwanheim",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Schwanheimer Weihnachtsmarkt (St. Mauritius)",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Frankfurt-Zeilsheim",
+   "district": "Frankfurt am Main",
+   "state": "Hessen",
+   "name": "Zeilsheimer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 6.12.2026"
+  },
+  {
+   "city": "Oberursel (Taunus)",
+   "district": "Hochtaunuskreis",
+   "state": "Hessen",
+   "name": "Weihnachtsdorf Oberursel",
+   "grund": "Stadtseite nennt 3.–23. Dezember ohne Jahr und Ort"
+  },
+  {
+   "city": "Usingen",
+   "district": "Hochtaunuskreis",
+   "state": "Hessen",
+   "name": "Usinger Weihnachtsmarkt",
+   "grund": "Stadt kündigt Straßensperrung an, Datum nicht lesbar"
+  },
+  {
+   "city": "Groß-Rohrheim",
+   "district": "Kreis Bergstraße",
+   "state": "Hessen",
+   "name": "Nikolausmarkt / Adventsmarkt Groß-Rohrheim",
+   "grund": "nur Sammelseite nennt 4.12.2026"
+  },
+  {
+   "city": "Hofheim (Lampertheim)",
+   "district": "Kreis Bergstraße",
+   "state": "Hessen",
+   "name": "Howwemer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 5./6.12.2026, offizielle Seite nicht gefunden"
+  },
+  {
+   "city": "Lampertheim",
+   "district": "Kreis Bergstraße",
+   "state": "Hessen",
+   "name": "Lampertheimer Weihnachtsmarkt",
+   "grund": "lampertheim.de nennt nur Aktion am 5.12. auf dem Weihnachtsmarkt, vollständige Tage nicht lesbar"
+  },
+  {
+   "city": "Ginsheim",
+   "district": "Kreis Groß-Gerau",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Ginsheim",
+   "grund": "nur Sammelseite nennt 11.–13.12.2026, Stadtseite nicht abrufbar"
+  },
+  {
+   "city": "Mörfelden",
+   "district": "Kreis Groß-Gerau",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Mörfelden",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Raunheim",
+   "district": "Kreis Groß-Gerau",
+   "state": "Hessen",
+   "name": "Raunheimer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 11.–13.12.2026, Stadtkalender leer"
+  },
+  {
+   "city": "Worfelden (Büttelborn)",
+   "district": "Kreis Groß-Gerau",
+   "state": "Hessen",
+   "name": "Worfelder Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 19./20.12.2026"
+  },
+  {
+   "city": "Dreieich-Offenthal",
+   "district": "Kreis Offenbach",
+   "state": "Hessen",
+   "name": "Offenthaler Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 19./20.12.2026"
+  },
+  {
+   "city": "Rödermark-Urberach",
+   "district": "Kreis Offenbach",
+   "state": "Hessen",
+   "name": "Nikolausmarkt Urberach",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Seligenstadt",
+   "district": "Kreis Offenbach",
+   "state": "Hessen",
+   "name": "Seligenstädter Adventsmarkt / Kleiner Budenzauber",
+   "grund": "Stadtseite nennt nur Ende (Marktplatz bis 20.12., Freihofplatz bis 30.12.) ohne Beginn/Jahr; Sammelseite: ab 28.11.2026"
+  },
+  {
+   "city": "Dillenburg",
+   "district": "Lahn-Dill-Kreis",
+   "state": "Hessen",
+   "name": "Dillenburger Winterzauber (Wilhelmsplatz)",
+   "grund": "Stadtseite nennt nur Einzeltermine 29.11./6.12.2026, Gesamtzeitraum fehlt"
+  },
+  {
+   "city": "Haiger",
+   "district": "Lahn-Dill-Kreis",
+   "state": "Hessen",
+   "name": "Haigerer Weihnachtsdorf und Eislauf-Arena",
+   "grund": "Stadtseite nennt 23.11.–31.12. ohne Jahreszahl"
+  },
+  {
+   "city": "Eppertshausen",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Eppertshausen",
+   "grund": "nur Sammelseite nennt 12./13.12.2026"
+  },
+  {
+   "city": "Eppertshausen",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Romantischer Weihnachtsmarkt an der Thomashütte",
+   "grund": "nur Sammelseite nennt 28.11.–20.12.2026"
+  },
+  {
+   "city": "Groß-Zimmern",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt / Weihnachtsdorf Groß-Zimmern",
+   "grund": "nur Sammelseite nennt 5./6.12.2026, Gemeindekalender leer"
+  },
+  {
+   "city": "Reinheim",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Reinheimer Weihnachtsmarkt",
+   "grund": "reinheim.de nennt nur Fr/Sa/So ohne Datum und Jahr (Sammelseite: 5./6.12.2026)"
+  },
+  {
+   "city": "Traisa (Mühltal)",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Nikolausmarkt Traisa",
+   "grund": "nur Sammelseite nennt 5.12.2026"
+  },
+  {
+   "city": "Ueberau (Reinheim)",
+   "district": "Landkreis Darmstadt-Dieburg",
+   "state": "Hessen",
+   "name": "Iwweroer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 13.12.2026"
+  },
+  {
+   "city": "Grünberg",
+   "district": "Landkreis Gießen",
+   "state": "Hessen",
+   "name": "Grünberger Sternenzauber",
+   "grund": "Stadt nennt nur „2. Adventswochenende“ rund um den Marktplatz, Tage nicht genannt"
+  },
+  {
+   "city": "Kilianstädten (Schöneck)",
+   "district": "Main-Kinzig-Kreis",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Kilianstädten (Herrnhofstraße)",
+   "grund": "Gemeinde nennt nur Straßensperrung 11.–14.12.2026 für den Markt, Markttage nicht genannt"
+  },
+  {
+   "city": "Wicker (Flörsheim)",
+   "district": "Main-Taunus-Kreis",
+   "state": "Hessen",
+   "name": "Wickerer Nikolausmarkt",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Bad König",
+   "district": "Odenwaldkreis",
+   "state": "Hessen",
+   "name": "Nikolausmarkt Bad König",
+   "grund": "nur Sammelseite nennt 11.–13.12.2026, städtischer Kalender leer"
+  },
+  {
+   "city": "Fritzlar",
+   "district": "Schwalm-Eder-Kreis",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt in der Dom- und Kaiserstadt Fritzlar",
+   "grund": "Stadtseite ohne Datum"
+  },
+  {
+   "city": "Homberg (Efze)",
+   "district": "Schwalm-Eder-Kreis",
+   "state": "Hessen",
+   "name": "Homberger Clobesmarkt",
+   "grund": "Stadt nennt nur Beginn 4.12.2026, Ende nicht lesbar"
+  },
+  {
+   "city": "Schotten (Hoherodskopf)",
+   "district": "Vogelsbergkreis",
+   "state": "Hessen",
+   "name": "Romantische Bergweihnacht am Hoherodskopf",
+   "grund": "Stadt nennt 19./20.12.2026, unklar ob Markt"
+  },
+  {
+   "city": "Hessisch Lichtenau",
+   "district": "Werra-Meißner-Kreis",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Hessisch Lichtenau (Kirchplatz)",
+   "grund": "Stadtmeldung: Kirchplatz 4.–6.12.2026 belegt, Text abgeschnitten"
+  },
+  {
+   "city": "Butzbach",
+   "district": "Wetteraukreis",
+   "state": "Hessen",
+   "name": "Weihnachtsfunkeln",
+   "grund": "Stadt nennt 2./9./16.12.2026, unklar ob Markt"
+  },
+  {
+   "city": "Mainz-Kastel",
+   "district": "Wiesbaden",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Mainz-Kastel (Museumsufer)",
+   "grund": "nur Sammelseite nennt 26.11.–23.12.2026"
+  },
+  {
+   "city": "Mainz-Kostheim",
+   "district": "Wiesbaden",
+   "state": "Hessen",
+   "name": "Kostheimer Weihnachtszauber (Franz-Henz-Platz)",
+   "grund": "nur Sammelseite nennt 4.–6.12.2026"
+  },
+  {
+   "city": "Wiesbaden-Auringen",
+   "district": "Wiesbaden",
+   "state": "Hessen",
+   "name": "Auringer Weihnachtsmarkt",
+   "grund": "nur Sammelseite nennt 12./13.12.2026"
+  },
+  {
+   "city": "Wiesbaden-Nordenstadt",
+   "district": "Wiesbaden",
+   "state": "Hessen",
+   "name": "Weihnachtsmarkt Nordenstadt",
+   "grund": "nur Sammelseite nennt 5./6.12.2026"
+  },
+  {
+   "city": "Bollewick",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Mecklenburger Adventsmarkt (Die Scheune Bollewick)",
+   "grund": "Veranstalterseite nicht lesbar (Sammelseite: 28.11.-06.12.2026)"
+  },
+  {
+   "city": "Dargun",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Darguner Weihnachtsmarkt",
+   "grund": "Stadt Dargun erwähnt Markt (Käseverkauf), Datum auf Seite nicht gefunden"
+  },
+  {
+   "city": "Mirow",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Mirower Inselweihnacht",
+   "grund": "mv-schloesser.de zeigt nur 'Samstag, 10. Dezember' (Vorjahr); Sammelseite 05.12.2026"
+  },
+  {
+   "city": "Neustrelitz",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Tiergarten-Weihnacht",
+   "grund": "Datum nur auf Sammelseite (5.-6.12.2026)"
+  },
+  {
+   "city": "Penzlin",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Penzliner Weihnachtsmarkt (Alte Burg)",
+   "grund": "Seite penzlin.de verlinkt Markt, Datum nicht lesbar (Sammelseite: 12.12.2026)"
+  },
+  {
+   "city": "Rechlin",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Rechliner Weihnachtsmarkt",
+   "grund": "Datum nur auf Sammelseite (12.12.2026)"
+  },
+  {
+   "city": "Stavenhagen",
+   "district": "Landkreis Mecklenburgische Seenplatte",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Weihnachtsmarkt Schloss Stavenhagen",
+   "grund": "Datum nur auf Sammelseite (05.-20.12.2026)"
+  },
+  {
+   "city": "Krakow am See",
+   "district": "Landkreis Rostock",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Krakower Adventsmarkt",
+   "grund": "Stadtkalender zeigt nur alten Termin 2024"
+  },
+  {
+   "city": "Kühlungsborn",
+   "district": "Landkreis Rostock",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Kühlungsborner Wintermarkt",
+   "grund": "Datum nur auf Sammelseite (27.11.2026-03.01.2027)"
+  },
+  {
+   "city": "Tessin",
+   "district": "Landkreis Rostock",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Weihnachtsmarkt Tessin / Adventsmarkt Alte Tischlerei",
+   "grund": "Stadtseite nennt Märkte, Datum nicht lesbar"
+  },
+  {
+   "city": "Bansin",
+   "district": "Landkreis Vorpommern-Greifswald",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Bansiner Weihnachtsmarkt",
+   "grund": "Kaiserbäder-Seite nennt nur 'drittes Adventswochenende' ohne Tage (vermutl. 11.-13.12.2026)"
+  },
+  {
+   "city": "Binz",
+   "district": "Landkreis Vorpommern-Greifswald",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Binzer Weihnachtsmarkt Engel, Licht & Meer",
+   "grund": "nur Daten 2025 auf gemeinde-binz.de/binzer-bucht.de"
+  },
+  {
+   "city": "Loitz",
+   "district": "Landkreis Vorpommern-Greifswald",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Loitzer Weihnachtsmarkt",
+   "grund": "Datum nur auf Sammelseite (5.-6.12.2026)"
+  },
+  {
+   "city": "Wolgast",
+   "district": "Landkreis Vorpommern-Greifswald",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Wolgaster Weihnachtsmarkt",
+   "grund": "Stadtseite lädt Datum per Skript (Sammelseite: 11.-13.12.2026)"
+  },
+  {
+   "city": "Bergen auf Rügen",
+   "district": "Landkreis Vorpommern-Rügen",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Weihnachtsmarkt Bergen",
+   "grund": "Stadtseite ohne Termin (Sammelseite: 04.-06.12.2026)"
+  },
+  {
+   "city": "Binz",
+   "district": "Landkreis Vorpommern-Rügen",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Binzer Weihnachtsmarkt",
+   "grund": "Offizielle Seite binzer-bucht.de lädt Datum per Skript, nicht lesbar (Sammelseiten: 10.-13.12.2026)"
+  },
+  {
+   "city": "Garz",
+   "district": "Landkreis Vorpommern-Rügen",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Garzer Weihnachtsmarkt",
+   "grund": "Datum nur auf Sammelseite (5.-6.12.2026), Stadtseite ohne Angabe"
+  },
+  {
+   "city": "Semlow",
+   "district": "Landkreis Vorpommern-Rügen",
+   "state": "Mecklenburg-Vorpommern",
+   "name": "Schlossweihnachtsmarkt Semlow",
+   "grund": "Datum nur auf Sammelseite (12.-13.12.2026)"
+  },
+  {
+   "city": "Wiefelstede",
+   "district": "Landkreis Ammerland",
+   "state": "Niedersachsen",
+   "name": "Weihnachtsmarkt vor dem Rathaus (3. Advent), Adventsglühen Gristede, Nikolausmarkt Metjendorf (2. Advent)",
+   "grund": "wiefelstede-touristik.de nennt nur Adventssonntage ohne Jahr"
+  },
+  {
+   "city": "Juist",
+   "district": "Landkreis Aurich",
+   "state": "Niedersachsen",
+   "name": "Kleiner Winterzauber am Kurplatz (26.12.-3.1.)",
+   "grund": "nur im destination.one-Datenbestand von Juist, Seite nicht gefunden"
+  },
+  {
+   "city": "Norderney",
+   "district": "Landkreis Aurich",
+   "state": "Niedersachsen",
+   "name": "Lüttje Wiehnacht an't Museum (4.-5.12.)",
+   "grund": "nur im destination.one-Datenbestand von Norderney, Seite nicht gefunden"
+  },
+  {
+   "city": "Elisabethfehn",
+   "district": "Landkreis Cloppenburg",
+   "state": "Niedersachsen",
+   "name": "Weihnachtsmarkt Elisabethfehn (Moor- und Fehnmuseum)",
+   "grund": "12.-13.12.2026 nur im destination.one-Datenbestand gefunden, keine offizielle Seite bestätigt"
+  },
+  {
+   "city": "Saterland",
+   "district": "Landkreis Cloppenburg",
+   "state": "Niedersachsen",
+   "name": "Adventszauber am Landidyll Saterland",
+   "grund": "06.12.2026 nur im destination.one-Datenbestand gefunden, keine offizielle Seite bestätigt"
+  },
+  {
+   "city": "Sedelsberg",
+   "district": "Landkreis Cloppenburg",
+   "state": "Niedersachsen",
+   "name": "Weihnachtsmarkt Sedelsberg",
+   "grund": "oldenburger-muensterland.de nennt nur 3. Adventswochenende ab Samstag, ohne Datum/Jahr"
+  },
+  {
+   "city": "Cuxhaven",
+   "district": "Landkreis Cuxhaven",
+   "state": "Niedersachsen",
+   "name": "Cuxhavener Winterzauber (Kurpark Döse)",
+   "grund": "nordseeheilbad-cuxhaven.de nennt 20.11.-20.12. ohne Jahreszahl"
+  },
+  {
+   "city": "Cuxhaven",
+   "district": "Landkreis Cuxhaven",
+   "state": "Niedersachsen",
+   "name": "Weihnachtsmarkt am Schloss Ritzebüttel",
+   "grund": "kein Termin 2026 gefunden (nur Winterzauber Döse erfasst)"
+  },
+  {
+   "city": "Hooksiel",
+   "district": "Landkreis Friesland",
+   "state": "Niedersachsen",
+   "name": "Weihnachtsmarkt Hooksiel (5.-6.12.)",
+   "grund": "nur im destination.one-Datenbestand von Wangerland, Seite auf wangerland.de nicht gefunden"
+  },
+  {
+   "city": "Waddewarden",
+   "district": "Landkreis Friesland",
+   "state": "Niedersachsen",
+   "name": "Adventsmarkt Waddewarden (5.12.)",
+   "grund": "nur im destination.one-Datenbestand von Wangerland, Seite auf wangerland.de nicht gefunden"
+  },
+  {
+   "city": "Gifhorn",
+   "district": "Landkreis Gifhorn",
+   "state": "Niedersachsen",
+   "name": "Mühlenweihnacht Gifhorn (Internationales Mühlenmuseum)",
+   "grund": "Seite nennt nur alle vier Adventswochenenden 14-21 Uhr ohne konkrete Tage/Jahr; 04./05.12.2026 im Kalender sichtbar"
+  },
+  {
+   "city": "Lüneburg",
+   "district": "Landkreis Lüneburg",
+   "state": "Niedersachsen",
+   "name": "Advent im Kloster Lüne",
+   "grund": "lueneburger-heide.de nennt nur 'Adventswochenenden sowie 26.–27.12.2026', ohne konkrete Tage"
+  },
+  {
+   "city": "Einbeck",
+   "district": "Landkreis Northeim",
+   "state": "Niedersachsen",
+   "name": "Einbecker Weihnachtsdorf",
+   "grund": "einbeck-tourismus.de: läuft 2026 (Kalender 02.–04.12.2026, Ruhetage 24.–26.12.2026), aber Start-/Enddatum nicht angegeben"
+  },
+  {
+   "city": "Steinhude (Wunstorf)",
+   "district": "Region Hannover",
+   "state": "Niedersachsen",
+   "name": "Nostalgische Weihnacht in Steinhude (12./13.12.2026)",
+   "grund": "Datum 2026 auf hannover.de, aber unklar ob Markt oder nur Museumsprogramm in den Steinhuder Museen"
+  },
+  {
+   "city": "Bottrop",
+   "district": "Bottrop",
+   "state": "Nordrhein-Westfalen",
+   "name": "Nikolausmarkt (Kulturhof)",
+   "grund": "bottrop.de nennt 6.–7. Dezember als Sa/So – passt nicht zu 2026 (So/Mo), evtl. Vorjahr"
+  },
+  {
+   "city": "Welheim",
+   "district": "Bottrop",
+   "state": "Nordrhein-Westfalen",
+   "name": "Welheimer Weihnacht in St. Franziskus",
+   "grund": "bottrop.de nennt 6. Dezember ohne Jahreszahl"
+  },
+  {
+   "city": "Arnsberg-Neheim",
+   "district": "Hochsauerlandkreis",
+   "state": "Nordrhein-Westfalen",
+   "name": "Neheimer Weihnachtstreff",
+   "grund": "arnsberg.de: '27. November 2025 bis 3. Januar 2027' (Tippfehler im Jahr)"
+  },
+  {
+   "city": "Hüsten",
+   "district": "Hochsauerlandkreis",
+   "state": "Nordrhein-Westfalen",
+   "name": "Hüstener Adventstreff",
+   "grund": "arnsberg.de nennt 4.–6. Dezember ohne Jahreszahl"
+  },
+  {
+   "city": "Neheim",
+   "district": "Hochsauerlandkreis",
+   "state": "Nordrhein-Westfalen",
+   "name": "Neheimer Weihnachtstreff",
+   "grund": "arnsberg.de nennt widersprüchlichen Zeitraum 27.11.2025–03.01.2027"
+  },
+  {
+   "city": "Ratingen",
+   "district": "Kreis Mettmann",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt",
+   "grund": "nichts für 2026 gefunden (nur Adventsleuchten 29.11., vorbei)"
+  },
+  {
+   "city": "Attendorn",
+   "district": "Kreis Olpe",
+   "state": "Nordrhein-Westfalen",
+   "name": "Attendorner Weihnachtsmarkt",
+   "grund": "attendorn.de nennt nur 'zehn Tage zwischen dem zweiten und dritten Advent', kein Datum 2026"
+  },
+  {
+   "city": "Neuenkirchen",
+   "district": "Kreis Steinfurt",
+   "state": "Nordrhein-Westfalen",
+   "name": "Neuenkirchener Sternstunden",
+   "grund": "muensterland.com nennt 05.–06.12.2026, Beschreibung spricht aber vom 1. Adventswochenende – widersprüchlich"
+  },
+  {
+   "city": "Heeren-Werve",
+   "district": "Kreis Unna",
+   "state": "Nordrhein-Westfalen",
+   "name": "Rund um den Weihnachtsbaum",
+   "grund": "Ende November bis Weihnachten, keine genauen Tage genannt"
+  },
+  {
+   "city": "Lünen",
+   "district": "Kreis Unna",
+   "state": "Nordrhein-Westfalen",
+   "name": "Mittelalterlicher Lichtermarkt im Tobiaspark",
+   "grund": "auf luenen.de erwähnt, aber ohne Datum"
+  },
+  {
+   "city": "Methler",
+   "district": "Kreis Unna",
+   "state": "Nordrhein-Westfalen",
+   "name": "Margareten-Weihnachtsmarkt Methler",
+   "grund": "nur \"drittes Adventswochenende\" ohne Tagesangabe"
+  },
+  {
+   "city": "Köln-Altstadt-Nord",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Winterzauber Eigelstein 02.–06.12.",
+   "grund": "koeln.de nennt Termin; KölnTourismus-Seite 2026 ohne Datum lesbar"
+  },
+  {
+   "city": "Köln-Bickendorf",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt Köln West (Quartier B) 19.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Braunsfeld",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Winterzauber am Stadtwald 16.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Chorweiler",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Winterland am Blackfoot Beach 04.–20.12. Fr–So",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Dellbrück",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Dellbrücker Winterzauber 04.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Deutz",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Winterterrasse an den Rheinterrassen 03.–20.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Ehrenfeld",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt im Herbrand's 20.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Ehrenfeld",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Advent am Geisselmarkt 29.11.–20.12.",
+   "grund": "nur koeln.de/Instagram"
+  },
+  {
+   "city": "Köln-Ehrenfeld",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Hofweihnachtsmarkt in der Körnerstraße 05.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Kalk",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Veganer Weihnachtsmarkt 04.–19.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Lindenthal",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Lindenthaler Adventstreff Karl-Schwering-Platz 19.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Neuehrenfeld",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Max & Moritz Weihnachtsmarkt Lenauplatz 27.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Ossendorf",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt am Alten Flughafen Butzweilerhof 11.–13.12. und 18.–20.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Ostheim",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Ostheimer Weihnachtsmarkt 05.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Pesch",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Christkindlmarkt Pesch 06.12.",
+   "grund": "bvpesch.de zeigt nur Plakat (Bild), Datum nicht lesbar"
+  },
+  {
+   "city": "Köln-Rath/Heumar",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt Rath/Heumar 04.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Rodenkirchen",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Winterzauber auf dem Maternusplatz 04.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Südstadt",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt am Chlodwigplatz (Vringsadvent) 19.11.–23.12.",
+   "grund": "Datum nur auf koeln.de (privates Stadtportal), Veranstalterseite nicht gefunden"
+  },
+  {
+   "city": "Köln-Sürth",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "CHRISTMAS G'ART'EN in der Wachsfabrik (Wochenenden 05.–20.12.)",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Sürth",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Sürther Weihnachtsmarkt auf dem Marktplatz 04.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Worringen",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Lucy's Weihnachtsmarkt 03.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Zollstock",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "VeedelsAdvent Zollstock 18.11.–23.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Köln-Zollstock",
+   "district": "Köln",
+   "state": "Nordrhein-Westfalen",
+   "name": "Adventsmarkt in St. Pius 05.–06.12.",
+   "grund": "nur koeln.de"
+  },
+  {
+   "city": "Valbert",
+   "district": "Märkischer Kreis",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt Valbert",
+   "grund": "im Kalender Meinerzhagen nur als Ort ohne Datum genannt"
+  },
+  {
+   "city": "Solingen",
+   "district": "Solingen",
+   "state": "Nordrhein-Westfalen",
+   "name": "Weihnachtsmarkt Mühlenplatz",
+   "grund": "19.11.–21.12.2026 nur auf solingen-live.de (Solinger Tageblatt), keine offizielle Seite"
+  },
+  {
+   "city": "Solingen-Aufderhöhe",
+   "district": "Solingen",
+   "state": "Nordrhein-Westfalen",
+   "name": "Aufderhöher Weihnachtsmarkt ab 05.12.2026",
+   "grund": "Tourismus NRW nennt 05.12.2026 bis 09.12.2029 (Datenfehler), Ende unklar"
+  },
+  {
+   "city": "Kyllburg",
+   "district": "Eifelkreis Bitburg-Prüm",
+   "state": "Rheinland-Pfalz",
+   "name": "Adventlicher Stiftsberg Kyllburg",
+   "grund": "eifel.info listet 12./13.12.2026, Beschreibungstext nennt aber noch 14./15.12.2024 – widersprüchlich; https://www.eifel.info/en/events/adventlicher-stiftsberg-kyllburg-4"
+  },
+  {
+   "city": "Traben-Trarbach",
+   "district": "Landkreis Bernkastel-Wittlich",
+   "state": "Rheinland-Pfalz",
+   "name": "Mosel-Wein-Nachts-Markt",
+   "grund": "Offizielle Seite mosel-wein-nachts-markt.de: 20.11.2026-02.01.2027 jeweils an den Wochenenden, genaue Tage (Fr-So?) nicht lesbar"
+  },
+  {
+   "city": "Traben-Trarbach",
+   "district": "Landkreis Bernkastel-Wittlich",
+   "state": "Rheinland-Pfalz",
+   "name": "Mosel-Wein-Nachts-Markt",
+   "grund": "20.11.2026–02.01.2027 offiziell, aber nur 'an den Wochenenden und Sonderöffnungstagen' (23 Markttage), Tage nicht als Liste veröffentlicht"
+  },
+  {
+   "city": "Mettlach",
+   "district": "Landkreis Merzig-Wadern",
+   "state": "Saarland",
+   "name": "Mittelalterlicher Adventmarkt",
+   "grund": "Format/Datum 2026 unklar"
+  },
+  {
+   "city": "Oppen",
+   "district": "Landkreis Merzig-Wadern",
+   "state": "Saarland",
+   "name": "Adventszauber in Oppen",
+   "grund": "Gemeindekalender Beckingen nennt Mittwoche 02./09./16.12.2026, unklar ob Marktcharakter"
+  },
+  {
+   "city": "Eppelborn",
+   "district": "Landkreis Neunkirchen",
+   "state": "Saarland",
+   "name": "Eppelborner Weihnachtsmarkt",
+   "grund": "Nur Sammelseite (12.12.2026), Gemeindekalender ohne Treffer"
+  },
+  {
+   "city": "Lebach",
+   "district": "Landkreis Saarlouis",
+   "state": "Saarland",
+   "name": "Adventsmarkt Lebach (Pfarrgasse)",
+   "grund": "Nur Sammelseite (3. Adventswochenende), Stadtseite ohne Termin"
+  },
+  {
+   "city": "Quierschied",
+   "district": "Regionalverband Saarbrücken",
+   "state": "Saarland",
+   "name": "Weihnachtsmarkt Quierschied (Ortsmitte) und Göttelborn (Dorfplatz Konzertwald)",
+   "grund": "Gemeinde nennt nur Regel '1. Samstag im Dezember' bzw. 'Samstag vor dem 3. Advent' ohne Jahr"
+  },
+  {
+   "city": "Sulzbach/Saar",
+   "district": "Regionalverband Saarbrücken",
+   "state": "Saarland",
+   "name": "Weihnachtlicher Sternenzauber",
+   "grund": "Nur Sammelseite, kein Datum"
+  },
+  {
+   "city": "Beeden",
+   "district": "Saarpfalz-Kreis",
+   "state": "Saarland",
+   "name": "Weihnachtsmarkt in Beeden",
+   "grund": "Stadt Homburg: Termin 'wird bald bekanntgegeben'"
+  },
+  {
+   "city": "Blieskastel",
+   "district": "Saarpfalz-Kreis",
+   "state": "Saarland",
+   "name": "Blieskasteler Christkindmarkt",
+   "grund": "Stadt nennt nur 'jährlich am 2. Adventswochenende', Termindetail noch 2024"
+  },
+  {
+   "city": "Bruchhof-Sanddorf",
+   "district": "Saarpfalz-Kreis",
+   "state": "Saarland",
+   "name": "Adventsmarkt in Bruchhof-Sanddorf",
+   "grund": "Stadt Homburg: Termin 'wird bald bekanntgegeben'"
+  },
+  {
+   "city": "Kirkel",
+   "district": "Saarpfalz-Kreis",
+   "state": "Saarland",
+   "name": "Kirkeler Waldweihnacht (PWV)",
+   "grund": "Veranstalterseite ohne Datum"
+  },
+  {
+   "city": "Reiskirchen",
+   "district": "Saarpfalz-Kreis",
+   "state": "Saarland",
+   "name": "Adventsmarkt in Reiskirchen",
+   "grund": "Stadt Homburg: Termin 'wird bald bekanntgegeben'"
+  },
+  {
+   "city": "Gleisberg",
+   "district": "Landkreis Mittelsachsen",
+   "state": "Sachsen",
+   "name": "Hüttenzauber in der Reithalle (Weihnachtsmarkt Gleisberg)",
+   "grund": "Datum auf rosswein.de nur im Bild, nicht im Text lesbar"
+  },
+  {
+   "city": "Torgau",
+   "district": "Landkreis Nordsachsen",
+   "state": "Sachsen",
+   "name": "Dornröschens Schlossweihnacht / Marktweihnacht",
+   "grund": "nur '3. Adventswochenende' ohne Jahr und Tage; Seite zeigt noch 2025"
+  },
+  {
+   "city": "Wolkenburg (Limbach-Oberfrohna)",
+   "district": "Landkreis Zwickau",
+   "state": "Sachsen",
+   "name": "Weihnachtsmarkt auf Schloss Wolkenburg",
+   "grund": "Stadtseite nennt nur \"3. Adventswochenende\", keine Tage/Datum"
+  },
+  {
+   "city": "Leipzig",
+   "district": "Leipzig",
+   "state": "Sachsen",
+   "name": "Weihnachtsmarkt Schloss Schönefeld",
+   "grund": "Vereinsseite kündigt Weihnachtsmarkt 2026 an, Datum im Text nicht lesbar (vermutlich Bild)"
+  },
+  {
+   "city": "Hohenmölsen / Teuchern / Elsteraue / Freyburg / Nebra / Laucha / Bad Bibra / Osterfeld",
+   "district": "Burgenlandkreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte",
+   "grund": "Gemeindeseiten leer/nicht abrufbar, Saale-Unstrut-Tourismus-Kalender lädt nach; nicht geprüft"
+  },
+  {
+   "city": "Lützen (Ortsteil unbekannt)",
+   "district": "Burgenlandkreis",
+   "state": "Sachsen-Anhalt",
+   "name": "GEMEINDE-KINDER-WEIHNACHTSMARKT",
+   "grund": "stadt-luetzen.de: 05.12.2026, ehem. Gaststätte Dorfkrug, Ortsteil nicht genannt"
+  },
+  {
+   "city": "Dessau-Roßlau",
+   "district": "Dessau-Roßlau",
+   "state": "Sachsen-Anhalt",
+   "name": "Stadtteil-/Roßlauer Weihnachtsmärkte",
+   "grund": "Veranstaltungskalender Dessau-Roßlau nur Seite 1 lesbar, keine weiteren Märkte gefunden"
+  },
+  {
+   "city": "Halle (Saale)",
+   "district": "Halle (Saale)",
+   "state": "Sachsen-Anhalt",
+   "name": "Romantische Wochenenden am Peißnitzhaus",
+   "grund": "halle.de: 28.11.–27.12.2026 nur an Wochenenden, konkrete Tage nicht genannt"
+  },
+  {
+   "city": "Halberstadt",
+   "district": "Landkreis Harz",
+   "state": "Sachsen-Anhalt",
+   "name": "Halberstädter Weihnachtshöfe 2026",
+   "grund": "halberstadt.de Seite nicht auslesbar (nur Navigation), Datum unbekannt"
+  },
+  {
+   "city": "Osterwieck",
+   "district": "Landkreis Harz",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmarkt Osterwieck",
+   "grund": "osterwieck.de nicht erreichbar (SSL), kein offizielles Datum 2026"
+  },
+  {
+   "city": "Burg",
+   "district": "Landkreis Jerichower Land",
+   "state": "Sachsen-Anhalt",
+   "name": "Burger Weihnachtsmarkt",
+   "grund": "stadt-burg.de nicht abrufbar (Zertifikatsfehler), Termin 2026 nicht bestätigt"
+  },
+  {
+   "city": "Derben",
+   "district": "Landkreis Jerichower Land",
+   "state": "Sachsen-Anhalt",
+   "name": "4. Weihnachtsstraße",
+   "grund": "elbe-parey.de: 19.12.2026 Feldstraße Derben, unklar ob Markt"
+  },
+  {
+   "city": "Möckern",
+   "district": "Landkreis Jerichower Land",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte Möckern/Jerichow/Möser",
+   "grund": "Gemeindeseiten nicht abrufbar/ohne Text, nicht geprüft"
+  },
+  {
+   "city": "Tucheim",
+   "district": "Landkreis Jerichower Land",
+   "state": "Sachsen-Anhalt",
+   "name": "Tucheimer Schlossweihnacht",
+   "grund": "stadt-genthin.de: 05.12.2026 Schloss Tucheim, nicht als Markt bezeichnet"
+  },
+  {
+   "city": "Kelbra (Kyffhäuser)",
+   "district": "Landkreis Mansfeld-Südharz",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmarkt (Kelbra (Kyffhäuser))",
+   "grund": "harzinfo.de nennt 12.12. ohne Jahreszahl"
+  },
+  {
+   "city": "Mansfeld / Allstedt / Gerbstedt / Arnstein / Seegebiet Mansfelder Land",
+   "district": "Landkreis Mansfeld-Südharz",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte",
+   "grund": "Gemeindeseiten nicht abrufbar, nicht geprüft"
+  },
+  {
+   "city": "Sittendorf",
+   "district": "Landkreis Mansfeld-Südharz",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmarkt (Sittendorf)",
+   "grund": "harzinfo.de nennt 19.12. ohne Jahreszahl"
+  },
+  {
+   "city": "Thürungen",
+   "district": "Landkreis Mansfeld-Südharz",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmarkt (Thürungen)",
+   "grund": "harzinfo.de nennt 6.12. ohne Jahreszahl"
+  },
+  {
+   "city": "Kläden",
+   "district": "Landkreis Stendal",
+   "state": "Sachsen-Anhalt",
+   "name": "Klädener Adventsmarkt",
+   "grund": "stadt-bismark.de nennt nur Ausgaben bis 2019, kein Termin 2026"
+  },
+  {
+   "city": "Osterburg (Altmark)",
+   "district": "Landkreis Stendal",
+   "state": "Sachsen-Anhalt",
+   "name": "Osterburger Weihnachtsmarkt",
+   "grund": "Stadtseite osterburg.de nennt nur Beginn 27.11.2026 (Parken frei ab Weihnachtsmarktbeginn), Ende nicht gefunden"
+  },
+  {
+   "city": "Jessen / Bad Schmiedeberg / Annaburg / Zahna-Elster / Oranienbaum-Wörlitz",
+   "district": "Landkreis Wittenberg",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte",
+   "grund": "Gemeindeseiten nicht abrufbar (403/SSL/Zertifikat) bzw. keine Termine ab 02.12. gefunden"
+  },
+  {
+   "city": "Lutherstadt Wittenberg",
+   "district": "Landkreis Wittenberg",
+   "state": "Sachsen-Anhalt",
+   "name": "Adventsfest in Luthers Haus und Hof",
+   "grund": "lutherstadt-wittenberg.de: 11.–13. Dezember ohne Jahreszahl"
+  },
+  {
+   "city": "Lutherstadt Wittenberg",
+   "district": "Landkreis Wittenberg",
+   "state": "Sachsen-Anhalt",
+   "name": "Markt der schönen Dinge (Cranach-Höfe)",
+   "grund": "2026 genannt, aber keine konkreten Tage"
+  },
+  {
+   "city": "Möllensdorf",
+   "district": "Landkreis Wittenberg",
+   "state": "Sachsen-Anhalt",
+   "name": "Möllensdorfer Wald-Weihnachtsmarkt (weitere Adventswochenenden)",
+   "grund": "lt. Tourismusseite jedes Adventswochenende, ohne Jahr; nur 05.–06.12.2026 bestätigt (Coswig-Kalender)"
+  },
+  {
+   "city": "Magdeburg",
+   "district": "Magdeburg",
+   "state": "Sachsen-Anhalt",
+   "name": "Advent in den Gewölben",
+   "grund": "nur auf Sammelseite (regioactive) mit 11.12.2026 gefunden, offizielle Bestätigung fehlt"
+  },
+  {
+   "city": "Bad Lauchstädt",
+   "district": "Saalekreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Christkindlmarkt",
+   "grund": "10.–13.12.2026 (Kurpark/Schlosshof) nur auf nicht-offizieller Seite bad-lauchstaedt.de gefunden; offizielle Stadtseite nicht abrufbar"
+  },
+  {
+   "city": "Querfurt / Mücheln / Schkopau / Teutschenthal / Salzatal / Bad Dürrenberg",
+   "district": "Saalekreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte",
+   "grund": "Gemeindeseiten nicht abrufbar bzw. ohne Termine"
+  },
+  {
+   "city": "Barby",
+   "district": "Salzlandkreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Barbyer Weihnachtsmarkt",
+   "grund": "stadt-barby.de: 2026 dreitägig angekündigt, aber kein Datum gefunden"
+  },
+  {
+   "city": "Egeln / Könnern / Nienburg / Hecklingen / Bördeland",
+   "district": "Salzlandkreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmärkte",
+   "grund": "Gemeindeseiten nicht abrufbar (SSL-/Zertifikatsfehler), nicht geprüft"
+  },
+  {
+   "city": "Neundorf (Anhalt)",
+   "district": "Salzlandkreis",
+   "state": "Sachsen-Anhalt",
+   "name": "Weihnachtsmarkt Jugendclub Neundorf",
+   "grund": "stassfurt.de Meldung 23.11.2026 ohne lesbares Datum"
+  },
+  {
+   "city": "Flensburg",
+   "district": "Flensburg",
+   "state": "Schleswig-Holstein",
+   "name": "Kleiner Weihnachtsbasar in der Bergmühle",
+   "grund": "Kalender 06.12.2026, Beschreibungstext nennt 6. Dez. 2025 – widersprüchlich"
+  },
+  {
+   "city": "Friedrichskoog",
+   "district": "Kreis Dithmarschen",
+   "state": "Schleswig-Holstein",
+   "name": "Weihnachtsmarkt am alten Hafen",
+   "grund": "Termindaten 12./13.12.2026 im Kalender, Beschreibung nennt aber 'Freitag 12.12.' (Vorjahrestext) – widersprüchlich"
+  },
+  {
+   "city": "Niebüll",
+   "district": "Kreis Nordfriesland",
+   "state": "Schleswig-Holstein",
+   "name": "Niebüller Weihnachtsmarkt",
+   "grund": "niebuell.de Meldung 'Veranstaltungen auf dem Weihnachtsmarkt' (27.11.2026) ohne Zeitraum im Text (nur Programmbild)"
+  },
+  {
+   "city": "Burg auf Fehmarn",
+   "district": "Kreis Ostholstein",
+   "state": "Schleswig-Holstein",
+   "name": "Weihnachtsmarkt Fehmarn (Marktplatz Burg)",
+   "grund": "Markt 2026 durch Konzerttermine auf fehmarn.de belegt (5.–23.12.), aber Gesamtzeitraum nirgends offiziell angegeben"
+  },
+  {
+   "city": "Eutin",
+   "district": "Kreis Ostholstein",
+   "state": "Schleswig-Holstein",
+   "name": "Eutiner Winterdorf (Marktplatz)",
+   "grund": "nur Bühnenprogramm 02.–19.12.2026 offiziell genannt, Öffnungszeitraum des Winterdorfs selbst nicht angegeben"
+  },
+  {
+   "city": "Schleswig",
+   "district": "Kreis Schleswig-Flensburg",
+   "state": "Schleswig-Holstein",
+   "name": "Weihnachtsmarkt auf dem Capitolplatz",
+   "grund": "offizielle Angaben widersprüchlich: Weihnachtsübersicht 2026 (OFS) 16.11.–28.12., Kalendertext 18.11.–29.12., Kalenderdaten bis 30.12."
+  },
+  {
+   "city": "Itzehoe",
+   "district": "Kreis Steinburg",
+   "state": "Schleswig-Holstein",
+   "name": "Weihnachtsmarkt / Wintermarkt",
+   "grund": "kein Termin 2026 auf itzehoe.de"
+  },
+  {
+   "city": "Travemünde",
+   "district": "Lübeck",
+   "state": "Schleswig-Holstein",
+   "name": "Passat Weihnachtsmarkt",
+   "grund": "nur '2. Adventswochenende' ohne Tage/Datum genannt (https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtliches-travemuende)"
+  },
+  {
+   "city": "Travemünde",
+   "district": "Lübeck",
+   "state": "Schleswig-Holstein",
+   "name": "Priwall Lichterzeit",
+   "grund": "auf offizieller Seite ohne Termin 2026 (https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtliches-travemuende)"
+  },
+  {
+   "city": "Plaue",
+   "district": "Ilm-Kreis",
+   "state": "Thüringen",
+   "name": "Atelierweihnacht (05.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "An der Schmücke",
+   "district": "Kyffhäuserkreis",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt auf dem Reiterhof (19.12.2026)",
+   "grund": "Ortsteil nicht ermittelbar"
+  },
+  {
+   "city": "Gorsleben",
+   "district": "Kyffhäuserkreis",
+   "state": "Thüringen",
+   "name": "Sensenadvent in Gorsleben (13.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Kyffhäuserland",
+   "district": "Kyffhäuserkreis",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt (05.–06.12.2026)",
+   "grund": "Termin im Gemeindekalender kyffhaeuser-land.de, aber Ortsteil nicht angegeben"
+  },
+  {
+   "city": "Deuna",
+   "district": "Landkreis Eichsfeld",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt in Deuna",
+   "grund": "Eintrag im Kalender gemeinde-niederorschel.de gefunden, Datum per JavaScript nicht lesbar"
+  },
+  {
+   "city": "Niederorschel",
+   "district": "Landkreis Eichsfeld",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt in Niederorschel",
+   "grund": "Eintrag im Kalender gemeinde-niederorschel.de gefunden, Datum per JavaScript nicht lesbar"
+  },
+  {
+   "city": "Rüdigershagen",
+   "district": "Landkreis Eichsfeld",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt in Rüdigershagen",
+   "grund": "Eintrag im Kalender gemeinde-niederorschel.de gefunden, Datum per JavaScript nicht lesbar"
+  },
+  {
+   "city": "Greiz",
+   "district": "Landkreis Greiz",
+   "state": "Thüringen",
+   "name": "Romantische Fürstenweihnacht im Unteren Schloss (13.12.2026)",
+   "grund": "Museumsveranstaltung, Marktcharakter unklar"
+  },
+  {
+   "city": "Ronneburg",
+   "district": "Landkreis Greiz",
+   "state": "Thüringen",
+   "name": "Pyramidenfest (04.–06.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Bad Colberg-Heldburg/Feldstein",
+   "district": "Landkreis Hildburghausen",
+   "state": "Thüringen",
+   "name": "Bannerter Advent (06.12.2026)",
+   "grund": "Detailseite nicht abrufbar – Ort/Marktcharakter unklar"
+  },
+  {
+   "city": "Eisfeld",
+   "district": "Landkreis Hildburghausen",
+   "state": "Thüringen",
+   "name": "Eisfelder Weihnachtsmarkt",
+   "grund": "Im Kalender stadt-eisfeld.de ab 04.12.2026 gelistet, Enddatum/Details nicht abrufbar (Server gesperrt)"
+  },
+  {
+   "city": "Nordhausen",
+   "district": "Landkreis Nordhausen",
+   "state": "Thüringen",
+   "name": "Nordhäuser Weihnachtsmarkt",
+   "grund": "Kalender nordhausen.de lädt per JavaScript, Datum nicht bestätigt"
+  },
+  {
+   "city": "Nordhausen",
+   "district": "Landkreis Nordhausen",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt",
+   "grund": "Termin 27.11.–20.12.2026 nur im Suchindex (nordhausen.de Termin 19090); Seite liefert jetzt 404, Kalender lädt per Skript"
+  },
+  {
+   "city": "Königsee",
+   "district": "Landkreis Saalfeld-Rudolstadt",
+   "state": "Thüringen",
+   "name": "Königseer Weihnachtsmarkt 2026",
+   "grund": "Meldung auf koenigsee.de vorhanden (11.11.2026), Datum nur im Bild/nicht lesbar"
+  },
+  {
+   "city": "Königsee",
+   "district": "Landkreis Saalfeld-Rudolstadt",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt am Kindergarten „Regenbogen“",
+   "grund": "Meldung auf koenigsee.de, Datum nicht im Text lesbar"
+  },
+  {
+   "city": "Bad Sulza",
+   "district": "Landkreis Weimarer Land",
+   "state": "Thüringen",
+   "name": "Mühlenweihnacht Ölmühle Eberstedt (19.12.2026) / Winterhütte am Gradierwerk (04.–06.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Magdala",
+   "district": "Landkreis Weimarer Land",
+   "state": "Thüringen",
+   "name": "Schnitzer-Weihnacht in Magdala (5./6./12./13.12.2026)",
+   "grund": "Detailseite vgem-mellingen.de nicht abrufbar – unklar ob Markt oder Ausstellung"
+  },
+  {
+   "city": "Umpferstedt",
+   "district": "Landkreis Weimarer Land",
+   "state": "Thüringen",
+   "name": "Umpferstedter Lichterfest (05.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Laasdorf",
+   "district": "Saale-Holzland-Kreis",
+   "state": "Thüringen",
+   "name": "Kirchweihnacht Laasdorf (13.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Silbitz",
+   "district": "Saale-Holzland-Kreis",
+   "state": "Thüringen",
+   "name": "Silbitzer Straßen-Advent (06.12.2026)",
+   "grund": "Detailseite vg-hes.de nicht abrufbar – Marktcharakter unklar"
+  },
+  {
+   "city": "Mittelpöllnitz",
+   "district": "Saale-Orla-Kreis",
+   "state": "Thüringen",
+   "name": "Adventstreffen in Mittelpöllnitz (13.12.2026)",
+   "grund": "Marktcharakter unklar"
+  },
+  {
+   "city": "Oppurg",
+   "district": "Saale-Orla-Kreis",
+   "state": "Thüringen",
+   "name": "Winterzauber – der Weihnachtsmarkt auf Schloss Oppurg",
+   "grund": "Im Kalender ab 29.11.2026, Laufzeit/weitere Tage nicht abrufbar"
+  },
+  {
+   "city": "Sulza (Oppurg)",
+   "district": "Saale-Orla-Kreis",
+   "state": "Thüringen",
+   "name": "Sulbser Weihnacht (05.12.2026)",
+   "grund": "Detailseite vg-oppurg.de nicht abrufbar – Marktcharakter unklar"
+  },
+  {
+   "city": "Bad Langensalza",
+   "district": "Unstrut-Hainich-Kreis",
+   "state": "Thüringen",
+   "name": "Stollen- und Pfefferkuchenmarkt",
+   "grund": "Datum 2026 auf offizieller Seite nicht gefunden"
+  },
+  {
+   "city": "Amt Creuzburg/VG Hainich-Werratal",
+   "district": "Wartburgkreis",
+   "state": "Thüringen",
+   "name": "Adventsmarkt der Vereine (06.12.2026)",
+   "grund": "Ort nicht ermittelbar (Detailseite nicht abrufbar)"
+  },
+  {
+   "city": "Eisenach",
+   "district": "Wartburgkreis",
+   "state": "Thüringen",
+   "name": "Weihnachtsmarkt Marktplatz",
+   "grund": "Enddatum nur auf Kulturcarré (Portal), nicht auf eisenach.de"
+  }
  ]
 }
