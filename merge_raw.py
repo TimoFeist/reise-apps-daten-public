@@ -427,13 +427,14 @@ def add_gbfs(data):
     return added
 
 
-def add_prides(data):
-    """Pride-/CSD-Termine aus info/prides.json (gepflegt von Hand bzw. von der monatlichen Prüfung) als data["prides"].
+def add_prides(data, src="prides.json", ziel="prides"):
+    """Pride-/CSD-Termine aus info/prides.json (gepflegt von Hand bzw. von der monatlichen Prüfung) als data["prides"],
+    ebenso allgemeine Veranstaltungen für alle (Weihnachtsmärkte …) aus info/events.json als data["events"].
     Vergangene Termine fallen weg; "lc" = Stadt der App im Umkreis von 40 km (für die Anzeige auf der Stadtseite)."""
     import datetime as _dt, math
-    p = os.path.join(HERE, "info", "prides.json")
+    p = os.path.join(HERE, "info", src)
     if not os.path.exists(p):
-        data.pop("prides", None)
+        data.pop(ziel, None)
         return
     items = json.load(open(p, encoding="utf-8")).get("items", [])
     geo = {}
@@ -457,7 +458,7 @@ def add_prides(data):
             continue
         if not st and not (1 <= int(e.get("month") or 0) <= 12):
             continue
-        x = {k: e[k] for k in ("name", "city", "cc", "lat", "lon", "start", "end", "month", "url", "last", "alt", "type", "cat", "days") if e.get(k) not in (None, "", [])}
+        x = {k: e[k] for k in ("name", "city", "cc", "lat", "lon", "start", "end", "month", "url", "last", "alt", "type", "cat", "days", "place") if e.get(k) not in (None, "", [])}
         best = None
         for key, ll in geo.items():
             cc, nm = key.split("|", 1)
@@ -469,8 +470,8 @@ def add_prides(data):
             x["lc"] = best[1]
         out.append(x)
     out.sort(key=lambda x: x.get("start") or "9999")
-    data["prides"] = out
-    data["prides_src"] = "Webseiten der Veranstalter"
+    data[ziel] = out
+    data[ziel + "_src"] = "Webseiten der Veranstalter"
 
 
 def add_region(data):
@@ -527,6 +528,7 @@ def main():
     print("GBFS: +%s" % add_gbfs(data))
     add_continents_and_info(data)
     add_prides(data)
+    add_prides(data, "events.json", "events")
     print("Store-Regionen: %s Hinweise" % add_region(data))
     if version:
         data["version"] = version
