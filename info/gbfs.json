@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-04",
+"checked": "2026-12-05",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -115,7 +115,9 @@
 "name": "EVENTbike - Austria",
 "url": "https://www.nextbike.at/eventbike-austria/",
 "pkg": "de.nextbike",
-"ff": []
+"ff": [
+"bicycle"
+]
 },
 {
 "id": "getaround_graz",
@@ -3614,9 +3616,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/fuenlabrada",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "getaround_getafe",
@@ -5431,18 +5431,6 @@
 "pkg": "com.jcdecaux.vls.lyon",
 "ff": [
 "bicycle"
-]
-},
-{
-"id": "voi_Lyon",
-"cc": "FR",
-"loc": "Lyon",
-"name": "Voi Technology AB",
-"url": "https://www.voi.com/",
-"pkg": "io.voiapp.voi",
-"ff": [
-"bicycle",
-"scooter"
 ]
 },
 {
