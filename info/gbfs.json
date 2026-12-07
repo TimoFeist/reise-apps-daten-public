@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-06",
+"checked": "2026-12-07",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -1103,17 +1103,6 @@
 "cc": "CZ",
 "loc": "Dvůr Králové",
 "name": "nextbike Dvůr Králové",
-"url": "https://www.nextbikeczech.com/",
-"pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
-},
-{
-"id": "nextbike_ts",
-"cc": "CZ",
-"loc": "Frýdek-Místek",
-"name": "nextbike Frýdek-Místek",
 "url": "https://www.nextbikeczech.com/",
 "pkg": "de.nextbike",
 "ff": [
@@ -2980,7 +2969,9 @@
 "name": "RegioRad Stuttgart",
 "url": "https://www.regioradstuttgart.de/",
 "pkg": "de.regiorad.stuttgart",
-"ff": []
+"ff": [
+"bicycle"
+]
 },
 {
 "id": "stadtmobil_stuttgart",
@@ -5554,9 +5545,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/meru",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "getaround_metz",
@@ -8655,7 +8644,9 @@
 "name": "Buzau VeloCity",
 "url": "https://www.velocitybuzau.ro/ro/",
 "pkg": "de.nextbike",
-"ff": []
+"ff": [
+"bicycle"
+]
 },
 {
 "id": "nextbike_rc",
