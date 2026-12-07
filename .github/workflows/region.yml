@@ -1,6 +1,9 @@
 # © 2026 Timo Feist. Alle Rechte vorbehalten.
 # Jeden Mittwoch: In welchen Ländern sind die Apps bei Google Play und im App Store erhältlich? (tools/region.py)
 # Neue Apps und Einträge älter als 30/60 Tage werden geprüft, dann data.json neu gebaut.
+# Die stundenlange Prüfung hält keine gemeinsame Sperre. Hochgeladen wird mit Wiederholung: Jeder Versuch beginnt auf dem
+# frischen Stand von main, führt info/region.json Eintrag für Eintrag mit ihm zusammen (tools/info_zusammenfuehren.py)
+# und baut data.json neu.
 name: Store-Regionen
 
 on:
@@ -11,8 +14,10 @@ on:
 permissions:
   contents: write
 
+# Nur gegen einen zweiten Lauf dieser Action sperren. Keine gemeinsame Gruppe mit den anderen Actions: GitHub verwirft in
+# einer Gruppe jeden wartenden Lauf, sobald ein weiterer dazukommt.
 concurrency:
-  group: merge-data
+  group: store-regionen
   cancel-in-progress: false
 
 jobs:
@@ -25,17 +30,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pycountry
+      - name: Ausgangsstand sichern
+        run: cp info/region.json "$RUNNER_TEMP/region-basis.json" 2>/dev/null || true
       - name: Prüfen
         run: timeout 240m python3 tools/region.py beide 2500 || true
       - name: Hochladen
         run: |
           git config user.name "reise-apps-bot"
           git config user.email "reise-apps-bot@users.noreply.github.com"
-          cp info/region.json /tmp/region.json
-          for i in 1 2 3 4 5; do
-            git reset -q --hard
-            git pull -q --rebase origin main
-            cp /tmp/region.json info/region.json
+          cp info/region.json "$RUNNER_TEMP/region-neu.json"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main || { sleep $((i*10)); continue; }
+            python3 tools/info_zusammenfuehren.py "$RUNNER_TEMP/region-basis.json" "$RUNNER_TEMP/region-neu.json" info/region.json
             python3 merge_raw.py
             git add info/region.json data.json
             if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi

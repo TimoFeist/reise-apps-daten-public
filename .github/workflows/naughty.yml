@@ -10,8 +10,11 @@ on:
 permissions:
   contents: write
 
+# Nur gegen einen zweiten Lauf dieser Action sperren. Keine gemeinsame Gruppe mit den anderen Actions: GitHub verwirft in
+# einer Gruppe jeden wartenden Lauf, sobald ein weiterer dazukommt. Gleichzeitige Pushes fängt die Wiederholung unten ab
+# (jeder Versuch beginnt auf dem frischen Stand von main).
 concurrency:
-  group: merge-data
+  group: naughty
   cancel-in-progress: false
 
 jobs:

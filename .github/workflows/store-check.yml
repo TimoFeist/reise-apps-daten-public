@@ -10,8 +10,10 @@ on:
 permissions:
   contents: write
 
+# Nur gegen einen zweiten Lauf dieser Action sperren. Keine gemeinsame Gruppe mit den anderen Actions: GitHub verwirft in
+# einer Gruppe jeden wartenden Lauf, sobald ein weiterer dazukommt. data.json wird hier nicht gebaut.
 concurrency:
-  group: merge-data
+  group: store-pruefung
   cancel-in-progress: false
 
 jobs:
@@ -27,8 +29,16 @@ jobs:
           python3 tools/store_check.py
           git config user.name "reise-apps-bot"
           git config user.email "reise-apps-bot@users.noreply.github.com"
-          if git diff --quiet queue/store-pruefung.json 2>/dev/null && ! git status --porcelain | grep -q store-pruefung; then echo "Keine Änderung"; exit 0; fi
-          git add queue/store-pruefung.json
-          git commit -qm "Store-Prüfung $(date +%F)"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && exit 0; sleep $((i*10)); done
+          cp queue/store-pruefung.json "$RUNNER_TEMP/store-pruefung.json"
+          # Jeder Versuch beginnt sauber auf dem frischen Stand von main (kein Rebase-Konflikt, wenn die Liste
+          # inzwischen von Hand bearbeitet wurde); die Liste ist ein vollständiger Neustand des Werkzeugs.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main || { sleep $((i*10)); continue; }
+            cp "$RUNNER_TEMP/store-pruefung.json" queue/store-pruefung.json
+            git add queue/store-pruefung.json
+            if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+            git commit -qm "Store-Prüfung $(date +%F)"
+            if git push -q origin main; then echo "Hochgeladen"; exit 0; fi
+            sleep $((i*10))
+          done
           exit 1

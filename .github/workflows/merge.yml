@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+# Läufe dieser Action nacheinander. Ein wartender Lauf darf hier verworfen werden, wenn ein neuerer dazukommt: jeder Lauf
+# baut aus dem neuesten Stand von main. Pushes des Bots lösen diese Action nicht aus; die Actions, die info/ ändern
+# (ios-ids, region, naughty), bauen data.json deshalb selbst neu. merge_raw.py setzt die Version nur bei geändertem
+# Inhalt, sonst bleibt data.json unverändert und es gibt keinen Commit.
 concurrency:
   group: merge-data
   cancel-in-progress: false

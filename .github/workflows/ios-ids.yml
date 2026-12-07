@@ -1,5 +1,9 @@
 # © 2026 Timo Feist. Alle Rechte vorbehalten.
 # Täglich: Feiertage (wöchentlich neu), Koordinaten neuer Städte, fehlende Paketnamen, Leihrad-/Scooter-/Carsharing-Systeme (GBFS), Logo-Adressen aus Google Play, iPhone-Version zu bis zu 1200 Apps; dann data.json neu bauen.
+# Die stundenlange Suche hält keine gemeinsame Sperre. Hochgeladen wird mit Wiederholung: Jeder Versuch beginnt auf dem
+# frischen Stand von main, führt die neuen Dateien Eintrag für Eintrag mit ihm zusammen (tools/info_zusammenfuehren.py,
+# Änderungen von Hand wie "fix": true bleiben erhalten) und baut data.json neu. Wird der Push abgelehnt, weil ein anderer
+# Lauf schneller war, beginnt der nächste Versuch wieder sauber.
 name: iPhone-Apps zuordnen
 
 on:
@@ -10,20 +14,30 @@ on:
 permissions:
   contents: write
 
+# Nur gegen einen zweiten Lauf dieser Action sperren. Keine gemeinsame Gruppe mit den anderen Actions: GitHub verwirft in
+# einer Gruppe jeden wartenden Lauf, sobald ein weiterer dazukommt.
 concurrency:
-  group: merge-data
+  group: ios-ids
   cancel-in-progress: false
 
 jobs:
   ios:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    env:
+      DATEIEN: info/ios.json info/feiertage.json info/stadt-koordinaten.json info/icons.json info/pkg.json info/gbfs.json queue/pkg-pruefung.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -q pycountry
+      - name: Ausgangsstand sichern
+        run: |
+          for f in $DATEIEN; do
+            mkdir -p "$RUNNER_TEMP/basis/$(dirname "$f")"
+            cp "$f" "$RUNNER_TEMP/basis/$f" 2>/dev/null || true
+          done
       - name: Feiertage und Stadt-Koordinaten
         run: |
           python3 tools/feiertage.py || true
@@ -37,15 +51,17 @@ jobs:
         run: |
           git config user.name "reise-apps-bot"
           git config user.email "reise-apps-bot@users.noreply.github.com"
-          mkdir -p /tmp/neu && cp info/ios.json info/feiertage.json info/stadt-koordinaten.json info/icons.json info/pkg.json info/gbfs.json /tmp/neu/ 2>/dev/null || true
-          cp queue/pkg-pruefung.json /tmp/neu-pruefung.json 2>/dev/null || true
-          for i in 1 2 3 4 5; do
-            git reset -q --hard
-            git pull -q --rebase origin main
-            cp /tmp/neu/*.json info/
-            cp /tmp/neu-pruefung.json queue/pkg-pruefung.json 2>/dev/null || true
+          for f in $DATEIEN; do
+            mkdir -p "$RUNNER_TEMP/neu/$(dirname "$f")"
+            cp "$f" "$RUNNER_TEMP/neu/$f" 2>/dev/null || true
+          done
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main && git reset -q --hard origin/main || { sleep $((i*10)); continue; }
+            for f in $DATEIEN; do
+              python3 tools/info_zusammenfuehren.py "$RUNNER_TEMP/basis/$f" "$RUNNER_TEMP/neu/$f" "$f"
+            done
             python3 merge_raw.py
-            git add info/*.json data.json queue/pkg-pruefung.json
+            git add $DATEIEN data.json
             if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
             git commit -qm "iPhone-Apps zugeordnet $(date +%F)"
             if git push -q origin main; then echo "Hochgeladen"; exit 0; fi

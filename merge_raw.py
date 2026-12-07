@@ -6,12 +6,14 @@ Regeln:
 * data.json ist die Hauptdatei. Nichts wird gelöscht, Einträge mit "mine": true bleiben unverändert.
 * Pro Land werden fehlende Apps ergänzt (Abgleich über pkg, sonst über den Namen).
 * Apps mit "city" landen in der passenden Stadt (Abgleich über "match"), neue Städte werden angelegt.
-* "version" wird auf das übergebene Datum gesetzt.
+* "version" wird nur neu gesetzt, wenn sich der Inhalt (alles außer "version") geändert hat.
+  Sonst bleibt die alte Version und data.json wird nicht neu geschrieben.
 * "use": "ok" | "limited" | "no" und "req" (was als Ausländer nötig ist).
   Apps mit "use": "no" bleiben drin und erscheinen in der App ganz unten unter
   "Nur mit Voraussetzungen". Timos eigene Apps ("mine") bekommen nur den Hinweis.
 
-Aufruf: python3 merge_raw.py            (Version = jetzt, UTC, "JJJJ-MM-TT HH:MM")
+Aufruf: python3 merge_raw.py            (bei Änderung Version = jetzt, UTC, "JJJJ-MM-TT HH:MM")
+        python3 merge_raw.py <Version>  (Version von Hand, wird immer gesetzt)
         python3 merge_raw.py --check    (nur prüfen, nichts schreiben)
 Normalerweise läuft das automatisch per GitHub Action nach jedem Push.
 Format raw/<ISO>.json:
@@ -21,7 +23,7 @@ Format raw/<ISO>.json:
  "apps": [{"name": "", "cat": "", "pkg": "", "ess": true, "note": "", "city": "",
            "use": "ok", "req": ""}]}
 """
-import glob, json, os, re, sys
+import glob, hashlib, json, os, re, sys
 
 import pycountry, gettext  # pip install pycountry
 
@@ -505,14 +507,24 @@ def add_region(data):
     return n
 
 
+def inhalt_hash(data):
+    """Prüfsumme über den Inhalt ohne "version" (kanonisch: sortierte Schlüssel, ohne Leerzeichen)."""
+    ohne = {k: v for k, v in data.items() if k != "version"}
+    text = json.dumps(ohne, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def main():
     global VALID_CATS
     import datetime
     check_only = "--check" in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    version = args[0] if args else datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
+    version = args[0] if args else None  # von Hand übergebene Version
     path = os.path.join(HERE, "data.json")
-    data = json.load(open(path, encoding="utf-8"))
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    alt_hash = inhalt_hash(data)
+    alt_version = data.get("version")
     VALID_CATS = {c["id"] for c in data["categories"]}
     total = 0
     # Automatisch erzeugte Einträge (GBFS) vorher entfernen, add_gbfs baut sie neu
@@ -530,8 +542,13 @@ def main():
     add_prides(data)
     add_prides(data, "events.json", "events")
     print("Store-Regionen: %s Hinweise" % add_region(data))
+    # Version nur hochsetzen, wenn sich der Inhalt geändert hat (sonst bleibt data.json unverändert)
+    geaendert = inhalt_hash(data) != alt_hash
     if version:
+        geaendert = geaendert or version != alt_version
         data["version"] = version
+    elif geaendert:
+        data["version"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
     # Grundprüfung
     for c in data["countries"]:
         assert c["code"] and c["name"] and "apps" in c, c
@@ -539,6 +556,8 @@ def main():
             assert a["name"] and a["cat"] in VALID_CATS, (c["code"], a)
     if check_only:
         print("Prüfung ok, nichts geschrieben.")
+    elif not geaendert:
+        print("Inhalt unverändert, data.json bleibt wie sie ist.")
     else:
         with open(path, "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
