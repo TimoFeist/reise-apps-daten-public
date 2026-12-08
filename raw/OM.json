@@ -1,7 +1,7 @@
 {
  "src": "https://www.bento.travel/oman",
  "fetched": "2026-11-18",
- "updated": "Last updated: August 2026",
+ "updated": "2026-12-08",
  "note": "Deutsche brauchen ein Visum, das am besten vorab über evisa.rop.gov.om beantragt wird; bei Einreise sind bis zu 14 Tage kostenlos mit Hotelbuchung und Rückflug möglich. Reisepass mindestens 6 Monate gültig, Personalausweis wird nicht akzeptiert. Uber und Careem fahren nicht, Yango vorab installieren.",
  "lgbtq_note": "Homosexuelle Handlungen sind mit bis zu drei Jahren Haft strafbar, Cross-Dressing ist verboten, gleichgeschlechtliche Ehen werden nicht anerkannt und nach einer Verurteilung droht die Ausweisung.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/oman-node/omansicherheit-204160",
@@ -323,6 +323,15 @@
    "use": "ok",
    "url": "https://play.google.com/store/apps/details?id=com.hanidev.massarh",
    "src": "https://play.google.com/store/apps/details?id=com.hanidev.massarh"
+  }
+ ],
+ "replace": [
+  {
+   "old": "app.marhaaba.rider",
+   "pkg": "com.marhaba.user",
+   "name": "Marhaba: Oman Taxi & Tours",
+   "note": "Betreiberseite verlinkt neue Fahrgast-App",
+   "src": "https://marhaba.taxi/"
   }
  ]
 }

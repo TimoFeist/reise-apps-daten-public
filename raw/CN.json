@@ -1,7 +1,7 @@
 {
  "src": "https://www.bento.travel/china",
  "fetched": "2026-11-23",
- "updated": "Last updated: August 2026",
+ "updated": "2026-12-08",
  "note": "Deutsche bis 30 Tage visafrei (Regel bis Ende 2026). Google und WhatsApp sind gesperrt, Alipay oder WeChat Pay vorab einrichten.",
  "lgbtq_note": "Homosexuelle Handlungen sind nicht strafbar, ein rechtlicher Schutz fehlt aber und gleichgeschlechtliche Paare sollten sich in der Öffentlichkeit zurückhalten.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit-200466",
@@ -911,378 +911,340 @@
  ],
  "replace": [
   {
-   "old": "com.moji.mjweather",
-   "pkg": "com.weather.mjweather",
-   "name": "MojiWeather",
-   "note": "Internationale Version der Wetter-App von Moji",
-   "src": "https://play.google.com/store/apps/details?id=com.weather.mjweather&hl=en&gl=CN"
-  },
-  {
-   "old": "com.tengyun.yyn",
-   "pkg": "com.tengyun.intl.yyn",
-   "name": "Go-Yunnan",
-   "note": "Reise-App für Yunnan, Version für ausländische Gäste",
-   "src": "https://play.google.com/store/apps/details?id=com.tengyun.intl.yyn&hl=en&gl=CN"
-  },
-  {
    "old": "cn.caocaokeji.user",
    "pkg": "",
-   "name": "Caocao Chuxing (曹操出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://www.caocao.com.cn/",
-   "src": "https://sj.qq.com/appdetail/cn.caocaokeji.user",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/cn.caocaokeji.user"
   },
   {
    "old": "cn.shcab.passenger",
    "pkg": "",
-   "name": "Shencheng Chuxing (申程出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://www.shcab.cn/",
-   "src": "https://sj.qq.com/appdetail/cn.shcab.passenger",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/cn.shcab.passenger"
   },
   {
    "old": "cn.yonghui.hyd",
    "pkg": "",
-   "name": "Yonghui (永辉)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/cn.yonghui.hyd",
-   "src": "https://sj.qq.com/appdetail/cn.yonghui.hyd",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/cn.yonghui.hyd"
   },
   {
    "old": "com.aibang.bjtraffic",
    "pkg": "",
-   "name": "Beijing Transport (北京交通)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.aibang.bjtraffic",
-   "src": "https://sj.qq.com/appdetail/com.aibang.bjtraffic",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.aibang.bjtraffic"
   },
   {
    "old": "com.baidu.baidutranslate",
    "pkg": "",
-   "name": "Baidu Translate (百度翻译)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://fanyi.baidu.com/appdownload/download.html",
-   "src": "https://sj.qq.com/appdetail/com.baidu.baidutranslate",
-   "nostore": true
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
+   "url": "https://fanyi.baidu.com/",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.baidu.baidutranslate"
   },
   {
    "old": "com.baosight.carsharing",
    "pkg": "",
-   "name": "EVCARD",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.baosight.carsharing",
-   "src": "https://sj.qq.com/appdetail/com.baosight.carsharing",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.baosight.carsharing"
   },
   {
    "old": "com.bm.nfccitycard",
    "pkg": "",
-   "name": "Harbin City Card (哈尔滨城市通)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.bm.nfccitycard",
-   "src": "https://sj.qq.com/appdetail/com.bm.nfccitycard",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.bm.nfccitycard"
   },
   {
    "old": "com.bw30.zsch",
    "pkg": "",
-   "name": "Sichuan Airlines (四川航空)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://www.sichuanair.com/",
-   "src": "https://sj.qq.com/appdetail/com.bw30.zsch",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.bw30.zsch"
   },
   {
    "old": "com.bwton.szfreego",
    "pkg": "",
-   "name": "Suzhou Metro (苏e行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.bwton.szfreego",
-   "src": "https://sj.qq.com/appdetail/com.bwton.szfreego",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.bwton.szfreego"
   },
   {
    "old": "com.cdfgsanya.app.mobile",
    "pkg": "",
-   "name": "CDF Sanya (中免)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.cdfgsanya.app.mobile",
-   "src": "https://sj.qq.com/appdetail/com.cdfgsanya.app.mobile",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.cdfgsanya.app.mobile"
   },
   {
    "old": "com.chebada",
    "pkg": "",
-   "name": "Chebada Bus (巴士管家)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://www.chebada.com/",
-   "src": "https://sj.qq.com/appdetail/com.chebada",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.chebada"
   },
   {
    "old": "com.china3s.android",
    "pkg": "",
-   "name": "Spring Airlines (春秋航空)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://www.ch.com/",
-   "src": "https://sj.qq.com/appdetail/com.china3s.android",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.china3s.android"
   },
   {
    "old": "com.chinarainbow.tft",
    "pkg": "",
-   "name": "Tianfutong (天府通)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.chinarainbow.tft",
-   "src": "https://sj.qq.com/appdetail/com.chinarainbow.tft",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.chinarainbow.tft"
   },
   {
    "old": "com.csair.mbp",
-   "pkg": "",
-   "name": "China Southern (南方航空)",
-   "note": "Android-App als APK auf csair.com und in China-Stores",
-   "url": "https://www.csair.com/cn/",
-   "src": "https://sj.qq.com/appdetail/com.csair.mbp",
-   "nostore": true
+   "pkg": "com.csair.mbp.global",
+   "name": "China Southern",
+   "note": "Internationale Version des Betreibers bei Play",
+   "src": "https://play.google.com/store/apps/details?id=com.csair.mbp.global"
   },
   {
    "old": "com.daxingairport",
    "pkg": "",
-   "name": "Beijing Daxing Airport",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.daxingairport",
-   "src": "https://sj.qq.com/appdetail/com.daxingairport",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.daxingairport"
   },
   {
    "old": "com.dtdream.hzmetro",
    "pkg": "",
-   "name": "Hangzhou Metro (杭州地铁)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.dtdream.hzmetro",
-   "src": "https://sj.qq.com/appdetail/com.dtdream.hzmetro",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.dtdream.hzmetro"
   },
   {
    "old": "com.dtdream.publictransit",
    "pkg": "",
-   "name": "Hangzhou Bus (杭州公交)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.dtdream.publictransit",
-   "src": "https://sj.qq.com/appdetail/com.dtdream.publictransit",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.dtdream.publictransit"
   },
   {
    "old": "com.ecommerce.xmnair",
    "pkg": "",
-   "name": "Xiamen Airlines (厦门航空)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.ecommerce.xmnair",
-   "src": "https://sj.qq.com/appdetail/com.ecommerce.xmnair",
-   "nostore": true
-  },
-  {
-   "old": "com.gzyct.yctwallet",
-   "pkg": "",
-   "name": "Yangchengtong (羊城通)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.gzyct.yctwallet",
-   "src": "https://sj.qq.com/appdetail/com.gzyct.yctwallet",
-   "nostore": true
-  },
-  {
-   "old": "com.ichinait.gbpassenger",
-   "pkg": "",
-   "name": "Shouqi Yueche (首汽约车)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.ichinait.gbpassenger",
-   "src": "https://sj.qq.com/appdetail/com.ichinait.gbpassenger",
-   "nostore": true
-  },
-  {
-   "old": "com.jieshun.jscarlife",
-   "pkg": "",
-   "name": "Jieshun Parking (捷停车)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.jieshun.jscarlife",
-   "src": "https://sj.qq.com/appdetail/com.jieshun.jscarlife",
-   "nostore": true
-  },
-  {
-   "old": "com.jingdong.pdj",
-   "pkg": "",
-   "name": "JD Miaosong (京东秒送)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.jingdong.pdj",
-   "src": "https://sj.qq.com/appdetail/com.jingdong.pdj",
-   "nostore": true
-  },
-  {
-   "old": "com.luqiao.xmbus",
-   "pkg": "",
-   "name": "Xiamen Bus (厦门公交)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.luqiao.xmbus",
-   "src": "https://sj.qq.com/appdetail/com.luqiao.xmbus",
-   "nostore": true
-  },
-  {
-   "old": "com.luqiao.xmmetro",
-   "pkg": "",
-   "name": "Xiamen Metro (厦门地铁)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.luqiao.xmmetro",
-   "src": "https://sj.qq.com/appdetail/com.luqiao.xmmetro",
-   "nostore": true
-  },
-  {
-   "old": "com.njmetro.njb",
-   "pkg": "",
-   "name": "Nanjing Metro (与宁同行)",
-   "note": "Heißt jetzt 与宁同行, Android nur über chinesische Stores",
-   "url": "https://sj.qq.com/appdetail/com.njmetro.njb",
-   "src": "https://sj.qq.com/appdetail/com.njmetro.njb",
-   "nostore": true
-  },
-  {
-   "old": "com.ruqi.travel",
-   "pkg": "",
-   "name": "Ruqi Chuxing (如祺出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.ruqi.travel",
-   "src": "https://sj.qq.com/appdetail/com.ruqi.travel",
-   "nostore": true
-  },
-  {
-   "old": "com.saicmobility.user",
-   "pkg": "",
-   "name": "Xiangdao (享道出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://www.saicmobility.com/",
-   "src": "https://sj.qq.com/appdetail/com.saicmobility.user",
-   "nostore": true
-  },
-  {
-   "old": "com.szt.pay",
-   "pkg": "",
-   "name": "Shenzhen Tong (深圳通)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://www.shenzhentong.com/",
-   "src": "https://sj.qq.com/appdetail/com.szt.pay",
-   "nostore": true
-  },
-  {
-   "old": "com.t3go.passenger",
-   "pkg": "",
-   "name": "T3 Chuxing (T3出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.t3go.passenger",
-   "src": "https://sj.qq.com/appdetail/com.t3go.passenger",
-   "nostore": true
-  },
-  {
-   "old": "com.taobao.trip",
-   "pkg": "",
-   "name": "Fliggy (飞猪)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.taobao.trip",
-   "src": "https://sj.qq.com/appdetail/com.taobao.trip",
-   "nostore": true
-  },
-  {
-   "old": "com.tongcheng.android",
-   "pkg": "",
-   "name": "Tongcheng Travel (同程旅行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://www.ly.com/",
-   "src": "https://sj.qq.com/appdetail/com.tongcheng.android",
-   "nostore": true
-  },
-  {
-   "old": "com.umetrip.android.msky.app",
-   "pkg": "",
-   "name": "Umetrip (航旅纵横)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.umetrip.android.msky.app",
-   "src": "https://sj.qq.com/appdetail/com.umetrip.android.msky.app",
-   "nostore": true
-  },
-  {
-   "old": "com.wudaokou.hippo",
-   "pkg": "",
-   "name": "Freshippo (盒马)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.wudaokou.hippo",
-   "src": "https://sj.qq.com/appdetail/com.wudaokou.hippo",
-   "nostore": true
-  },
-  {
-   "old": "com.yaya.zone",
-   "pkg": "",
-   "name": "Dingdong Maicai (叮咚买菜)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://www.100.me/",
-   "src": "https://sj.qq.com/appdetail/com.yaya.zone",
-   "nostore": true
-  },
-  {
-   "old": "com.youdao.translator",
-   "pkg": "",
-   "name": "Youdao Translate (有道翻译)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/com.youdao.translator",
-   "src": "https://sj.qq.com/appdetail/com.youdao.translator",
-   "nostore": true
-  },
-  {
-   "old": "enfc.metro",
-   "pkg": "",
-   "name": "Yitongxing (亿通行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/enfc.metro",
-   "src": "https://sj.qq.com/appdetail/enfc.metro",
-   "nostore": true
-  },
-  {
-   "old": "net.artron.gugong",
-   "pkg": "",
-   "name": "Palace Museum (故宫博物院)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
-   "url": "https://sj.qq.com/appdetail/net.artron.gugong",
-   "src": "https://sj.qq.com/appdetail/net.artron.gugong",
-   "nostore": true
-  },
-  {
-   "old": "com.tencent.map",
-   "pkg": "",
-   "name": "Tencent Maps (腾讯地图)",
-   "note": "Android-App als APK auf map.qq.com und in China-Stores",
-   "url": "https://map.qq.com/mobile/",
-   "src": "https://sj.qq.com/appdetail/com.tencent.map",
-   "nostore": true
-  },
-  {
-   "old": "me.ele",
-   "pkg": "",
-   "name": "Taobao Shangou (淘宝闪购, ehem. Ele.me)",
-   "note": "Ele.me heißt jetzt Taobao Shangou, Android nur China-Stores",
-   "url": "https://sj.qq.com/appdetail/me.ele",
-   "src": "https://sj.qq.com/appdetail/me.ele",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.ecommerce.xmnair"
   },
   {
    "old": "com.gvsoft.gofun",
    "pkg": "",
-   "name": "GoFun (GoFun出行)",
-   "note": "Android-App nur über chinesische Stores wie Tencent MyApp",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
    "url": "https://sj.qq.com/appdetail/com.gvsoft.gofun",
-   "src": "https://sj.qq.com/appdetail/com.gvsoft.gofun",
-   "nostore": true
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.gvsoft.gofun"
+  },
+  {
+   "old": "com.gzyct.yctwallet",
+   "pkg": "",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
+   "url": "https://sj.qq.com/appdetail/com.gzyct.yctwallet",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.gzyct.yctwallet"
+  },
+  {
+   "old": "com.ichinait.gbpassenger",
+   "pkg": "",
+   "note": "Nur in chinesischen Stores, nicht bei Google Play",
+   "url": "https://sj.qq.com/appdetail/com.ichinait.gbpassenger",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.ichinait.gbpassenger"
+  },
+  {
+   "old": "com.jieshun.jscarlife",
+   "pkg": "",
+   "note": "捷停车 aktiv, nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.jieshun.jscarlife",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.jieshun.jscarlife"
+  },
+  {
+   "old": "com.jingdong.pdj",
+   "pkg": "",
+   "note": "Aktiv (V16.2.0), nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.jingdong.pdj",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.jingdong.pdj"
+  },
+  {
+   "old": "com.luqiao.xmbus",
+   "pkg": "",
+   "note": "Offizielle App nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.luqiao.xmbus",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.luqiao.xmbus"
+  },
+  {
+   "old": "com.luqiao.xmmetro",
+   "pkg": "",
+   "note": "Offizielle App nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.luqiao.xmmetro",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.luqiao.xmmetro"
+  },
+  {
+   "old": "com.moji.mjweather",
+   "pkg": "com.weather.mjweather",
+   "name": "MojiWeather: Weather Radar",
+   "note": "Internationale Moji-Version auf Play, Kontakt moji.com",
+   "src": "https://play.google.com/store/apps/details?id=com.weather.mjweather"
+  },
+  {
+   "old": "com.njmetro.njb",
+   "pkg": "",
+   "name": "与宁同行",
+   "note": "Heißt jetzt 与宁同行, nur in China-Stores",
+   "url": "https://sj.qq.com/appdetail/com.njmetro.njb",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.njmetro.njb"
+  },
+  {
+   "old": "com.ruqi.travel",
+   "pkg": "",
+   "note": "App nur über Downloadseite des Betreibers, nicht Play",
+   "url": "https://www.ruqimobility.com/download",
+   "nostore": true,
+   "src": "https://www.ruqimobility.com/download"
+  },
+  {
+   "old": "com.saicmobility.user",
+   "pkg": "",
+   "note": "App nur per QR beim Betreiber, nicht bei Play",
+   "url": "https://www.saicmobility.com/app-all-download.html",
+   "nostore": true,
+   "src": "https://www.saicmobility.com/app-all-download.html"
+  },
+  {
+   "old": "com.szt.pay",
+   "pkg": "",
+   "note": "App nur per QR auf Betreiberseite, nicht bei Play",
+   "url": "https://www.shenzhentong.com/sztapp.html",
+   "nostore": true,
+   "src": "https://www.shenzhentong.com/sztapp.html"
+  },
+  {
+   "old": "com.t3go.passenger",
+   "pkg": "",
+   "note": "Aktiv, nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.t3go.passenger",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.t3go.passenger"
+  },
+  {
+   "old": "com.taobao.trip",
+   "pkg": "",
+   "note": "App nur per Downloadlink auf fliggy.com, nicht Play",
+   "url": "https://www.fliggy.com/",
+   "nostore": true,
+   "src": "https://www.fliggy.com/"
+  },
+  {
+   "old": "com.tencent.map",
+   "pkg": "",
+   "note": "Nur als APK auf map.qq.com, nicht bei Google Play",
+   "url": "https://map.qq.com/mobile/",
+   "nostore": true,
+   "src": "https://map.qq.com/mobile/"
+  },
+  {
+   "old": "com.tengyun.yyn",
+   "pkg": "",
+   "note": "Betreiber verweist für Android nur auf Tencent-Store",
+   "url": "https://www.ybsjyyn.com/",
+   "nostore": true,
+   "src": "https://www.ybsjyyn.com/"
+  },
+  {
+   "old": "com.tongcheng.android",
+   "pkg": "",
+   "note": "App nur per QR auf ly.com, nicht bei Play",
+   "url": "https://www.ly.com/",
+   "nostore": true,
+   "src": "https://www.ly.com/"
+  },
+  {
+   "old": "com.umetrip.android.msky.app",
+   "pkg": "",
+   "note": "App-Download nur auf umetrip.com.cn, nicht Play",
+   "url": "https://www.umetrip.com.cn/",
+   "nostore": true,
+   "src": "https://www.umetrip.com.cn/"
+  },
+  {
+   "old": "com.wudaokou.hippo",
+   "pkg": "",
+   "note": "Aktiv, nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/com.wudaokou.hippo",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/com.wudaokou.hippo"
+  },
+  {
+   "old": "com.yaya.zone",
+   "pkg": "",
+   "note": "App-Download nur auf 100.me, nicht bei Play",
+   "url": "https://www.100.me/mc",
+   "nostore": true,
+   "src": "https://www.100.me/"
+  },
+  {
+   "old": "com.youdao.translator",
+   "pkg": "",
+   "note": "Nicht bei Play, Übersetzer im Web nutzbar",
+   "url": "https://fanyi.youdao.com/",
+   "nostore": true,
+   "src": "https://fanyi.youdao.com/"
+  },
+  {
+   "old": "enfc.metro",
+   "pkg": "",
+   "note": "Aktiv, nur in China-Stores, nicht bei Play",
+   "url": "https://sj.qq.com/appdetail/enfc.metro",
+   "nostore": true,
+   "src": "https://sj.qq.com/appdetail/enfc.metro"
+  },
+  {
+   "old": "me.ele",
+   "pkg": "",
+   "name": "淘宝闪购 (Taobao Shangou)",
+   "note": "Ele.me läuft jetzt als 淘宝闪购, App nur in China",
+   "url": "https://h5.ele.me/download/?from=elemezhuzhan",
+   "nostore": true,
+   "src": "https://taobaoshangou.ele.me/"
+  },
+  {
+   "old": "net.artron.gugong",
+   "pkg": "",
+   "note": "Museum verlinkt App nur in chinesischen Stores",
+   "url": "https://www.dpm.org.cn/Creative.html",
+   "nostore": true,
+   "src": "https://www.dpm.org.cn/Creative.html"
   }
  ]
 }

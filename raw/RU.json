@@ -1,7 +1,7 @@
 {
  "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/russischefoederationsicherheit-201536",
  "fetched": "2026-11-20",
- "updated": "",
+ "updated": "2026-12-08",
  "note": "Reisewarnung. Deutsche Karten und Bezahlapps gehen nicht, auch nicht am Automaten. Genug Bargeld mitnehmen und vor Ort in Rubel tauschen.",
  "lgbtq_note": "Homosexualität ist nicht strafbar, aber die LGBT Bewegung gilt als extremistisch, Propaganda wird mit Geldbuße, Haft und Ausweisung bestraft.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/russischefoederationsicherheit-201536",
@@ -884,38 +884,34 @@
   {
    "old": "aero.pobeda.twa",
    "pkg": "",
-   "name": "Pobeda",
-   "note": "Android-App nur per APK oder RuStore beim Betreiber",
+   "note": "Android nur als APK beim Betreiber oder über RuStore",
    "url": "https://www.pobeda.aero/services/app",
-   "src": "https://www.pobeda.aero/services/app",
-   "nostore": true
-  },
-  {
-   "old": "ru.aeroflot",
-   "pkg": "",
-   "name": "Aeroflot",
-   "note": "Android-App nur noch über RuStore",
-   "url": "https://www.rustore.ru/catalog/app/ru.aeroflot",
-   "src": "https://www.rustore.ru/catalog/app/ru.aeroflot",
-   "nostore": true
+   "nostore": true,
+   "src": "https://www.pobeda.aero/services/app"
   },
   {
    "old": "pro.bacca.uralairlines",
    "pkg": "",
-   "name": "Ural Airlines",
-   "note": "Android-App nur noch über RuStore",
+   "note": "Offizielle App nur noch in RuStore, nicht bei Play",
    "url": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines",
-   "src": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines",
-   "nostore": true
+   "nostore": true,
+   "src": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines"
+  },
+  {
+   "old": "ru.aeroflot",
+   "pkg": "",
+   "note": "Offizielle App nur noch in RuStore, nicht bei Play",
+   "url": "https://www.rustore.ru/catalog/app/ru.aeroflot",
+   "nostore": true,
+   "src": "https://www.rustore.ru/catalog/app/ru.aeroflot"
   },
   {
    "old": "ru.instamart",
    "pkg": "",
-   "name": "Kuper",
-   "note": "Android-App nur noch über RuStore",
+   "note": "Kuper-App nur noch in RuStore, nicht bei Play",
    "url": "https://www.rustore.ru/catalog/app/ru.instamart",
-   "src": "https://www.rustore.ru/catalog/app/ru.instamart",
-   "nostore": true
+   "nostore": true,
+   "src": "https://www.rustore.ru/catalog/app/ru.instamart"
   }
  ]
 }

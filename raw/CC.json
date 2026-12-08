@@ -1,11 +1,17 @@
 {
  "src": "https://www.infrastructure.gov.au/territories-regions-cities/territories/indian-ocean-territories/cocos-keeling-islands/travel-information",
  "fetched": "2026-11-23",
- "updated": "",
+ "updated": "2026-12-08",
  "note": "Es gibt keine Geldautomaten, also genug Bargeld mitnehmen. Deutsche brauchen wie für Australien ein eVisitor-Visum.",
  "lgbtq_note": "Keine Strafbarkeit, es gilt australisches Recht mit Ehe für alle und Schutz vor Diskriminierung.",
  "lgbtq_src": "https://www.equaldex.com/region/cocos-keeling-islands",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Virgin Australia",
+   "pkg": "com.virginaustralia.vaapp",
+   "src": "https://www.infrastructure.gov.au/sites/default/files/documents/iot-air-services-partner-supporting-faq-october-2025.pdf"
+  }
+ ],
  "apps": [
   {
    "name": "Virgin Australia",
@@ -65,6 +71,14 @@
    "note": "Offizielle Notruf-App (Triple Zero)",
    "use": "ok",
    "src": "https://www.emergencyapp.triplezero.gov.au/"
+  },
+  {
+   "name": "Perth Airport App",
+   "cat": "flights",
+   "pkg": "au.com.perthairport.app",
+   "note": "Abflughafen Perth für Flüge zu den Inseln",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=au.com.perthairport.app"
   }
  ]
 }
