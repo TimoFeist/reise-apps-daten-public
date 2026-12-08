@@ -5,7 +5,13 @@
  "note": "Bargeld in NT$ und eine EasyCard oder iPASS für Busse besorgen, eine lokale Bezahl-App braucht man für kurze Reisen nicht.",
  "lgbtq_note": "Homosexuelle Handlungen sind nicht strafbar und die gleichgeschlechtliche Ehe ist möglich, gesellschaftliche Akzeptanz aber nicht überall.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/taiwan-node/taiwansicherheit/200896",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Zipcar",
+   "pkg": "gamma.zipcartw.android",
+   "src": "https://www.zipcar.com.tw/"
+  }
+ ],
  "apps": [
   {
    "name": "Uber",
@@ -847,6 +853,39 @@
    "use": "ok",
    "url": "https://play.google.com/store/apps/details?id=grasea.familife&hl=en&gl=TW",
    "src": "https://www.family.com.tw"
+  },
+  {
+   "name": "foodomo",
+   "cat": "delivery",
+   "pkg": "com.kollway.foodomo.user",
+   "note": "Essens und Lebensmittellieferung der Uni President Gruppe",
+   "use": "ok",
+   "src": "https://www.foodomo.com/"
+  },
+  {
+   "name": "yamicar",
+   "cat": "carshare",
+   "pkg": "xie.xin.com.app",
+   "note": "Mietwagen von Huifeng Xiexin per App buchen",
+   "use": "limited",
+   "req": "Internationaler Führerschein mit Reisepass, Kreditkarte",
+   "src": "https://play.google.com/store/apps/details?id=xie.xin.com.app"
+  }
+ ],
+ "replace": [
+  {
+   "old": "com.esoftwave.irent_app",
+   "pkg": "com.cht.easyrent.irent",
+   "name": "iRent",
+   "note": "Carsharing von Hotai mit Autos und Rollern",
+   "src": "https://www.irentcar.com.tw/"
+  },
+  {
+   "old": "Go Smart",
+   "pkg": "com.carplus.goSmart",
+   "name": "Car Plus GoSmart",
+   "note": "Carsharing und Mietwagen von Car Plus",
+   "src": "https://www.carplus.com.tw/"
   }
  ]
 }

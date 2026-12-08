@@ -396,6 +396,33 @@
    "note": "Metro Großmarkt: Lebensmittel online bestellen",
    "use": "ok",
    "src": "https://www.metro-online.pk"
+  },
+  {
+   "name": "DealCart",
+   "cat": "delivery",
+   "pkg": "com.localpk.android",
+   "note": "Günstige Lebensmittel, Gratislieferung in Karachi",
+   "city": "Karachi",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.localpk.android"
+  },
+  {
+   "name": "Get Gaari",
+   "cat": "carshare",
+   "pkg": "com.roboart.getgaari",
+   "note": "Mietwagen mit oder ohne Fahrer per App",
+   "use": "limited",
+   "req": "Ausweis und Führerschein, Buchung über lokale Vermieter",
+   "src": "https://play.google.com/store/apps/details?id=com.roboart.getgaari"
+  }
+ ],
+ "replace": [
+  {
+   "old": "com.caapakistan.my.app",
+   "pkg": "com.paa.mobileapp",
+   "name": "PAA Mobile",
+   "note": "Fluginfos und Flughafen-News der Flughafenbehörde PAA",
+   "src": "https://play.google.com/store/apps/details?id=com.paa.mobileapp&hl=en&gl=PK"
   }
  ]
 }

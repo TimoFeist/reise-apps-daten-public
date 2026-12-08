@@ -5,7 +5,13 @@
  "note": "Ticket oder EasyRide-Check-in vor dem Einsteigen nötig; extern gekaufte Pässe lassen sich oft nicht in SBB Mobile laden.",
  "lgbtq_note": "Keine strafrechtlichen Einschränkungen, laut Auswärtigem Amt keine besonderen Schwierigkeiten und gute Akzeptanz vor allem in Städten.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/schweiz-node/schweizsicherheit-206208",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Getaround",
+   "pkg": "com.c4mprod.voiturelib",
+   "src": "https://getaround.com/"
+  }
+ ],
  "apps": [
   {
    "name": "Uber",
@@ -770,6 +776,15 @@
    "note": "Parkgebühren per Handy in vielen Schweizer Orten",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.iemgroup.v2.prestopark&hl=en&gl=CH"
+  },
+  {
+   "name": "Yescapa",
+   "cat": "carshare",
+   "pkg": "com.yescapa",
+   "note": "Wohnmobile und Campervans von Privat mieten",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.yescapa.ch"
   }
  ],
  "replace": [

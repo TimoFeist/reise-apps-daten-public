@@ -5,7 +5,13 @@
  "note": "Deutsche reisen bis 90 Tage visumfrei ein, auch mit Personalausweis. Lira in bar und eine zweite Karte mitnehmen, beim Taxi auf das Taxameter achten.",
  "lgbtq_note": "Homosexuelle Handlungen sind nicht strafbar, Pride-Veranstaltungen werden aber regelmäßig verboten und 2026 gab es Razzien sowie Sperren von Webseiten und Konten.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit/201962",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "GetirAraç",
+   "pkg": "",
+   "src": "https://www.karar.com/hayat-haberleri/getirarac-neden-satildi-getirarac-kime-devredildi-tiktakin-arac-filosu-1997376"
+  }
+ ],
  "apps": [
   {
    "name": "Uber",
@@ -918,6 +924,33 @@
    "city": "Cesme",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.innosa.cesmebel_app"
+  },
+  {
+   "name": "SharinGo",
+   "cat": "carshare",
+   "pkg": "com.dunyaoto.sharingo",
+   "note": "Carsharing minuten oder tageweise, landesweit",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.sharingo.com/"
+  },
+  {
+   "name": "Rent Go",
+   "cat": "carshare",
+   "pkg": "com.rentgoreservation",
+   "note": "Türkische Autovermietung mit App Buchung",
+   "use": "limited",
+   "req": "Führerschein, Ausweis und Kreditkarte",
+   "src": "https://play.google.com/store/apps/details?id=com.rentgoreservation"
+  }
+ ],
+ "replace": [
+  {
+   "old": "com.trendyol.go",
+   "pkg": "com.trendyol.go",
+   "name": "Uber Eats Trendyol Go",
+   "note": "Essen und Lebensmittel, seit Übernahme durch Uber",
+   "src": "https://trendyolgo.com/"
   }
  ]
 }

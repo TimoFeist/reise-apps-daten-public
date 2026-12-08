@@ -869,6 +869,53 @@
    "req": "russische Nummer nötig",
    "url": "https://www.rustore.ru/catalog/app/ru.oneme.app",
    "src": "https://www.rustore.ru/catalog/app/ru.oneme.app"
+  },
+  {
+   "name": "Ozon fresh",
+   "cat": "delivery",
+   "pkg": "ru.ozon.fresh",
+   "note": "Lebensmittel-Schnelllieferung von Ozon",
+   "use": "limited",
+   "req": "Ausländische Visa/Mastercard funktionieren in Russland nicht, russische Karte nötig",
+   "src": "https://play.google.com/store/apps/details?id=ru.ozon.fresh"
+  }
+ ],
+ "replace": [
+  {
+   "old": "aero.pobeda.twa",
+   "pkg": "",
+   "name": "Pobeda",
+   "note": "Android-App nur per APK oder RuStore beim Betreiber",
+   "url": "https://www.pobeda.aero/services/app",
+   "src": "https://www.pobeda.aero/services/app",
+   "nostore": true
+  },
+  {
+   "old": "ru.aeroflot",
+   "pkg": "",
+   "name": "Aeroflot",
+   "note": "Android-App nur noch über RuStore",
+   "url": "https://www.rustore.ru/catalog/app/ru.aeroflot",
+   "src": "https://www.rustore.ru/catalog/app/ru.aeroflot",
+   "nostore": true
+  },
+  {
+   "old": "pro.bacca.uralairlines",
+   "pkg": "",
+   "name": "Ural Airlines",
+   "note": "Android-App nur noch über RuStore",
+   "url": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines",
+   "src": "https://www.rustore.ru/catalog/app/pro.bacca.uralairlines",
+   "nostore": true
+  },
+  {
+   "old": "ru.instamart",
+   "pkg": "",
+   "name": "Kuper",
+   "note": "Android-App nur noch über RuStore",
+   "url": "https://www.rustore.ru/catalog/app/ru.instamart",
+   "src": "https://www.rustore.ru/catalog/app/ru.instamart",
+   "nostore": true
   }
  ]
 }

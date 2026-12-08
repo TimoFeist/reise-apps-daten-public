@@ -257,6 +257,23 @@
    "use": "ok",
    "url": "https://play.google.com/store/apps/details?id=com.welcometobago.app",
    "src": "https://play.google.com/store/apps/details?id=com.welcometobago.app"
+  },
+  {
+   "name": "Hello Food",
+   "cat": "delivery",
+   "pkg": "com.hellofood.customer",
+   "note": "Lieferung von Burger King, Little Caesars, Popeyes",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.hellofood.customer"
+  }
+ ],
+ "replace": [
+  {
+   "old": "foodDROP",
+   "pkg": "com.fooddrop.customer",
+   "name": "foodDROP",
+   "note": "Größter Essenslieferdienst in Trinidad",
+   "src": "https://play.google.com/store/apps/details?id=com.fooddrop.customer"
   }
  ]
 }

@@ -3,7 +3,13 @@
  "fetched": "2026-11-23",
  "updated": "Last updated: August 2026",
  "note": "Deutsche brauchen vor der Reise eine UK ETA, am einfachsten über die offizielle App beantragen.",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Zipcar",
+   "pkg": "com.zc.android",
+   "src": "https://www.rac.co.uk/drive/news/motoring-news/zipcar-to-shut-uk-operations/"
+  }
+ ],
  "apps": [
   {
    "name": "Uber",
@@ -1309,6 +1315,41 @@
    "note": "Kaufhaus: Sortiment und Filialen",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.johnlewis.android"
+  },
+  {
+   "name": "Zoom by Ocado",
+   "cat": "delivery",
+   "pkg": "com.ocado.gm.mobile.zoom",
+   "note": "Schnelllieferung von Lebensmitteln in London",
+   "city": "London",
+   "use": "ok",
+   "src": "https://zoom.ocado.com"
+  },
+  {
+   "name": "Snappy Shopper",
+   "cat": "delivery",
+   "pkg": "com.mtcmobile.snappyshopper",
+   "note": "Lieferung aus lokalen Läden in ca. 30 Minuten",
+   "use": "ok",
+   "src": "https://www.snappyshopper.co.uk"
+  },
+  {
+   "name": "Hiyacar",
+   "cat": "carshare",
+   "pkg": "uk.co.hiyacar",
+   "note": "Privates Carsharing, Autos von Nachbarn mieten",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.hiyacar.co.uk"
+  },
+  {
+   "name": "Camplify",
+   "cat": "carshare",
+   "pkg": "au.com.camplify.mobileapp",
+   "note": "Wohnmobile und Campervans von Privat mieten",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.camplify.co.uk"
   }
  ],
  "replace": [

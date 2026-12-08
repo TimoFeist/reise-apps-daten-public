@@ -904,6 +904,15 @@
    "city": "Bregenz",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=bregenznow.netengine.at"
+  },
+  {
+   "name": "GoMore",
+   "cat": "carshare",
+   "pkg": "dk.gomore",
+   "note": "Private Mietautos, teils schlüssellos per App",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://gomore.at"
   }
  ],
  "replace": [
@@ -912,6 +921,13 @@
    "note": "Parken und Garagen per App bezahlen",
    "cat": "parking",
    "city": ""
+  },
+  {
+   "old": "com.meecode.dec112.mobile.twodotzero",
+   "pkg": "at.dec112.ema",
+   "name": "DEC112",
+   "note": "Notruf-App per Chat für Gehörlose, neue Version",
+   "src": "https://www.dec112.at/"
   }
  ]
 }

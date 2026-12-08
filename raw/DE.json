@@ -5,7 +5,13 @@
  "note": "Das Deutschlandticket ist ein Abo, Kündigung bis zum 10. des Monats; es gilt nicht in ICE, IC, EC oder FlixTrain.",
  "lgbtq_note": "Keine strafrechtlichen Einschränkungen; seit November 2024 lassen sich Name und Geschlechtseintrag per Selbstauskunft ändern.",
  "lgbtq_src": "https://rainbowmap.ilga-europe.org/countries/germany/",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "RegioRadStuttgart",
+   "pkg": "de.regiorad.stuttgart",
+   "src": "https://www.regioradstuttgart.de/de/ende"
+  }
+ ],
  "apps": [
   {
    "name": "Freenow",
@@ -1305,6 +1311,51 @@
    "note": "Hochwasserwarnungen und Pegel bundesweit",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=de.hochwasserzentralen.app&hl=en&gl=DE"
+  },
+  {
+   "name": "flaschenpost",
+   "cat": "delivery",
+   "pkg": "de.flaschenpost.app",
+   "note": "Getränke und Lebensmittel in rund 2 Stunden",
+   "use": "ok",
+   "src": "https://www.flaschenpost.de"
+  },
+  {
+   "name": "STATTAUTO München",
+   "cat": "carshare",
+   "pkg": "de.cantamen.stattauto.muenchen",
+   "note": "Stationsbasiertes Carsharing in München",
+   "city": "München",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://play.google.com/store/apps/details?id=de.cantamen.stattauto.muenchen"
+  },
+  {
+   "name": "SnappCar",
+   "cat": "carshare",
+   "pkg": "nl.snappcar.app",
+   "note": "Privates Carsharing, Autos von Nachbarn mieten",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.snappcar.de"
+  },
+  {
+   "name": "Movacar",
+   "cat": "carshare",
+   "pkg": "com.movacar",
+   "note": "Einwegmiete von Überführungsfahrten ab 1 Euro",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://movacar.com/de-DE/"
+  }
+ ],
+ "replace": [
+  {
+   "old": "MILES",
+   "pkg": "com.driveby.app",
+   "name": "MILES",
+   "note": "Free floating Carsharing mit Autos und Transportern",
+   "src": "https://www.miles-mobility.com/en-de"
   }
  ]
 }

@@ -3,7 +3,13 @@
  "fetched": "2026-11-23",
  "updated": "",
  "note": "Deutsche brauchen vor der Reise eine ESTA-Genehmigung, am besten über die offizielle CBP-App oder Website beantragen.",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Getaround",
+   "pkg": "com.c4mprod.voiturelib",
+   "src": "https://www.sec.gov/Archives/edgar/data/1839608/000095017025018225/getr-ex99_1.htm"
+  }
+ ],
  "apps": [
   {
    "name": "ESTA Mobile",
@@ -1334,6 +1340,71 @@
    "city": "Philadelphia",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.bicycletransit.indego"
+  },
+  {
+   "name": "Favor",
+   "cat": "delivery",
+   "pkg": "com.neighbfav.neighborfavor",
+   "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
+   "city": "Austin",
+   "use": "ok",
+   "src": "https://favordelivery.com/cities/"
+  },
+  {
+   "name": "Favor",
+   "cat": "delivery",
+   "pkg": "com.neighbfav.neighborfavor",
+   "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
+   "city": "Dallas",
+   "use": "ok",
+   "src": "https://favordelivery.com/cities/"
+  },
+  {
+   "name": "Favor",
+   "cat": "delivery",
+   "pkg": "com.neighbfav.neighborfavor",
+   "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
+   "city": "Houston",
+   "use": "ok",
+   "src": "https://favordelivery.com/cities/"
+  },
+  {
+   "name": "Favor",
+   "cat": "delivery",
+   "pkg": "com.neighbfav.neighborfavor",
+   "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
+   "city": "San Antonio",
+   "use": "ok",
+   "src": "https://favordelivery.com/cities/"
+  },
+  {
+   "name": "Vay",
+   "cat": "carshare",
+   "pkg": "io.vay.rider",
+   "note": "E-Mietwagen, ferngesteuert zum Kunden geliefert",
+   "city": "Las Vegas",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://vay.io"
+  },
+  {
+   "name": "Vay",
+   "cat": "carshare",
+   "pkg": "io.vay.rider",
+   "note": "E-Mietwagen, ferngesteuert zum Kunden geliefert",
+   "city": "Austin",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://vay.io"
+  },
+  {
+   "name": "Cruise America",
+   "cat": "carshare",
+   "pkg": "com.androidapi.cruiseamerica",
+   "note": "Wohnmobilvermietung mit Stationen im ganzen Land",
+   "use": "limited",
+   "req": "Vorab buchen, Kreditkarte, Mindestalter laut Vermieter",
+   "src": "https://www.cruiseamerica.com"
   }
  ],
  "replace": [

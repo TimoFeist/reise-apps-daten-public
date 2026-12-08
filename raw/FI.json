@@ -5,7 +5,13 @@
  "note": "Eine zweite Karte und etwas Bargeld mitnehmen, da Kartenausfälle und Ausnahmen vorkommen können.",
  "lgbtq_note": "Das Auswärtige Amt sieht keine besonderen Schwierigkeiten, die Akzeptanz ist vor allem in Großstädten gut.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/finnland-node/finnlandsicherheit-211624",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Bolt Food",
+   "pkg": "com.bolt.deliveryclient",
+   "src": "https://bolt.eu/en/cities/helsinki/"
+  }
+ ],
  "apps": [
   {
    "name": "Bolt",
@@ -570,6 +576,24 @@
    "note": "Staatlicher Alkoholladen, Filialen und Sortiment",
    "use": "ok",
    "src": "https://www.alko.fi"
+  },
+  {
+   "name": "Omago",
+   "cat": "carshare",
+   "pkg": "com.omago.omago",
+   "note": "Carsharing und Mietwagen rund um die Uhr per App",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://omago.fi"
+  },
+  {
+   "name": "GoMore",
+   "cat": "carshare",
+   "pkg": "dk.gomore",
+   "note": "Private Mietautos, teils schlüssellos per App",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://gomore.fi"
   }
  ],
  "replace": [

@@ -5,7 +5,13 @@
  "note": "Visum vorab nötig (E-Visum seit Mai 2026), Gelbfieberimpfung Pflicht; MoMo nicht als einziges Zahlungsmittel einplanen.",
  "lgbtq_note": "Homosexuelle Handlungen sind mit mehrjähriger Haft bedroht, ein schärferes Gesetz wurde im Mai 2026 beschlossen; Zurückhaltung in der Öffentlichkeit ist dringend geraten.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/ghana-node/ghanasicherheit-203372",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Glovo",
+   "pkg": "com.glovo",
+   "src": "https://techpoint.africa/news/glovo-to-shut-down-in-ghana/"
+  }
+ ],
  "apps": [
   {
    "name": "Ghana e-Visa",
@@ -285,6 +291,14 @@
    "note": "Größter Onlinehändler, auch Essen",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.jumia.android"
+  },
+  {
+   "name": "Chalé Now",
+   "cat": "delivery",
+   "pkg": "com.om.customerflashgroceryapp",
+   "note": "Melcom Lieferdienst für Lebensmittel und Alltagsbedarf",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.om.customerflashgroceryapp"
   }
  ]
 }

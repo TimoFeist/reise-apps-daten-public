@@ -362,7 +362,49 @@
    "use": "ok",
    "url": "https://play.google.com/store/apps/details?id=com.jumia.android",
    "src": "https://play.google.com/store/apps/details?id=com.jumia.android"
+  },
+  {
+   "name": "DONE",
+   "cat": "delivery",
+   "pkg": "done.ma",
+   "note": "Essen, Einkauf und Kurier per App",
+   "use": "ok",
+   "src": "https://done.ma"
+  },
+  {
+   "name": "GoRide",
+   "cat": "carshare",
+   "pkg": "com.goride.maroc",
+   "note": "Mietwagen lokaler Anbieter per App buchen",
+   "use": "limited",
+   "req": "Führerschein und Ausweis, Kaution per Karte",
+   "src": "https://goride.ma"
+  },
+  {
+   "name": "VestraCar",
+   "cat": "carshare",
+   "pkg": "ma.vestracar.mobile.app",
+   "note": "Mietwagen geprüfter lokaler Agenturen, auch am Flughafen",
+   "use": "limited",
+   "req": "Führerschein und Ausweis, Kaution per Karte",
+   "src": "https://vestracar.ma"
+  },
+  {
+   "name": "McRental",
+   "cat": "carshare",
+   "pkg": "app.mcrental.mcrental",
+   "note": "Mietwagen geprüfter Agenturen per App buchen",
+   "use": "limited",
+   "req": "Führerschein und Ausweis, Kaution per Karte",
+   "src": "https://mcrental.app"
   }
  ],
- "fetched": "2026-11-23"
+ "fetched": "2026-11-23",
+ "discontinued": [
+  {
+   "name": "Bolt Food",
+   "pkg": "com.bolt.deliveryclient",
+   "src": "https://bolt.eu/en/cities/marrakesh/"
+  }
+ ]
 }

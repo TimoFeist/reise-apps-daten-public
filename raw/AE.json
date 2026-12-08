@@ -717,6 +717,41 @@
    "city": "Dubai",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.mireo.rtasmartdrive"
+  },
+  {
+   "name": "Choithrams",
+   "cat": "delivery",
+   "pkg": "com.dnc.choithramsnew",
+   "note": "Supermarktkette mit Lieferservice in den Emiraten",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.dnc.choithramsnew"
+  },
+  {
+   "name": "Subscribe Me",
+   "cat": "carshare",
+   "pkg": "com.awrostamani.subscribeme",
+   "note": "Auto Abo und Monatsmiete der AW Rostamani Gruppe",
+   "use": "limited",
+   "req": "Reisepass, Führerschein (Touristen mit IDP), Kreditkarte",
+   "src": "https://www.subscribeme.ae/"
+  },
+  {
+   "name": "OneClickDrive",
+   "cat": "carshare",
+   "pkg": "com.ocd.oneclickdrive",
+   "note": "Mietwagen lokaler Anbieter vergleichen und buchen",
+   "use": "limited",
+   "req": "Reisepass, Führerschein (Touristen mit IDP), Kreditkarte",
+   "src": "https://www.oneclickdrive.com/"
+  }
+ ],
+ "replace": [
+  {
+   "old": "Yaldi",
+   "pkg": "yaldi.app",
+   "name": "Yaldi",
+   "note": "Carsharing per App, stunden oder tageweise",
+   "src": "https://play.google.com/store/apps/details?id=yaldi.app"
   }
  ]
 }

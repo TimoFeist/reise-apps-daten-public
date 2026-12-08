@@ -243,6 +243,24 @@
    "url": "https://flyairsenegal.com/",
    "nostore": true,
    "src": "https://flyairsenegal.com/"
+  },
+  {
+   "name": "Zotocar",
+   "cat": "carshare",
+   "pkg": "com.zotocar.app",
+   "note": "Autos von Privatleuten mieten (Peer to Peer)",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://zotocar.com"
+  }
+ ],
+ "replace": [
+  {
+   "old": "Yango Food Delivery",
+   "pkg": "com.yango.eats",
+   "name": "Yango Food",
+   "note": "Essen und Supermarkt-Lieferung, früher Yango Deli",
+   "src": "https://play.google.com/store/apps/details?id=com.yango.eats"
   }
  ]
 }

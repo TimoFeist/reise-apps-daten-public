@@ -10,6 +10,11 @@
    "name": "AtB Mobillett",
    "pkg": "",
    "src": "https://atb.no/en/ticket/"
+  },
+  {
+   "name": "Bolt Food",
+   "pkg": "com.bolt.deliveryclient",
+   "src": "https://bolt.eu/en/cities/oslo/"
   }
  ],
  "apps": [
@@ -833,6 +838,15 @@
    "use": "ok",
    "url": "https://play.google.com/store/apps/details?id=com.sesamsesam.parking.frontendapp",
    "src": "https://play.google.com/store/apps/details?id=com.sesamsesam.parking.frontendapp"
+  },
+  {
+   "name": "Dele",
+   "cat": "carshare",
+   "pkg": "no.dele",
+   "note": "Gemeinnütziges Carsharing für Mitglieder",
+   "use": "limited",
+   "req": "Mitgliedschaft, Führerscheinprüfung, Kreditkarte",
+   "src": "https://dele.no"
   }
  ]
 }

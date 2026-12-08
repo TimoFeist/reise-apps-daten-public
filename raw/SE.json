@@ -5,7 +5,18 @@
  "note": "Zwei Karten mit Chip und PIN mitnehmen, Taxis nur per App buchen und das Kennzeichen prüfen.",
  "lgbtq_note": "Das Auswärtige Amt nennt keine besonderen Schwierigkeiten für LGBTQ+ Reisende, die Akzeptanz ist vor allem in Großstädten hoch.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/schweden-node/schwedensicherheit-210708",
- "discontinued": [],
+ "discontinued": [
+  {
+   "name": "Volvo On Demand",
+   "pkg": "",
+   "src": "https://help.on-demand.volvocars.com/en/articles/10124318-volvo-on-demand-shuts-down"
+  },
+  {
+   "name": "Getaround",
+   "pkg": "com.c4mprod.voiturelib",
+   "src": "https://tech.eu/2026/05/05/getaround-europe-and-gomore-merge-to-create-europes-largest-peer-to-peer-carsharing-network/"
+  }
+ ],
  "apps": [
   {
    "name": "Uber",
@@ -851,6 +862,50 @@
    "city": "Stockholm",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.cruisesthlm"
+  },
+  {
+   "name": "ICA Handla Online",
+   "cat": "delivery",
+   "pkg": "se.ica.osp",
+   "note": "Lebensmittel von ICA online bestellen, Lieferung",
+   "use": "ok",
+   "src": "https://www.ica.se/handla/"
+  },
+  {
+   "name": "KINTO Share",
+   "cat": "carshare",
+   "pkg": "se.kintomobility.carsharing",
+   "note": "Toyota-Carsharing in Stockholm, Göteborg, Malmö",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.kinto-mobility.se"
+  },
+  {
+   "name": "OKQ8 Bilpool",
+   "cat": "carshare",
+   "pkg": "se.okq8.bilpool",
+   "note": "Stationsbasiertes Carsharing an OKQ8-Tankstellen",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://www.okq8.se/bilpool"
+  },
+  {
+   "name": "Hyre",
+   "cat": "carshare",
+   "pkg": "no.hyre.demand",
+   "note": "Mietwagen per App, Öffnen mit dem Handy",
+   "use": "no",
+   "req": "Konto nur mit schwedischer BankID",
+   "src": "https://www.hyre.se"
+  },
+  {
+   "name": "Omago",
+   "cat": "carshare",
+   "pkg": "com.omago.omago",
+   "note": "Mietwagen rund um die Uhr per App",
+   "use": "limited",
+   "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
+   "src": "https://omago.fi"
   }
  ]
 }
