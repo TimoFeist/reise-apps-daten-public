@@ -80,6 +80,20 @@ speichern und mit `python3 tools/luecken_einspielen.py <datei>` einspielen. Das 
 
 Ziel ist nicht eine App je Kategorie, sondern alle, die Touristen im Land nutzen können. `python3 tools/tiefe.py 12` wählt die nächsten 12 Länder (große Reiseziele zuerst) und schreibt sie mit den schon vorhandenen Apps je Kategorie nach `queue/tiefe.json`. Den Auftrag für die Recherche enthält `tools/tiefe-auftrag.md` (Hauptwerkzeug Google-Play-Suche je Land, Entwickler und Aktualität prüfen). Ergebnisse wie bei den Lücken mit `tools/luecken_einspielen.py` einspielen (es überspringt Apps, die im Land schon stehen), dann `python3 tools/tiefe.py --erledigt <ISO ...>`. Jedes Land kommt nach 90 Tagen wieder dran (`info/tiefe-versuche.json`).
 
+## Länder und Apps aktuell halten (Cloud-Aufgabe „LocalAppFinder: Länder und Apps“, täglich)
+
+Läuft in der Claude-Cloud ohne PC und ersetzt die früheren Aufgaben „laf-luecken-fuellen“ und den Dauerlauf. Ein Lauf hat höchstens 200 Websuchen; Hauptwerkzeug ist deshalb die Google-Play-Suche per curl (zählt nicht dazu). Arbeitsordner für Zwischenstände: `/tmp/laf`.
+
+Ablauf je Lauf, der Reihe nach, bis etwa 3 Stunden Arbeit erreicht sind:
+1. `pip install -q pycountry`.
+2. **Store-Prüfung:** die ersten etwa 25 Einträge aus `queue/store-pruefung.json` (`offen`) wie unter „Automatische Store-Prüfung“ abarbeiten: Nachfolger oder Web-Angebot per `replace`, sonst `discontinued` in `raw/<ISO>.json`; erledigte aus der Liste entfernen.
+3. **Vollständigkeit:** `python3 tools/tiefe.py 3` und die Länder aus `queue/tiefe.json` nach `tools/tiefe-auftrag.md` bearbeiten (`<ARBEITSORDNER>` = `/tmp/laf`, ohne Unteragenten selbst arbeiten), mit `python3 tools/luecken_einspielen.py /tmp/laf/erg_1.json` einspielen, dann `python3 tools/tiefe.py --erledigt <ISO ...>`.
+4. **Lücken:** `python3 tools/luecken.py`, die ersten etwa 20 offenen Lücken recherchieren und wie unter „Lücken füllen“ einspielen.
+5. **Pflege:** die 2 Länder mit dem ältesten `checked` in `data.json` (in geraden ISO-Wochen aus Europa, Nord- und Südamerika, sonst aus Asien, Afrika, Ozeanien) nach „Ablauf pro Land“ neu abrufen; dabei Städte mit nur einer App gezielt ergänzen (ÖPNV, Taxi, Parken, Tourismus).
+6. `python3 merge_raw.py --check` ohne Fehler, danach `git checkout -- data.json`. Committen nur `raw/`, `queue/`, `info/luecken-versuche.json`, `info/tiefe-versuche.json`, mit Wiederholung pushen wie unter „Parallel arbeiten“. Commit-Nachricht: „Länder: <ISO-Codes>, <n> neue Apps, <n> ersetzt/entfernt“.
+
+Alle Regeln aus diesem Dokument gelten: nichts erfinden, Paketnamen bei Google Play prüfen, `use`/`req` ehrlich, `note` höchstens 60 Zeichen ohne Gedankenstriche, Timos eigene Apps nie löschen.
+
 ## Termine aktuell halten (Cloud-Aufgabe „LocalAppFinder: Termine“, montags und donnerstags)
 
 Läuft in der Claude-Cloud ohne PC. Sie arbeitet nur mit `info/prides.json` (LGBTQ+-Termine), `info/events.json`, `info/events-offen.json` und `info/events-orte.json` (Weihnachtsmärkte und andere Feste für alle). `data.json` baut danach die GitHub Action „Daten zusammenführen“.
