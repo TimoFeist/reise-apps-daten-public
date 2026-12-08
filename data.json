@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-08 09:12",
+ "version": "2026-12-08 13:53",
  "categories": [
   {
    "id": "entry",
@@ -3607,7 +3607,9 @@
      "note": "Privates Carsharing, Autos von Nachbarn mieten",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://www.hiyacar.co.uk"
+     "src": "https://www.hiyacar.co.uk",
+     "ios": 1207293794,
+     "ic": "ybtWPkmMiXN1RGbyIeo4Q-K33hHWVdULqWZ09XZ6v7kSXAbgob6E4VL0ImwtXRBHWAKCY5iuQj2v92NUrINVnw"
     },
     {
      "name": "Camplify",
@@ -4617,7 +4619,9 @@
        "cat": "delivery",
        "pkg": "com.ocado.gm.mobile.zoom",
        "note": "Schnelllieferung von Lebensmitteln in London",
-       "src": "https://zoom.ocado.com"
+       "src": "https://zoom.ocado.com",
+       "ios": 1447126432,
+       "ic": "gnmHMTR0oVxLDeeYfyUUt0YtpJA-NrFoDln5ZuhYkDzV4JGZNmNEfuFqh2Y7rkGFbx3ad27lNynIadhaS1wIag"
       }
      ],
      "ll": [
@@ -5362,8 +5366,9 @@
      "use": "limited",
      "req": "Ab 18 Jahren, nur EU oder UK Führerschein im Kartenformat, Wohnsitz in EU/EWR",
      "src": "https://www.miles-mobility.com/en-de",
-     "ios": 6763786354,
-     "pkg": "com.driveby.app"
+     "ios": 1220185947,
+     "pkg": "com.driveby.app",
+     "ic": "Jy2UbYbMUaJwOIpO4IXg6CV2qKZH0D-BniXAEtyvkpggTFj59V8sHq_jRtxUrzTTiGU6YmnmNHLB1KYnOV5vwg"
     },
     {
      "name": "SIXT share",
@@ -6976,7 +6981,9 @@
      "cat": "delivery",
      "pkg": "de.flaschenpost.app",
      "note": "Getränke und Lebensmittel in rund 2 Stunden",
-     "src": "https://www.flaschenpost.de"
+     "src": "https://www.flaschenpost.de",
+     "ios": 1473316324,
+     "ic": "TjnnXE0nL_enKVS5tFpDgE-D4bxWFDVZTC9Lim2aPOuHa2x2bRz5B-CbSZf4uCaKzWer78jDCUzJRrDwH6V1r9U"
     },
     {
      "name": "SnappCar",
@@ -6996,7 +7003,9 @@
      "note": "Einwegmiete von Überführungsfahrten ab 1 Euro",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://movacar.com/de-DE/"
+     "src": "https://movacar.com/de-DE/",
+     "ios": 1570421297,
+     "ic": "7rWe-r2wLINrakxvF5WtkGRaU5OcyNakZsCcBWF1l_vt181N-59PkSfpk9_HFpWriyf0l0jmI0Kqu7_0lKQ83g"
     },
     {
      "name": "nextbike",
@@ -7007,16 +7016,6 @@
      "note": "Leihräder und Lastenräder in Aachen, Achim und 41 weiteren Orten",
      "ios": 504288371,
      "ic": "WdSakFp5CJ4TxEcCfjZQuma1TiqqgFDOc8aMHW41hvocPnTyyaYGaJ0HM6TXJsqHTuJqsZguq3s-QpC_qlnd"
-    },
-    {
-     "name": "Zeus Deutschland",
-     "cat": "micro",
-     "pkg": "com.zeus.app",
-     "auto": "gbfs",
-     "src": "https://zeusscooters.com/",
-     "note": "E-Scooter und E-Roller in Bamberg, Castrop Rauxel und 33 weiteren Orten",
-     "ios": 1484472542,
-     "ic": "YaS51oNj0oH1GEluY4fVyeZqQUMmnTOzSZvs06gq7Fmh1lvNch27TXNj9LntXllX50qz3lPy8RMoxtr_p5WWmg"
     },
     {
      "name": "Donkey Republic",
@@ -7059,6 +7058,16 @@
      "note": "Leihräder und Lastenräder in Greifswald, Mecklenburg-Vorpommern und 2 weiteren Orten",
      "ios": 1618226530,
      "ic": "ciiqeq9chgsH904vkXEka9rDyspye87a4DRsgEhWpv9QIrimv-kEVA4tnekDbJwYac6EZPfalbkTjrb7taaXzCY"
+    },
+    {
+     "name": "Zeus Deutschland",
+     "cat": "micro",
+     "pkg": "com.zeus.app",
+     "auto": "gbfs",
+     "src": "https://zeusscooters.com/",
+     "note": "E-Scooter in Donaueschingen, Leimen und Singen",
+     "ios": 1484472542,
+     "ic": "YaS51oNj0oH1GEluY4fVyeZqQUMmnTOzSZvs06gq7Fmh1lvNch27TXNj9LntXllX50qz3lPy8RMoxtr_p5WWmg"
     },
     {
      "name": "Yoio E-Scooter Sharing",
@@ -7145,7 +7154,9 @@
      "pkg": "de.apptiv.business.android.mvgmeinrad",
      "auto": "gbfs",
      "src": "https://www.mainzer-mobilitaet.de/mehr-mobilitaet/meinrad/",
-     "note": "Leihräder und Lastenräder in Mainz"
+     "note": "Leihräder und Lastenräder in Mainz",
+     "ios": 545989394,
+     "ic": "KxRbjYf6JV9mogynCkaqordAaMG5GRQMiZ2fnrPt9Vt136bJ74nT75w7TLaRa6bgHy8GxwR28FW4AmLe9y7oXg"
     }
    ],
    "cities": [
@@ -8388,7 +8399,9 @@
        "note": "Stationsbasiertes Carsharing in München",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-       "src": "https://play.google.com/store/apps/details?id=de.cantamen.stattauto.muenchen"
+       "src": "https://play.google.com/store/apps/details?id=de.cantamen.stattauto.muenchen",
+       "ios": 1064977111,
+       "ic": "_T3lOh0Eg_0C0y5_G2_FxF9DTvBt-AuXh4JrnlkU9H3vxVbhsfvjxd36JUP8K42Ov1kAQ-4QIAfwLqblZshV7Q"
       }
      ],
      "ll": [
@@ -8820,15 +8833,6 @@
        "src": "https://www.flughafen-stuttgart.de",
        "ios": 414879495,
        "ic": "CCTgoWWItH5l-_NYWU-ydMNcP-VgaGnNT7S9_wRTV1HaM_xGhE11kR9IcYP6Ms-vA6S7Q0OVtzaDKCRbQ1JP"
-      },
-      {
-       "name": "RegioRadStuttgart",
-       "cat": "micro",
-       "pkg": "de.regiorad.stuttgart",
-       "auto": "gbfs",
-       "src": "https://www.regioradstuttgart.de/",
-       "note": "Leihräder per App",
-       "ic": "kd9Cz3k1z6sfO-3uiu3M_MEgLv-3da7-l5czb9RvUgPSM11UJeKKrNO4fAETJxNPL9kM0TP-fgAo5fp0knH4TwI"
       },
       {
        "name": "stella sharing",
@@ -9662,7 +9666,9 @@
      "cat": "safety",
      "pkg": "at.dec112.ema",
      "note": "Notruf-App per Chat für Gehörlose, neue Version",
-     "src": "https://www.dec112.at/"
+     "src": "https://www.dec112.at/",
+     "ios": 6821972805,
+     "ic": "arb0kQZtkoCpiGTpCp7hi4y9TkgBg7Ane7Dr-rko8r4KDD3TWnLEi_V6vTb69qUeVcNW7AeKSbFDPCzkWYIXtH4"
     },
     {
      "name": "UWZ Österreich",
@@ -19396,21 +19402,9 @@
        "use": "limited",
        "req": "Konto mit Führerschein und Zahlungskarte nötig",
        "src": "https://play.google.com/store/apps/details?id=com.eni.newenjoy",
-       "ios": 6468901311,
+       "ios": 6774111653,
        "pkg": "com.eni.newenjoy",
-       "an": [
-        "AL",
-        "CZ",
-        "EE",
-        "LT",
-        "LV",
-        "PL",
-        "RO",
-        "RS",
-        "SK",
-        "TR",
-        "UA"
-       ]
+       "ic": "IImSG5PAvd3u6_TVYFUqijFmGIPHo7T-XQOLlejPXD0vvqy7pbXMm9wdg7ge5yGVh63V0aOKE_NOQRd85IMOJIU"
       },
       {
        "name": "BikeMi",
@@ -21238,7 +21232,9 @@
      "cat": "delivery",
      "pkg": "pt.auchan.ecommerce",
      "note": "Supermarkt Auchan, Online-Einkauf mit Lieferung",
-     "src": "https://www.auchan.pt"
+     "src": "https://www.auchan.pt",
+     "ios": 1362726040,
+     "ic": "JNcLWs4cpwfy74VM3y88K0zR3tGOU3UC7biXJwh-xsGW29aET5if7XvUmTAGcmgH0eyBpKyqwPi7DxCOr4bwcg"
     },
     {
      "name": "nextbike",
@@ -26841,7 +26837,9 @@
      "note": "Gemeinnütziges Carsharing für Mitglieder",
      "use": "limited",
      "req": "Mitgliedschaft, Führerscheinprüfung, Kreditkarte",
-     "src": "https://dele.no"
+     "src": "https://dele.no",
+     "ios": 1642950287,
+     "ic": "1cD8JyI1oToYVyqoB22CIXjPuV8Uu0v-fdhzGXL9SMcB4jDYEBq12ChDtPygqv8leroR0qrlhbjj06kfO1G_aQ"
     },
     {
      "name": "Bysykkel Lillestrom",
@@ -28807,7 +28805,9 @@
      "cat": "delivery",
      "pkg": "se.ica.osp",
      "note": "Lebensmittel von ICA online bestellen, Lieferung",
-     "src": "https://www.ica.se/handla/"
+     "src": "https://www.ica.se/handla/",
+     "ios": 1510515682,
+     "ic": "PxaXr0qWamipuvG-dPi4-oOtM9NanCEsERm8aGdU3ADMtCAoKlXLYM73EMOXY8knd8q1usFIeznqzm29yab6kg"
     },
     {
      "name": "KINTO Share",
@@ -28816,7 +28816,9 @@
      "note": "Toyota-Carsharing in Stockholm, Göteborg, Malmö",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://www.kinto-mobility.se"
+     "src": "https://www.kinto-mobility.se",
+     "ios": 1515779623,
+     "ic": "LiLZkQBS1LuzQo_2GM_FTGICHyFwqQKytcja9hYFW7xpgnvUtEwoCg27YLoPKWiKIZwVi2uqHdVIrSROsZ0qog"
     },
     {
      "name": "OKQ8 Bilpool",
@@ -28825,7 +28827,9 @@
      "note": "Stationsbasiertes Carsharing an OKQ8-Tankstellen",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://www.okq8.se/bilpool"
+     "src": "https://www.okq8.se/bilpool",
+     "ios": 6476186370,
+     "ic": "_GyxkAAFnj4aHl3z3cl62mxMqd9zQchELz0cCYNLwXWxF5-I3Uk21RUd1-jV4cjYR3BT6GcLEC1rOoOABSYDCQ"
     },
     {
      "name": "Hyre",
@@ -28845,7 +28849,9 @@
      "note": "Mietwagen rund um die Uhr per App",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://omago.fi"
+     "src": "https://omago.fi",
+     "ios": 1565809277,
+     "ic": "dKqiZ0C1tCuP3VZn7aDvgE-ejKJ0CUVY-w7DreBuihiwUij0rwfTXAagohGOsOUC2hJwICvVxUdHdMsy22OacA"
     },
     {
      "name": "Donkey Republic",
@@ -30401,7 +30407,9 @@
      "note": "Carsharing und Mietwagen rund um die Uhr per App",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://omago.fi"
+     "src": "https://omago.fi",
+     "ios": 1565809277,
+     "ic": "dKqiZ0C1tCuP3VZn7aDvgE-ejKJ0CUVY-w7DreBuihiwUij0rwfTXAagohGOsOUC2hJwICvVxUdHdMsy22OacA"
     },
     {
      "name": "GoMore",
@@ -39473,7 +39481,9 @@
      "pkg": "lu.takeaway.android",
      "mine": true,
      "note": "Essen bestellen bei Restaurants in Luxemburg",
-     "src": "https://www.takeaway.com/lu"
+     "src": "https://www.takeaway.com/lu",
+     "ios": 1312804070,
+     "ic": "FysVd2REYleb0F-_bsDkF445GXLHoNxpfMe39dtStAR1-c4utyUTrfD0MZcmJ7VjXwq6D6uYzAAIaRMoGowP"
     },
     {
      "name": "Wedely",
@@ -49139,7 +49149,9 @@
      "note": "Wohnmobilvermietung mit Stationen im ganzen Land",
      "use": "limited",
      "req": "Vorab buchen, Kreditkarte, Mindestalter laut Vermieter",
-     "src": "https://www.cruiseamerica.com"
+     "src": "https://www.cruiseamerica.com",
+     "ios": 1078524816,
+     "ic": "T7azFIBM5DAcpThqnKjWVcd6c2umCOIY_Tz-NkUo2vG2NYrVy54lbBlfiFH77E6GzrSoeUpPiVsRQlGH7oRU"
     },
     {
      "name": "Bird",
@@ -49383,7 +49395,9 @@
        "cat": "delivery",
        "pkg": "com.neighbfav.neighborfavor",
        "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
-       "src": "https://favordelivery.com/cities/"
+       "src": "https://favordelivery.com/cities/",
+       "ios": 502658998,
+       "ic": "Nzvqkyj5La9nNIoVVcqz5LelnEgYJg58FQ98lIpqTSArfWCWbmTvz4FFX6rznxKZA0ZxYaEPIbvlIKYu77E6Eg"
       },
       {
        "name": "Vay",
@@ -49392,7 +49406,9 @@
        "note": "E-Mietwagen, ferngesteuert zum Kunden geliefert",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-       "src": "https://vay.io"
+       "src": "https://vay.io",
+       "ios": 6466818242,
+       "ic": "7uqBMw3Fq8Eu1KeeAATSMxfoEqBL6AQ9YOOx1FIkrnfVjPxpkMKF_q3LHeI3mRnF3o41eJ8R4Uv-UKvV2l9gXA"
       }
      ],
      "ll": [
@@ -49740,7 +49756,9 @@
        "cat": "delivery",
        "pkg": "com.neighbfav.neighborfavor",
        "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
-       "src": "https://favordelivery.com/cities/"
+       "src": "https://favordelivery.com/cities/",
+       "ios": 502658998,
+       "ic": "Nzvqkyj5La9nNIoVVcqz5LelnEgYJg58FQ98lIpqTSArfWCWbmTvz4FFX6rznxKZA0ZxYaEPIbvlIKYu77E6Eg"
       }
      ],
      "ll": [
@@ -50185,7 +50203,9 @@
        "cat": "delivery",
        "pkg": "com.neighbfav.neighborfavor",
        "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
-       "src": "https://favordelivery.com/cities/"
+       "src": "https://favordelivery.com/cities/",
+       "ios": 502658998,
+       "ic": "Nzvqkyj5La9nNIoVVcqz5LelnEgYJg58FQ98lIpqTSArfWCWbmTvz4FFX6rznxKZA0ZxYaEPIbvlIKYu77E6Eg"
       }
      ],
      "ll": [
@@ -50282,7 +50302,9 @@
        "note": "E-Mietwagen, ferngesteuert zum Kunden geliefert",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-       "src": "https://vay.io"
+       "src": "https://vay.io",
+       "ios": 6466818242,
+       "ic": "7uqBMw3Fq8Eu1KeeAATSMxfoEqBL6AQ9YOOx1FIkrnfVjPxpkMKF_q3LHeI3mRnF3o41eJ8R4Uv-UKvV2l9gXA"
       }
      ],
      "ll": [
@@ -51712,7 +51734,9 @@
        "cat": "delivery",
        "pkg": "com.neighbfav.neighborfavor",
        "note": "Texanischer Lieferdienst von H-E-B, Essen und mehr",
-       "src": "https://favordelivery.com/cities/"
+       "src": "https://favordelivery.com/cities/",
+       "ios": 502658998,
+       "ic": "Nzvqkyj5La9nNIoVVcqz5LelnEgYJg58FQ98lIpqTSArfWCWbmTvz4FFX6rznxKZA0ZxYaEPIbvlIKYu77E6Eg"
       }
      ],
      "ll": [
@@ -53884,7 +53908,9 @@
      "cat": "delivery",
      "pkg": "mx.justo.android",
      "note": "Digitaler Supermarkt mit Lieferung zur Wunschzeit",
-     "src": "https://play.google.com/store/apps/details?id=mx.justo.android"
+     "src": "https://play.google.com/store/apps/details?id=mx.justo.android",
+     "ios": 1491969468,
+     "ic": "RopH9YSXzapQ1MKvlIEfL_XR6Kphw9dPEQiQQYtg98VFWGEitLTA2F47q4R00I81YAkNt4pJuJgb3oUCq6x7H6Q"
     }
    ],
    "cities": [
@@ -56413,7 +56439,9 @@
      "cat": "delivery",
      "pkg": "com.au.metrosixty",
      "note": "Schnelllieferung von Lebensmitteln (Woolworths)",
-     "src": "https://play.google.com/store/apps/details?id=com.au.metrosixty&hl=en&gl=AU"
+     "src": "https://play.google.com/store/apps/details?id=com.au.metrosixty&hl=en&gl=AU",
+     "ios": 1595511993,
+     "ic": "y5zibC08tbKMEGXOg59RMhNr1wUa41gFDMZ5jGaEeGE1Vn3EHeUp_XTlliak95Wyg-ZS9MHUR7i68F5tT9_8EH8"
     },
     {
      "name": "KINTO",
@@ -56422,7 +56450,9 @@
      "note": "Toyota-Mietwagen per App, stündlich bis monatlich",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://www.kinto.com.au/"
+     "src": "https://www.kinto.com.au/",
+     "ios": 1465937524,
+     "ic": "_Waz7Ku_1zOjOf7qETLEGZICMmfuDAtozBfxjJ2pQTii24-T1P56KwRMzCjQe_SbxO_XJzQhJVdqsb9t98_I"
     },
     {
      "name": "Turo",
@@ -57277,7 +57307,9 @@
        "note": "Privatautos tage- oder wochenweise mieten",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-       "src": "https://drivemate.au/"
+       "src": "https://drivemate.au/",
+       "ios": 1534972421,
+       "ic": "7qK_4s89n_Xfne1CHVJm3wI481P22KZdOmWj0ZJtCY2R0KSLYBGM1JiE58hK_9wzoS_f9dw1EhaQzqfQkXQY"
       }
      ],
      "ll": [
@@ -58500,7 +58532,9 @@
      "note": "Privatautos und Carsharing stunden oder tageweise mieten",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, Kreditkarte",
-     "src": "https://www.drivelah.sg/"
+     "src": "https://www.drivelah.sg/",
+     "ios": 1500770324,
+     "ic": "PTCNrSKt3NKSdzkgWco39CfcDJBptnq_x3py5MzphYep0II772i4M9B3cLCl2deFk69T3tZdsHNrDbn1UYmE"
     },
     {
      "name": "Car Lite",
@@ -58509,7 +58543,9 @@
      "note": "Carsharing an Stationen in Singapur",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, Kreditkarte",
-     "src": "https://carlite.sg/"
+     "src": "https://carlite.sg/",
+     "ios": 6477532017,
+     "ic": "GnjHAHOyKmqu1VUh2M0yqYOB_2uYDzQSmGw8h3eAjfphIsII2vdZln9nvz8c1dB2DiqbKanwk29s555Zfs67Zg"
     },
     {
      "name": "Shariot",
@@ -58518,7 +58554,8 @@
      "note": "Carsharing mit Autos an festen Parkplätzen",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.shariot_app"
+     "src": "https://play.google.com/store/apps/details?id=com.shariot_app",
+     "ic": "bT-rKmYb4Bwvrdy-Nv9r48m4nDSCir7myabWe4jD0pO8RsH8ZdHsZv8ok7fQHIvS1UiKZrJh7HcclUtW7QoUMyI"
     }
    ],
    "cities": [
@@ -59155,7 +59192,8 @@
      "req": "Reisepass, Führerschein und Registrierung in der App nötig, Mindestalter 21",
      "src": "https://play.google.com/store/apps/details?id=yaldi.app",
      "ios": 1615565741,
-     "pkg": "yaldi.app"
+     "pkg": "yaldi.app",
+     "ic": "Y0PSPOhgIFTFWH5Rr3oJ9J39xbtmNwbgsW9wfSZFnUHWVWrjy52amxMcYW2_1Q7tRRkgPsoheeXFheAVOmid"
     },
     {
      "name": "Grindr",
@@ -59351,7 +59389,9 @@
      "cat": "delivery",
      "pkg": "com.dnc.choithramsnew",
      "note": "Supermarktkette mit Lieferservice in den Emiraten",
-     "src": "https://play.google.com/store/apps/details?id=com.dnc.choithramsnew"
+     "src": "https://play.google.com/store/apps/details?id=com.dnc.choithramsnew",
+     "ios": 1489303521,
+     "ic": "9Rk9EbRgm58ND42ci-WGq82MCEuaFuuZoIEqvezskjq9hzA8a8mvPctXJEQNDkDHwnx3KuvfuF9gIFsXpVStnvQ"
     },
     {
      "name": "Subscribe Me",
@@ -59360,7 +59400,9 @@
      "note": "Auto Abo und Monatsmiete der AW Rostamani Gruppe",
      "use": "limited",
      "req": "Reisepass, Führerschein (Touristen mit IDP), Kreditkarte",
-     "src": "https://www.subscribeme.ae/"
+     "src": "https://www.subscribeme.ae/",
+     "ios": 1668434897,
+     "ic": "bytsW5kOpACcqOXw6Jm_KCduvpD2oOB603MHkhoYUvgWAsm0XAR0a1tgPZFCAKXiaIig8s-8w3f58wSXNH7V5A"
     },
     {
      "name": "OneClickDrive",
@@ -62052,7 +62094,9 @@
        "cat": "delivery",
        "pkg": "ke.co.greenspoon.android",
        "note": "Feinkost und Lebensmittel mit Lieferung",
-       "src": "https://greenspoon.co.ke"
+       "src": "https://greenspoon.co.ke",
+       "ios": 1594563696,
+       "ic": "h990g_-ReFoshmNOT_NHgZDqvLWWPZiDUYIuXC4UuvQFv5-jnLERWqzJX1HbGv-zMoFLNMXLBW906kU78PUa_A"
       }
      ],
      "ll": [
@@ -64760,7 +64804,9 @@
      "cat": "delivery",
      "pkg": "com.nemlig",
      "note": "Online-Supermarkt mit Lieferung bis zur Tür",
-     "src": "https://www.nemlig.com"
+     "src": "https://www.nemlig.com",
+     "ios": 513905477,
+     "ic": "-aGJsCPYlWNfUzxjpD4muHYcSjBgiKEyEAPBJBCqnBmTcAJQnoD2CGtiiRnqiNgfpwcNG780fjJqYXg8Psd5"
     }
    ],
    "cities": [
@@ -66986,7 +67032,9 @@
      "cat": "delivery",
      "pkg": "hu.bitnet.tesco",
      "note": "Tesco Lebensmittel online bestellen und liefern",
-     "src": "https://play.google.com/store/apps/details?id=hu.bitnet.tesco"
+     "src": "https://play.google.com/store/apps/details?id=hu.bitnet.tesco",
+     "ios": 844568009,
+     "ic": "1emYH_dlqUG9l4ZnmagdKJ3iGb4oid_0oggocYzbibwkLjNMpLiL0nNRybgqXae-M2NQEwVitNaZzvyHwdBP"
     }
    ],
    "cities": [
@@ -68617,7 +68665,9 @@
      "note": "Privatautos von Besitzern mieten (Peer to Peer)",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://rhodaa.com"
+     "src": "https://rhodaa.com",
+     "ios": 1603408711,
+     "ic": "FzeHpG5rmQT_YGCcxLxjk6vDQ0emAxw1n3mlKeN8XXSlOWMyDQhsL5slPtUZzjboDANtkMtya156zSIrzJrr"
     }
    ],
    "cities": [
@@ -69029,7 +69079,8 @@
        "cat": "delivery",
        "pkg": "com.egfood.rest",
        "note": "Essen und Einkauf ins Hotel, mehrsprachig",
-       "src": "https://bringiteg.com"
+       "src": "https://bringiteg.com",
+       "ic": "rUQfvre5A1UAkA_uqjmkfuwKoj89A8hmGij91Zyy229rGvYICzvSkrXOoSx2ttSIEHp7V9eSX42oJ-zxg6Wo"
       }
      ],
      "kunde": [
@@ -69673,7 +69724,9 @@
      "cat": "delivery",
      "pkg": "done.ma",
      "note": "Essen, Einkauf und Kurier per App",
-     "src": "https://done.ma"
+     "src": "https://done.ma",
+     "ios": 6744320718,
+     "ic": "VoP0_AOEhs8n2kQlGGtZewgt4BMzk5lvnKunH8kQVLnXh5OvOqxjJ6aZ3yNtP0DMMBDWq35PJEZfbflXysVlUg"
     },
     {
      "name": "GoRide",
@@ -69682,7 +69735,9 @@
      "note": "Mietwagen lokaler Anbieter per App buchen",
      "use": "limited",
      "req": "Führerschein und Ausweis, Kaution per Karte",
-     "src": "https://goride.ma"
+     "src": "https://goride.ma",
+     "ios": 6744872978,
+     "ic": "loeawT9aBGTxl_LGR2PiBf5xuPpLvPDFptKbMK4_q4qMVi5APDq3-ydSYVW7LB6b_eV81FT-ZKvVi3z5YVHPhqM"
     },
     {
      "name": "VestraCar",
@@ -69691,7 +69746,9 @@
      "note": "Mietwagen geprüfter lokaler Agenturen, auch am Flughafen",
      "use": "limited",
      "req": "Führerschein und Ausweis, Kaution per Karte",
-     "src": "https://vestracar.ma"
+     "src": "https://vestracar.ma",
+     "ios": 6765700374,
+     "ic": "H3kU-GCe280HfxoDmDxpNQhGUD3bzr_9vOAgdFbFlCN7lF3blH8mTOP4zoZeptLxf0glblJXU1UPLdaP8LdgWw"
     },
     {
      "name": "McRental",
@@ -69700,7 +69757,9 @@
      "note": "Mietwagen geprüfter Agenturen per App buchen",
      "use": "limited",
      "req": "Führerschein und Ausweis, Kaution per Karte",
-     "src": "https://mcrental.app"
+     "src": "https://mcrental.app",
+     "ios": 6748156303,
+     "ic": "PydSWdFPM1TegJRarxblJ1swkyVWUWR4Qq0xXzo5KmqjC3j-VrCD0GL-NFHrxRhkaCFr0bzNi9gS4ugn9D3Xig"
     }
    ],
    "cities": [
@@ -72066,7 +72125,9 @@
      "cat": "delivery",
      "pkg": "com.ca.fantuan.customer",
      "note": "Lieferdienst mit Schwerpunkt asiatische Küche",
-     "src": "https://www.fantuanorder.com"
+     "src": "https://www.fantuanorder.com",
+     "ios": 1218697769,
+     "ic": "wzeluuy1RVU6XQROwuuOjad7cbxvDnvrE3fS8Q4FH3VaNL7Y-e8FaV8DH2lP5DX9rfALkbe_I_0xQaQe0ywcDg"
     },
     {
      "name": "RVezy",
@@ -72636,7 +72697,9 @@
        "note": "Free-floating Carsharing, alles inklusive",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-       "src": "https://play.google.com/store/apps/details?id=com.vulog.leo"
+       "src": "https://play.google.com/store/apps/details?id=com.vulog.leo",
+       "ios": 6744534398,
+       "ic": "xsVucWADVDt9kmfgXF50u2SOEb87giwH97rypzqBcI86VzX2olFog2KYwLkgoZClZSx8IcytbJzkEJiKwkWp"
       }
      ],
      "ll": [
@@ -78717,7 +78780,9 @@
      "cat": "delivery",
      "pkg": "com.vanuatu.aiqfome",
      "note": "Essenlieferung in über 700 Städten, stark im Landesinneren",
-     "src": "https://aiqfome.com/"
+     "src": "https://aiqfome.com/",
+     "ios": 891143703,
+     "ic": "4a5odjMae3AbRhOXlZD4sbc8uhPdl9NIR_nilWgjt4Kc0SNcO2jVhlJeN30djMTfKRmFX3QA8YpP61E8-YJBB1E"
     }
    ],
    "cities": [
@@ -78792,7 +78857,9 @@
        "cat": "delivery",
        "pkg": "com.daki",
        "note": "Supermarkt-Schnelllieferung in etwa 15 Minuten",
-       "src": "https://www.soudaki.com/"
+       "src": "https://www.soudaki.com/",
+       "ios": 1542429806,
+       "ic": "YdjHSkZUTH_-i0YiFSsaRgirI-xZ-DXh7OSDPzpgUxtyk8Na-aeBK5qVckI3qcKANzAhCJXZ5gXpcmeYxebLbg"
       }
      ],
      "ll": [
@@ -80040,7 +80107,9 @@
        "cat": "delivery",
        "pkg": "com.daki",
        "note": "Supermarkt-Schnelllieferung in etwa 15 Minuten",
-       "src": "https://www.soudaki.com/"
+       "src": "https://www.soudaki.com/",
+       "ios": 1542429806,
+       "ic": "YdjHSkZUTH_-i0YiFSsaRgirI-xZ-DXh7OSDPzpgUxtyk8Na-aeBK5qVckI3qcKANzAhCJXZ5gXpcmeYxebLbg"
       }
      ],
      "kunde": [
@@ -86449,7 +86518,9 @@
      "cat": "delivery",
      "pkg": "com.mohamedhadiji.kool",
      "note": "Restaurant-Lieferdienst, gehört zu Yassir",
-     "src": "https://kooldelivery.com"
+     "src": "https://kooldelivery.com",
+     "ios": 1545409489,
+     "ic": "g4MzhYoIfz2-ysT9yYZiw7yMWarp8dLR9xUcs9cxaDKLyOLZtvGLGApZQCkPSqTSWCanCOc2wrG8aOr3o1dclGk"
     }
    ],
    "cities": [
@@ -91320,7 +91391,9 @@
      "cat": "delivery",
      "pkg": "co.com.tiendasya",
      "note": "Getränke und Snacks schnell geliefert (Bavaria)",
-     "src": "https://play.google.com/store/apps/details?id=co.com.tiendasya&hl=en&gl=CO"
+     "src": "https://play.google.com/store/apps/details?id=co.com.tiendasya&hl=en&gl=CO",
+     "ios": 1584860639,
+     "ic": "8joQvQtH_-P5QxKxYPpFABLPvdgmNo5BI6t-HNZjlA8RA5vHQ-BmTv0EPodK0qe_W8HJSeLwSFBB6-LDlZmL"
     }
    ],
    "cities": [
@@ -96906,7 +96979,8 @@
      "note": "Stationsbasiertes Carsharing von Mitsui Fudosan",
      "use": "limited",
      "req": "Mitgliedschaft, japanische Übersetzung des Führerscheins (JAF), Kreditkarte",
-     "src": "https://www.carshares.jp/"
+     "src": "https://www.carshares.jp/",
+     "ic": "xd7BDDIKAOmI829K1IOv0TwCslSrKQMT60JhCpdWC8lizG3ToMy8U38DJwOJBZXrkryUg9c2yLZRape7R4COhw"
     },
     {
      "name": "d Carshare",
@@ -96915,7 +96989,9 @@
      "note": "Docomo Plattform für Carsharing, Mietwagen und Privatautos",
      "use": "limited",
      "req": "d ACCOUNT nötig, Führerscheinprüfung, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.nttdocomo.android.dcarshare"
+     "src": "https://play.google.com/store/apps/details?id=com.nttdocomo.android.dcarshare",
+     "ios": 1245567844,
+     "ic": "T-p3hpsZ49CpEu3vMaYkHb1yAjTW_BnlVBvoYjATDhxX-HpY1B_ZrRHFeWyKU_UPTmT8JeGamY-URWYHZ9icgZ8"
     },
     {
      "name": "TOYOTA SHARE",
@@ -96924,7 +97000,9 @@
      "note": "Carsharing von Toyota an Händlerstationen",
      "use": "limited",
      "req": "Registrierung mit Führerschein, japanische Übersetzung nötig, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=jp.co.toyota.toyotashare2"
+     "src": "https://play.google.com/store/apps/details?id=jp.co.toyota.toyotashare2",
+     "ios": 6444204010,
+     "ic": "eD2nP8fO5EReksQgefEUTCDpjLmQ_TpoEsjjNn9eLXRL1cEgg2gHIWH7tcHZBVDwVB7_POvKHeRwHaHcTG3e"
     },
     {
      "name": "ORIX Carshare",
@@ -96933,7 +97011,9 @@
      "note": "Stationsbasiertes Carsharing von ORIX",
      "use": "limited",
      "req": "Mitgliedschaft, japanische Übersetzung des Führerscheins, Kreditkarte",
-     "src": "https://www.orix-carshare.com/"
+     "src": "https://www.orix-carshare.com/",
+     "ios": 6761590406,
+     "ic": "xviPBy5UQFsBC2RT9UK6uXs-H4e3o9iANaCPWpHRU7sjyRHicSbDiXlb-4y2TUW7aFNBXYig39Ls1oD0NqkmRw"
     },
     {
      "name": "Honda EveryGo",
@@ -96942,7 +97022,9 @@
      "note": "Carsharing mit Honda Fahrzeugen an Stationen",
      "use": "limited",
      "req": "Registrierung mit Führerschein, japanische Übersetzung nötig, Kreditkarte",
-     "src": "https://www.honda.co.jp/everygo/"
+     "src": "https://www.honda.co.jp/everygo/",
+     "ios": 1443989707,
+     "ic": "_0EgpzibdAbkZ4b7_N4PFnm_0JDdZSZPNqk8h9Yr10EaqybNHnQv2hoh3AohKM95gJL-UAtWxL8HL2rMOqmi"
     },
     {
      "name": "Carstay",
@@ -96951,7 +97033,9 @@
      "note": "Campervermietung und Stellplätze für Vanlife",
      "use": "limited",
      "req": "Führerschein mit japanischer Übersetzung, Kreditkarte",
-     "src": "https://carstay.jp/"
+     "src": "https://carstay.jp/",
+     "ios": 1531721547,
+     "ic": "sDNyB_Awop2u9W0GGU6GhycwrY5wMaEQO7y7akLmmUpQrwCNoKJUYEeh2xhL7ZfK7ZuAHgpe6JC7H12J8pvh6Q"
     },
     {
      "name": "Nicopass",
@@ -96960,14 +97044,17 @@
      "note": "Günstige Mietwagen von Niconico Rent a Car",
      "use": "limited",
      "req": "Führerschein mit japanischer Übersetzung, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.r2525.nicopass"
+     "src": "https://play.google.com/store/apps/details?id=com.r2525.nicopass",
+     "ic": "Bt9Ujpfr_Ytf7Rnefk1Fjp49-nnjErUgzNpUSXYIl_juBMe7xIgjEF1ZjuxeEMlxXFbVeAjgUv8lDwOCW4mu"
     },
     {
      "name": "AEON Net Super",
      "cat": "delivery",
      "pkg": "jp.aeonretail.stailer",
      "note": "Lebensmittel von AEON nach Hause liefern",
-     "src": "https://www.aeonnetshop.com/"
+     "src": "https://www.aeonnetshop.com/",
+     "ios": 6764715580,
+     "ic": "F5Ja3ZA3hJKkL-h94gJ5c9mE3yyGN16-hT7KFTngm6zKo3Mhq3uyAoyzXFVl12-9ogYSqcjqrWK1ehk-FMTw"
     },
     {
      "name": "CyclOcity Toyama",
@@ -99126,7 +99213,9 @@
      "note": "Carsharing minuten oder tageweise, landesweit",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://www.sharingo.com/"
+     "src": "https://www.sharingo.com/",
+     "ios": 6458207926,
+     "ic": "eTPcSLUPEysJiPvDgTj6jkcNsPISGIwAkss-22JxyUZPl87lcg-w5UC38OCR3gkC2ZtyHa2S-Ail7BxFjBwifQ"
     },
     {
      "name": "Rent Go",
@@ -99135,7 +99224,9 @@
      "note": "Türkische Autovermietung mit App Buchung",
      "use": "limited",
      "req": "Führerschein, Ausweis und Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.rentgoreservation"
+     "src": "https://play.google.com/store/apps/details?id=com.rentgoreservation",
+     "ios": 1522228529,
+     "ic": "pEEm2WDr3zBf5EaCZUCqntrPOP7qO_ZX0-ZTnuZTvvwsl61D_EH6MxL2WrrKBLs2j7uJb9qUfCj-QqRqPBhz_A"
     }
    ],
    "cities": [
@@ -101962,7 +102053,8 @@
      "note": "Mietwagen algerischer Agenturen per App buchen",
      "use": "limited",
      "req": "Führerschein und Ausweis, Kaution",
-     "src": "https://www.algeriacarental.com"
+     "src": "https://www.algeriacarental.com",
+     "ic": "rJk_IqOunF4z7QVG6bYD9w-VEJihYredvHc1B0oaXaet2qTcFz_4PzRg2XTHMvr1bxEnn7-7iEjY8pGa4VoX6rA"
     },
     {
      "name": "Nayda",
@@ -101971,7 +102063,9 @@
      "note": "Mietwagen in ganz Algerien per App reservieren",
      "use": "limited",
      "req": "Führerschein und Ausweis, Kaution",
-     "src": "https://nayda.app/"
+     "src": "https://nayda.app/",
+     "ios": 6736912556,
+     "ic": "In0_VYO_4mpD3mleIxitMNuY7vJHDZfsn8TqoGlS-SKukXPMt5HrKeFGJC_XcAmNuQK7CRJl6KwHX1toLS8I2c8"
     }
    ],
    "cities": [
@@ -103906,7 +104000,9 @@
      "cat": "delivery",
      "pkg": "com.jared.groceriestogoaruba",
      "note": "Lebensmittel per App bestellen, Lieferung nach Hause",
-     "src": "https://groceriestogoaruba.com"
+     "src": "https://groceriestogoaruba.com",
+     "ios": 6737541943,
+     "ic": "FdmQOlo9g8CHE2Q5cjevI3QzEUw7x7cFTDO_-zXEoVVM-8MzgsvtJFufzV_WMq9uOXpnEtlgIpYuKQTKfyPy"
     }
    ],
    "cities": [
@@ -110153,7 +110249,9 @@
        "cat": "delivery",
        "pkg": "id.allofresh.ecommerce",
        "note": "Lebensmittel in etwa 30 Minuten, Großraum Jakarta",
-       "src": "https://play.google.com/store/apps/details?id=id.allofresh.ecommerce"
+       "src": "https://play.google.com/store/apps/details?id=id.allofresh.ecommerce",
+       "ios": 1610121515,
+       "ic": "Y24TMNu-FFGfYX0VrbWzC5wIuPaoxRlVXDj6ifjHZhTBycu9h3DUOWlIqWdkgCRctjBI_asG5wNQV_KmM0BVHQ"
       }
      ],
      "ll": [
@@ -111610,7 +111708,8 @@
      "note": "Essenslieferung der Shinhan Bank mit niedrigen Gebühren",
      "use": "limited",
      "req": "Koreanische Handynummer zur Verifizierung nötig",
-     "src": "https://www.ddangyo.com/"
+     "src": "https://www.ddangyo.com/",
+     "ic": "IZqyzfpuzP8HjPdGDSQm0Yjm_1JxeOLlH5RRKRS7D04qAkgzQaQaNML--Ewxk_WGqht1HdiEfFFVSAFHENvT"
     },
     {
      "name": "Lotte Mart ZETTA",
@@ -111619,7 +111718,9 @@
      "note": "Frische Lebensmittel von Lotte Mart online bestellen",
      "use": "limited",
      "req": "Koreanische Handynummer und Lieferadresse nötig",
-     "src": "https://lottemartzetta.com/"
+     "src": "https://lottemartzetta.com/",
+     "ios": 6447296984,
+     "ic": "bXh44q7VSyyCTN3ostFH21gLWrAAJj1GFskoDPEwbaNWFCtaIFVCw6rf-hFCZIM26zKjalOUiOkCT4KzFg1PHIo"
     },
     {
      "name": "Turucar",
@@ -111628,7 +111729,8 @@
      "note": "Carsharing und Mietwagen von Peoplecar",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, koreanische Handynummer, Kreditkarte",
-     "src": "https://www.peoplecar.co.kr/"
+     "src": "https://www.peoplecar.co.kr/",
+     "ic": "QlAvVCM0BdCKS3R4QIDhrQfNwkPwegR_aGO5AMnt-tr8OJBOjsXENb_ri8rGnOoXosdOlUzS2FVmedBpFa_j"
     },
     {
      "name": "SK Rent a Car",
@@ -111637,7 +111739,9 @@
      "note": "Mietwagen von SK Rent a Car, auch auf Jeju",
      "use": "limited",
      "req": "Internationaler Führerschein, Reisepass, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.skn.skrent"
+     "src": "https://play.google.com/store/apps/details?id=com.skn.skrent",
+     "ios": 1255340698,
+     "ic": "A3fHHv8Og3edDBiAzIlyUsP1fbjRJn3PmQV8cGC8nIvFwKQVKXs7S_GPsf87WeI1XpycSe5yo4cBmDHQ8ujgKw"
     },
     {
      "name": "Carmore",
@@ -111646,7 +111750,9 @@
      "note": "Preisvergleich für Mietwagen in Korea und Jeju",
      "use": "limited",
      "req": "Internationaler Führerschein, Kreditkarte",
-     "src": "https://carmore.kr/home/"
+     "src": "https://carmore.kr/home/",
+     "ios": 1217310212,
+     "ic": "v_2_v6U92ZOJZUOPWCZMSt_bzSeObQmlW8svsycB5I8AbcYksroIKFkXZlOpLM4AHgdyjb0Njku-5VjLmZ2q"
     },
     {
      "name": "Camgoing",
@@ -111655,7 +111761,8 @@
      "note": "Wohnmobile und Campervans vergleichen und mieten",
      "use": "limited",
      "req": "Internationaler Führerschein, koreanische Handynummer",
-     "src": "https://www.camgoing.com/"
+     "src": "https://www.camgoing.com/",
+     "ic": "guORxrhAA1yoRg3G0gEzcaRwEErzP_xKTxU6Ny6ozpp4QWZfafcUdg-nhBXTAiIC1o5Tq_IXVBrw5627j75ifw"
     }
    ],
    "cities": [
@@ -111974,7 +112081,8 @@
        "note": "Mietwagen auf Jeju vergleichen und buchen",
        "use": "limited",
        "req": "Internationaler Führerschein, Kreditkarte",
-       "src": "https://www.jejupass.com/"
+       "src": "https://www.jejupass.com/",
+       "ic": "slJch7_VJf1rkOcbj_cep3FxxUxhaTYbPtMwfoZbC77ZT92UrOoQFV1kstv8S5-caHp8HMJgnCUqmXUl7sbF2A"
       }
      ],
      "ll": [
@@ -112627,7 +112735,8 @@
      "req": "Ob ausländische Nummer und Karte gehen, ist nicht bestätigt",
      "src": "https://play.google.com/store/apps/details?id=th.in.robinhood",
      "ios": 1526791835,
-     "pkg": "th.in.robinhood"
+     "pkg": "th.in.robinhood",
+     "ic": "K23LFZB5epR_baC13DBLyYKzgt-CyTFJOA5vOrKaEG1idG-IGzPrkQn_pDOqd75WNQXIDES3hJt3f7OrkCjNLjI"
     },
     {
      "name": "TAGTHAi",
@@ -114212,7 +114321,9 @@
      "cat": "delivery",
      "pkg": "com.bachhoaxanh",
      "note": "Supermarktkette liefert Lebensmittel nach Hause",
-     "src": "https://play.google.com/store/apps/details?id=com.bachhoaxanh"
+     "src": "https://play.google.com/store/apps/details?id=com.bachhoaxanh",
+     "ios": 1207511445,
+     "ic": "KJpUVnzunDn6xaNlrby_HlI4AH3xOR7GF-2Ta2prADTgkqDa8LSyp6HUEl0T97zEq6ZQcLmRKJECUWAKnqfy8Ps"
     }
    ],
    "cities": [
@@ -120359,7 +120470,9 @@
      "cat": "delivery",
      "pkg": "com.nafuu.nafuu",
      "note": "Essenslieferung von Restaurants",
-     "src": "https://www.nafuudelivery.com/"
+     "src": "https://www.nafuudelivery.com/",
+     "ios": 6781988366,
+     "ic": "6Quqb7JJ09Ot2aRSzUUgjCNsMxhq7TsSdd4s2vow8LaVX7j7LXKz3M6WWds7C_8cnU43FQrgVUlMI6txB4Gy9ts"
     }
    ],
    "cities": [
@@ -121361,7 +121474,9 @@
        "cat": "delivery",
        "note": "Essen und Supermarkt-Lieferung, früher Yango Deli",
        "src": "https://play.google.com/store/apps/details?id=com.yango.eats",
-       "pkg": "com.yango.eats"
+       "pkg": "com.yango.eats",
+       "ios": 6444406396,
+       "ic": "0eQdbsb3PgdmRtVgz2LH0sI_vkaf8LmD3ODdDXRfs2YxIvjre5mf5eHtdFsMAwwzEwFN8SjO1ma07iYr7QFWCQ"
       },
       {
        "name": "SOTRA Mobile",
@@ -125631,7 +125746,8 @@
      "pkg": "com.weather.mjweather",
      "note": "Internationale Version der Wetter-App von Moji",
      "url": "https://sj.qq.com/appdetail/com.moji.mjweather",
-     "src": "https://play.google.com/store/apps/details?id=com.weather.mjweather&hl=en&gl=CN"
+     "src": "https://play.google.com/store/apps/details?id=com.weather.mjweather&hl=en&gl=CN",
+     "ic": "cXJynvtjUC_-elaG0E_9mVkC9DyaMXlBk1-mGk4_eQ2iWv3pxfBfVljqKEGKbdfpikPLkalRWeWx49qmxVYWvQ"
     },
     {
      "name": "Tencent Maps (腾讯地图)",
@@ -126140,7 +126256,8 @@
        "pkg": "com.tengyun.intl.yyn",
        "note": "Reise-App für Yunnan, Version für ausländische Gäste",
        "url": "https://sj.qq.com/appdetail/com.tengyun.yyn",
-       "src": "https://play.google.com/store/apps/details?id=com.tengyun.intl.yyn&hl=en&gl=CN"
+       "src": "https://play.google.com/store/apps/details?id=com.tengyun.intl.yyn&hl=en&gl=CN",
+       "ic": "tt4M6xfEf1CYx45S19ki6zx7Kq_qcwwA5zYVnlMoCiiXhX01xPxqFvmfFpGch6yzScgNy0JQhHK2E4kdhO7gKw"
       }
      ],
      "ll": [
@@ -127436,7 +127553,9 @@
      "cat": "delivery",
      "pkg": "com.rtahk.wellcome",
      "note": "Supermarktkette Wellcome mit Onlineshop und Lieferung",
-     "src": "https://www.wellcome.com.hk/"
+     "src": "https://www.wellcome.com.hk/",
+     "ios": 6473398628,
+     "ic": "bnJBoRoX8WdVBmy_6PPD4hrT2qsgopvlKKf6IJfk5N9zPes71jekdVZ44dVpmk1mPDBG6u8jDGb2N5eWe2w"
     },
     {
      "name": "GoSwap",
@@ -127445,7 +127564,9 @@
      "note": "Selbstbedienungs Carsharing in Hongkong",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, Kreditkarte; Touristen brauchen IDP",
-     "src": "https://play.google.com/store/apps/details?id=com.wasphk.client"
+     "src": "https://play.google.com/store/apps/details?id=com.wasphk.client",
+     "ios": 1556833574,
+     "ic": "4pOBgSZ2wPMlk-OJsibl_nO2HI81lwITFSNmTs7W_E_72HYVxQYQ7el5RHtZqKii72AyQQ6wWwobfPRl44a-tQ"
     }
    ],
    "cities": [
@@ -129796,7 +129917,9 @@
      "cat": "delivery",
      "pkg": "com.waltermart.android.google.consumer",
      "note": "Supermarktkette WalterMart mit Lieferung nach Hause",
-     "src": "https://play.google.com/store/apps/details?id=com.waltermart.android.google.consumer"
+     "src": "https://play.google.com/store/apps/details?id=com.waltermart.android.google.consumer",
+     "ios": 1401507402,
+     "ic": "VHvE2BuLSZkgMSaykg67pLWhURcbDZ4hTUAfsKm64NT20xQNjbCQb_6UvgvtcimdyP7jsWIGGCdG8DJL9UMNHQ"
     }
    ],
    "cities": [
@@ -130214,7 +130337,9 @@
        "cat": "delivery",
        "pkg": "com.sarisuki.cl.app",
        "note": "Günstige Lebensmittel mit Lieferung im Raum Manila",
-       "src": "https://play.google.com/store/apps/details?id=com.sarisuki.cl.app"
+       "src": "https://play.google.com/store/apps/details?id=com.sarisuki.cl.app",
+       "ios": 1600374121,
+       "ic": "pcsb/AEecphbsurDnjZqUEf0YqAlvRlzNkXtzOAM4bP202qj9vWA7MaB2AggqFn1s2RV1Jo4cUpAL1CpOiNWUkE4pHMBX8ZY6Sy11cnEd"
       }
      ],
      "ll": [
@@ -132826,7 +132951,9 @@
      "cat": "delivery",
      "pkg": "com.om.customerflashgroceryapp",
      "note": "Melcom Lieferdienst für Lebensmittel und Alltagsbedarf",
-     "src": "https://play.google.com/store/apps/details?id=com.om.customerflashgroceryapp"
+     "src": "https://play.google.com/store/apps/details?id=com.om.customerflashgroceryapp",
+     "ios": 6754530732,
+     "ic": "mG7HtSefsAiYQqBJvjNoI9Ys8cjcz0yOJ76EhHfBT00AEKy3NwKYOdDZOpHndVc3IyYjNPUPrc1-tT14xoDIHYU"
     }
    ],
    "cities": [
@@ -138920,28 +139047,34 @@
      "note": "Schnelllieferung von Lebensmitteln in Minuten",
      "use": "limited",
      "req": "Login wie bei Swiggy per indischer Handynummer",
-     "src": "https://play.google.com/store/apps/details?id=in.swiggy.android.instamart"
+     "src": "https://play.google.com/store/apps/details?id=in.swiggy.android.instamart",
+     "ios": 6738619733,
+     "ic": "eVvxzc9zxEIWRCnEkJjRsCdVK5oEWINHrmCz8uNBrSi_gLwHK2J94-gqM3LMhnyg7ogq_iV52z3zzzuselZx5Zc"
     },
     {
      "name": "Flipkart Minutes",
      "cat": "delivery",
      "pkg": "com.flipkart.minutes.android",
      "note": "Schnelllieferung von Flipkart in Großstädten",
-     "src": "https://www.flipkart.com/flipkart-minutes-store"
+     "src": "https://www.flipkart.com/flipkart-minutes-store",
+     "ios": 742044692,
+     "ic": "R3I20U35RoiHXgyq2wZ5we4WvO71CmOudUaWZD1mwnll62daf_h6jLz88vRjfKD6a7untlL-iKbL-6YTY4M3gA"
     },
     {
      "name": "magicpin",
      "cat": "delivery",
      "pkg": "com.magicpin.local",
      "note": "Essenslieferung und Rabatte bei lokalen Läden",
-     "src": "https://www.magicpin.in/"
+     "src": "https://www.magicpin.in/",
+     "ic": "ssNRuZ7bCuuYoxh0dU0iZ-7dtbGv6Zt7MIpZWeXNvfVSNQrwKApa9V_C2sDPeKSB1rywQC8GdwhaAS7QiNIpMg"
     },
     {
      "name": "Ownly by Rapido",
      "cat": "delivery",
      "pkg": "com.ownly.customer",
      "note": "Günstige Essenslieferung von Rapido",
-     "src": "https://play.google.com/store/apps/details?id=com.ownly.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.ownly.customer",
+     "ic": "NiY8pMN3pr_gtKHXrYFee7NHJyXwclagpd_U3EAHC9bJnmTBDBCoj1X3MI9JPoBpoi1KzeMrRwWMyob-HJCEmA"
     },
     {
      "name": "IndusGo",
@@ -138950,7 +139083,9 @@
      "note": "Mietwagen zum Selbstfahren, v. a. Kerala und Süden",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung, Kaution",
-     "src": "https://www.indusgo.in/"
+     "src": "https://www.indusgo.in/",
+     "ios": 6443622487,
+     "ic": "pRDo_rsxDkzCQEVHQiTmVm8-keFGo39qz0d2dlzhamLwL-UcuP5Dn7Cj1e7zTKNImTLHdIDKCBlB5SokSHYPzQ"
     }
    ],
    "cities": [
@@ -139885,7 +140020,9 @@
        "note": "Autos zum Selbstfahren in Hyderabad",
        "use": "limited",
        "req": "Führerschein- und Ausweisprüfung in der App",
-       "src": "https://www.longdrivecars.com/"
+       "src": "https://www.longdrivecars.com/",
+       "ios": 6466695391,
+       "ic": "ZY78IJ_ri_veaZYGL4YNBrlb8GjuejC87atBZeHWO49ZIvB-k4JwU_UWKadk1tsxr5Wje5Nch-S4eHHZSZMq"
       }
      ],
      "ll": [
@@ -142367,7 +142504,9 @@
      "use": "limited",
      "req": "Pass und Internationaler Führerschein nötig",
      "src": "https://www.irentcar.com.tw/en/rental-notice.html",
-     "pkg": "com.cht.easyrent.irent"
+     "pkg": "com.cht.easyrent.irent",
+     "ios": 860552248,
+     "ic": "QvyIIw19GLJa7bPIn3hvALmY5BmKDhDJX_GeAFSYd2fqG49bCvFzjPgrG5uI1rRUiYs8oittTRAB4zNgP_IFsQ"
     },
     {
      "name": "Car Plus GoSmart",
@@ -142376,7 +142515,8 @@
      "use": "no",
      "req": "Nur für taiwanische Staatsbürger mit lokalem Führerschein",
      "src": "https://www.carplus.com.tw/",
-     "pkg": "com.carplus.goSmart"
+     "pkg": "com.carplus.goSmart",
+     "ic": "fd-MQzM2lBm8JERH91E2fHAaJUktSVDTBB95iWp94Qebesq7hgQU1WiECimyhgKfAJN2zopZHoQXBlOrls9Rp3o"
     },
     {
      "name": "WeMo Scooter",
@@ -143081,7 +143221,9 @@
      "cat": "delivery",
      "pkg": "com.kollway.foodomo.user",
      "note": "Essens und Lebensmittellieferung der Uni President Gruppe",
-     "src": "https://www.foodomo.com/"
+     "src": "https://www.foodomo.com/",
+     "ios": 1106718932,
+     "ic": "ryE1Q6sEjhhzevMi984HRtOIKShVTOFPHOvW1u7eBaBmSU50g_JMVyarIyJGYxwKjg5ZBvDGReA8Of2i82-0VA"
     },
     {
      "name": "yamicar",
@@ -143090,7 +143232,9 @@
      "note": "Mietwagen von Huifeng Xiexin per App buchen",
      "use": "limited",
      "req": "Internationaler Führerschein mit Reisepass, Kreditkarte",
-     "src": "https://play.google.com/store/apps/details?id=xie.xin.com.app"
+     "src": "https://play.google.com/store/apps/details?id=xie.xin.com.app",
+     "ios": 1666147132,
+     "ic": "DvfzYKI6wTBUerunj1SVPNe4ejiY76K0ntppJxmaZIVUn6YcThrb-pg0UOm8ebQ_GJmXkGmqKKfVFMS0zkNUzg"
     }
    ],
    "cities": [
@@ -147907,7 +148051,8 @@
      "note": "Essen und Lebensmittel auf Abruf geliefert",
      "src": "https://www.presto.app",
      "ios": 1541482521,
-     "pkg": "com.prestoeat"
+     "pkg": "com.prestoeat",
+     "ic": "JTrjXBfM7U1BJSVK7a9wSWjeeWrfoBuHn1spsPJcrStlVOM6gVl2fhH0T4h5sZrDHzcnmANPfxMVSVHXUvBiL1A"
     },
     {
      "name": "Hafelati",
@@ -149148,7 +149293,9 @@
        "cat": "delivery",
        "pkg": "com.cityfood_mali.customer",
        "note": "Essen und Einkäufe per Express in Bamako",
-       "src": "https://www.cityfoodmali.com/fr/"
+       "src": "https://www.cityfoodmali.com/fr/",
+       "ios": 1571474054,
+       "ic": "S2zZeam5wCnmHMMgHNRxbBEOXie5nBr1PBbEE-34zOpvj905cKrJglRbePmorarkvf1T5wpjForNsoVZ9j8ubQ"
       }
      ],
      "ll": [
@@ -154625,14 +154772,17 @@
      "cat": "delivery",
      "pkg": "com.superup.ramilevy",
      "note": "Günstige Supermarktkette mit Onlinebestellung und Lieferung",
-     "src": "https://play.google.com/store/apps/details?id=com.superup.ramilevy"
+     "src": "https://play.google.com/store/apps/details?id=com.superup.ramilevy",
+     "ic": "h_s3DweNcJhunyi5XyA4E9get-ABYKz4fmT3bRctz5CKcwjCtmV24fjcH4qMp-URi2UWm25L4u6oFPyUIrRX"
     },
     {
      "name": "Just Eat Israel",
      "cat": "delivery",
      "pkg": "com.tenbis.justeat",
      "note": "Essenslieferung von 10bis unter der Marke Just Eat",
-     "src": "https://www.just-eat.co.il/"
+     "src": "https://www.just-eat.co.il/",
+     "ios": 6755711320,
+     "ic": "u09vuKrgdRClX9xReAm9XPoxMD667_rJ9JVP7ntIZ-u6jQwxZiuGqOPM5G33bmDHKi0igokFZHGWtP6jdd65SJw"
     },
     {
      "name": "City Car",
@@ -154641,7 +154791,8 @@
      "note": "Carsharing per App in Israel",
      "use": "limited",
      "req": "Führerscheinprüfung in der App, Kreditkarte",
-     "src": "https://www.citycar.co.il/"
+     "src": "https://www.citycar.co.il/",
+     "ic": "V1OmkQzxzFzdBZw9QySVDicsNZq4tE-rmNMFNHd0xWK73l3rfETtAPnPKOfboRWGUt9BPs_yuDCagOpkO_ZzjWo"
     }
    ],
    "cities": [
@@ -158932,7 +159083,12 @@
        "use": "limited",
        "req": "Nur Kartenzahlung in der App, Anmeldung ohne lokale Nummer unklar",
        "src": "https://play.google.com/store/apps/details?id=na.com.green.tap_a_meal_android",
-       "pkg": "na.com.green.tap_a_meal_android"
+       "pkg": "na.com.green.tap_a_meal_android",
+       "ios": 1503916684,
+       "ic": "2mQJcSu2h_Je4k0U_rZb--hUr2aA4gQfY0HLlFLKJzQgZotDIlthC_gQyQmFLnDeUBZvFmdvzvI3YgdZO4Rg",
+       "an": [
+        "FR"
+       ]
       },
       {
        "name": "City of Windhoek",
@@ -164758,7 +164914,9 @@
      "cat": "delivery",
      "pkg": "com.hellofood.customer",
      "note": "Lieferung von Burger King, Little Caesars, Popeyes",
-     "src": "https://play.google.com/store/apps/details?id=com.hellofood.customer"
+     "src": "https://play.google.com/store/apps/details?id=com.hellofood.customer",
+     "ios": 1503325759,
+     "ic": "apX6MozZGVSY9QRMwU7wFX-4I9kKSJ2JJRSNKJyn3iwxIN6rs7x2FLLSNnFMyrlxXTi892Ftt1X8yITVB6SFxA"
     }
    ],
    "cities": [
@@ -165086,7 +165244,8 @@
      "req": "Startete Ende 2025 nur auf Virgin Gorda",
      "src": "https://play.google.com/store/apps/details?id=com.dashmebvi",
      "ios": 6746421155,
-     "pkg": "com.dashmebvi"
+     "pkg": "com.dashmebvi",
+     "ic": "cjp1y1b8PPW8LKvTpeXaT3TXz0Dyl_4ttN2GQeTZTAOEZ3lg8u8IBCQrbR0KLAbAt0dRpGg4c_mXeKNZ2M6Mww"
     },
     {
      "name": "Avis",
@@ -167157,7 +167316,8 @@
        "cat": "delivery",
        "pkg": "com.sezamo.app",
        "note": "Online-Supermarkt mit Lieferung im Zeitfenster",
-       "src": "https://www.sezamo.ro"
+       "src": "https://www.sezamo.ro",
+       "ic": "30_W26lKxkUlYoC6BIoJhQztxvkSTimyBmEdzGGq3kVqTpIH7dxwgnuPYrAnhxl906kR5v5hIQKkVzVxEBWiFw"
       }
      ],
      "ll": [
@@ -171157,7 +171317,9 @@
        "note": "App des größten Mobilfunkanbieters in Abchasien",
        "use": "limited",
        "req": "Nur mit SIM-Karte von Aquafon",
-       "src": "https://www.aquafon.com"
+       "src": "https://www.aquafon.com",
+       "ios": 1470736272,
+       "ic": "G6N9aWr9wIo-AN7VcRZQLntafHK6FLJzboGCCkVvD74qyAHboex4RuU50XBdvnqPvEo2WeTLH34g9yrhRMemQw"
       },
       {
        "name": "A-Mobile",
@@ -171166,7 +171328,8 @@
        "note": "Konto und Zahlungen beim Mobilfunker A-Mobile",
        "use": "limited",
        "req": "Nur mit SIM-Karte von A-Mobile",
-       "src": "https://en.wikipedia.org/wiki/A-Mobile"
+       "src": "https://en.wikipedia.org/wiki/A-Mobile",
+       "ic": "huVcquLwoyAUOfvylDXSn5GrpYjfENW6NntPHaTrsY_u_GZ5ksfrWlpsGIbsRinrOBYxfw3_rHXzg0_WnPvzeg"
       }
      ],
      "kunde": [
@@ -173827,7 +173990,9 @@
      "cat": "delivery",
      "note": "Essen und Supermarkt-Lieferung, früher Yango Deli",
      "src": "https://play.google.com/store/apps/details?id=com.yango.eats",
-     "pkg": "com.yango.eats"
+     "pkg": "com.yango.eats",
+     "ios": 6444406396,
+     "ic": "0eQdbsb3PgdmRtVgz2LH0sI_vkaf8LmD3ODdDXRfs2YxIvjre5mf5eHtdFsMAwwzEwFN8SjO1ma07iYr7QFWCQ"
     },
     {
      "name": "Dakar Dem Dikk",
@@ -174039,7 +174204,9 @@
      "note": "Autos von Privatleuten mieten (Peer to Peer)",
      "use": "limited",
      "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
-     "src": "https://zotocar.com"
+     "src": "https://zotocar.com",
+     "ios": 6766501893,
+     "ic": "q-W0NeuUVYYRFRugZ5ZCiCzklYx9Yf6C9I4cnwAkIFy9gHPbx2ZM-5ukxzgRqURTKopcGNH5yeE0_2cJh7wG"
     }
    ],
    "cities": [
@@ -181370,7 +181537,9 @@
      "cat": "delivery",
      "pkg": "ua.fora.android",
      "note": "Supermarktkette Fora mit Lieferdienst",
-     "src": "https://play.google.com/store/apps/details?id=ua.fora.android"
+     "src": "https://play.google.com/store/apps/details?id=ua.fora.android",
+     "ios": 1460809674,
+     "ic": "Boqfv5Xz9Owy14YAMT3CiRHfF4820vM_bSVyffv_kiYFJxxnyfm57-62EzpMvnZJUZL3vXMZt6Xw-0Rroi50W7Q"
     }
    ],
    "cities": [
@@ -184159,7 +184328,9 @@
        "note": "Essen bestellen im Norden, Menüs auch auf Englisch",
        "use": "limited",
        "req": "Registrierung mit Telefonnummer",
-       "src": "https://apps.apple.com/us/app/feed-me-cyprus/id1273734194"
+       "src": "https://apps.apple.com/us/app/feed-me-cyprus/id1273734194",
+       "ios": 1273734194,
+       "ic": "Wx_L4W00Ex3R-E1R9rloAnRRDZtYXpo80f__rkkxxvsQ5gw-y74bLE-_FO_tuR9_xOZgiOI8Axt9gDFsUTG_hg"
       },
       {
        "name": "Turkcell North Cyprus",
@@ -184168,7 +184339,8 @@
        "note": "Prepaid und Tarife von Kuzey Kıbrıs Turkcell verwalten",
        "use": "limited",
        "req": "Nur mit SIM-Karte von Turkcell Nordzypern",
-       "src": "https://play.google.com/store/apps/details?id=com.kktcell.onlineservices2"
+       "src": "https://play.google.com/store/apps/details?id=com.kktcell.onlineservices2",
+       "ic": "6THjprOy2ORBvQmOpyC61Y55koDjZVyQ6d1qQ2ox6CQmg-FaBiFiUr47disyvKYwplI2J7g6q-r1mLafRUhbvw"
       },
       {
        "name": "My Vodafone (TRNC)",
@@ -184177,7 +184349,8 @@
        "note": "Konto beim Mobilfunker Vodafone Telsim im Norden",
        "use": "limited",
        "req": "Nur mit SIM-Karte von Vodafone Telsim",
-       "src": "https://play.google.com/store/apps/details?id=com.kktctelsim.myvodafone"
+       "src": "https://play.google.com/store/apps/details?id=com.kktctelsim.myvodafone",
+       "ic": "Bt8WIXg1bwSE9qDQGwWng_2chwYMp3y0c6G9xuu0EZw4r-VHi5sxzvVPQJXfRTiELZLq8HFecPsPbJbqV_au"
       }
      ],
      "kunde": [
@@ -186061,7 +186234,8 @@
        "cat": "delivery",
        "pkg": "com.ramaas.gaarsii",
        "note": "Essenslieferung von Restaurants in Somalia",
-       "src": "https://play.google.com/store/apps/details?id=com.ramaas.gaarsii"
+       "src": "https://play.google.com/store/apps/details?id=com.ramaas.gaarsii",
+       "ic": "ZyGyrhQ5KeriL3B8V0-Uc3EX5Zia2o4tliN1fRM3UBzo3mt_XzgLNJkWjjDGmWnnbdR9xbzuzx6PCSdaTKFT"
       }
      ],
      "ll": [
@@ -186148,7 +186322,8 @@
        "note": "Guthaben, Rechnungen und Dienste von Telesom",
        "use": "limited",
        "req": "Nur mit SIM-Karte von Telesom",
-       "src": "https://telesom.com"
+       "src": "https://telesom.com",
+       "ic": "zdhT96LlYCHogyDaM-gjOjEsYx4otkk75ya8zeGfqeYbkS6XpHMiGK7-xqkom7rQbt1x8eMfOqadg0LTLL-Hsuo"
       }
      ],
      "kunde": [
@@ -187753,7 +187928,8 @@
      "req": "Ab 19 Jahren, über 1 Jahr Fahrpraxis, Bankkarte verknüpfen",
      "src": "https://play.google.com/store/apps/details?id=by.drivetime.app",
      "ios": 1231153647,
-     "pkg": "by.drivetime.app"
+     "pkg": "by.drivetime.app",
+     "ic": "PRkUwB1AyKlYAez2TMmjlf8nF6SnjlBExwjHEClOY9XNN1ocuN76RhhRG_N1NBbOmcUs0ogrOHaqIPxcRzXjWw"
     },
     {
      "name": "Delivio",
@@ -187761,7 +187937,8 @@
      "note": "Lieferung von Essen und Lebensmitteln",
      "src": "https://play.google.com/store/apps/details?id=im.ringl.delivio.food",
      "ios": 1496620849,
-     "pkg": "im.ringl.delivio.food"
+     "pkg": "im.ringl.delivio.food",
+     "ic": "sTkU56qh6JgiBby0apQc7sZutcGj2bPY_Zh2-ocilswDKyOAS3duBpE0rhyE11CDaRfe42E8picAhrzMbdta"
     },
     {
      "name": "M-Belarusbank",
@@ -188983,7 +189160,8 @@
        "note": "Essen bestellen in Gibraltar",
        "src": "https://play.google.com/store/apps/details?id=gi.nomnomsapp",
        "ios": 1458498775,
-       "pkg": "gi.nomnomsapp"
+       "pkg": "gi.nomnomsapp",
+       "ic": "Lv_JTzZubsOYwLiddBYmM3tFAJrojKoYgimDLozl48nXE8d7cdiLcvKYPSaSe0gIY8dvSb0B3UzN9ZRJ2li-LA"
       },
       {
        "name": "Gibraltar Upper Rock Paths",
@@ -192548,7 +192726,9 @@
        "cat": "delivery",
        "pkg": "com.yango.eats",
        "note": "Essen und Supermarkt-Lieferung, früher Yango Deli",
-       "src": "https://play.google.com/store/apps/details?id=com.yango.eats"
+       "src": "https://play.google.com/store/apps/details?id=com.yango.eats",
+       "ios": 6444406396,
+       "ic": "0eQdbsb3PgdmRtVgz2LH0sI_vkaf8LmD3ODdDXRfs2YxIvjre5mf5eHtdFsMAwwzEwFN8SjO1ma07iYr7QFWCQ"
       }
      ],
      "ll": [
@@ -195068,7 +195248,8 @@
        "req": "Registrierung und Führerscheinprüfung nötig",
        "src": "https://play.google.com/store/apps/details?id=com.ibiola.sponti",
        "ios": 1338748932,
-       "pkg": "com.ibiola.sponti"
+       "pkg": "com.ibiola.sponti",
+       "ic": "e8S9y7nbSQd8Bh4dfRB8q6u4YvF5wsjL0wln0qx6t0p40ceFANadO6At0c5wSKToDi7Hs7GEQBBPE-U0cAeQ"
       },
       {
        "name": "Parkingpay",
@@ -196488,7 +196669,8 @@
      "req": "Konto mit Führerschein und Ausweis nötig",
      "src": "https://play.google.com/store/apps/details?id=com.vulog.carshare.ff.mobee.prod",
      "ios": 1524291651,
-     "pkg": "com.vulog.carshare.ff.mobee.prod"
+     "pkg": "com.vulog.carshare.ff.mobee.prod",
+     "ic": "z00P-yk-j2roQk1zvuJy-e3fgdg_ccAaMhzkCP0gheSKfSml7JDR11bJFynKr_jLqnMh10tv9cy0Hd0vuz-T"
     },
     {
      "name": "EatIn Monaco",
@@ -197944,7 +198126,9 @@
      "note": "Lebensmittel-Schnelllieferung von Ozon",
      "use": "limited",
      "req": "Ausländische Visa/Mastercard funktionieren in Russland nicht, russische Karte nötig",
-     "src": "https://play.google.com/store/apps/details?id=ru.ozon.fresh"
+     "src": "https://play.google.com/store/apps/details?id=ru.ozon.fresh",
+     "ios": 6745182892,
+     "ic": "cPjtqzGG9tBeJG5neIe31i2IMogXthgvFm7aLeBDW7AZk99FKr8U33yyp3Kx1vnDKTeKWWCHwS7F6woTinu8"
     }
    ],
    "cities": [
@@ -205481,7 +205665,8 @@
      "cat": "flights",
      "pkg": "com.paa.mobileapp",
      "note": "Fluginfos und Flughafen-News der Flughafenbehörde PAA",
-     "src": "https://play.google.com/store/apps/details?id=com.paa.mobileapp&hl=en&gl=PK"
+     "src": "https://play.google.com/store/apps/details?id=com.paa.mobileapp&hl=en&gl=PK",
+     "ic": "KTc9CvkgsXQzQGiaGDZhSCBY7EdJJiCcAv7_khHdQw6O-H6IeTxCBJjqVCfkabOyJqDzHsHFq1bWneFAmBXb"
     },
     {
      "name": "Daraz",
@@ -205532,7 +205717,9 @@
      "note": "Mietwagen mit oder ohne Fahrer per App",
      "use": "limited",
      "req": "Ausweis und Führerschein, Buchung über lokale Vermieter",
-     "src": "https://play.google.com/store/apps/details?id=com.roboart.getgaari"
+     "src": "https://play.google.com/store/apps/details?id=com.roboart.getgaari",
+     "ios": 1563673978,
+     "ic": "dStYOR712mTsJovzgFlqN7tgi4hgrhvC8ih7x9G26DIC3CiAFhdc_WgsxxNyy8KVe4590cxuZ1BC445q7ZNc"
     }
    ],
    "cities": [
@@ -205698,7 +205885,8 @@
        "cat": "delivery",
        "pkg": "com.localpk.android",
        "note": "Günstige Lebensmittel, Gratislieferung in Karachi",
-       "src": "https://play.google.com/store/apps/details?id=com.localpk.android"
+       "src": "https://play.google.com/store/apps/details?id=com.localpk.android",
+       "ic": "GN5_VJfbdAoOKO49CD1EgcLe_P_mfhG7oOFgZ3CpAIShSYTy8aSHWvBI3i0k3qRPcl6aI2mkdPE6jXcWShBI"
       }
      ],
      "ll": [
@@ -209483,7 +209671,9 @@
        "note": "Essens und Einkaufslieferung in Sanaa",
        "use": "limited",
        "req": "Jemenitische Handynummer und lokale Zahlung",
-       "src": "https://play.google.com/store/apps/details?id=com.adunit.ecommerce.tasaheel"
+       "src": "https://play.google.com/store/apps/details?id=com.adunit.ecommerce.tasaheel",
+       "ios": 1575133742,
+       "ic": "Uz09mMWKuCQsoTqN6tz-2vehRjAjASaJSFjmhfOv6tr-CaZzf3E8C6yqHD7_vRsuGql-7izcdE310vXL2ketYA"
       }
      ],
      "ll": [
@@ -209706,7 +209896,9 @@
      "cat": "tourism",
      "pkg": "va.vaticanstate.app",
      "note": "Offizielle Infos des Governatorats zu Besuch und Diensten",
-     "src": "https://www.vaticanstate.va/en/"
+     "src": "https://www.vaticanstate.va/en/",
+     "ios": 6754385010,
+     "ic": "VQrRDLY5QEgKxf_06QBT762nSOgUPjdY--8RcO0-zDwBschYZKf0FbzdFLALwYJlYUWHTRsdhBkvBKK-lKWWEQ"
     },
     {
      "name": "Vatikanische Museen Tickets",
@@ -209721,7 +209913,9 @@
      "cat": "misc",
      "pkg": "va.news.thepopeapp",
      "note": "Nachrichten vom Papst und aus dem Vatikan",
-     "src": "https://play.google.com/store/apps/details?id=va.news.thepopeapp"
+     "src": "https://play.google.com/store/apps/details?id=va.news.thepopeapp",
+     "ios": 593468235,
+     "ic": "yFRcfUAICI1_CY3FsQpKbRSf9BMg-DbZZGRpJlKx5pI7IzP-IQVmhPepHMcaTKA8e_bpcRZaf7FH2dEoSz5qCg"
     }
    ],
    "cities": [],
@@ -209852,28 +210046,36 @@
        "cat": "taxi",
        "pkg": "com.electricmobilityllc.kosovo",
        "note": "Elektro-Taxis in Prishtina mit Preisanzeige vorab",
-       "src": "https://play.google.com/store/apps/details?id=com.electricmobilityllc.kosovo"
+       "src": "https://play.google.com/store/apps/details?id=com.electricmobilityllc.kosovo",
+       "ios": 1638312759,
+       "ic": "AQCUOa1fU5mtIv3WaOLdLja6_Bx7XwOfCZ01RKFoeJ6KaNF_Nh4uoYqmOVis0DSXDkxPbZ4puBhc-364vU5cOA"
       },
       {
        "name": "Trafiku Urban",
        "cat": "transit",
        "pkg": "es.appbit.prishtinabuses",
        "note": "Stadtbusse Prishtina mit Live-Positionen der Busse",
-       "src": "https://apps.apple.com/us/app/id1192711894"
+       "src": "https://apps.apple.com/us/app/id1192711894",
+       "ios": 1192711894,
+       "ic": "WEmLHwE8D5BZovjs8gSSfPZhhRgSQ0s0mYysKNhJ9wDSqj4DI5XsuQXljc81aIc4XkKNm7HDhDpnG0v0uSpf"
       },
       {
        "name": "Prishtina Online",
        "cat": "tourism",
        "pkg": "com.cacttus.prishtinaonline",
        "note": "Offizielle Stadt-App mit Events, Verkehr und Essen",
-       "src": "https://play.google.com/store/apps/details?id=com.cacttus.prishtinaonline"
+       "src": "https://play.google.com/store/apps/details?id=com.cacttus.prishtinaonline",
+       "ios": 6746126426,
+       "ic": "S473QpjgHg-azTKNawHu3ByFRRXMnRvEPWgdpTseLa4eFxyxG2GVywT4_lAZ6D2ZYqgFFMo5QCdToz_pY_XH2Oc"
       },
       {
        "name": "Prishtina Smart Parking",
        "cat": "parking",
        "pkg": "com.cacttus.prishtinasmartparking",
        "note": "Zeigt freie Parkplätze in Prishtina",
-       "src": "https://play.google.com/store/apps/details?id=com.cacttus.prishtinasmartparking"
+       "src": "https://play.google.com/store/apps/details?id=com.cacttus.prishtinasmartparking",
+       "ios": 6736943235,
+       "ic": "6_vRfOpaWNV3yHoW1P6DdOyzVltgm61YF_ATaOM8mC0Zof7fEjmUCBPoUtdzl8zwYYtcsy3QyiUps7y0TKxF9g"
       }
      ],
      "kunde": [
