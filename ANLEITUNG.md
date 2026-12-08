@@ -80,6 +80,20 @@ speichern und mit `python3 tools/luecken_einspielen.py <datei>` einspielen. Das 
 
 Ziel ist nicht eine App je Kategorie, sondern alle, die Touristen im Land nutzen können. `python3 tools/tiefe.py 12` wählt die nächsten 12 Länder (große Reiseziele zuerst) und schreibt sie mit den schon vorhandenen Apps je Kategorie nach `queue/tiefe.json`. Den Auftrag für die Recherche enthält `tools/tiefe-auftrag.md` (Hauptwerkzeug Google-Play-Suche je Land, Entwickler und Aktualität prüfen). Ergebnisse wie bei den Lücken mit `tools/luecken_einspielen.py` einspielen (es überspringt Apps, die im Land schon stehen), dann `python3 tools/tiefe.py --erledigt <ISO ...>`. Jedes Land kommt nach 90 Tagen wieder dran (`info/tiefe-versuche.json`).
 
+## Termine aktuell halten (Cloud-Aufgabe „LocalAppFinder: Termine“, montags und donnerstags)
+
+Läuft in der Claude-Cloud ohne PC. Sie arbeitet nur mit `info/prides.json` (LGBTQ+-Termine), `info/events.json`, `info/events-offen.json` und `info/events-orte.json` (Weihnachtsmärkte und andere Feste für alle). `data.json` baut danach die GitHub Action „Daten zusammenführen“.
+
+Quellen: nur Webseiten der Veranstalter, der Stadt, des Stadtmarketings oder der Tourismusbehörde, bei CSDs in Deutschland auch der Terminkalender von CSD Deutschland, bei Prides auch Wikipedia und Nachrichten. Keine Gay-Guides, keine Sammel- oder Ticketportale als einzige Quelle. Ein Termin kommt nur mit festem Datum (Jahr dabei) und `src` hinein. Nichts erfinden, nichts schätzen.
+
+Ablauf je Lauf:
+1. **Pride-Termine ohne Datum:** `python3 tools/prides_pruefen.py` listet unter „OHNE DATUM, IN DEN NÄCHSTEN 6 MONATEN“ die Prides, deren übliche Zeit naht. Davon etwa 60 nehmen, die mit dem ältesten oder fehlenden `last` zuerst. Beim Veranstalter nachsehen: Steht der neue Termin fest, `start`, `end`, `month`, `url`, `src` setzen. In jedem Fall `last` auf das heutige Datum setzen, damit beim nächsten Lauf andere drankommen. Ist die Seite tot, die neue offizielle Seite suchen und `url` ersetzen; gibt es die Veranstaltung belegt nicht mehr, `"drop": true` setzen.
+2. **Vorbei:** Einträge unter „VORBEI“ bekommen den nächsten Termin, sobald er veröffentlicht ist; sonst `start`/`end` leeren und `month` stehen lassen.
+3. **Neue LGBTQ+-Termine:** je Lauf zwei Regionen im Wechsel (ISO-Woche gerade: Deutschland, Österreich, Schweiz und übriges Europa; ungerade: Amerika, Asien, Ozeanien, Afrika) nach Prides, CSDs, queeren Festivals, Bären-, Fetisch-, Lesben-, Ski- und Filmwochen, queeren Weihnachtsmärkten (`cat: "xmas"`), Silvester (`"nye"`) und Karneval (`"carn"`) suchen, die noch fehlen (Abgleich über Stadt und Namen). Festivals bekommen `"type": "fest"` und eine `cat` wie die vorhandenen. Neue Einträge: `name, city, cc, lat, lon, start, end, month, url, src, last`, danach `python3 -X utf8 tools/prides_alt.py`.
+4. **Weihnachtsmärkte (September bis Dezember):** `info/events-offen.json` von oben prüfen (etwa 40 je Lauf), gefundene Termine als Liste speichern und mit `python3 tools/events_einspielen.py <datei>` einspielen, dann aus `events-offen.json` streichen. Ab September zusätzlich `python3 tools/events_einspielen.py --faellig` nehmen und für etwa 80 Märkte den neuen Termin beim Veranstalter suchen. Einmal im Januar `--aufraeumen`.
+5. Prüfen: `python3 tools/prides_pruefen.py` ohne Fehler, `python3 merge_raw.py --check` ohne Fehler, danach `git checkout -- data.json`. In `info/prides.json` bzw. `info/events.json` `updated` auf heute setzen.
+6. Nur die genannten `info/`-Dateien committen (nie `data.json`) und mit Wiederholung pushen wie unter „Parallel arbeiten“. Commit-Nachricht nennt, was neu ist, z. B. „Termine: 12 Prides mit Datum, 3 neue Festivals“.
+
 ## Weltweite Apps (Land „WW“)
 
 Apps unter `WW` erscheinen in der App zusätzlich bei jedem Land, in dem sie funktionieren:
