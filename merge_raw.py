@@ -45,6 +45,15 @@ EXONYM = {
 }
 # Ländernamen, die pycountry nicht (oder nur umständlich) kennt
 NAME_EXTRA = {"XK": "Kosovo", "VA": "Vatikanstadt"}
+# Übliche deutsche Kurznamen statt der amtlichen ISO-Langformen aus pycountry (Quelle: CLDR, wie Android und Browser
+# sie für alle anderen Sprachen zeigen). Eigennamen bleiben unübersetzt, z. B. Isle of Man, Sint Maarten.
+# Gilt bei jedem Lauf auch für Länder, die schon in data.json stehen.
+NAME_DE = {
+    "AX": "Ålandinseln", "BO": "Bolivien", "CC": "Kokosinseln", "CX": "Weihnachtsinsel", "FK": "Falklandinseln",
+    "FM": "Mikronesien", "FO": "Färöer", "IM": "Isle of Man", "IR": "Iran", "KR": "Südkorea", "LA": "Laos",
+    "MD": "Republik Moldau", "MF": "Saint-Martin", "RU": "Russland", "SB": "Salomonen", "SX": "Sint Maarten",
+    "SY": "Syrien", "TW": "Taiwan", "TZ": "Tansania", "VE": "Venezuela",
+}
 
 VALID_CATS = None
 
@@ -96,7 +105,7 @@ def merge(data, code, raw):
     country = next((c for c in data["countries"] if c["code"] == code), None)
     if country is None:
         pc = pycountry.countries.get(alpha_2=code)
-        name = NAME_EXTRA.get(code) or (DE.gettext(pc.name) if pc else code)
+        name = NAME_EXTRA.get(code) or NAME_DE.get(code) or (DE.gettext(pc.name) if pc else code)
         country = {"code": code, "name": name, "flag": flag(code), "apps": [], "cities": []}
         data["countries"].append(country)
     country.setdefault("cities", [])
@@ -541,6 +550,9 @@ def main():
         n = merge(data, code, raw)
         total += n
         print(f"{code}: +{n}")
+    for c in data["countries"]:
+        if c["code"] in NAME_DE:
+            c["name"] = NAME_DE[c["code"]]
     print("GBFS: +%s" % add_gbfs(data))
     add_continents_and_info(data)
     add_prides(data)
