@@ -138,11 +138,11 @@
    "cat": "payment",
    "pkg": "",
    "ess": false,
-   "note": "QR-Zahlungen, Anmeldung mit Reisepass und Visa-Karte",
+   "note": "QR-Zahlungen, Anmeldung für Touristen schwierig",
    "city": "",
-   "use": "ok",
-   "req": "",
-   "src": "https://danangfantasticity.com/discovery/how-to-use-the-vnpay-app-for-international-visitors"
+   "use": "limited",
+   "req": "Für Ausländer oft nicht nutzbar, meist vietnamesisches Konto nötig",
+   "src": "https://www.vietnamtourism.com/en/how-to-pay-with-a-qr-code-in-vietnam-vietqr-the-apps"
   },
   {
    "name": "MoMo",
@@ -224,7 +224,7 @@
   {
    "name": "HCMC Metro HURC",
    "cat": "transit",
-   "pkg": "",
+   "pkg": "com.fts.metro",
    "ess": false,
    "note": "QR-Tickets für die Metrolinie 1",
    "city": "Ho Chi Minh City",
@@ -472,6 +472,134 @@
    "note": "Supermarktkette liefert Lebensmittel nach Hause",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.bachhoaxanh"
+  },
+  {
+   "name": "MultiGo",
+   "cat": "transit",
+   "pkg": "vn.golabs.multigo",
+   "note": "Offizielle ÖPNV App: Bus, Metro, Wasserbus, Routen",
+   "city": "Ho Chi Minh City",
+   "use": "ok",
+   "src": "https://nhandan.vn/multigo-ung-dung-giao-thong-cong-cong-da-phuong-thuc-cua-thanh-pho-ho-chi-minh-post970195.html"
+  },
+  {
+   "name": "Tìm Buýt",
+   "cat": "transit",
+   "pkg": "com.binhanh.bushanoi",
+   "note": "Busrouten und Ankunftszeiten des Betreibers Transerco",
+   "city": "Hanoi",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.binhanh.bushanoi"
+  },
+  {
+   "name": "Saigon Waterbus",
+   "cat": "rail",
+   "pkg": "com.vexere.saigonwaterbus",
+   "note": "Fahrplan und Tickets für den Wasserbus auf dem Saigon",
+   "city": "Ho Chi Minh City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.vexere.saigonwaterbus"
+  },
+  {
+   "name": "G7 Taxi",
+   "cat": "taxi",
+   "pkg": "com.binhanh.g7taxi",
+   "note": "Taxi bestellen bei G7, vor allem in Hanoi",
+   "use": "ok",
+   "src": "https://g7taxi.vn/app-dat-xe-taxi-g7/"
+  },
+  {
+   "name": "Taxi Tiên Sa",
+   "cat": "taxi",
+   "pkg": "com.tsdanang.customer",
+   "note": "Örtliche Taxifirma, Preis vorab in der App",
+   "city": "Da Nang",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.tsdanang.customer"
+  },
+  {
+   "name": "HoianGo",
+   "cat": "taxi",
+   "pkg": "com.hoiango.app",
+   "note": "Elektro Shuttles in der Altstadt buchen, feste Preise",
+   "city": "Hoi An",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.hoiango.app"
+  },
+  {
+   "name": "VinWonders",
+   "cat": "tourism",
+   "pkg": "com.vinwonders.app",
+   "note": "Tickets und Karten für die VinWonders Freizeitparks",
+   "use": "ok",
+   "src": "https://vinwonders.com/en/"
+  },
+  {
+   "name": "Sun Paradise Land",
+   "cat": "tourism",
+   "pkg": "sun.paradise.land",
+   "note": "Parks der Sun Group wie Ba Na Hills, Karte und Shows",
+   "use": "ok",
+   "src": "https://www.sunparadiseland.com/"
+  },
+  {
+   "name": "NinhBinhTourismInfo",
+   "cat": "tourism",
+   "pkg": "com.bkholding.tourism",
+   "note": "Infos zu Ausflugszielen, Hotels und Lokalen der Provinz",
+   "city": "Ninh Binh",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.bkholding.tourism"
+  },
+  {
+   "name": "Du lịch số Khánh Hòa",
+   "cat": "tourism",
+   "note": "Offizielles Reiseportal der Provinz, nur im Browser",
+   "city": "Nha Trang",
+   "use": "ok",
+   "url": "https://dulichso.khanhhoa.gov.vn/",
+   "nostore": true,
+   "src": "https://ovietnam.vietnamnews.vn/khanh-hoa-launches-digital-tourism-platform-to-boost-smart-travel-post408980.html"
+  },
+  {
+   "name": "Thời tiết Việt Nam KTTV",
+   "cat": "safety",
+   "pkg": "com.vuongmphuong.thoitietvn",
+   "note": "Amtliche Wetterdaten, Vorhersagen und Unwetterwarnungen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.vuongmphuong.thoitietvn"
+  },
+  {
+   "name": "Agoda",
+   "cat": "hotels",
+   "pkg": "com.agoda.mobile.consumer",
+   "note": "In Vietnam sehr verbreitete Hotelbuchung",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer"
+  },
+  {
+   "name": "Co.op Online",
+   "cat": "shopping",
+   "pkg": "vn.android.consumer.sgc",
+   "note": "Online Supermarkt von Co.opmart und Co.opXtra",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=vn.android.consumer.sgc"
+  },
+  {
+   "name": "Long Châu",
+   "cat": "shopping",
+   "pkg": "vn.frt.longchau.app",
+   "note": "Große Apothekenkette, Produkte und Filialen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=vn.frt.longchau.app"
+  },
+  {
+   "name": "7-Eleven Viet Nam",
+   "cat": "shopping",
+   "pkg": "vn.sevensystem.rewards",
+   "note": "Punkte, Angebote und Lieferung von 7-Eleven",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=vn.sevensystem.rewards"
   }
  ]
 }
