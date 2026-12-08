@@ -283,15 +283,15 @@
    "src": "https://kyoto.travel/en/info/maps-apps/mobile-app.html"
   },
   {
-   "name": "MOBIRY",
+   "name": "MOBIRY DAYS",
    "cat": "transit",
-   "pkg": "",
+   "pkg": "jp.mobirydays",
    "ess": false,
-   "note": "Digitale Tickets für Straßenbahn, Bus und Fähre, nur Webseite",
+   "note": "QR Fahrschein für Hiroden Straßenbahn und Busse",
    "city": "Hiroshima",
    "use": "ok",
    "req": "",
-   "src": "https://www.pref.hiroshima.lg.jp/site/hiroshima-summit-de/useful-information.html"
+   "src": "https://www.hiroden.co.jp/topics/2024/pdf/0315-mobirydays/pressrelease-mobirydays.pdf"
   },
   {
    "name": "Sapporo Must-See App",
@@ -1063,6 +1063,54 @@
    "note": "Lebensmittel von AEON nach Hause liefern",
    "use": "ok",
    "src": "https://www.aeonnetshop.com/"
+  },
+  {
+   "name": "Okito Kotsu Taxi",
+   "cat": "taxi",
+   "pkg": "com.okito.TA2100014",
+   "note": "Taxi bestellen bei Okinawas großer Taxigruppe, japanisch",
+   "city": "Naha",
+   "use": "limited",
+   "req": "App nur auf Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=com.okito.TA2100014&hl=ja&gl=JP"
+  },
+  {
+   "name": "Tsubame Taxi Sumataku",
+   "cat": "taxi",
+   "pkg": "CallTsubame.Tsubame",
+   "note": "Taxi der Tsubame Gruppe in Nagoya rufen, japanisch",
+   "city": "Nagoya",
+   "use": "limited",
+   "req": "App nur auf Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=CallTsubame.Tsubame&hl=ja&gl=JP"
+  },
+  {
+   "name": "Beppu City Rideshare",
+   "cat": "taxi",
+   "pkg": "jp.noruuu.ride.beppucityrideshare",
+   "note": "Fahrdienst des Taxiverbands Beppu, Ziel eingeben und rufen",
+   "city": "Beppu",
+   "use": "limited",
+   "req": "App nur auf Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=jp.noruuu.ride.beppucityrideshare&hl=ja&gl=JP"
+  },
+  {
+   "name": "Sapporo Disaster Info (Sonae)",
+   "cat": "safety",
+   "pkg": "jp.bousai.sapporo",
+   "note": "Warnungen und Notunterkünfte der Stadt Sapporo",
+   "city": "Sapporo",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.bousai.sapporo&hl=en&gl=JP"
+  },
+  {
+   "name": "SHIKA no ASHIATO",
+   "cat": "tourism",
+   "pkg": "jp.co.symons.nara.app",
+   "note": "Offizielle App der Stadt Nara für Besucher und Bürger",
+   "city": "Nara",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.co.symons.nara.app&hl=ja&gl=JP"
   }
  ],
  "replace": [
