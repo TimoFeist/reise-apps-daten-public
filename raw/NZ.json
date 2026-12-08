@@ -10,6 +10,11 @@
    "name": "Auckland Airport",
    "pkg": "nz.co.aucklandairport.AucklandAirport",
    "src": "https://play.google.com/store/apps/details?id=nz.co.aucklandairport.AucklandAirport"
+  },
+  {
+   "name": "",
+   "pkg": "air.com.wBOOKMEDISCOUNTS7734925",
+   "src": "https://www.bookme.co.nz/"
   }
  ],
  "apps": [
@@ -38,10 +43,11 @@
    "cat": "taxi",
    "pkg": "ee.mtakso.client",
    "ess": false,
-   "note": "Fahrdienst nur in Auckland, Abholzeit prüfen",
+   "note": "Fahrdienst in Auckland, Abholzeit prüfen",
    "city": "Auckland",
    "use": "ok",
-   "req": ""
+   "req": "",
+   "src": "https://bolt.eu/en-nz/cities/"
   },
   {
    "name": "YourRide",
@@ -195,14 +201,16 @@
    "req": ""
   },
   {
-   "name": "Bookme",
+   "name": "Bookme.co.nz",
    "cat": "tourism",
-   "pkg": "air.com.wBOOKMEDISCOUNTS7734925",
    "ess": false,
-   "note": "Aktivitäten und Attraktionen mit Rabatt buchen",
+   "note": "Aktivitäten mit Rabatt buchen, nur noch als Webseite",
    "city": "",
    "use": "ok",
-   "req": ""
+   "req": "",
+   "url": "https://www.bookme.co.nz/",
+   "nostore": true,
+   "src": "https://www.bookme.co.nz/"
   },
   {
    "name": "DOC Booking Service",
@@ -712,6 +720,164 @@
    "use": "limited",
    "req": "Führerschein- und Ausweisprüfung in der App, Kreditkarte",
    "src": "https://www.camplify.co.nz/"
+  },
+  {
+   "name": "MetroGo",
+   "cat": "transit",
+   "note": "Offizieller Web-Planer von Metro mit Echtzeit",
+   "city": "Christchurch",
+   "use": "ok",
+   "url": "https://go.metroinfo.co.nz/",
+   "nostore": true,
+   "src": "https://www.metroinfo.co.nz/travel-information/real-time-bus-information-apps/"
+  },
+  {
+   "name": "Baybus",
+   "cat": "transit",
+   "note": "Web-App mit Fahrplan und Echtzeit, keine Store-App",
+   "city": "Rotorua",
+   "use": "ok",
+   "url": "https://www.baybus.co.nz/",
+   "nostore": true,
+   "src": "https://www.baybus.co.nz/help-and-contact/features-of-this-website"
+  },
+  {
+   "name": "Baybus",
+   "cat": "transit",
+   "note": "Web-App mit Fahrplan und Echtzeit, keine Store-App",
+   "city": "Tauranga",
+   "use": "ok",
+   "url": "https://www.baybus.co.nz/",
+   "nostore": true,
+   "src": "https://www.baybus.co.nz/help-and-contact/features-of-this-website"
+  },
+  {
+   "name": "Great Journeys New Zealand",
+   "cat": "rail",
+   "pkg": "com.passengera.gjnz.infotainment",
+   "note": "Bordprogramm für TranzAlpine und Co, vorab laden",
+   "use": "ok",
+   "src": "https://www.greatjourneysnz.com/infotainment-app/"
+  },
+  {
+   "name": "Corporate Cabs",
+   "cat": "taxi",
+   "pkg": "nz.co.corporatecabs.app",
+   "note": "Taxi in Auckland, Wellington, Christchurch, Queenstown",
+   "use": "ok",
+   "src": "https://www.corporatecabs.co.nz/"
+  },
+  {
+   "name": "Green Cabs",
+   "cat": "taxi",
+   "pkg": "com.greencabs.passengerapp",
+   "note": "Lokales Taxi in Queenstown per App buchen",
+   "city": "Queenstown",
+   "use": "ok",
+   "src": "https://greencabs.co.nz/"
+  },
+  {
+   "name": "GO Rentals",
+   "cat": "carshare",
+   "pkg": "com.gorentals.mobile",
+   "note": "Mietwagen buchen und Flughafenshuttle rufen",
+   "use": "ok",
+   "src": "https://www.gorentals.co.nz/app/"
+  },
+  {
+   "name": "thl Roadtrip",
+   "cat": "carshare",
+   "pkg": "nz.co.britz",
+   "note": "Begleiter für Maui, Britz und Mighty Wohnmobile",
+   "use": "ok",
+   "src": "https://www.maui-rentals.com/travel-info/travel-app"
+  },
+  {
+   "name": "Southern Discoveries",
+   "cat": "tourism",
+   "pkg": "com.mytoursapp.android.app7536",
+   "note": "Mehrsprachiger Reiseführer Queenstown bis Milford",
+   "city": "Milford Sound",
+   "use": "ok",
+   "src": "https://www.southerndiscoveries.co.nz/"
+  },
+  {
+   "name": "What's On Christchurch",
+   "cat": "tourism",
+   "pkg": "nz.govt.ccc.chchevents",
+   "note": "Veranstaltungskalender der Stadt, auch Gratis-Events",
+   "city": "Christchurch",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=nz.govt.ccc.chchevents"
+  },
+  {
+   "name": "NZ Police",
+   "cat": "safety",
+   "pkg": "nz.govt.police.android.nzpolice",
+   "note": "Polizeimeldungen, Warnungen und Vorfälle melden",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=nz.govt.police.android.nzpolice"
+  },
+  {
+   "name": "Grabaseat",
+   "cat": "flights",
+   "pkg": "com.airnewzealand.android.grabaseat",
+   "note": "Günstige Inlandsflüge von Air NZ mit Preisalarm",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.airnewzealand.android.grabaseat"
+  },
+  {
+   "name": "NZMCA",
+   "cat": "hotels",
+   "pkg": "nz.org.nzmca.app",
+   "note": "Stellplätze des Wohnmobilclubs für Mitglieder",
+   "use": "limited",
+   "req": "NZMCA-Mitgliedschaft nötig",
+   "src": "https://play.google.com/store/apps/details?id=nz.org.nzmca.app"
+  },
+  {
+   "name": "ChargeNet",
+   "cat": "shopping",
+   "pkg": "nz.net.charge.app",
+   "note": "Größtes Ladenetz für E-Autos, Säulen live sehen",
+   "use": "ok",
+   "src": "https://charge.net.nz/"
+  },
+  {
+   "name": "Transit App",
+   "cat": "transit",
+   "pkg": "com.thetransitapp.droid",
+   "note": "Von Orbus empfohlen, Busse live verfolgen",
+   "city": "Dunedin",
+   "use": "ok",
+   "src": "https://www.orc.govt.nz/orbus/travel-with-us/using-the-bus/transit-app"
+  },
+  {
+   "name": "Bolt",
+   "cat": "taxi",
+   "pkg": "ee.mtakso.client",
+   "note": "Fahrdienst auch in Queenstown, Preis vergleichen",
+   "city": "Queenstown",
+   "use": "ok",
+   "src": "https://bolt.eu/en-nz/cities/queenstown/"
+  },
+  {
+   "name": "PayMyPark",
+   "cat": "parking",
+   "pkg": "nz.co.adriley.paymypark",
+   "note": "Parkgebühren der Stadt Dunedin per App zahlen",
+   "city": "Dunedin",
+   "use": "ok",
+   "src": "https://www.odt.co.nz/news/dunedin/dunedin-parking-app-glitch-fixed"
+  },
+  {
+   "name": "PayMyPark",
+   "cat": "parking",
+   "pkg": "nz.co.adriley.paymypark",
+   "note": "Parken in der Innenstadt und in Parkhäusern",
+   "city": "Tauranga",
+   "use": "ok",
+   "src": "https://www.tauranga.govt.nz/transport/parking/where-to-park-in-the-city"
   }
  ]
 }
