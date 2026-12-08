@@ -1,0 +1,33 @@
+{
+ "src": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html",
+ "fetched": "2026-12-08",
+ "note": "Museumstickets nur auf der offiziellen Seite vorab buchen und Schultern und Knie bedecken, sonst kein Einlass.",
+ "discontinued": [],
+ "apps": [
+  {
+   "name": "VaticanState",
+   "cat": "tourism",
+   "pkg": "va.vaticanstate.app",
+   "note": "Offizielle Infos des Governatorats zu Besuch und Diensten",
+   "use": "ok",
+   "src": "https://www.vaticanstate.va/en/"
+  },
+  {
+   "name": "Vatikanische Museen Tickets",
+   "cat": "tourism",
+   "note": "Einzige offizielle Seite für Museumstickets",
+   "use": "ok",
+   "url": "https://tickets.museivaticani.va",
+   "nostore": true,
+   "src": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+  },
+  {
+   "name": "Vatican News",
+   "cat": "misc",
+   "pkg": "va.news.thepopeapp",
+   "note": "Nachrichten vom Papst und aus dem Vatikan",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=va.news.thepopeapp"
+  }
+ ]
+}

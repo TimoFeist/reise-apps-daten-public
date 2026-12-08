@@ -40,7 +40,11 @@ EXONYM = {
     "Ghent": "Gent", "Bruges": "Brügge", "Turin": "Turin", "Genoa": "Genua", "Saint Petersburg": "Sankt Petersburg",
     "Kyiv": "Kiew", "Mexico City": "Mexiko-Stadt", "Cairo": "Kairo", "Tunis": "Tunis", "Marrakesh": "Marrakesch",
     "Singapore": "Singapur", "Seoul": "Seoul", "Bangkok": "Bangkok", "Hanoi": "Hanoi", "Reykjavik": "Reykjavík",
+    # Regionen, die völkerrechtlich zum Land gehören (eigene Fläche auf der Weltkugel der App)
+    "Transnistria": "Transnistrien", "Abkhazia": "Abchasien", "South Ossetia": "Südossetien", "Northern Cyprus": "Nordzypern",
 }
+# Ländernamen, die pycountry nicht (oder nur umständlich) kennt
+NAME_EXTRA = {"XK": "Kosovo", "VA": "Vatikanstadt"}
 
 VALID_CATS = None
 
@@ -92,7 +96,7 @@ def merge(data, code, raw):
     country = next((c for c in data["countries"] if c["code"] == code), None)
     if country is None:
         pc = pycountry.countries.get(alpha_2=code)
-        name = DE.gettext(pc.name) if pc else code
+        name = NAME_EXTRA.get(code) or (DE.gettext(pc.name) if pc else code)
         country = {"code": code, "name": name, "flag": flag(code), "apps": [], "cities": []}
         data["countries"].append(country)
     country.setdefault("cities", [])
