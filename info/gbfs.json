@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-08",
+"checked": "2026-12-09",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -115,9 +115,7 @@
 "name": "EVENTbike - Austria",
 "url": "https://www.nextbike.at/eventbike-austria/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "getaround_graz",
@@ -1370,6 +1368,17 @@
 "ff": []
 },
 {
+"id": "zeus_bamberg",
+"cc": "DE",
+"loc": "Bamberg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "bayern_komplett",
 "cc": "DE",
 "loc": "Bayern",
@@ -1517,6 +1526,17 @@
 ]
 },
 {
+"id": "zeus_castrop-rauxel",
+"cc": "DE",
+"loc": "Castrop Rauxel",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "dott-cologne",
 "cc": "DE",
 "loc": "Cologne",
@@ -1582,6 +1602,17 @@
 "ff": [
 "bicycle",
 "cargo_bicycle"
+]
+},
+{
+"id": "zeus_duisburg",
+"cc": "DE",
+"loc": "Druisburg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -1687,6 +1718,28 @@
 ]
 },
 {
+"id": "zeus_freiburg im breisgau",
+"cc": "DE",
+"loc": "Freiburg im Breisgau",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_friedberg",
+"cc": "DE",
+"loc": "Friedberg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "nextbike_ev",
 "cc": "DE",
 "loc": "Friedrichsdorf",
@@ -1707,6 +1760,17 @@
 "pkg": "com.ridedott.rider",
 "ff": [
 "bicycle",
+"scooter"
+]
+},
+{
+"id": "zeus_gera",
+"cc": "DE",
+"loc": "Gera",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
 "scooter"
 ]
 },
@@ -1846,6 +1910,17 @@
 ]
 },
 {
+"id": "zeus_goppingen",
+"cc": "DE",
+"loc": "Göppingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "9",
 "cc": "DE",
 "loc": "Göttingen",
@@ -1866,6 +1941,17 @@
 "pkg": "de.nextbike",
 "ff": [
 "bicycle"
+]
+},
+{
+"id": "zeus_hagen",
+"cc": "DE",
+"loc": "Hagen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -1925,12 +2011,34 @@
 ]
 },
 {
+"id": "zeus_hattingen",
+"cc": "DE",
+"loc": "Hattingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "dott-heidelberg",
 "cc": "DE",
 "loc": "Heidelberg",
 "name": "Dott heidelberg",
 "url": "https://ridedott.com/",
 "pkg": "com.ridedott.rider",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_heidelberg",
+"cc": "DE",
+"loc": "Heidelberg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
 "ff": [
 "scooter"
 ]
@@ -1948,6 +2056,17 @@
 ]
 },
 {
+"id": "zeus_heilbronn",
+"cc": "DE",
+"loc": "Heilbronn",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "nextbike_gh",
 "cc": "DE",
 "loc": "Heinsberg",
@@ -1956,6 +2075,39 @@
 "pkg": "de.nextbike",
 "ff": [
 "bicycle"
+]
+},
+{
+"id": "zeus_hemmingen",
+"cc": "DE",
+"loc": "Hemmingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_herne",
+"cc": "DE",
+"loc": "Herne",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_jena",
+"cc": "DE",
+"loc": "Jena",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2038,6 +2190,17 @@
 ]
 },
 {
+"id": "zeus_kempten",
+"cc": "DE",
+"loc": "Kempten",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "donkey_kiel",
 "cc": "DE",
 "loc": "Kiel",
@@ -2082,6 +2245,17 @@
 "ff": [
 "bicycle",
 "cargo_bicycle"
+]
+},
+{
+"id": "zeus_konstanz",
+"cc": "DE",
+"loc": "Konstanz",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2164,12 +2338,34 @@
 ]
 },
 {
+"id": "zeus_limburgerhof",
+"cc": "DE",
+"loc": "Limburgerhof",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "dott-ludwigsburg",
 "cc": "DE",
 "loc": "Ludwigsburg",
 "name": "Dott ludwigsburg",
 "url": "https://ridedott.com/",
 "pkg": "com.ridedott.rider",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_ludwigsburg",
+"cc": "DE",
+"loc": "Ludwigsburg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
 "ff": [
 "scooter"
 ]
@@ -2207,6 +2403,17 @@
 "ff": [
 "bicycle",
 "cargo_bicycle"
+]
+},
+{
+"id": "zeus_marburg",
+"cc": "DE",
+"loc": "Marburg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2260,7 +2467,7 @@
 "id": "nextbike_ml",
 "cc": "DE",
 "loc": "Munich",
-"name": "MyRadl ",
+"name": "MyRadl",
 "url": "https://myradl.de/de",
 "pkg": "de.nextbike",
 "ff": [
@@ -2299,6 +2506,17 @@
 "ff": [
 "car",
 "cargo_bicycle"
+]
+},
+{
+"id": "zeus_neustadt",
+"cc": "DE",
+"loc": "Neustadt",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2407,6 +2625,17 @@
 ]
 },
 {
+"id": "zeus_pforzheim",
+"cc": "DE",
+"loc": "Pforzheim",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "dott-potsdam",
 "cc": "DE",
 "loc": "Potsdam",
@@ -2487,6 +2716,17 @@
 ]
 },
 {
+"id": "zeus_regensburg",
+"cc": "DE",
+"loc": "Regensburg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "nextbike_rh",
 "cc": "DE",
 "loc": "Remagen",
@@ -2509,6 +2749,17 @@
 ]
 },
 {
+"id": "zeus_renningen-malmsheim",
+"cc": "DE",
+"loc": "Renningen-Malmsheim",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "bolt_reutlingen_tuebingen",
 "cc": "DE",
 "loc": "Reutlingen",
@@ -2517,6 +2768,17 @@
 "pkg": "ee.mtakso.client",
 "ff": [
 "scooter_standing"
+]
+},
+{
+"id": "zeus_reutlingen",
+"cc": "DE",
+"loc": "Reutlingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2576,6 +2838,17 @@
 ]
 },
 {
+"id": "zeus_russelsheim",
+"cc": "DE",
+"loc": "Russelsheim",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "nextbike_do",
 "cc": "DE",
 "loc": "Rüsselsheim",
@@ -2596,6 +2869,28 @@
 "ff": [
 "bicycle",
 "cargo_bicycle"
+]
+},
+{
+"id": "zeus_schweinfurt",
+"cc": "DE",
+"loc": "Schweinfurt",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_schwabisch gmund",
+"cc": "DE",
+"loc": "Schwäbisch Gmünd",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2633,6 +2928,17 @@
 ]
 },
 {
+"id": "zeus_straubing",
+"cc": "DE",
+"loc": "Straubing",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "bolt_stuttgart",
 "cc": "DE",
 "loc": "Stuttgart",
@@ -2666,19 +2972,6 @@
 ]
 },
 {
-"id": "stella",
-"cc": "DE",
-"loc": "Stuttgart",
-"name": "stella",
-"url": "https://www.stella-sharing.de/",
-"pkg": "de.stella.app",
-"ff": [
-"bicycle",
-"moped",
-"scooter_standing"
-]
-},
-{
 "id": "lime_bw",
 "cc": "DE",
 "loc": "Stuttgart-Konstanz",
@@ -2698,6 +2991,28 @@
 "url": "https://getaround.com/car-rental/troisdorf",
 "pkg": "com.c4mprod.voiturelib",
 "ff": []
+},
+{
+"id": "zeus_tuttlingen",
+"cc": "DE",
+"loc": "Tuttlingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_tubingen",
+"cc": "DE",
+"loc": "Tübingen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
 },
 {
 "id": "bird-ulm",
@@ -2744,6 +3059,17 @@
 "pkg": "com.c4mprod.voiturelib",
 "ff": [
 "car"
+]
+},
+{
+"id": "zeus_villingen-schwenningen",
+"cc": "DE",
+"loc": "Villingen-Schwenningen",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -2831,6 +3157,17 @@
 "url": "https://www.donkey.bike/cities/prignitz",
 "pkg": "com.donkeyrepublic.bike.android",
 "ff": []
+},
+{
+"id": "zeus_wurzburg",
+"cc": "DE",
+"loc": "Wurzburg",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "com.zeus.app",
+"ff": [
+"scooter"
+]
 },
 {
 "id": "donkey_aalborg",
@@ -7194,6 +7531,28 @@
 "ff": []
 },
 {
+"id": "zeus_anzio",
+"cc": "IT",
+"loc": "Anzio",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeusitaly.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_augusta",
+"cc": "IT",
+"loc": "Augusta",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "zeusitaly.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "nextbike_ib",
 "cc": "IT",
 "loc": "Bergamo",
@@ -7213,6 +7572,17 @@
 "pkg": "co.bird.android",
 "ff": [
 "bicycle",
+"scooter"
+]
+},
+{
+"id": "zeus_mazara",
+"cc": "IT",
+"loc": "Mazara",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeusitaly.app",
+"ff": [
 "scooter"
 ]
 },
@@ -7610,15 +7980,6 @@
 "ff": []
 },
 {
-"id": "boltsarpsborg",
-"cc": "NO",
-"loc": "Arpsborg",
-"name": "Bolt",
-"url": "https://www.bolt.eu/",
-"pkg": "ee.mtakso.client",
-"ff": []
-},
-{
 "id": "getaround_asker",
 "cc": "NO",
 "loc": "Asker",
@@ -7694,15 +8055,6 @@
 ]
 },
 {
-"id": "boltfredrikstad",
-"cc": "NO",
-"loc": "Fredrikstad",
-"name": "Bolt",
-"url": "https://www.bolt.eu/",
-"pkg": "ee.mtakso.client",
-"ff": []
-},
-{
 "id": "getaround_fredrikstad",
 "cc": "NO",
 "loc": "Fredrikstad",
@@ -7723,15 +8075,6 @@
 "ff": [
 "car"
 ]
-},
-{
-"id": "bolthamar",
-"cc": "NO",
-"loc": "Hamar",
-"name": "Bolt",
-"url": "https://www.bolt.eu/",
-"pkg": "ee.mtakso.client",
-"ff": []
 },
 {
 "id": "getaround_harstad",
@@ -7789,10 +8132,7 @@
 "name": "Bolt",
 "url": "https://www.bolt.eu/",
 "pkg": "ee.mtakso.client",
-"ff": [
-"bicycle",
-"scooter_standing"
-]
+"ff": []
 },
 {
 "id": "getaround_lillestrom",
@@ -7889,6 +8229,17 @@
 "pkg": "no.urbaninfrastructure.bysykkel",
 "ff": [
 "bicycle"
+]
+},
+{
+"id": "zeus_oslo",
+"cc": "NO",
+"loc": "Oslo",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeusnorway.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -8381,6 +8732,17 @@
 ]
 },
 {
+"id": "zeus_borlange",
+"cc": "SE",
+"loc": "Borlänge",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com",
+"pkg": "zeussweden.app",
+"ff": [
+"scooter"
+]
+},
+{
 "id": "donkey_baastad",
 "cc": "SE",
 "loc": "Båstad",
@@ -8388,6 +8750,17 @@
 "url": "https://www.donkey.bike/cities/bike-rental-bastad/",
 "pkg": "com.donkeyrepublic.bike.android",
 "ff": []
+},
+{
+"id": "zeus_falun",
+"cc": "SE",
+"loc": "Falun",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeussweden.app",
+"ff": [
+"scooter"
+]
 },
 {
 "id": "nextbike_zc",
@@ -8409,6 +8782,28 @@
 "pkg": "de.nextbike",
 "ff": [
 "bicycle"
+]
+},
+{
+"id": "zeus_halmstad",
+"cc": "SE",
+"loc": "Halmstad",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeussweden.app",
+"ff": [
+"scooter"
+]
+},
+{
+"id": "zeus_karlstad",
+"cc": "SE",
+"loc": "Karlstad",
+"name": "Zeus Scooters",
+"url": "https://zeusscooters.com/",
+"pkg": "zeussweden.app",
+"ff": [
+"scooter"
 ]
 },
 {
@@ -10471,10 +10866,6 @@
 },
 "de.nuernbergmobil": {
 "t": "NürnbergMOBIL",
-"checked": "2026-11-26"
-},
-"de.stella.app": {
-"t": "stella sharing",
 "checked": "2026-11-26"
 },
 "ee.hopp.client": {
