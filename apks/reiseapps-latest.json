@@ -1,162 +1,131 @@
 {
- "vc": 97,
- "vn": "2.0.97",
+ "vc": 98,
+ "vn": "2.0.98",
  "changes": [
-  "📥 Buchung übernehmen: Flüge, Hotels und Züge aus Kalenderdatei (.ics), Wallet-Pass (.pkpass) oder dem Text der Buchungsmail",
-  "🔎 Flugnummer eintragen und die übliche Strecke mit Fluggesellschaft wird ergänzt, dazu „Zeiten nachsehen“",
-  "🛠️ Live verfolgen erkennt Flughäfen wie „New York (JFK)“ jetzt richtig"
+  "📸 Buchung übernehmen jetzt auch per Screenshot: die Texterkennung läuft nur auf deinem Gerät",
+  "📥 Buchungsmails werden viel besser erkannt: mehrere Flüge, Städte ohne Flughafencode, Hotels, Mietwagen, Bahn und Fernbus"
  ],
  "changes_bg": [
-  "📥 Внасяне на резервация: полети, хотели и влакове от календарен файл (.ics), Wallet карта (.pkpass) или текста на имейла",
-  "🔎 Въведете номер на полет и обичайният маршрут с авиокомпанията се попълва, плюс „Проверка на часовете“",
-  "🛠️ Проследяването на живо вече разпознава правилно летища като „New York (JFK)“"
+  "📸 Внасяне на резервация и от екранна снимка: разпознаването на текст работи само на вашето устройство",
+  "📥 Имейлите с резервации се разпознават много по-добре: няколко полета, градове без код на летище, хотели, коли под наем, влакове и междуградски автобуси"
  ],
  "changes_cs": [
-  "📥 Převzít rezervaci: lety, hotely a vlaky ze souboru kalendáře (.ics), Wallet karty (.pkpass) nebo textu e-mailu",
-  "🔎 Zadejte číslo letu a doplní se obvyklá trasa s leteckou společností, k tomu „Zjistit časy“",
-  "🛠️ Živé sledování teď správně rozpozná letiště jako „New York (JFK)“"
+  "📸 Převzít rezervaci nyní i ze snímku obrazovky: rozpoznávání textu běží jen ve vašem zařízení",
+  "📥 E-maily s rezervací se rozpoznávají mnohem lépe: více letů, města bez kódu letiště, hotely, půjčená auta, vlaky a dálkové autobusy"
  ],
  "changes_da": [
-  "📥 Hent booking: fly, hoteller og tog fra en kalenderfil (.ics), et Wallet-kort (.pkpass) eller teksten i bookingmailen",
-  "🔎 Indtast et flynummer, så udfyldes den sædvanlige rute med flyselskab, plus „Se tider“",
-  "🛠️ Live-sporing genkender nu lufthavne som „New York (JFK)“ korrekt"
+  "📸 Hent booking nu også fra et skærmbillede: tekstgenkendelsen kører kun på din enhed",
+  "📥 Bookingmails genkendes meget bedre: flere fly, byer uden lufthavnskode, hoteller, lejebiler, tog og fjernbusser"
  ],
  "changes_el": [
-  "📥 Εισαγωγή κράτησης: πτήσεις, ξενοδοχεία και τρένα από αρχείο ημερολογίου (.ics), κάρτα Wallet (.pkpass) ή το κείμενο του email",
-  "🔎 Εισαγάγετε αριθμό πτήσης και συμπληρώνεται η συνήθης διαδρομή με την αεροπορική, καθώς και «Έλεγχος ωρών»",
-  "🛠️ Η ζωντανή παρακολούθηση αναγνωρίζει πλέον σωστά αεροδρόμια όπως «New York (JFK)»"
+  "📸 Εισαγωγή κράτησης τώρα και από στιγμιότυπο οθόνης: η αναγνώριση κειμένου γίνεται μόνο στη συσκευή σας",
+  "📥 Τα email κρατήσεων αναγνωρίζονται πολύ καλύτερα: πολλές πτήσεις, πόλεις χωρίς κωδικό αεροδρομίου, ξενοδοχεία, ενοικιαζόμενα αυτοκίνητα, τρένα και υπεραστικά λεωφορεία"
  ],
  "changes_en": [
-  "📥 Import booking: flights, hotels and trains from a calendar file (.ics), Wallet pass (.pkpass) or the text of the booking email",
-  "🔎 Enter a flight number and the usual route with airline is filled in, plus “Look up times”",
-  "🛠️ Live tracking now recognises airports like “New York (JFK)” correctly"
+  "📸 Import booking now also from a screenshot: text recognition runs only on your device",
+  "📥 Booking emails are recognised much better: several flights, cities without airport code, hotels, rental cars, trains and long-distance buses"
  ],
  "changes_es": [
-  "📥 Importar reserva: vuelos, hoteles y trenes desde un archivo de calendario (.ics), un pase de Wallet (.pkpass) o el texto del correo",
-  "🔎 Introduce un número de vuelo y se completa la ruta habitual con la aerolínea, además de «Consultar horarios»",
-  "🛠️ El seguimiento en directo reconoce ahora bien aeropuertos como «New York (JFK)»"
+  "📸 Importar reserva ahora también desde una captura de pantalla: el reconocimiento de texto funciona solo en tu dispositivo",
+  "📥 Los correos de reserva se reconocen mucho mejor: varios vuelos, ciudades sin código de aeropuerto, hoteles, coches de alquiler, trenes y autobuses de larga distancia"
  ],
  "changes_et": [
-  "📥 Too broneering: lennud, hotellid ja rongid kalendrifailist (.ics), Walleti passist (.pkpass) või broneeringukirja tekstist",
-  "🔎 Sisesta lennunumber ja tavaline marsruut koos lennufirmaga lisatakse, lisaks „Vaata aegu“",
-  "🛠️ Otsejälgimine tunneb nüüd lennujaamad nagu „New York (JFK)“ õigesti ära"
+  "📸 Too broneering nüüd ka ekraanipildist: tekstituvastus töötab ainult sinu seadmes",
+  "📥 Broneeringukirju tuvastatakse palju paremini: mitu lendu, linnad ilma lennujaama koodita, hotellid, rendiautod, rongid ja kaugliinibussid"
  ],
  "changes_fi": [
-  "📥 Tuo varaus: lennot, hotellit ja junat kalenteritiedostosta (.ics), Wallet-kortista (.pkpass) tai varaussähköpostin tekstistä",
-  "🔎 Syötä lennon numero, niin tavallinen reitti ja lentoyhtiö täydentyvät, lisäksi ”Katso ajat”",
-  "🛠️ Live-seuranta tunnistaa nyt oikein lentoasemat kuten ”New York (JFK)”"
+  "📸 Tuo varaus nyt myös kuvakaappauksesta: tekstintunnistus toimii vain laitteellasi",
+  "📥 Varaussähköpostit tunnistetaan paljon paremmin: useita lentoja, kaupungit ilman lentokenttäkoodia, hotellit, vuokra-autot, junat ja kaukoliikenteen bussit"
  ],
  "changes_fr": [
-  "📥 Importer une réservation : vols, hôtels et trains depuis un fichier de calendrier (.ics), une carte Wallet (.pkpass) ou le texte du mail",
-  "🔎 Saisis un numéro de vol et l'itinéraire habituel avec la compagnie est complété, plus « Voir les horaires »",
-  "🛠️ Le suivi en direct reconnaît maintenant correctement les aéroports comme « New York (JFK) »"
+  "📸 Importer une réservation aussi depuis une capture d'écran : la reconnaissance du texte se fait uniquement sur ton appareil",
+  "📥 Les mails de réservation sont bien mieux reconnus : plusieurs vols, villes sans code d'aéroport, hôtels, voitures de location, trains et bus longue distance"
  ],
  "changes_ga": [
-  "📥 Iompórtáil áirithint: eitiltí, óstáin agus traenacha ó chomhad féilire (.ics), pas Wallet (.pkpass) nó téacs an ríomhphoist",
-  "🔎 Cuir isteach uimhir eitilte agus líontar an gnáthbhealach leis an aerlíne, chomh maith le „Féach ar na hamanna“",
-  "🛠️ Aithníonn an rianú beo aerfoirt mar „New York (JFK)“ i gceart anois"
+  "📸 Iompórtáil áirithint ó ghabháil scáileáin anois freisin: ní oibríonn aithint téacs ach ar do ghléas",
+  "📥 Aithnítear ríomhphoist áirithinte i bhfad níos fearr: roinnt eitiltí, cathracha gan chód aerfoirt, óstáin, carranna ar cíos, traenacha agus busanna fadturais"
  ],
  "changes_hr": [
-  "📥 Preuzmi rezervaciju: letovi, hoteli i vlakovi iz kalendarske datoteke (.ics), Wallet propusnice (.pkpass) ili teksta e-pošte",
-  "🔎 Unesite broj leta i dopunjuje se uobičajena ruta sa zračnim prijevoznikom, uz to „Provjeri vremena“",
-  "🛠️ Praćenje uživo sada ispravno prepoznaje zračne luke poput „New York (JFK)“"
+  "📸 Preuzmi rezervaciju sada i iz snimke zaslona: prepoznavanje teksta radi samo na vašem uređaju",
+  "📥 E-poruke s rezervacijama prepoznaju se mnogo bolje: više letova, gradovi bez koda zračne luke, hoteli, najam automobila, vlakovi i međugradski autobusi"
  ],
  "changes_hu": [
-  "📥 Foglalás átvétele: járatok, szállások és vonatok naptárfájlból (.ics), Wallet-bérletből (.pkpass) vagy a foglalási e-mail szövegéből",
-  "🔎 Add meg a járatszámot, és kitöltődik a szokásos útvonal a légitársasággal, továbbá „Időpontok megnézése”",
-  "🛠️ Az élő követés most helyesen felismeri az olyan repülőtereket, mint a „New York (JFK)”"
+  "📸 Foglalás átvétele mostantól képernyőképről is: a szövegfelismerés csak a készülékeden fut",
+  "📥 A foglalási e-maileket sokkal jobban felismeri: több járat, repülőtérkód nélküli városok, szállodák, bérautók, vonatok és távolsági buszok"
  ],
  "changes_is": [
-  "📥 Sækja bókun: flug, hótel og lestir úr dagatalsskrá (.ics), Wallet-passa (.pkpass) eða texta bókunarpóstsins",
-  "🔎 Sláðu inn flugnúmer og venjuleg leið með flugfélagi fyllist út, auk „Skoða tíma“",
-  "🛠️ Rauntímarakning þekkir nú rétt flugvelli eins og „New York (JFK)“"
+  "📸 Sækja bókun núna líka úr skjámynd: textagreiningin keyrir aðeins í tækinu þínu",
+  "📥 Bókunarpóstar þekkjast mun betur: mörg flug, borgir án flugvallarkóða, hótel, bílaleigubílar, lestir og langferðabílar"
  ],
  "changes_it": [
-  "📥 Importa prenotazione: voli, hotel e treni da un file di calendario (.ics), un pass Wallet (.pkpass) o il testo dell'email",
-  "🔎 Inserisci un numero di volo e viene completata la rotta abituale con la compagnia, più «Controlla orari»",
-  "🛠️ Il tracciamento dal vivo ora riconosce correttamente aeroporti come «New York (JFK)»"
+  "📸 Importa prenotazione ora anche da uno screenshot: il riconoscimento del testo avviene solo sul tuo dispositivo",
+  "📥 Le email di prenotazione vengono riconosciute molto meglio: più voli, città senza codice aeroporto, hotel, auto a noleggio, treni e autobus a lunga percorrenza"
  ],
  "changes_lt": [
-  "📥 Perimti rezervaciją: skrydžiai, viešbučiai ir traukiniai iš kalendoriaus failo (.ics), Wallet kortelės (.pkpass) arba laiško teksto",
-  "🔎 Įveskite skrydžio numerį ir papildomas įprastas maršrutas su oro linijomis, taip pat „Peržiūrėti laikus“",
-  "🛠️ Sekimas realiu laiku dabar teisingai atpažįsta oro uostus, pvz., „New York (JFK)“"
+  "📸 Perimti rezervaciją dabar galima ir iš ekrano kopijos: teksto atpažinimas veikia tik jūsų įrenginyje",
+  "📥 Rezervacijų laiškai atpažįstami daug geriau: keli skrydžiai, miestai be oro uosto kodo, viešbučiai, nuomojami automobiliai, traukiniai ir tolimojo susisiekimo autobusai"
  ],
  "changes_lv": [
-  "📥 Pārņemt rezervāciju: lidojumi, viesnīcas un vilcieni no kalendāra faila (.ics), Wallet kartes (.pkpass) vai e-pasta teksta",
-  "🔎 Ievadi reisa numuru, un tiek papildināts ierastais maršruts ar aviokompāniju, kā arī „Skatīt laikus“",
-  "🛠️ Tiešraides izsekošana tagad pareizi atpazīst lidostas, piemēram, „New York (JFK)“"
+  "📸 Pārņemt rezervāciju tagad var arī no ekrānuzņēmuma: teksta atpazīšana notiek tikai tavā ierīcē",
+  "📥 Rezervāciju e-pasti tiek atpazīti daudz labāk: vairāki lidojumi, pilsētas bez lidostas koda, viesnīcas, nomas auto, vilcieni un tālsatiksmes autobusi"
  ],
  "changes_mt": [
-  "📥 Daħħal prenotazzjoni: titjiriet, lukandi u ferroviji minn fajl tal-kalendarju (.ics), pass tal-Wallet (.pkpass) jew it-test tal-email",
-  "🔎 Daħħal numru tat-titjira u r-rotta tas-soltu bil-linja tal-ajru timtela, flimkien ma' \"Ara l-ħinijiet\"",
-  "🛠️ L-intraċċar dirett issa jagħraf sew ajruporti bħal \"New York (JFK)\""
+  "📸 Daħħal prenotazzjoni issa anke minn screenshot: l-għarfien tat-test isir biss fuq it-tagħmir tiegħek",
+  "📥 L-emails tal-prenotazzjoni jintgħarfu ħafna aħjar: diversi titjiriet, bliet mingħajr kodiċi tal-ajruport, lukandi, karozzi mikrija, ferroviji u xarabanks fit-tul"
  ],
  "changes_nb": [
-  "📥 Hent bestilling: fly, hoteller og tog fra en kalenderfil (.ics), et Wallet-kort (.pkpass) eller teksten i bestillingseposten",
-  "🔎 Skriv inn et flynummer, så fylles den vanlige ruten med flyselskap ut, i tillegg «Se tider»",
-  "🛠️ Live-sporing gjenkjenner nå flyplasser som «New York (JFK)» riktig"
+  "📸 Hent bestilling nå også fra et skjermbilde: tekstgjenkjenningen kjører bare på enheten din",
+  "📥 Bestillingseposter gjenkjennes mye bedre: flere flyvninger, byer uten flyplasskode, hoteller, leiebiler, tog og langdistansebusser"
  ],
  "changes_nl": [
-  "📥 Boeking overnemen: vluchten, hotels en treinen uit een agendabestand (.ics), een Wallet-pas (.pkpass) of de tekst van de boekingsmail",
-  "🔎 Vul een vluchtnummer in en de gebruikelijke route met luchtvaartmaatschappij wordt aangevuld, plus ‘Tijden opzoeken’",
-  "🛠️ Live volgen herkent luchthavens als ‘New York (JFK)’ nu correct"
+  "📸 Boeking overnemen nu ook via een screenshot: de tekstherkenning draait alleen op je apparaat",
+  "📥 Boekingsmails worden veel beter herkend: meerdere vluchten, steden zonder luchthavencode, hotels, huurauto's, treinen en langeafstandsbussen"
  ],
  "changes_pl": [
-  "📥 Przejmij rezerwację: loty, hotele i pociągi z pliku kalendarza (.ics), karty Wallet (.pkpass) lub tekstu e-maila",
-  "🔎 Wpisz numer lotu, a zwykła trasa z linią lotniczą uzupełni się sama, do tego „Sprawdź godziny”",
-  "🛠️ Śledzenie na żywo poprawnie rozpoznaje teraz lotniska takie jak „New York (JFK)”"
+  "📸 Przejmij rezerwację teraz także ze zrzutu ekranu: rozpoznawanie tekstu działa tylko na twoim urządzeniu",
+  "📥 E-maile z rezerwacją są rozpoznawane znacznie lepiej: kilka lotów, miasta bez kodu lotniska, hotele, wynajem samochodów, pociągi i autobusy dalekobieżne"
  ],
  "changes_pt": [
-  "📥 Importar reserva: voos, hotéis e comboios a partir de um ficheiro de calendário (.ics), passe Wallet (.pkpass) ou do texto do email",
-  "🔎 Introduza um número de voo e a rota habitual com a companhia é preenchida, além de «Consultar horários»",
-  "🛠️ O acompanhamento ao vivo reconhece agora corretamente aeroportos como «New York (JFK)»"
+  "📸 Importar reserva agora também a partir de uma captura de ecrã: o reconhecimento de texto funciona apenas no seu dispositivo",
+  "📥 Os emails de reserva são reconhecidos muito melhor: vários voos, cidades sem código de aeroporto, hotéis, carros de aluguer, comboios e autocarros de longa distância"
  ],
  "changes_ro": [
-  "📥 Preia rezervarea: zboruri, hoteluri și trenuri dintr-un fișier de calendar (.ics), un card Wallet (.pkpass) sau textul emailului",
-  "🔎 Introdu un număr de zbor și ruta obișnuită cu compania aeriană se completează, plus „Vezi orele”",
-  "🛠️ Urmărirea live recunoaște acum corect aeroporturi precum „New York (JFK)”"
+  "📸 Preia rezervarea acum și dintr-o captură de ecran: recunoașterea textului rulează doar pe dispozitivul tău",
+  "📥 Emailurile de rezervare sunt recunoscute mult mai bine: mai multe zboruri, orașe fără cod de aeroport, hoteluri, mașini închiriate, trenuri și autocare"
  ],
  "changes_ru": [
-  "📥 Перенос бронирования: рейсы, отели и поезда из файла календаря (.ics), карты Wallet (.pkpass) или текста письма",
-  "🔎 Введите номер рейса, и обычный маршрут с авиакомпанией дополнится, а также «Посмотреть время»",
-  "🛠️ Отслеживание в реальном времени теперь правильно распознаёт аэропорты вроде «New York (JFK)»"
+  "📸 Перенести бронирование теперь можно и со снимка экрана: распознавание текста работает только на вашем устройстве",
+  "📥 Письма с бронированием распознаются гораздо лучше: несколько рейсов, города без кода аэропорта, отели, прокат автомобилей, поезда и междугородние автобусы"
  ],
  "changes_sk": [
-  "📥 Prevziať rezerváciu: lety, hotely a vlaky zo súboru kalendára (.ics), Wallet karty (.pkpass) alebo textu e-mailu",
-  "🔎 Zadajte číslo letu a doplní sa obvyklá trasa s leteckou spoločnosťou, k tomu „Zistiť časy“",
-  "🛠️ Živé sledovanie teraz správne rozpozná letiská ako „New York (JFK)“"
+  "📸 Prevziať rezerváciu teraz aj zo snímky obrazovky: rozpoznávanie textu beží len vo vašom zariadení",
+  "📥 E-maily s rezerváciou sa rozpoznávajú oveľa lepšie: viac letov, mestá bez kódu letiska, hotely, požičané autá, vlaky a diaľkové autobusy"
  ],
  "changes_sl": [
-  "📥 Prevzemi rezervacijo: leti, hoteli in vlaki iz datoteke koledarja (.ics), kartice Wallet (.pkpass) ali besedila e-pošte",
-  "🔎 Vnesite številko leta in dopolni se običajna pot z letalsko družbo, poleg tega „Preveri čase“",
-  "🛠️ Sledenje v živo zdaj pravilno prepozna letališča, kot je „New York (JFK)“"
+  "📸 Prevzemi rezervacijo zdaj tudi iz posnetka zaslona: prepoznavanje besedila deluje samo v vaši napravi",
+  "📥 E-poštna sporočila z rezervacijami se prepoznajo veliko bolje: več letov, mesta brez kode letališča, hoteli, najem avtomobilov, vlaki in medkrajevni avtobusi"
  ],
  "changes_sq": [
-  "📥 Merr rezervimin: fluturime, hotele dhe trena nga një skedar kalendari (.ics), kartë Wallet (.pkpass) ose teksti i emailit",
-  "🔎 Fut numrin e fluturimit dhe plotësohet itinerari i zakonshëm me linjën ajrore, si edhe „Shiko oraret“",
-  "🛠️ Ndjekja live tani njeh saktë aeroporte si „New York (JFK)“"
+  "📸 Merr rezervimin tani edhe nga një pamje ekrani: njohja e tekstit funksionon vetëm në pajisjen tuaj",
+  "📥 Emailet e rezervimeve njihen shumë më mirë: disa fluturime, qytete pa kod aeroporti, hotele, makina me qira, trena dhe autobusë të linjave të gjata"
  ],
  "changes_sr": [
-  "📥 Преузми резервацију: летови, хотели и возови из календарске датотеке (.ics), Wallet пропуснице (.pkpass) или текста имејла",
-  "🔎 Унесите број лета и допуњује се уобичајена рута са авио-компанијом, уз то „Провери времена“",
-  "🛠️ Праћење уживо сада исправно препознаје аеродроме као што је „New York (JFK)“"
+  "📸 Преузми резервацију сада и са снимка екрана: препознавање текста ради само на вашем уређају",
+  "📥 Имејлови са резервацијама се препознају много боље: више летова, градови без кода аеродрома, хотели, рент-а-кар, возови и међуградски аутобуси"
  ],
  "changes_sv": [
-  "📥 Hämta bokning: flyg, hotell och tåg från en kalenderfil (.ics), ett Wallet-kort (.pkpass) eller texten i bokningsmejlet",
-  "🔎 Ange ett flightnummer så fylls den vanliga rutten med flygbolag i, plus ”Se tider”",
-  "🛠️ Livespårning känner nu igen flygplatser som ”New York (JFK)” rätt"
+  "📸 Hämta bokning nu även från en skärmbild: textigenkänningen körs bara på din enhet",
+  "📥 Bokningsmejl känns igen mycket bättre: flera flyg, städer utan flygplatskod, hotell, hyrbilar, tåg och långfärdsbussar"
  ],
  "changes_tr": [
-  "📥 Rezervasyonu aktar: takvim dosyasından (.ics), Wallet kartından (.pkpass) veya rezervasyon e-postasının metninden uçuşlar, oteller ve trenler",
-  "🔎 Uçuş numarasını girin, havayoluyla birlikte olağan rota doldurulsun, ayrıca „Saatlere bak“",
-  "🛠️ Canlı takip artık „New York (JFK)“ gibi havalimanlarını doğru tanıyor"
+  "📸 Rezervasyonu artık ekran görüntüsünden de aktarın: metin tanıma yalnızca cihazınızda çalışır",
+  "📥 Rezervasyon e-postaları çok daha iyi tanınıyor: birden fazla uçuş, havalimanı kodu olmayan şehirler, oteller, kiralık arabalar, trenler ve şehirlerarası otobüsler"
  ],
  "changes_uk": [
-  "📥 Перенести бронювання: рейси, готелі й потяги з файлу календаря (.ics), картки Wallet (.pkpass) або тексту листа",
-  "🔎 Введіть номер рейсу, і звичайний маршрут з авіакомпанією доповниться, а також «Переглянути час»",
-  "🛠️ Відстеження наживо тепер правильно розпізнає аеропорти на кшталт «New York (JFK)»"
+  "📸 Перенести бронювання тепер можна і зі знімка екрана: розпізнавання тексту працює лише на вашому пристрої",
+  "📥 Листи з бронюванням розпізнаються набагато краще: кілька рейсів, міста без коду аеропорту, готелі, прокат авто, потяги й міжміські автобуси"
  ],
- "url": "https://raw.githubusercontent.com/TimoFeist/reise-apps-daten-public/main/apks/ReiseApps.apk?v=3ec0981647edd04a",
- "size": 47515274,
- "sha256": "3ec0981647edd04ae3ae877d073d2e9b1d96dba17f5783b6f934d09f9f4e6c61"
+ "url": "https://raw.githubusercontent.com/TimoFeist/reise-apps-daten-public/main/apks/ReiseApps.apk?v=deb4aa42f9afa3b6",
+ "size": 51867313,
+ "sha256": "deb4aa42f9afa3b6474767db85760dc573e0ee78ab303b91b51c7e71bf837f53"
 }
