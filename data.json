@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-09 08:39",
+ "version": "2026-12-09 08:41",
  "categories": [
   {
    "id": "entry",
@@ -51131,6 +51131,27 @@
        "src": "https://itsmarta.com/marta-on-the-go.aspx",
        "ios": 386648039,
        "ic": "ewO2LNvEGOAR4Y8HhGGuhKq7X6jg2wqSSNccT7rifeEXwOzASCWWFjgPXFhSmbBks1m1OgdLsj-uQhBxxf9Cgg"
+      },
+      {
+       "name": "Breeze Mobile",
+       "cat": "transit",
+       "pkg": "com.marta.init",
+       "note": "Digitale Breeze-Karte für MARTA-Fahrten in Atlanta",
+       "src": "https://breezecard.com"
+      },
+      {
+       "name": "Discover Atlanta",
+       "cat": "tourism",
+       "pkg": "org.travelguide.tourism.discoveratlanta.android",
+       "note": "Offizieller Stadtführer des Atlanta-Tourismusbüros",
+       "src": "https://play.google.com/store/apps/details?id=org.travelguide.tourism.discoveratlanta.android"
+      },
+      {
+       "name": "Atlanta Checker Cab",
+       "cat": "taxi",
+       "pkg": "com.apcurium.MK.AtlantaCheckerCab",
+       "note": "Größte Taxi-Zentrale Atlantas, Taxi per App rufen",
+       "src": "https://www.atlantacheckercab.com"
       }
      ],
      "ll": [
@@ -51426,6 +51447,41 @@
        "src": "https://bluebikes.com",
        "ios": 1250203009,
        "ic": "aFZsdokwafJ5Jr28Lwjfk6dRtxr7jB7cri5l0pyUCzcyfgGwyYLU7T3ROtOL8ftvcj9dhSZFbS5MM9udEZrXpQ"
+      },
+      {
+       "name": "MBTA Go",
+       "cat": "transit",
+       "pkg": "com.mbta.tid.mbta_app",
+       "note": "Neue offizielle MBTA App mit Abfahrten und Störungen",
+       "src": "https://www.mbta.com/goapp"
+      },
+      {
+       "name": "ParkBoston",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkboston",
+       "note": "Parkuhren der Stadt Boston per Handy bezahlen",
+       "src": "https://www.boston.gov/departments/parking-clerk/parkboston"
+      },
+      {
+       "name": "FlyLogan",
+       "cat": "flights",
+       "pkg": "com.artofcontext.loganapp",
+       "note": "App des Flughafens Boston Logan von Massport",
+       "src": "https://play.google.com/store/apps/details?id=com.artofcontext.loganapp&hl=en"
+      },
+      {
+       "name": "Boston Seaport Ferry",
+       "cat": "rail",
+       "pkg": "com.justride.seaportma",
+       "note": "Fährtickets Seaport, North Station und East Boston",
+       "src": "https://seaportferry.com/"
+      },
+      {
+       "name": "Official Freedom Trail App",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app3313",
+       "note": "Audioführung über den Freedom Trail der Stiftung",
+       "src": "https://www.thefreedomtrail.org/tours/freedom-trail-tour-app"
       }
      ],
      "ll": [
@@ -51846,6 +51902,24 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "My Epic",
+       "cat": "tourism",
+       "pkg": "com.vailresorts.epicmix",
+       "note": "Epic-Skipass von Vail Resorts, z. B. Vail und Breckenridge",
+       "src": "https://play.google.com/store/apps/details?id=com.vailresorts.epicmix",
+       "ios": 395375487,
+       "ic": "m8ETuV4BTYipe--_z-AT2m8Wtag83K147iLjOwa3DpeBDygZhvJmCW3akBAuDRIYzcIL6ifDqj_w_USbrt3b"
+      },
+      {
+       "name": "Ikon Pass",
+       "cat": "tourism",
+       "pkg": "com.alterramtnco.ikonpass",
+       "note": "Ikon-Skipass, z. B. Winter Park, Copper und Aspen",
+       "src": "https://play.google.com/store/apps/details?id=com.alterramtnco.ikonpass",
+       "ios": 1482191120,
+       "ic": "hISm_gGDJfIPYaCPOUpTBg2M4f1mRllOS3l2weT6A-Zes-2EIMRsyDAZ2703VM3icpkTZd0uOIOOSGGxU_40FXY"
       }
      ],
      "ll": [
@@ -51945,6 +52019,41 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Biki (PBSC)",
+       "cat": "micro",
+       "pkg": "pbsc.bikes",
+       "note": "Leihräder von Biki in Honolulu und Waikiki ausleihen",
+       "src": "https://gobiki.org/"
+      },
+      {
+       "name": "Charley's Taxi Honolulu",
+       "cat": "taxi",
+       "pkg": "com.mtdata.CharleysTaxi_Honolulu",
+       "note": "Taxi in Honolulu bestellen, auch zum Flughafen",
+       "src": "https://www.charleystaxi.com/"
+      },
+      {
+       "name": "Park Smarter",
+       "cat": "parking",
+       "pkg": "com.ipsgroupinc.parksmarter",
+       "note": "Städtische Parkuhren in Waikiki und Downtown per App zahlen",
+       "src": "https://www.honolulu.gov/dts/meters/"
+      },
+      {
+       "name": "HNL Airport",
+       "cat": "flights",
+       "pkg": "com.hawaiidotairports.hnl",
+       "note": "Offizielle App des Flughafens Honolulu mit Fluginfos",
+       "src": "https://play.google.com/store/apps/details?id=com.hawaiidotairports.hnl&hl=en"
+      },
+      {
+       "name": "GoHawaii",
+       "cat": "tourism",
+       "pkg": "com.omniexperience.visithawaii",
+       "note": "Offizieller Reiseführer des Hawaii Visitors Bureau",
+       "src": "https://play.google.com/store/apps/details?id=com.omniexperience.visithawaii&hl=en"
       }
      ],
      "ll": [
@@ -52227,6 +52336,27 @@
        "src": "https://vay.io",
        "ios": 6466818242,
        "ic": "7uqBMw3Fq8Eu1KeeAATSMxfoEqBL6AQ9YOOx1FIkrnfVjPxpkMKF_q3LHeI3mRnF3o41eJ8R4Uv-UKvV2l9gXA"
+      },
+      {
+       "name": "Vegas.com",
+       "cat": "tourism",
+       "pkg": "com.vegas.mobile",
+       "note": "Shows, Touren und Hotels in Las Vegas buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.vegas.mobile&hl=en"
+      },
+      {
+       "name": "MGM Rewards",
+       "cat": "hotels",
+       "pkg": "com.mgmresorts.mgmresorts",
+       "note": "Buchung, Check-in und digitaler Schlüssel in MGM-Hotels",
+       "src": "https://play.google.com/store/apps/details?id=com.mgmresorts.mgmresorts&hl=en"
+      },
+      {
+       "name": "Caesars Rewards",
+       "cat": "hotels",
+       "pkg": "com.caesars.playbytr",
+       "note": "Buchung und Angebote der Caesars-Hotels am Strip",
+       "src": "https://play.google.com/store/apps/details?id=com.caesars.playbytr&hl=en"
       }
      ],
      "ll": [
@@ -52522,6 +52652,41 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Citi Bike Miami",
+       "cat": "micro",
+       "pkg": "com.citibike.citibikemiami",
+       "note": "Leihräder an Stationen in Miami und Miami Beach",
+       "src": "https://www.citibikemiami.com/"
+      },
+      {
+       "name": "Ride Freebee",
+       "cat": "taxi",
+       "pkg": "com.ravn.freebee",
+       "note": "Kostenlose E-Shuttles auf Abruf in Teilen Miamis",
+       "src": "https://ridefreebee.com/"
+      },
+      {
+       "name": "City of Miami Trolley",
+       "cat": "transit",
+       "pkg": "tso.mobile.cityofmiamitrolley",
+       "note": "Echtzeit der kostenlosen Trolleybusse der Stadt Miami",
+       "src": "https://www.miami.gov/Services/Transportation/View-Trolley-Tracker"
+      },
+      {
+       "name": "MetroConnect Miami-Dade",
+       "cat": "transit",
+       "pkg": "miami.ondemand",
+       "note": "Sammelfahrten auf Abruf zu Bahnhöfen im Kreis Miami-Dade",
+       "src": "https://play.google.com/store/apps/details?id=miami.ondemand&hl=en"
+      },
+      {
+       "name": "SoFloGO",
+       "cat": "transit",
+       "pkg": "com.sfrta.SoFloGo",
+       "note": "Tickets und Echtzeit für Tri-Rail und Busse in Südflorida",
+       "src": "https://www.metro-magazine.com/news/south-florida-transit-agencies-launch-unified-mobile-app"
       }
      ],
      "ll": [
@@ -52615,6 +52780,34 @@
        "src": "https://www.metrotransit.org/app",
        "ios": 1153451926,
        "ic": "WAYBShBJuRr5jVUM_TqDEEibN_ugELE8tYs3mgPKA58mhfm2XFlDu6aIjINduzDXn0HCv2SnQytxsAQ0JQapd2Q"
+      },
+      {
+       "name": "MPLS Parking",
+       "cat": "parking",
+       "pkg": "net.sharewire.mplsparking",
+       "note": "Städtische App für Parkuhren in Minneapolis",
+       "src": "https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/"
+      },
+      {
+       "name": "Minnesota 511",
+       "cat": "safety",
+       "pkg": "crc.carsapp.mn",
+       "note": "Straßenlage, Baustellen und Winterstraßen in Minnesota",
+       "src": "https://play.google.com/store/apps/details?id=crc.carsapp.mn"
+      },
+      {
+       "name": "Mall of America",
+       "cat": "tourism",
+       "pkg": "com.moa.mallofamerica",
+       "note": "Plan, Shops und Attraktionen der Mall of America",
+       "src": "https://play.google.com/store/apps/details?id=com.moa.mallofamerica"
+      },
+      {
+       "name": "Official MN State Fair App",
+       "cat": "tourism",
+       "pkg": "com.statefair.minnesota",
+       "note": "Karte und Programm der Minnesota State Fair",
+       "src": "https://www.mnstatefair.org/"
       }
      ],
      "ll": [
@@ -52791,6 +52984,13 @@
        "src": "https://www.norta.com/ride-with-us/how-to-pay/lepass",
        "ios": 1628335040,
        "ic": "7HFsKvB91_R42g7eT0waF3I-8BBvoi3zkEMtzi3o3GldSEIxVD25g5Gq7INLrJptMsWYXgk98WhHhFnaj21N"
+      },
+      {
+       "name": "Blue Bikes Nola",
+       "cat": "micro",
+       "pkg": "com.dropmobility.nola",
+       "note": "Leihräder und E-Bikes in New Orleans",
+       "src": "https://bluebikesnola.com/"
       }
      ],
      "ll": [
@@ -53274,6 +53474,13 @@
        "src": "https://www.valleymetro.org/how-to-ride/online-tools/app",
        "ios": 1569217165,
        "ic": "xjSR1qCmhXlu1ODqkOKRx9gUfA2rGDqLrBwculbaskDpPA0ttb9FeRm2cdVzGjEaRaQ0yazZvpsw1656eOOL5g"
+      },
+      {
+       "name": "Visit Phoenix",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.phoenixaz",
+       "note": "Offizieller Stadtführer von Visit Phoenix mit Tipps",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.phoenixaz&hl=en"
       }
      ],
      "ll": [
@@ -53367,6 +53574,41 @@
        "src": "https://www.rideprt.org/fares-and-payment/ready2ride/",
        "ios": 1495818015,
        "ic": "MftXni3BbO2HpcViQHu8e5qmj9BFxQizH2nLxwg4MK-UIXTD-rQsOClzbBb8Sylx2AXtseey57_xEAZDNrqwlA"
+      },
+      {
+       "name": "Go Mobile PGH",
+       "cat": "parking",
+       "pkg": "net.sharewire.gomobilepgh",
+       "note": "Parken an Parkuhren der Pittsburgh Parking Authority",
+       "src": "https://www.pittsburghparking.com/"
+      },
+      {
+       "name": "ParkPGH",
+       "cat": "parking",
+       "pkg": "org.parkpgh",
+       "note": "Freie Plätze in Parkhäusern der Innenstadt",
+       "src": "https://www.parkpgh.org/about"
+      },
+      {
+       "name": "zTrip",
+       "cat": "taxi",
+       "pkg": "com.ztrip",
+       "note": "Taxi bestellen in Pittsburgh, früher Yellow Cab",
+       "src": "https://www.ztrip.com/pittsburgh/"
+      },
+      {
+       "name": "POGOH (PBSC)",
+       "cat": "micro",
+       "pkg": "pbsc.bikes",
+       "note": "Leihräder und E-Bikes von POGOH in Pittsburgh",
+       "src": "https://pogoh.com/"
+      },
+      {
+       "name": "511PA",
+       "cat": "safety",
+       "pkg": "com.infolog.pa511",
+       "note": "Verkehrslage und Straßenzustand in Pennsylvania",
+       "src": "https://play.google.com/store/apps/details?id=com.infolog.pa511"
       }
      ],
      "ll": [
@@ -53469,6 +53711,34 @@
        "src": "https://biketownpdx.com",
        "ios": 1132076989,
        "ic": "UE7n1X_Lanpw2VPUCNSr-KQl9cY6jvKK4lAhrecpc3VE5CtxCeKtyeNL8CFjQKF5q5aCxm3bmWsvmg4FJiZvKg"
+      },
+      {
+       "name": "Parking Kitty",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkingkitty",
+       "note": "Offizielle App der Stadt zum Bezahlen von Straßenparken",
+       "src": "https://www.portland.gov/transportation/parking/parking-kitty-faqs"
+      },
+      {
+       "name": "Radio Cab",
+       "cat": "taxi",
+       "pkg": "com.icabbi.radiocab",
+       "note": "Taxi bestellen bei Radio Cab in Portland",
+       "src": "https://www.radiocab.net/"
+      },
+      {
+       "name": "Broadway Cab",
+       "cat": "taxi",
+       "pkg": "com.mtdata.BroadwayCabPortland",
+       "note": "Taxi bestellen bei Broadway Cab in Portland",
+       "src": "https://www.broadwaycab.com/"
+      },
+      {
+       "name": "Portland Near Me Now",
+       "cat": "tourism",
+       "pkg": "com.travelportland.nearmenow",
+       "note": "Kartenführer von Travel Portland für Besucher",
+       "src": "https://play.google.com/store/apps/details?id=com.travelportland.nearmenow&hl=en"
       }
      ],
      "ll": [
@@ -53562,6 +53832,55 @@
        "src": "https://www.rideuta.com/fares-and-passes/individual-fares/transit-mobile-ticketing",
        "ios": 589549928,
        "ic": "IWM9FT5AqJhDWh9NQu33DEW1Bb584JfeBfKWHXdsDiyug0_qbDjAo5wj1eVScunxHf_J1LBmz3vup8XYuo6ibA"
+      },
+      {
+       "name": "ParkSLC",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkslc",
+       "note": "Städtische App für Parken in Downtown Salt Lake",
+       "src": "https://www.slc.gov/mystreet/paying-for-parking/"
+      },
+      {
+       "name": "SLC Airport",
+       "cat": "flights",
+       "pkg": "com.lovecomm.slc",
+       "note": "Offizielle App des Flughafens Salt Lake City",
+       "src": "https://slcairport.com/"
+      },
+      {
+       "name": "Ski Utah",
+       "cat": "tourism",
+       "pkg": "com.podpro.skiutah",
+       "note": "Schneebericht und Infos zu allen Skigebieten Utahs",
+       "src": "https://www.skiutah.com/app"
+      },
+      {
+       "name": "Snowbird",
+       "cat": "tourism",
+       "pkg": "com.wearlynx.slandroidsnowbird",
+       "note": "Skigebiet Snowbird: Lifte, Pisten, Pistenplan",
+       "src": "https://www.snowbird.com/app/"
+      },
+      {
+       "name": "Brighton Resort",
+       "cat": "tourism",
+       "pkg": "com.boyneresorts.brighton",
+       "note": "Skigebiet Brighton: Lifte, Wetter, Pistenplan",
+       "src": "https://www.brightonresort.com/app"
+      },
+      {
+       "name": "UDOT Traffic",
+       "cat": "safety",
+       "pkg": "com.transcore.android.commuterLink",
+       "note": "Straßenlage in Utah, auch Canyonstraßen zu Skigebieten",
+       "src": "https://play.google.com/store/apps/details?id=com.transcore.android.commuterLink"
+      },
+      {
+       "name": "Utah Avalanche Center",
+       "cat": "safety",
+       "pkg": "com.utavy.avalanches",
+       "note": "Lawinenlagebericht für die Berge um Salt Lake City",
+       "src": "https://play.google.com/store/apps/details?id=com.utavy.avalanches"
       }
      ],
      "ll": [
@@ -53659,6 +53978,20 @@
        "src": "https://favordelivery.com/cities/",
        "ios": 502658998,
        "ic": "Nzvqkyj5La9nNIoVVcqz5LelnEgYJg58FQ98lIpqTSArfWCWbmTvz4FFX6rznxKZA0ZxYaEPIbvlIKYu77E6Eg"
+      },
+      {
+       "name": "Visit San Antonio",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.sanantoniotx",
+       "note": "Offizieller Reiseplaner der Tourismusbehörde",
+       "src": "https://www.visitsanantonio.com/plan-your-trip/visit-san-antonio-app/"
+      },
+      {
+       "name": "SAPark",
+       "cat": "parking",
+       "pkg": "sapark.san.antonio.park",
+       "note": "Städtische App zum Bezahlen am Straßenparkplatz",
+       "src": "https://www.sanantonio.gov/Parking"
       }
      ],
      "ll": [
@@ -53784,6 +54117,34 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Park Smarter",
+       "cat": "parking",
+       "pkg": "com.ipsgroupinc.parksmarter",
+       "note": "Städtische Parkuhren mit blauem Aufkleber per App zahlen",
+       "src": "https://www.sandiego.gov/parking/meterops"
+      },
+      {
+       "name": "San Diego Zoo",
+       "cat": "tourism",
+       "pkg": "com.seamgen.sandiegozoo.zoo",
+       "note": "Offizielle Zoo-App mit Karte, Tickets und Shows",
+       "src": "https://zoo.sandiegozoo.org/app"
+      },
+      {
+       "name": "San Diego Zoo Safari Park",
+       "cat": "tourism",
+       "pkg": "com.sandiegozoosafari",
+       "note": "Offizielle App des Safari Parks bei Escondido",
+       "src": "https://play.google.com/store/apps/details?id=com.sandiegozoosafari&hl=en"
+      },
+      {
+       "name": "Alert San Diego",
+       "cat": "safety",
+       "pkg": "org.CountyofSanDiego.SDEmergency",
+       "note": "Notfall- und Waldbrandwarnungen des County San Diego",
+       "src": "https://play.google.com/store/apps/details?id=org.CountyofSanDiego.SDEmergency&hl=en"
       }
      ],
      "ll": [
@@ -54049,6 +54410,41 @@
        "src": "https://www.portseattle.org/sea-tac",
        "ios": 1171249740,
        "ic": "mVyt6-oHmh-8jCtvHOeefPPfnRx8Sguu517pTKDwsbZAjs6TDetnrth23gJFMULmOt4M1VjeeHZTy6dkd3FLYQ"
+      },
+      {
+       "name": "myORCA",
+       "cat": "transit",
+       "pkg": "com.myorca.myorca",
+       "note": "ORCA Karte aufladen für Bus, Link, Fähre, Monorail",
+       "src": "https://www.myorca.com/"
+      },
+      {
+       "name": "OneBusAway",
+       "cat": "transit",
+       "pkg": "com.joulespersecond.seattlebusbot",
+       "note": "Echtzeit Abfahrten für Busse und Bahnen im Puget Sound",
+       "src": "https://onebusaway.org/onebusaway-deployments/"
+      },
+      {
+       "name": "WSDOT",
+       "cat": "rail",
+       "pkg": "gov.wa.wsdot.android.wsdot",
+       "note": "Fahrpläne der Washington State Ferries, Verkehr, Pässe",
+       "src": "https://wsdot.wa.gov/travel/mobile-app-and-social-media"
+      },
+      {
+       "name": "Seattle Yellow Cab",
+       "cat": "taxi",
+       "pkg": "com.seattleyellowcab.passengerapp",
+       "note": "Taxi in Seattle bestellen und verfolgen",
+       "src": "https://www.seattleyellowcab.com/"
+      },
+      {
+       "name": "Seattle Travel Planner",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.seattlewa",
+       "note": "Offizieller Reiseplaner von Visit Seattle",
+       "src": "https://www.visitseattle.org/book-your-trip"
       }
      ],
      "ll": [
@@ -54151,6 +54547,27 @@
        "src": "https://capitalbikeshare.com",
        "ios": 1233403073,
        "ic": "3dwmlQbsRTBf9jJ2HKuklTzbvc0s4_XCAX9SvPlC-ZUiRUiULDNRy2FzO2hz6jdls8gFJDK_tI5pLGzYM8kcBVs"
+      },
+      {
+       "name": "Metro Pulse",
+       "cat": "transit",
+       "pkg": "com.wmata.metropulse",
+       "note": "Echtzeit Abfahrten und Routen von Metro und Bus der WMATA",
+       "src": "https://www.wmata.com/"
+      },
+      {
+       "name": "DC Yellow Cab",
+       "cat": "taxi",
+       "pkg": "com.icabbi.dcyellowcab",
+       "note": "Taxi der Yellow Cab Company in Washington bestellen",
+       "src": "https://www.dcyellowcab.com/"
+      },
+      {
+       "name": "DC Airports",
+       "cat": "flights",
+       "pkg": "com.mwaa.custmobile",
+       "note": "Infos zu den Flughäfen Reagan National und Dulles",
+       "src": "https://play.google.com/store/apps/details?id=com.mwaa.custmobile&hl=en"
       }
      ],
      "ll": [
@@ -55852,6 +56269,20 @@
        "mine": true,
        "ios": 1165654955,
        "ic": "ozKLk9ELXkSBsvKKuliY6ZlCozqunCXGlevysKJwl7lJTtoOBpYnB_Di3B5ntsTRR7ZlzA3mW96trXUIYW-_"
+      },
+      {
+       "name": "MOBI App",
+       "cat": "transit",
+       "pkg": "mx.org.movilidaddelbienestar",
+       "note": "Busse in Quintana Roo, E-Ticket per QR und Echtzeit",
+       "src": "https://www.unotv.com/estados/quintana-roo/rutas-mobi-en-cancun-dejaran-de-ser-gratuitas-conoce-los-metodos-de-pago/"
+      },
+      {
+       "name": "Guest Assist",
+       "cat": "safety",
+       "pkg": "sedetur.guestassist",
+       "note": "Touristenhilfe des Staates Quintana Roo mit Notrufen",
+       "src": "https://cgc.qroo.gob.mx/quintana-roo-state-secretary-of-tourism-sedetur-continues-to-work-diligently-to-improve-tourist-assistance/"
       }
      ],
      "ll": [
@@ -56250,6 +56681,20 @@
        "src": "https://www.yucatan.com.mx/merida/2026/10/25/se-actualiza-la-app-del-va-y-ven-estas-son-las-nuevas-herramientas-para-los-usuarios.html",
        "ios": 1578026677,
        "ic": "LOJpe4ag40i4d_iYjx98EHT9zj53XOURbTxXJaNNFz4ucFgPJVQZumZUln7OQI7b3eiPjDCAcdh2jK4rRxZVVA"
+      },
+      {
+       "name": "En Bici",
+       "cat": "micro",
+       "pkg": "com.enbici.app",
+       "note": "Städtisches Leihradsystem von Mérida mit festen Stationen",
+       "src": "https://www.merida.gob.mx/movilidad/muevete-merida.php"
+      },
+      {
+       "name": "Visit Mérida MX",
+       "cat": "tourism",
+       "pkg": "com.rckgames.visitmeridamx",
+       "note": "Offizielle Stadt-App mit Infos per Augmented Reality",
+       "src": "https://play.google.com/store/apps/details?id=com.rckgames.visitmeridamx&hl=en"
       }
      ],
      "ll": [
@@ -56492,6 +56937,13 @@
        "src": "https://www.nl.gob.mx/es/boletines/lanzan-samuel-y-mariana-pasaporte-nuevo-leon-rumbo-al-mundial-2026",
        "pkg": "com.turismonl.pasaportenle",
        "ic": "XUFu1Apq04s_O9Www5bJzbm0dPnYq3CHobWEZE7D7O7Hba_AEAGUgZ6p8dY0QTZFhYd3wm1TkL_Sd-khYx1TeA"
+      },
+      {
+       "name": "Urbani",
+       "cat": "transit",
+       "pkg": "com.miruta.mty",
+       "note": "Bezahlen per QR in Metro, Transmetro und Stadtbussen",
+       "src": "https://www.posta.com.mx/nuevoleon/nuevo-leon-sigue-estos-3-sencillos-pasos-para-pagar-el-transporte-publico-con-urbani/vl1736092"
       }
      ],
      "ll": [
@@ -56633,6 +57085,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "TaxSí",
+       "cat": "taxi",
+       "pkg": "com.taxsimx.user",
+       "note": "Taxi-App der Oaxaca-Taxis mit Festpreis und GPS",
+       "src": "https://taxsi.mx"
       }
      ],
      "kunde": [
@@ -56850,6 +57309,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "App Ciudad Qro",
+       "cat": "tourism",
+       "pkg": "com.rymsolutions.gdqro",
+       "note": "Stadt-App mit Karte, Kulturkalender und Parkplätzen",
+       "src": "https://play.google.com/store/apps/details?id=com.rymsolutions.gdqro&hl=en"
       }
      ],
      "kunde": [
@@ -77628,6 +78094,20 @@
        "an": [
         "ES"
        ]
+      },
+      {
+       "name": "Taxis CoopeIrazu",
+       "cat": "taxi",
+       "pkg": "com.coopeirazu.users_app",
+       "note": "Taxi der Kooperative CoopeIrazú in Cartago bestellen",
+       "src": "https://www.coopeirazucr.com/coopeirazucr/"
+      },
+      {
+       "name": "Ruta Cartago",
+       "cat": "tourism",
+       "pkg": "prod.cartago.activa",
+       "note": "App der Stadt mit Sehenswürdigkeiten, Läden und Gutscheinen",
+       "src": "https://elmundo.cr/municipales/municipalidad-de-cartago-lanza-app-para-promocionar-comercios-y-sitios-turisticos/"
       }
      ],
      "ll": [
@@ -77802,6 +78282,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Taxis CoopeHeredia",
+       "cat": "taxi",
+       "pkg": "com.lared.users_app",
+       "note": "Taxi der Kooperative CoopeHeredia per App rufen",
+       "src": "https://coopeheredia.com/"
       }
      ],
      "ll": [
@@ -79892,6 +80379,22 @@
        "pkg": "com.mdku.sis.llamenosapp",
        "note": "Taxi bestellen im Großraum Mendoza",
        "src": "https://play.google.com/store/apps/details?id=com.mdku.sis.llamenosapp"
+      },
+      {
+       "name": "biciTRAN",
+       "cat": "micro",
+       "pkg": "com.mendoza.bicitran",
+       "note": "Öffentliche Leihräder im Großraum Mendoza",
+       "src": "https://www.mendoza.gov.ar/prensa/comienza-bicitran-toda-la-informacion-de-la-primera-etapa/"
+      },
+      {
+       "name": "SEM Mobile (Mendoza)",
+       "cat": "parking",
+       "pkg": "ar.edu.unlp.semmobile",
+       "note": "Parkticket Innenstadt, in der App Mendoza wählen",
+       "use": "limited",
+       "req": "Registrierung mit argentinischer Handynummer",
+       "src": "https://www.losandes.com.ar/sociedad/primer-ano-del-estacionamiento-medido-digital-ciudad-celebra-los-exitosos-resultados-su-implementacion-n5972418"
       }
      ],
      "ll": [
@@ -80015,6 +80518,27 @@
        "use": "limited",
        "req": "Registrierung nötig, mit Reisepass möglich",
        "src": "https://www.mibicitubici.gob.ar/reglamento_de_uso-MOVI.pdf"
+      },
+      {
+       "name": "MoviPlus",
+       "cat": "taxi",
+       "pkg": "ar.com.crayonweb.movitaxi",
+       "note": "Zugelassene Taxi-App von Rosario, früher Movi Taxi",
+       "src": "https://moviplus.com.ar"
+      },
+      {
+       "name": "Viaja Rosario",
+       "cat": "taxi",
+       "pkg": "com.viajarosario.pasajero",
+       "note": "Von der Stadt zugelassene Taxi-Bestellapp",
+       "src": "https://www.lacapital.com.ar/la-ciudad/taxis-ano-nuevo-el-municipio-quiere-que-los-rosarinos-usen-las-apps-habilitadas-evitar-abusos-n10172190.html"
+      },
+      {
+       "name": "She Taxi",
+       "cat": "taxi",
+       "pkg": "com.movilizame.shetaxi",
+       "note": "Taxi und Remis nur mit Fahrerinnen, in Rosario zugelassen",
+       "src": "https://www.lacapital.com.ar/la-ciudad/taxis-ano-nuevo-el-municipio-quiere-que-los-rosarinos-usen-las-apps-habilitadas-evitar-abusos-n10172190.html"
       }
      ],
      "kunde": [
@@ -80047,6 +80571,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Senderos de Salta",
+       "cat": "tourism",
+       "pkg": "ati.salta.com.senderos",
+       "note": "Wanderwege der Provinz Salta, App der Provinzregierung",
+       "src": "https://play.google.com/store/apps/details?id=ati.salta.com.senderos&hl=en&gl=AR"
       }
      ],
      "kunde": [
@@ -81778,6 +82309,22 @@
        "src": "https://www.metro.df.gov.br",
        "ios": 1451328757,
        "ic": "qt8GmYk0ff2fVMY1FpvwEp3TOXuQZEjk6ACPDxu3sZ83qZlFEB60RZ90zAe3rMPFacsoui4N3UGqcfCHYu29"
+      },
+      {
+       "name": "BRB Mobilidade",
+       "cat": "transit",
+       "pkg": "br.com.brb.superappmobilidade",
+       "note": "Buskarte im Distrito Federal aufladen, Saldo und Linien",
+       "use": "limited",
+       "req": "Karte an BRB-Schalter, Registrierung",
+       "src": "https://play.google.com/store/apps/details?id=br.com.brb.superappmobilidade&hl=en"
+      },
+      {
+       "name": "Brasília de A a Z",
+       "cat": "tourism",
+       "pkg": "br.gov.df.setur.brasiliaaz",
+       "note": "Offizieller Stadtführer der Tourismusbehörde mit AR",
+       "src": "https://play.google.com/store/apps/details?id=br.gov.df.setur.brasiliaaz&hl=en"
       }
      ],
      "ll": [
@@ -81898,6 +82445,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.estar.digital.curitiba.estacionamento.eletronico.rotativo.urbs.faz",
        "ios": 1497474349,
        "ic": "TOLBonw-LvY4VfbYd2w1P5obNnWW_8RebmpmBiGnVZkytQeCIjtHj__bT-_EB4eSCQmljEjDcaqIGs9UAY4vBQ"
+      },
+      {
+       "name": "Taxi62",
+       "cat": "taxi",
+       "pkg": "br.com.taxi62",
+       "note": "Radiotáxi Faixa Vermelha, Taxi bestellen in Curitiba",
+       "src": "https://play.google.com/store/apps/details?id=br.com.taxi62&hl=en"
+      },
+      {
+       "name": "Taxi Capital Curitiba",
+       "cat": "taxi",
+       "pkg": "br.com.taxidigitalrtc",
+       "note": "Rádio Táxi Capital, Taxiruf in Curitiba und Umland",
+       "src": "http://www.radiotaxicapital.com.br"
       }
      ],
      "ll": [
@@ -81987,6 +82548,28 @@
        "pkg": "br.mobilibus.floripanoponto",
        "ic": "0NA9F1SahddT4VkT0Gqddn4_uArCah_SyYoYgWl_CXCMhJzZP6Qs74RugY0SfUb47ouwcZzcYEnFnW0xl-a6tw",
        "ios": 1659716692
+      },
+      {
+       "name": "Tembici",
+       "cat": "micro",
+       "pkg": "pbsc.cyclefinder.tembicinosponsor",
+       "note": "Leihräder mit E-Antrieb an Stationen im Zentrum",
+       "src": "https://www.nsctotal.com.br/?p=7008145",
+       "ic": "a6RXf4wewMiDwo83OBruURWhT5fhS4rpW3TdoetPJG-LPTd6EWbAEeSvn0eMUJdXixXV_1R09Kjl5vDzh7Zzjg"
+      },
+      {
+       "name": "Pare Fácil",
+       "cat": "parking",
+       "pkg": "br.com.sistemaexpert.parefacil",
+       "note": "Tickets für die Zona Azul im Zentrum per App",
+       "src": "https://www.nsctotal.com.br/?p=7032737"
+      },
+      {
+       "name": "48 Taxi",
+       "cat": "taxi",
+       "pkg": "net.taxidigital.taxi48",
+       "note": "Taxi bestellen im Großraum Florianópolis",
+       "src": "https://48taxi.com.br"
       }
      ],
      "ll": [
@@ -82087,6 +82670,20 @@
        "src": "https://play.google.com/store/apps/details?id=br.com.zuldigital.ftz&hl=en&gl=BR",
        "ios": 1420116984,
        "ic": "rhcAU3VtIZw-hedyzu7LGJym1B_wVIUEPaOE6dyTM-Yeh3Jpg9X6v8qnpwHL7eRmQ_e2co7SKJ_aYnwN43SV"
+      },
+      {
+       "name": "Rádio Táxi Fortaleza",
+       "cat": "taxi",
+       "pkg": "com.autocab.radiotaxifortaleza",
+       "note": "Traditionsreiche Taxizentrale Fortalezas, Taxi per App",
+       "src": "https://radiotaxifortaleza.com.br/index.php/baixe-nosso-app/"
+      },
+      {
+       "name": "Bicicletar",
+       "cat": "micro",
+       "pkg": "br.com.mobilicidade.bicicletar",
+       "note": "Städtisches Leihradsystem Fortalezas, auch E-Bikes",
+       "src": "https://www.bicicletar.com.br/"
       }
      ],
      "ll": [
@@ -82197,6 +82794,15 @@
        "src": "https://play.google.com/store/apps/details?id=br.com.mobilicidade.fozdoiguacu&hl=en&gl=BR",
        "ios": 1608648965,
        "ic": "vc4H_RGPB2Nuld4nvKYlgGijSve2uaNzQb2HwCvyZNzWj4q6FOlR_t3FEeXD9i2He05kyErGo-2vb56BKS7-kQ"
+      },
+      {
+       "name": "ib-tur",
+       "cat": "tourism",
+       "pkg": "gov.itaipu.outsystems.itour",
+       "note": "Besuch am Itaipu-Staudamm planen und Touren buchen",
+       "src": "https://play.google.com/store/apps/details?id=gov.itaipu.outsystems.itour&hl=en",
+       "ios": 1351745070,
+       "ic": "XYwUwGWJ1oRzD0Qtd7QX9m2phMMyYB0-V-QRKiMr8UG_EvyCxeTJ_e_00dnaofHzjMo8j37f4VVZ8Kjzdn7bKTw"
       }
      ],
      "ll": [
@@ -82221,6 +82827,27 @@
        "an": [
         "AU"
        ]
+      },
+      {
+       "name": "Gramado Transportes Público",
+       "cat": "transit",
+       "pkg": "com.itstransdata.gramado",
+       "note": "Stadtbus Gramado: Fahrplan, Planer, QR-Ticket, Pix",
+       "src": "https://play.google.com/store/apps/details?id=com.itstransdata.gramado&hl=en"
+      },
+      {
+       "name": "Rek Pay",
+       "cat": "parking",
+       "pkg": "lq.rekpay",
+       "note": "Zona Azul in Gramado und Canela per App bezahlen",
+       "src": "https://rekparking.com.br"
+      },
+      {
+       "name": "Gramado APP",
+       "cat": "tourism",
+       "pkg": "app.ecidade.gramado",
+       "note": "Offizielle Stadt-App mit Sehenswürdigkeiten und Infos",
+       "src": "https://play.google.com/store/apps/details?id=app.ecidade.gramado&hl=en"
       }
      ],
      "ll": [
@@ -82248,6 +82875,20 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Coopertaxi Maceió",
+       "cat": "taxi",
+       "pkg": "br.com.originalsoftware.taxifonecliente.coopertaxiMaceio",
+       "note": "Taxi der Kooperative Coopertaxi in Maceió bestellen",
+       "src": "https://play.google.com/store/apps/details?id=br.com.originalsoftware.taxifonecliente.coopertaxiMaceio&hl=pt-BR"
+      },
+      {
+       "name": "Viação Real Alagoas",
+       "cat": "rail",
+       "pkg": "com.clickbus.whitelabel.realalagoas",
+       "note": "Überlandbus ab Maceió durch Alagoas, Tickets per App",
+       "src": "https://www.realalagoas.com.br"
       }
      ],
      "ll": [
@@ -82271,6 +82912,38 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Zona Azul de Manaus",
+       "cat": "parking",
+       "pkg": "manaus.com.sjt.manaus",
+       "note": "Parkzeit in der Zona Azul im Zentrum von Manaus zahlen",
+       "use": "limited",
+       "req": "Registrierung mit CPF üblich",
+       "src": "https://zamanaus.com.br"
+      },
+      {
+       "name": "Cadê meu ônibus? Recarga",
+       "cat": "transit",
+       "pkg": "br.com.pmb.abtmanaussinetram",
+       "note": "Busfahrt in Manaus per QR Code, Guthaben aufladen",
+       "use": "limited",
+       "req": "Registrierung mit CPF üblich",
+       "src": "https://play.google.com/store/apps/details?id=br.com.pmb.abtmanaussinetram&hl=en&gl=BR"
+      },
+      {
+       "name": "Tucuxi Radio Taxi",
+       "cat": "taxi",
+       "pkg": "net.taxidigital.tucuxi",
+       "note": "Funktaxi Tucuxi in Manaus per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=net.taxidigital.tucuxi&hl=en&gl=BR"
+      },
+      {
+       "name": "Rádio Táxi Golfinho",
+       "cat": "taxi",
+       "pkg": "br.com.originalsoftware.taxifonecliente.radioTaxiGolfinho",
+       "note": "Funktaxi Golfinho in Manaus bestellen und planen",
+       "src": "https://play.google.com/store/apps/details?id=br.com.originalsoftware.taxifonecliente.radioTaxiGolfinho&hl=en&gl=BR"
       }
      ],
      "ll": [
@@ -82298,6 +82971,13 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Paraty Igualitário",
+       "cat": "transit",
+       "pkg": "br.bus2.paratyigualitario",
+       "note": "Stadtbus Paraty: Echtzeit, Haltestellen, Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=br.bus2.paratyigualitario&hl=pt-BR"
       }
      ],
      "ll": [
@@ -82327,6 +83007,45 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Trensurb Mobile",
+       "cat": "transit",
+       "pkg": "br.gov.trensurb.mobile",
+       "note": "S-Bahn Trensurb und Aeromóvel: Zeiten, Karte, Status",
+       "src": "https://play.google.com/store/apps/details?id=br.gov.trensurb.mobile&hl=en&gl=BR"
+      },
+      {
+       "name": "Tele Táxi Cidade",
+       "cat": "taxi",
+       "pkg": "br.com.taxidigitalttc",
+       "note": "Funktaxi-Zentrale in Porto Alegre per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=br.com.taxidigitalttc&hl=en&gl=BR"
+      },
+      {
+       "name": "Sigapay",
+       "cat": "parking",
+       "pkg": "com.zonaazulbrasil.sigapay",
+       "note": "Offizielle App für die Área Azul in Porto Alegre",
+       "use": "limited",
+       "req": "Registrierung mit CPF üblich",
+       "src": "https://prefeitura.poa.br/eptc/estacionamento-rotativo-area-azul"
+      },
+      {
+       "name": "Digipare",
+       "cat": "parking",
+       "pkg": "com.areatec.Digipare",
+       "note": "Área Azul Porto Alegre zusätzlich per Digipare zahlen",
+       "use": "limited",
+       "req": "Registrierung mit CPF üblich",
+       "src": "https://prefeitura.poa.br/eptc/estacionamento-rotativo-area-azul"
+      },
+      {
+       "name": "Veppo Rodoviária POA",
+       "cat": "rail",
+       "pkg": "mobile.veppo",
+       "note": "Bustickets ab dem Busbahnhof Porto Alegre",
+       "src": "https://play.google.com/store/apps/details?id=mobile.veppo&hl=en&gl=BR"
       }
      ],
      "ll": [
@@ -82352,6 +83071,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Zona Azul Digital Recife",
+       "cat": "parking",
+       "pkg": "br.com.mobilicidade.recife",
+       "note": "Digitale Parkscheine für die Zona Azul der Stadt",
+       "src": "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2019/06/aplicativo-zona-azul-digital-ja-pode-ser-baixado.html"
       }
      ],
      "ll": [
@@ -83747,6 +84473,13 @@
        "url": "https://ingresorapanui.interior.gob.cl",
        "nostore": true,
        "src": "https://www.chileatiende.gob.cl/fichas/77683-formulario-unico-de-ingreso-a-rapa-nui-fui"
+      },
+      {
+       "name": "Rapa Go",
+       "cat": "taxi",
+       "pkg": "cl.rapago.app",
+       "note": "Fahrten, Touren und Mietwagen von Rapanui auf der Osterinsel",
+       "src": "https://rapago.cl"
       }
      ],
      "kunde": [
@@ -83930,6 +84663,13 @@
        "note": "Fähren der Magellanstraße, Tickets nach Porvenir",
        "src": "https://www.tabsa.cl",
        "ic": "y5Vzh8WMu2MVgaiUrLS6UwTj6RMJQUkdnLoHF4k-mzC82Nm0HOKIwA9WsbUcvh3tqRrMKtbnPVLvPZnJGIPX7A"
+      },
+      {
+       "name": "Visit Magallanes",
+       "cat": "tourism",
+       "pkg": "com.visit.magallanes",
+       "note": "Regionale Reiseführer App für Magallanes, Rabatte",
+       "src": "https://www.semanariolocal.cl/?p=26361"
       }
      ],
      "kunde": [
@@ -85065,6 +85805,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Arequipa Bus",
+       "cat": "transit",
+       "pkg": "app.peru_arequipa.navigator",
+       "note": "Offizieller Busroutenplaner der Stadt, auch Englisch",
+       "src": "https://apps.apple.com/us/app/arequipa-bus/id6670348865"
+      },
+      {
+       "name": "Taxi Aló 45",
+       "cat": "taxi",
+       "pkg": "pe.alo45.cliente",
+       "note": "Örtliche Taxi-Zentrale, Preis vorab aushandelbar",
+       "src": "https://elbuho.pe/?p=407635"
       }
      ],
      "ll": [
@@ -92205,6 +92959,13 @@
        "src": "https://www.komida.app",
        "ios": 1356304936,
        "ic": "izdG8-_fGgye1tLEw-57sGiXK24tzAcKaqN3aqpvhTl5K-1HZcu77I3ycQlDTDo85tXb0HZd0Q5HN62sj5sS-rU"
+      },
+      {
+       "name": "Tecni Taxi Puerto Plata",
+       "cat": "taxi",
+       "pkg": "com.tecnitaxi.mobile.android",
+       "note": "Funktaxi Tecni Taxi in Puerto Plata per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tecnitaxi.mobile.android"
       }
      ],
      "ll": [
@@ -93016,6 +93777,15 @@
        "src": "https://www.bento.travel/bolivia",
        "ios": 1471411924,
        "ic": "gUJ_ufXFlZt4k3wmZk_5VezKh66MS0IaIJmMx3TYiJ0Za3q6Spe-11ChKlx-cykLvC1CGbscy-D5z7i2wHVb"
+      },
+      {
+       "name": "Innova Cochabamba",
+       "cat": "parking",
+       "pkg": "bo.innova.gamc",
+       "note": "Städtische App, Parkgebühren per QR bezahlen",
+       "use": "limited",
+       "req": "Zahlung per QR einer bolivianischen Bank",
+       "src": "https://www.lostiempos.com/actualidad/cochabamba/20231017/alcaldia-invita-descargar-app-innova-cochabamba"
       }
      ],
      "ll": [
@@ -93313,6 +94083,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Sucre Turística",
+       "cat": "tourism",
+       "pkg": "com.gams.inicio_bicentenario",
+       "note": "Städtische App mit Sehenswürdigkeiten und Terminen",
+       "src": "https://play.google.com/store/apps/details?id=com.gams.inicio_bicentenario&hl=en"
       }
      ],
      "ll": [
@@ -94598,6 +95375,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "TaxExpress Cali",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxexpresscali",
+       "note": "Taxi der Zentrale TaxExpress in Cali bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxexpresscali&hl=en"
+      },
+      {
+       "name": "App Cali",
+       "cat": "tourism",
+       "pkg": "com.cali.app",
+       "note": "Offizielle Stadt-App mit Veranstaltungen und Karte",
+       "src": "https://play.google.com/store/apps/details?id=com.cali.app&hl=en"
       }
      ],
      "ll": [
@@ -94730,6 +95521,20 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Visit Cartagena",
+       "cat": "tourism",
+       "pkg": "com.wigilabs.visitcartagena",
+       "note": "Offizieller Stadtführer mit Richtpreisen und Karte",
+       "src": "https://mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/399502:Lanzada-la-plataforma-Visit-Cartagena-la-solucion-tecnologica-para-transformar-el-turismo-en-la-ciudad"
+      },
+      {
+       "name": "Taxi Taxi",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.moviltaxi.cartagena",
+       "note": "Taxi bestellen und auf der Karte verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.moviltaxi.cartagena&hl=en"
       }
      ],
      "ll": [
@@ -94964,6 +95769,13 @@
        "url": "https://play.google.com/store/apps/details?id=gov.co.santamarta.buentaxiapp&hl=en&gl=CO",
        "src": "https://play.google.com/store/apps/details?id=gov.co.santamarta.buentaxiapp&hl=en&gl=CO",
        "ic": "qiPUGYYo6FnpddlqJqCfksOBjZcy738K73P5W7RSs92_oS4p-5S2JQGB1Bd1ZRFqcWSg3BHR4XmxlxmVpEdGug"
+      },
+      {
+       "name": "Taxi Santa Marta",
+       "cat": "taxi",
+       "pkg": "com.taxisantamarta4340000.santamarta",
+       "note": "Taxi in Santa Marta per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxisantamarta4340000.santamarta&hl=en"
       }
      ],
      "kunde": [
@@ -95752,6 +96564,13 @@
        "note": "Fernbus Tickets der Cooperativa Baños",
        "src": "https://play.google.com/store/apps/details?id=com.app.pasajes.cooperativabaos",
        "ic": "-UTLcc-f3QU5ezZOc1nII6JMy8K0l5xOJxkAedgNfraICyPXPuMJpueGUCJmZkyYGkJ6wUGryDF550Wmh8UEmQ"
+      },
+      {
+       "name": "Tu Taxi Pasajero",
+       "cat": "taxi",
+       "pkg": "com.tutaxiambato.user",
+       "note": "Taxi der Kooperativen in Tungurahua bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tutaxiambato.user&hl=es&gl=EC"
       }
      ],
      "ll": [
@@ -96043,6 +96862,13 @@
        "url": "https://gobiernogalapagos.gob.ec/step-by-step-tct-online/",
        "nostore": true,
        "src": "https://gobiernogalapagos.gob.ec/step-by-step-tct-online/"
+      },
+      {
+       "name": "Galápagos Marine Life",
+       "cat": "tourism",
+       "pkg": "org.galapagos.MarineLife",
+       "note": "Offline Bestimmungsbuch für Meerestiere der Inseln",
+       "src": "https://play.google.com/store/apps/details?id=org.galapagos.MarineLife&hl=en"
       }
      ]
     },
@@ -96063,6 +96889,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "FASTLINE TAXI",
+       "cat": "taxi",
+       "pkg": "ec.com.fastline.fastmovil",
+       "note": "Taxi-Zentrale mit App für Guayaquil und Quito",
+       "src": "https://www.fastline.com.ec/"
+      },
+      {
+       "name": "P (Parqueo Positivo)",
+       "cat": "parking",
+       "pkg": "com.parqueo_positivo.ec",
+       "note": "Parkuhren in Guayaquil und Samborondón per App zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.parqueo_positivo.ec&hl=es&gl=EC"
       }
      ],
      "ll": [
@@ -98079,6 +98919,13 @@
      "note": "Lokale Nachrichten und Taifunwarnungen",
      "src": "https://play.google.com/store/apps/details?id=com.mobdub.channel.KUAM",
      "ic": "RTVxII-uQodNCdYWflOhhadO4lPhUHi2JnGWEiDHWsZVi2S6i2yC9KIxmP74ZXVg2KYlpM4O0gBn0lgz9oZr5Q"
+    },
+    {
+     "name": "Rove Ride Hailing",
+     "cat": "taxi",
+     "pkg": "rove.ride.hail.tamuning.guam.passenger",
+     "note": "Fahrdienst auf Guam mit Sitz in Tamuning bei Tumon",
+     "src": "https://play.google.com/store/apps/details?id=rove.ride.hail.tamuning.guam.passenger&hl=en"
     }
    ],
    "cities": [
@@ -107224,6 +108071,13 @@
        "url": "https://arubus.com",
        "nostore": true,
        "src": "https://www.aruba.com/us/plan-your-visit/getting-around-aruba/aruba-bus-schedule"
+      },
+      {
+       "name": "e-moob",
+       "cat": "micro",
+       "pkg": "e.moob.app",
+       "note": "E-Scooter und E-Bikes zum Mieten per App auf Aruba",
+       "src": "https://e-moob.com/"
       }
      ],
      "kunde": [
@@ -111025,6 +111879,13 @@
        "note": "Preisvergleich und Ladenkarte für Ciudad del Este",
        "src": "https://play.google.com/store/apps/details?id=br.com.mobileasy.comprasparaguai",
        "ic": "qb6LWTiGBRP2IOsW0C67iSp3XU-RwYLyKspu5i9FTyBp4MsMrnYG5W99qN3k2w6Fx2VYAzaTb5Ig7-RCatY1"
+      },
+      {
+       "name": "Estacionamiento Digital CDE",
+       "cat": "parking",
+       "pkg": "py.com.estacionamientodigital.app",
+       "note": "Gebührenparken in Ciudad del Este per Handy zahlen",
+       "src": "https://estacionamientodigital.com.py"
       }
      ],
      "ll": [
@@ -120944,6 +121805,13 @@
        "src": "https://www.mycuracaoguide.com/about-curacao/transportation",
        "pkg": "group.flowbird.mpp",
        "ic": "YCM8LuDou3SDcQ4oTlbdNjVwQJt9f8Q5qSQkp96PULAV27ZyqC3lraxitLxDij8cKIA9TS4NmKE6kfLJG4SE"
+      },
+      {
+       "name": "Kumbai Taxi",
+       "cat": "taxi",
+       "pkg": "kumbai.curacao.airport.taxi.shuttle.passenger",
+       "note": "Taxis und Flughafentransfers mit Festpreis vorab",
+       "src": "https://kumbai.io/"
       }
      ],
      "ll": [
@@ -122746,6 +123614,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "CODESA",
+       "cat": "transit",
+       "pkg": "uy.com.codesa.seguimiento",
+       "note": "Busse in Maldonado und Punta del Este live, Fahrpläne",
+       "src": "https://www.codesa.com.uy/p/politica-de-privacidad-de-la-app-codesa.html"
       }
      ],
      "ll": [
@@ -150239,6 +151114,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "876 On The Go",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.OnTheGo.app",
+       "note": "Lizenzierte Taxis in Kingston per App, auch Flughafen",
+       "src": "https://876onthego.com/"
       }
      ],
      "ll": [
@@ -170189,6 +171071,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "ReGor Riders",
+       "cat": "taxi",
+       "pkg": "product.customer.regor",
+       "note": "Online-Taxi in Port Vila, auch Flughafentransfer",
+       "src": "https://play.google.com/store/apps/details?id=product.customer.regor&hl=en"
       }
      ],
      "ll": [
