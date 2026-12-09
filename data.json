@@ -10823,8 +10823,8 @@
       {
        "name": "IVB Tickets",
        "cat": "transit",
-       "note": "Neue IVB-App, alter Shop verkauft seit Ende Nov. 2026 nicht",
-       "src": "https://www.ivb.at/fahrgast/mobilitaet/news/der-neue-ticketshop-kann-mehr/",
+       "note": "Tickets für Busse und Trams der IVB in Innsbruck",
+       "src": "https://www.ivb.at/en/passenger/service/",
        "pkg": "at.ivb.shop"
       },
       {
@@ -79871,6 +79871,20 @@
        "cat": "transit",
        "note": "Ankunftszeiten der Busse und Routenplanung live",
        "src": "https://www.mendoza.gov.ar/prensa/mendotran-cuando-subo-suma-funciones-para-los-usuarios-del-transporte/"
+      },
+      {
+       "name": "¡Vamos! Mendoza",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.vamos",
+       "note": "Echtzeit-Fahrpläne der Busse El Cacique und El Plumerillo",
+       "src": "https://play.google.com/store/apps/details?id=com.visionblo.apps.vamos"
+      },
+      {
+       "name": "Taxi Llámenos",
+       "cat": "taxi",
+       "pkg": "com.mdku.sis.llamenosapp",
+       "note": "Taxi bestellen im Großraum Mendoza",
+       "src": "https://play.google.com/store/apps/details?id=com.mdku.sis.llamenosapp"
       }
      ],
      "ll": [
@@ -80255,7 +80269,7 @@
    ],
    "note": "Wenig Bargeld mitnehmen, am Kartenterminal immer in Pesos zahlen und den Endkurs statt alter Kursangaben prüfen.",
    "src": "https://www.bento.travel/fr/argentina",
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "cont": "SA",
    "info": {
     "emergency": [
@@ -80495,7 +80509,9 @@
      }
     ],
     "holidays_src": "https://date.nager.at"
-   }
+   },
+   "lgbtq_note": "Gleichgeschlechtliche Ehe und Elternschaft sind erlaubt, die Toleranz gegenüber LGBTIQ-Personen ist hoch.",
+   "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/argentinien-node/argentiniensicherheit-201326"
   },
   {
    "code": "BR",
@@ -101707,13 +101723,15 @@
      "ios": 6478965187
     },
     {
-     "name": "Havaş Mobile",
+     "name": "Havaş",
      "cat": "transit",
      "pkg": "com.havas.mobile",
-     "note": "Flughafenbusse Havaş in vielen Städten",
-     "src": "https://www.havas.net",
+     "note": "Flughafenbusse, Fahrpläne nur noch auf der Webseite",
+     "src": "https://www.havas.net/en/bus-services",
      "ic": "4jNj0CDQyL_qjFSypH1Z21WR1QmL49vgMEGabzntI3A-6RVzGwtl2HX-HHEU-q90c0ZUQhVQH1uzrL4cxLgl",
-     "ios": 1077742752
+     "ios": 1077742752,
+     "url": "https://www.havas.net/en/bus-services",
+     "nostore": true
     },
     {
      "name": "Kamil Koç",
@@ -101964,15 +101982,6 @@
      "src": "https://www.sunexpress.com",
      "ic": "9Snjg2YhEz2h7bRHVA_wLWvSFWzPiRlLXkFMaS50WuoFxedxohfm87mCqI4bkNqVbRZyye6GolA9qAZ9LcoCYQ",
      "ios": 6630384355
-    },
-    {
-     "name": "TAV Mobile",
-     "cat": "flights",
-     "pkg": "aero.tav.mobile",
-     "note": "App der TAV Flughäfen Izmir, Ankara, Bodrum",
-     "src": "https://www.tavairports.com",
-     "ic": "jYB6qM8l1SGR4pp8Ij0i1erfBmhKxz2n0MyH5dC-SWkX9I8bLWFJEpYbNSU_NtlhHiWEIXsTTQ5rJHEpoubYrg",
-     "ios": 460329938
     },
     {
      "name": "DHMİ Uçuş Rehberim",
@@ -107957,7 +107966,7 @@
    "src": "https://www.bento.travel/es/barbados",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen stehen noch im Gesetz, der Oberste Gerichtshof erklärte die Strafnormen 2022 aber für verfassungswidrig; in der Öffentlichkeit ist Zurückhaltung geboten.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/barbados-node/barbadossicherheit-226424",
-   "checked": "2026-11-17",
+   "checked": "2026-12-09",
    "cont": "NA",
    "info": {
     "emergency": [
@@ -161411,15 +161420,6 @@
        "req": "Registrierung nötig, Visa, Mastercard und Apple Pay gehen auch direkt im Bus",
        "src": "https://appgoblin.info/apps/com.saptco.android.afcm",
        "ic": "fWY9cDmLPo4H-UJgg8NOv9nLJUGA85C6mz2yJ5EgJ8HyIZTWnvFFjYRQRzeFySB4v193lYhGIv-xR-jLl80R"
-      },
-      {
-       "name": "MED Airport",
-       "cat": "flights",
-       "pkg": "com.tav.tibahairport",
-       "note": "Offizielle App Flughafen Medina",
-       "src": "https://play.google.com/store/apps/details?id=com.tav.tibahairport",
-       "ios": 1150358030,
-       "ic": "gPXxhKvsrRbe_blYR8E8cEhjSHDjDG_m9vpTAvZT_e3KlBQRaGp6vHl0p7A-_XALcRzSV5aCoX0z8zkpWBnELg"
       }
      ],
      "ll": [
@@ -185082,17 +185082,6 @@
      "src": "https://play.google.com/store/apps/details?id=com.obase.loyalty.ramscope",
      "ios": 1348301731,
      "ic": "pi0Wxz3PLAwS28c4Jc4smgTUTQy2MkgtWYVBtNvtcusNUQWhOEmIU3cXdE0ZZ6T1VsyFj7Z8L2nZECkoVClX"
-    },
-    {
-     "name": "Tinex",
-     "cat": "shopping",
-     "pkg": "com.dmilosavleski.Tinex",
-     "note": "Supermarktkette, digitale POEN+ Kundenkarte",
-     "src": "https://play.google.com/store/apps/details?id=com.dmilosavleski.Tinex",
-     "ic": "JQQV_vIoD0HS8D0H0I_C0IEeyTLGVtb4kOQrsH-r-vttRjWJHBRuolMQZ1PfuJs2b-3tRvR3qDadlcHZOtWX-w",
-     "pn": [
-      "*"
-     ]
     },
     {
      "name": "Vero marketi",
@@ -214539,6 +214528,13 @@
      "src": "https://www.auswaertiges-amt.de/de/service/laender/kosovo-node/kosovosicherheit-207442",
      "ios": 6479429326,
      "ic": "KTel2ZIof3oGBD7DnqMv8hyh7QwptizcU4txJ9oDAxU8QtgG1vvyzuNPQMV5m47EEHVJobCHdyecUeq5K27Qiw"
+    },
+    {
+     "name": "Lajmëro Policinë",
+     "cat": "safety",
+     "pkg": "org.nativescript.raportopolicin",
+     "note": "Offizielle App der Kosovo-Polizei für Meldungen",
+     "src": "https://play.google.com/store/apps/details?id=org.nativescript.raportopolicin"
     },
     {
      "name": "nextbike",
