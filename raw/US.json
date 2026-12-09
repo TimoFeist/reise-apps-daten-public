@@ -1405,6 +1405,537 @@
    "use": "limited",
    "req": "Vorab buchen, Kreditkarte, Mindestalter laut Vermieter",
    "src": "https://www.cruiseamerica.com"
+  },
+  {
+   "name": "Biki (PBSC)",
+   "cat": "micro",
+   "pkg": "pbsc.bikes",
+   "note": "Leihräder von Biki in Honolulu und Waikiki ausleihen",
+   "city": "Honolulu",
+   "use": "ok",
+   "src": "https://gobiki.org/"
+  },
+  {
+   "name": "Charley's Taxi Honolulu",
+   "cat": "taxi",
+   "pkg": "com.mtdata.CharleysTaxi_Honolulu",
+   "note": "Taxi in Honolulu bestellen, auch zum Flughafen",
+   "city": "Honolulu",
+   "use": "ok",
+   "src": "https://www.charleystaxi.com/"
+  },
+  {
+   "name": "Park Smarter",
+   "cat": "parking",
+   "pkg": "com.ipsgroupinc.parksmarter",
+   "note": "Städtische Parkuhren in Waikiki und Downtown per App zahlen",
+   "city": "Honolulu",
+   "use": "ok",
+   "src": "https://www.honolulu.gov/dts/meters/"
+  },
+  {
+   "name": "HNL Airport",
+   "cat": "flights",
+   "pkg": "com.hawaiidotairports.hnl",
+   "note": "Offizielle App des Flughafens Honolulu mit Fluginfos",
+   "city": "Honolulu",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.hawaiidotairports.hnl&hl=en"
+  },
+  {
+   "name": "GoHawaii",
+   "cat": "tourism",
+   "pkg": "com.omniexperience.visithawaii",
+   "note": "Offizieller Reiseführer des Hawaii Visitors Bureau",
+   "city": "Honolulu",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.omniexperience.visithawaii&hl=en"
+  },
+  {
+   "name": "Blue Bikes Nola",
+   "cat": "micro",
+   "pkg": "com.dropmobility.nola",
+   "note": "Leihräder und E-Bikes in New Orleans",
+   "city": "New Orleans",
+   "use": "ok",
+   "src": "https://bluebikesnola.com/"
+  },
+  {
+   "name": "Park Smarter",
+   "cat": "parking",
+   "pkg": "com.ipsgroupinc.parksmarter",
+   "note": "Städtische Parkuhren mit blauem Aufkleber per App zahlen",
+   "city": "San Diego",
+   "use": "ok",
+   "src": "https://www.sandiego.gov/parking/meterops"
+  },
+  {
+   "name": "San Diego Zoo",
+   "cat": "tourism",
+   "pkg": "com.seamgen.sandiegozoo.zoo",
+   "note": "Offizielle Zoo-App mit Karte, Tickets und Shows",
+   "city": "San Diego",
+   "use": "ok",
+   "src": "https://zoo.sandiegozoo.org/app"
+  },
+  {
+   "name": "San Diego Zoo Safari Park",
+   "cat": "tourism",
+   "pkg": "com.sandiegozoosafari",
+   "note": "Offizielle App des Safari Parks bei Escondido",
+   "city": "San Diego",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.sandiegozoosafari&hl=en"
+  },
+  {
+   "name": "Alert San Diego",
+   "cat": "safety",
+   "pkg": "org.CountyofSanDiego.SDEmergency",
+   "note": "Notfall- und Waldbrandwarnungen des County San Diego",
+   "city": "San Diego",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=org.CountyofSanDiego.SDEmergency&hl=en"
+  },
+  {
+   "name": "Breeze Mobile",
+   "cat": "transit",
+   "pkg": "com.marta.init",
+   "note": "Digitale Breeze-Karte für MARTA-Fahrten in Atlanta",
+   "city": "Atlanta",
+   "use": "ok",
+   "src": "https://breezecard.com"
+  },
+  {
+   "name": "Discover Atlanta",
+   "cat": "tourism",
+   "pkg": "org.travelguide.tourism.discoveratlanta.android",
+   "note": "Offizieller Stadtführer des Atlanta-Tourismusbüros",
+   "city": "Atlanta",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=org.travelguide.tourism.discoveratlanta.android"
+  },
+  {
+   "name": "Atlanta Checker Cab",
+   "cat": "taxi",
+   "pkg": "com.apcurium.MK.AtlantaCheckerCab",
+   "note": "Größte Taxi-Zentrale Atlantas, Taxi per App rufen",
+   "city": "Atlanta",
+   "use": "ok",
+   "src": "https://www.atlantacheckercab.com"
+  },
+  {
+   "name": "My Epic",
+   "cat": "tourism",
+   "pkg": "com.vailresorts.epicmix",
+   "note": "Epic-Skipass von Vail Resorts, z. B. Vail und Breckenridge",
+   "city": "Denver",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.vailresorts.epicmix"
+  },
+  {
+   "name": "Ikon Pass",
+   "cat": "tourism",
+   "pkg": "com.alterramtnco.ikonpass",
+   "note": "Ikon-Skipass, z. B. Winter Park, Copper und Aspen",
+   "city": "Denver",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.alterramtnco.ikonpass"
+  },
+  {
+   "name": "Visit Phoenix",
+   "cat": "tourism",
+   "pkg": "com.visitwidget.phoenixaz",
+   "note": "Offizieller Stadtführer von Visit Phoenix mit Tipps",
+   "city": "Phoenix",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.visitwidget.phoenixaz&hl=en"
+  },
+  {
+   "name": "MPLS Parking",
+   "cat": "parking",
+   "pkg": "net.sharewire.mplsparking",
+   "note": "Städtische App für Parkuhren in Minneapolis",
+   "city": "Minneapolis",
+   "use": "ok",
+   "src": "https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/"
+  },
+  {
+   "name": "Minnesota 511",
+   "cat": "safety",
+   "pkg": "crc.carsapp.mn",
+   "note": "Straßenlage, Baustellen und Winterstraßen in Minnesota",
+   "city": "Minneapolis",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=crc.carsapp.mn"
+  },
+  {
+   "name": "Mall of America",
+   "cat": "tourism",
+   "pkg": "com.moa.mallofamerica",
+   "note": "Plan, Shops und Attraktionen der Mall of America",
+   "city": "Minneapolis",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.moa.mallofamerica"
+  },
+  {
+   "name": "Official MN State Fair App",
+   "cat": "tourism",
+   "pkg": "com.statefair.minnesota",
+   "note": "Karte und Programm der Minnesota State Fair",
+   "city": "Minneapolis",
+   "use": "ok",
+   "src": "https://www.mnstatefair.org/"
+  },
+  {
+   "name": "Go Mobile PGH",
+   "cat": "parking",
+   "pkg": "net.sharewire.gomobilepgh",
+   "note": "Parken an Parkuhren der Pittsburgh Parking Authority",
+   "city": "Pittsburgh",
+   "use": "ok",
+   "src": "https://www.pittsburghparking.com/"
+  },
+  {
+   "name": "ParkPGH",
+   "cat": "parking",
+   "pkg": "org.parkpgh",
+   "note": "Freie Plätze in Parkhäusern der Innenstadt",
+   "city": "Pittsburgh",
+   "use": "ok",
+   "src": "https://www.parkpgh.org/about"
+  },
+  {
+   "name": "zTrip",
+   "cat": "taxi",
+   "pkg": "com.ztrip",
+   "note": "Taxi bestellen in Pittsburgh, früher Yellow Cab",
+   "city": "Pittsburgh",
+   "use": "ok",
+   "src": "https://www.ztrip.com/pittsburgh/"
+  },
+  {
+   "name": "POGOH (PBSC)",
+   "cat": "micro",
+   "pkg": "pbsc.bikes",
+   "note": "Leihräder und E-Bikes von POGOH in Pittsburgh",
+   "city": "Pittsburgh",
+   "use": "ok",
+   "src": "https://pogoh.com/"
+  },
+  {
+   "name": "511PA",
+   "cat": "safety",
+   "pkg": "com.infolog.pa511",
+   "note": "Verkehrslage und Straßenzustand in Pennsylvania",
+   "city": "Pittsburgh",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.infolog.pa511"
+  },
+  {
+   "name": "ParkSLC",
+   "cat": "parking",
+   "pkg": "com.passportparking.mobile.parkslc",
+   "note": "Städtische App für Parken in Downtown Salt Lake",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://www.slc.gov/mystreet/paying-for-parking/"
+  },
+  {
+   "name": "SLC Airport",
+   "cat": "flights",
+   "pkg": "com.lovecomm.slc",
+   "note": "Offizielle App des Flughafens Salt Lake City",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://slcairport.com/"
+  },
+  {
+   "name": "Ski Utah",
+   "cat": "tourism",
+   "pkg": "com.podpro.skiutah",
+   "note": "Schneebericht und Infos zu allen Skigebieten Utahs",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://www.skiutah.com/app"
+  },
+  {
+   "name": "Snowbird",
+   "cat": "tourism",
+   "pkg": "com.wearlynx.slandroidsnowbird",
+   "note": "Skigebiet Snowbird: Lifte, Pisten, Pistenplan",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://www.snowbird.com/app/"
+  },
+  {
+   "name": "Brighton Resort",
+   "cat": "tourism",
+   "pkg": "com.boyneresorts.brighton",
+   "note": "Skigebiet Brighton: Lifte, Wetter, Pistenplan",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://www.brightonresort.com/app"
+  },
+  {
+   "name": "UDOT Traffic",
+   "cat": "safety",
+   "pkg": "com.transcore.android.commuterLink",
+   "note": "Straßenlage in Utah, auch Canyonstraßen zu Skigebieten",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.transcore.android.commuterLink"
+  },
+  {
+   "name": "Utah Avalanche Center",
+   "cat": "safety",
+   "pkg": "com.utavy.avalanches",
+   "note": "Lawinenlagebericht für die Berge um Salt Lake City",
+   "city": "Salt Lake City",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.utavy.avalanches"
+  },
+  {
+   "name": "MBTA Go",
+   "cat": "transit",
+   "pkg": "com.mbta.tid.mbta_app",
+   "note": "Neue offizielle MBTA App mit Abfahrten und Störungen",
+   "city": "Boston",
+   "use": "ok",
+   "src": "https://www.mbta.com/goapp"
+  },
+  {
+   "name": "ParkBoston",
+   "cat": "parking",
+   "pkg": "com.passportparking.mobile.parkboston",
+   "note": "Parkuhren der Stadt Boston per Handy bezahlen",
+   "city": "Boston",
+   "use": "ok",
+   "src": "https://www.boston.gov/departments/parking-clerk/parkboston"
+  },
+  {
+   "name": "FlyLogan",
+   "cat": "flights",
+   "pkg": "com.artofcontext.loganapp",
+   "note": "App des Flughafens Boston Logan von Massport",
+   "city": "Boston",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.artofcontext.loganapp&hl=en"
+  },
+  {
+   "name": "Boston Seaport Ferry",
+   "cat": "rail",
+   "pkg": "com.justride.seaportma",
+   "note": "Fährtickets Seaport, North Station und East Boston",
+   "city": "Boston",
+   "use": "ok",
+   "src": "https://seaportferry.com/"
+  },
+  {
+   "name": "Official Freedom Trail App",
+   "cat": "tourism",
+   "pkg": "com.mytoursapp.android.app3313",
+   "note": "Audioführung über den Freedom Trail der Stiftung",
+   "city": "Boston",
+   "use": "ok",
+   "src": "https://www.thefreedomtrail.org/tours/freedom-trail-tour-app"
+  },
+  {
+   "name": "Citi Bike Miami",
+   "cat": "micro",
+   "pkg": "com.citibike.citibikemiami",
+   "note": "Leihräder an Stationen in Miami und Miami Beach",
+   "city": "Miami",
+   "use": "ok",
+   "src": "https://www.citibikemiami.com/"
+  },
+  {
+   "name": "Ride Freebee",
+   "cat": "taxi",
+   "pkg": "com.ravn.freebee",
+   "note": "Kostenlose E-Shuttles auf Abruf in Teilen Miamis",
+   "city": "Miami",
+   "use": "ok",
+   "src": "https://ridefreebee.com/"
+  },
+  {
+   "name": "City of Miami Trolley",
+   "cat": "transit",
+   "pkg": "tso.mobile.cityofmiamitrolley",
+   "note": "Echtzeit der kostenlosen Trolleybusse der Stadt Miami",
+   "city": "Miami",
+   "use": "ok",
+   "src": "https://www.miami.gov/Services/Transportation/View-Trolley-Tracker"
+  },
+  {
+   "name": "MetroConnect Miami-Dade",
+   "cat": "transit",
+   "pkg": "miami.ondemand",
+   "note": "Sammelfahrten auf Abruf zu Bahnhöfen im Kreis Miami-Dade",
+   "city": "Miami",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=miami.ondemand&hl=en"
+  },
+  {
+   "name": "SoFloGO",
+   "cat": "transit",
+   "pkg": "com.sfrta.SoFloGo",
+   "note": "Tickets und Echtzeit für Tri-Rail und Busse in Südflorida",
+   "city": "Miami",
+   "use": "ok",
+   "src": "https://www.metro-magazine.com/news/south-florida-transit-agencies-launch-unified-mobile-app"
+  },
+  {
+   "name": "Parking Kitty",
+   "cat": "parking",
+   "pkg": "com.passportparking.mobile.parkingkitty",
+   "note": "Offizielle App der Stadt zum Bezahlen von Straßenparken",
+   "city": "Portland",
+   "use": "ok",
+   "src": "https://www.portland.gov/transportation/parking/parking-kitty-faqs"
+  },
+  {
+   "name": "Radio Cab",
+   "cat": "taxi",
+   "pkg": "com.icabbi.radiocab",
+   "note": "Taxi bestellen bei Radio Cab in Portland",
+   "city": "Portland",
+   "use": "ok",
+   "src": "https://www.radiocab.net/"
+  },
+  {
+   "name": "Broadway Cab",
+   "cat": "taxi",
+   "pkg": "com.mtdata.BroadwayCabPortland",
+   "note": "Taxi bestellen bei Broadway Cab in Portland",
+   "city": "Portland",
+   "use": "ok",
+   "src": "https://www.broadwaycab.com/"
+  },
+  {
+   "name": "Portland Near Me Now",
+   "cat": "tourism",
+   "pkg": "com.travelportland.nearmenow",
+   "note": "Kartenführer von Travel Portland für Besucher",
+   "city": "Portland",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.travelportland.nearmenow&hl=en"
+  },
+  {
+   "name": "Vegas.com",
+   "cat": "tourism",
+   "pkg": "com.vegas.mobile",
+   "note": "Shows, Touren und Hotels in Las Vegas buchen",
+   "city": "Las Vegas",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.vegas.mobile&hl=en"
+  },
+  {
+   "name": "MGM Rewards",
+   "cat": "hotels",
+   "pkg": "com.mgmresorts.mgmresorts",
+   "note": "Buchung, Check-in und digitaler Schlüssel in MGM-Hotels",
+   "city": "Las Vegas",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mgmresorts.mgmresorts&hl=en"
+  },
+  {
+   "name": "Caesars Rewards",
+   "cat": "hotels",
+   "pkg": "com.caesars.playbytr",
+   "note": "Buchung und Angebote der Caesars-Hotels am Strip",
+   "city": "Las Vegas",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.caesars.playbytr&hl=en"
+  },
+  {
+   "name": "Visit San Antonio",
+   "cat": "tourism",
+   "pkg": "com.visitwidget.sanantoniotx",
+   "note": "Offizieller Reiseplaner der Tourismusbehörde",
+   "city": "San Antonio",
+   "use": "ok",
+   "src": "https://www.visitsanantonio.com/plan-your-trip/visit-san-antonio-app/"
+  },
+  {
+   "name": "SAPark",
+   "cat": "parking",
+   "pkg": "sapark.san.antonio.park",
+   "note": "Städtische App zum Bezahlen am Straßenparkplatz",
+   "city": "San Antonio",
+   "use": "ok",
+   "src": "https://www.sanantonio.gov/Parking"
+  },
+  {
+   "name": "myORCA",
+   "cat": "transit",
+   "pkg": "com.myorca.myorca",
+   "note": "ORCA Karte aufladen für Bus, Link, Fähre, Monorail",
+   "city": "Seattle",
+   "use": "ok",
+   "src": "https://www.myorca.com/"
+  },
+  {
+   "name": "OneBusAway",
+   "cat": "transit",
+   "pkg": "com.joulespersecond.seattlebusbot",
+   "note": "Echtzeit Abfahrten für Busse und Bahnen im Puget Sound",
+   "city": "Seattle",
+   "use": "ok",
+   "src": "https://onebusaway.org/onebusaway-deployments/"
+  },
+  {
+   "name": "WSDOT",
+   "cat": "rail",
+   "pkg": "gov.wa.wsdot.android.wsdot",
+   "note": "Fahrpläne der Washington State Ferries, Verkehr, Pässe",
+   "city": "Seattle",
+   "use": "ok",
+   "src": "https://wsdot.wa.gov/travel/mobile-app-and-social-media"
+  },
+  {
+   "name": "Seattle Yellow Cab",
+   "cat": "taxi",
+   "pkg": "com.seattleyellowcab.passengerapp",
+   "note": "Taxi in Seattle bestellen und verfolgen",
+   "city": "Seattle",
+   "use": "ok",
+   "src": "https://www.seattleyellowcab.com/"
+  },
+  {
+   "name": "Seattle Travel Planner",
+   "cat": "tourism",
+   "pkg": "com.visitwidget.seattlewa",
+   "note": "Offizieller Reiseplaner von Visit Seattle",
+   "city": "Seattle",
+   "use": "ok",
+   "src": "https://www.visitseattle.org/book-your-trip"
+  },
+  {
+   "name": "Metro Pulse",
+   "cat": "transit",
+   "pkg": "com.wmata.metropulse",
+   "note": "Echtzeit Abfahrten und Routen von Metro und Bus der WMATA",
+   "city": "Washington",
+   "use": "ok",
+   "src": "https://www.wmata.com/"
+  },
+  {
+   "name": "DC Yellow Cab",
+   "cat": "taxi",
+   "pkg": "com.icabbi.dcyellowcab",
+   "note": "Taxi der Yellow Cab Company in Washington bestellen",
+   "city": "Washington",
+   "use": "ok",
+   "src": "https://www.dcyellowcab.com/"
+  },
+  {
+   "name": "DC Airports",
+   "cat": "flights",
+   "pkg": "com.mwaa.custmobile",
+   "note": "Infos zu den Flughäfen Reagan National und Dulles",
+   "city": "Washington",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.mwaa.custmobile&hl=en"
   }
  ],
  "replace": [
