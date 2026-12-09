@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-09 08:38",
+ "version": "2026-12-09 08:39",
  "categories": [
   {
    "id": "entry",
@@ -79650,6 +79650,13 @@
        "url": "https://play.google.com/store/apps/details?id=ar.gob.cordoba.gobiernoabierto.semm&hl=en&gl=AR",
        "src": "https://play.google.com/store/apps/details?id=ar.gob.cordoba.gobiernoabierto.semm&hl=en&gl=AR",
        "ic": "ySZ2guQPfMgxMMe0baKltbTFYfGFB0Oe7aCcvuPHDMiUPyaOEKE0vVOOnRHeGDbkotixPOvOZI-DybWjpeghp8k"
+      },
+      {
+       "name": "Transmitaxi Móvil",
+       "cat": "taxi",
+       "pkg": "com.Transmitaxi.TransmitaxiMovil",
+       "note": "Taxi der Funkzentrale Transmitaxi bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.Transmitaxi.TransmitaxiMovil"
       }
      ],
      "ll": [
@@ -79992,6 +79999,22 @@
        "src": "https://play.google.com/store/apps/details?id=com.rma.etur&hl=en&gl=AR",
        "ios": 1142604367,
        "ic": "HzJLMeEeoWqrXccBIlM3Uwkyt2Cln6a6Dcr4L-BmmE4ktiYISQClFrPex9NQJFaPOSNbZeio0Txi2cBbdE1lTQ"
+      },
+      {
+       "name": "Movi Rosario",
+       "cat": "transit",
+       "pkg": "com.emr.movirosario",
+       "note": "Offizielle App: Busankunft, Routen, Umleitungen",
+       "src": "https://play.google.com/store/apps/details?id=com.emr.movirosario"
+      },
+      {
+       "name": "Mi Bici Tu Bici",
+       "cat": "micro",
+       "pkg": "ar.gob.mbtb",
+       "note": "Städtische Leihräder an festen Stationen",
+       "use": "limited",
+       "req": "Registrierung nötig, mit Reisepass möglich",
+       "src": "https://www.mibicitubici.gob.ar/reglamento_de_uso-MOVI.pdf"
       }
      ],
      "kunde": [
@@ -107577,7 +107600,8 @@
      "use": "limited",
      "req": "Für Einwohner gedacht, Nutzung durch Besucher unklar",
      "src": "https://barbadostoday.bb/2026/06/09/pearly-app-aims-to-improve-access-to-public-services-buses/",
-     "ios": 6837649961
+     "ios": 6837649961,
+     "pkg": "ai.sunsuite.pmo"
     },
     {
      "name": "SIXT",
@@ -214535,6 +214559,22 @@
      "pkg": "org.nativescript.raportopolicin",
      "note": "Offizielle App der Kosovo-Polizei für Meldungen",
      "src": "https://play.google.com/store/apps/details?id=org.nativescript.raportopolicin"
+    },
+    {
+     "name": "Viva Fresh",
+     "cat": "shopping",
+     "pkg": "com.zs.vivafresh",
+     "note": "Große Supermarktkette, Angebote und Treuerabatte",
+     "src": "https://play.google.com/store/apps/details?id=com.zs.vivafresh"
+    },
+    {
+     "name": "Raiffeisen Bank Kosovo Mobile",
+     "cat": "payment",
+     "pkg": "eu.newfrontier.iBanking.mobile.RZBKS",
+     "note": "Mobile Banking der Raiffeisen Bank Kosovo",
+     "use": "no",
+     "req": "Nur mit Konto bei Raiffeisen Kosovo",
+     "src": "https://play.google.com/store/apps/details?id=eu.newfrontier.iBanking.mobile.RZBKS"
     },
     {
      "name": "nextbike",
