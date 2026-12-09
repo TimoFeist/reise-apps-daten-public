@@ -61185,6 +61185,27 @@
        "src": "https://play.google.com/store/apps/details?id=ajman.rider",
        "ios": 1538316788,
        "ic": "dXHdm6evWhw4aI9Nan3HsGCT-wgt1mYqGbDXsWuirSY-rB8VepQ4ZGihefj8j15s1HUK7UfNjE5C4kqeDk68"
+      },
+      {
+       "name": "MPDA",
+       "cat": "parking",
+       "pkg": "am.gov.ae.smartservices",
+       "note": "App der Stadtverwaltung, öffentliches Parken bezahlen",
+       "src": "https://gulfnews.com/living-in-uae/transport/how-to-pay-for-public-parking-in-ajman-1.1663758065210"
+      },
+      {
+       "name": "AjmanOne",
+       "cat": "misc",
+       "pkg": "com.Ajec",
+       "note": "Offizielle Emirats-App für Bewohner und Besucher",
+       "src": "https://play.google.com/store/apps/details?id=com.Ajec&hl=en&gl=AE"
+      },
+      {
+       "name": "Ajman Museum",
+       "cat": "tourism",
+       "pkg": "ae.citytech.ajmanmuseum",
+       "note": "Museums-App der Tourismusbehörde von Ajman",
+       "src": "https://play.google.com/store/apps/details?id=ae.citytech.ajmanmuseum&hl=en&gl=AE"
       }
      ],
      "ll": [
@@ -61658,6 +61679,13 @@
        "src": "https://play.google.com/store/apps/details?id=shj.municipality.parking",
        "ios": 6739573568,
        "ic": "7I4rnlmim8m8Kaylai7OIF5l1slWUQAq5dwTdHbTZWMhLjkJ30Ys7BPZGJJ82Ky38HGXnBVWrRYgYvlsFn9vhw"
+      },
+      {
+       "name": "Bus On Demand Sharjah",
+       "cat": "transit",
+       "pkg": "com.liftango.busondemandsharjah",
+       "note": "Rufbus der Verkehrsbehörde SRTA, Buchung per App",
+       "src": "https://www.gulftoday.ae/news/2026/06/30/sharjah-expands-bus-on-demand-service-to-enhance-smart-mobility"
       }
      ],
      "ll": [
@@ -71751,6 +71779,13 @@
        "ios": 1588746412,
        "pkg": "fr.airweb.rabat",
        "ic": "pLqW3mbCeFd7d9LHEV-zrk9_anVP805q53BuKsw8GHIPqrwbuAzMQ8E2KwIRS_KFBl3n7WUymirDmkE56zGX"
+      },
+      {
+       "name": "Visit Rabat",
+       "cat": "tourism",
+       "pkg": "com.Cameleonstudio.VisitRabat",
+       "note": "Offizieller Reiseführer für Rabat und Umgebung",
+       "src": "https://www.visitrabat.com"
       }
      ],
      "ll": [
@@ -88879,6 +88914,13 @@
        "note": "Fähre Sfax nach Kerkennah: Abfahrten und Schiffsposition",
        "src": "https://play.google.com/store/apps/details?id=com.emkatech.sonotrak_mobile_app",
        "ic": "Q-NgUGxZHkykMuDmQfc16PK10qTehwzasOCNDGG6oUeIF8-5uC5pleFZ06Vy6GRhj96GYCUodG59oz03JLiRBg"
+      },
+      {
+       "name": "Namla",
+       "cat": "taxi",
+       "pkg": "com.namla.passenger",
+       "note": "Taxi in Sfax bestellen, Preis vorab, Fahrer live sichtbar",
+       "src": "https://play.google.com/store/apps/details?id=com.namla.passenger"
       }
      ],
      "ll": [
@@ -89662,6 +89704,15 @@
        "note": "Essenslieferung und Taxi auf Sansibar",
        "src": "https://play.google.com/store/apps/details?id=com.polepolefood.app",
        "ic": "NhjaPeFMzi0K2PL9Vbl-MV-o7H-hza4UuJhl71zruE-ZJaGfco68bemCAotgxdOJJVt3mfC-HrO_t7e36tOx2Q"
+      },
+      {
+       "name": "ZanBus",
+       "cat": "transit",
+       "pkg": "tz.co.rahisi.zanbus",
+       "note": "Fahrkarte der E-Busse auf Sansibar verwalten und aufladen",
+       "use": "limited",
+       "req": "ZanBus-Karte nötig, Aufladen per Mobile Money",
+       "src": "https://play.google.com/store/apps/details?id=tz.co.rahisi.zanbus&hl=en&gl=TZ"
       }
      ],
      "ll": [
@@ -99500,6 +99551,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Beppu City Rideshare",
+       "cat": "taxi",
+       "pkg": "jp.noruuu.ride.beppucityrideshare",
+       "note": "Fahrdienst des Taxiverbands Beppu, Ziel eingeben und rufen",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.noruuu.ride.beppucityrideshare&hl=ja&gl=JP"
       }
      ],
      "ll": [
@@ -99754,8 +99814,8 @@
       {
        "name": "MOBIRY",
        "cat": "transit",
-       "note": "Digitale Tickets für Straßenbahn, Bus und Fähre, nur Webseite",
-       "src": "https://www.pref.hiroshima.lg.jp/site/hiroshima-summit-de/useful-information.html",
+       "note": "QR Fahrschein für Hiroden Straßenbahn und Busse",
+       "src": "https://www.hiroden.co.jp/topics/2024/pdf/0315-mobirydays/pressrelease-mobirydays.pdf",
        "pkg": "jp.mobirydays",
        "ic": "nS7l7WbjNF6o_KlK8tdNJ1l-lDUfR4Rrt-6FyWS51vwk8ZenCZ38nIQTTMtW5oK9aNdMe48dy4P5hhHqW89Sbg",
        "pn": [
@@ -99989,6 +100049,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Tsubame Taxi Sumataku",
+       "cat": "taxi",
+       "pkg": "CallTsubame.Tsubame",
+       "note": "Taxi der Tsubame Gruppe in Nagoya rufen, japanisch",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=CallTsubame.Tsubame&hl=ja&gl=JP"
       }
      ],
      "ll": [
@@ -100041,6 +100110,15 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "Okito Kotsu Taxi",
+       "cat": "taxi",
+       "pkg": "com.okito.TA2100014",
+       "note": "Taxi bestellen bei Okinawas großer Taxigruppe, japanisch",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=com.okito.TA2100014&hl=ja&gl=JP"
       }
      ],
      "ll": [
@@ -100128,6 +100206,13 @@
        "url": "https://play.google.com/store/apps/details?id=jp.or.narakankou.yamatoji",
        "src": "https://play.google.com/store/apps/details?id=jp.or.narakankou.yamatoji",
        "ic": "q6x6sis86867LyoYr63DjajXhCas3WAMjb2qfnDUk-l6Zle1Fow8Bk_emOUY1_voLBGb_z5Swxv5CeKlspI0"
+      },
+      {
+       "name": "SHIKA no ASHIATO",
+       "cat": "tourism",
+       "pkg": "jp.co.symons.nara.app",
+       "note": "Offizielle App der Stadt Nara für Besucher und Bürger",
+       "src": "https://play.google.com/store/apps/details?id=jp.co.symons.nara.app&hl=ja&gl=JP"
       }
      ],
      "ll": [
@@ -100293,6 +100378,13 @@
        "src": "https://play.google.com/store/apps/details?id=jp.sapporo.city.ekibus.app",
        "ic": "WoijA1dB-rGTxu_JHVucLUr9rXHRyTlcQ30TO7KTXPnjdJ5N-nZKp2tomVoF-SENVlXh-gIXa7PqoVf-ovoY1tc",
        "ios": 1211141697
+      },
+      {
+       "name": "Sapporo Disaster Info (Sonae)",
+       "cat": "safety",
+       "pkg": "jp.bousai.sapporo",
+       "note": "Warnungen und Notunterkünfte der Stadt Sapporo",
+       "src": "https://play.google.com/store/apps/details?id=jp.bousai.sapporo&hl=en&gl=JP"
       }
      ],
      "ll": [
@@ -101647,6 +101739,13 @@
        "src": "https://play.google.com/store/apps/details?id=kentkart.mobile.cordova",
        "ios": 620440948,
        "ic": "4KvRwlIRNNbWOJ8Jg_LYiQW6qJzU3wqtVAvzD48vL3Ujj4dd4NuE2TSm9laiw3XSkQaWHcNOLxiXRPVWZG0i5A"
+      },
+      {
+       "name": "Alanya Belediyesi",
+       "cat": "tourism",
+       "pkg": "com.tulparyazilim.alanyabelediyesi",
+       "note": "Stadt-App mit Ortsführer, Webcams und Apothekendienst",
+       "src": "https://www.alanya.bel.tr/"
       }
      ],
      "ll": [
@@ -101677,6 +101776,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.bilicisoft.go_ankara",
        "ios": 1639860463,
        "ic": "_J2rzL1he7KK02ItomqbHY9Uj7YCCh6TTjie2KVkgIM3aGL94nLYHRFjfXmt_m_N5xgcbT0s_RY72Qx_6K-laQ"
+      },
+      {
+       "name": "EGO E-Bisiklet",
+       "cat": "micro",
+       "pkg": "com.ego.ebike",
+       "note": "E-Leihräder der Stadt Ankara an Stationen per QR-Code",
+       "src": "https://play.google.com/store/apps/details?id=com.ego.ebike"
+      },
+      {
+       "name": "AnkaraAir",
+       "cat": "transit",
+       "pkg": "com.ankaraair.yolcu",
+       "note": "Flughafenbus Esenboğa nach Kızılay und AŞTİ, Ticket per QR",
+       "src": "https://www.ankaraair.com"
       }
      ],
      "ll": [
@@ -101963,6 +102076,13 @@
        "an": [
         "RS"
        ]
+      },
+      {
+       "name": "Visit Bursa",
+       "cat": "tourism",
+       "pkg": "com.bbb.visitbursa",
+       "note": "Offizieller Stadtführer Bursa mit Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.bbb.visitbursa"
       }
      ],
      "ll": [
@@ -102063,6 +102183,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Çeşme Alaçatı Seyahat",
+       "cat": "rail",
+       "pkg": "com.mydata.cesmealacatiseyahat",
+       "note": "Busse Izmir nach Çeşme und Alaçatı, Tickets online",
+       "src": "https://www.cesmeseyahat.net/"
       }
      ],
      "ll": [
@@ -102090,6 +102217,20 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Denizli Büyükşehir Belediyesi",
+       "cat": "tourism",
+       "pkg": "com.dbb",
+       "note": "Stadt-App mit Neuigkeiten, Webcams und Apothekendienst",
+       "src": "https://www.denizli.bel.tr/"
+      },
+      {
+       "name": "Denizli Hava Ulaşım",
+       "cat": "transit",
+       "pkg": "com.denizli.havaulasimmobil",
+       "note": "Zubringer zum Flughafen Çardak passend zum Flug buchen",
+       "src": "https://havaulasim.denizli.bel.tr/"
       }
      ],
      "ll": [
@@ -102537,6 +102678,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "Yeşil Marmaris Lines",
+       "cat": "rail",
+       "pkg": "com.pikare.MarmarisApp25",
+       "note": "Fährtickets ab Marmaris nach Rhodos und weiteren Inseln",
+       "src": "https://www.yesilmarmarislines.com"
       }
      ],
      "ll": [
@@ -102558,6 +102706,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.ekent.nevkart.akillikent",
        "ios": 6451237239,
        "ic": "QFYEBblpBcQI8GYFJEoT8AUEWFYbmSHYjm_M8avftX5ZQkdiAb5ZJISo1nWRlnOzDuKf-LyqY-NpJfBQSohh7A"
+      },
+      {
+       "name": "Nevşehir Seyahat",
+       "cat": "rail",
+       "pkg": "com.ors.nevsehirturizm",
+       "note": "Fernbusse von und nach Kappadokien, Tickets kaufen",
+       "src": "https://nevsehirseyahat.com.tr/"
       }
      ],
      "ll": [
@@ -112298,6 +112453,20 @@
        "src": "https://nginovasi.com/",
        "ic": "8HdgKlKITqaMrs9hsjgjzpUv2r08n1vbroT0NFp2YbYFclzM4CS3CFnlagpcRz42YZgdGmBS4WdZwMlBTCchxg",
        "ios": 6744358191
+      },
+      {
+       "name": "KURA-KURA BUS",
+       "cat": "transit",
+       "pkg": "com.kurakura.busguide",
+       "note": "Touristenbus Kuta, Seminyak, Ubud, Nusa Dua mit Livekarte",
+       "src": "https://play.google.com/store/apps/details?id=com.kurakura.busguide&hl=en&gl=ID"
+      },
+      {
+       "name": "Bali App",
+       "cat": "tourism",
+       "pkg": "com.megatix.baliapp",
+       "note": "Vom Tourismusverband empfohlener Bali Führer mit Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.megatix.baliapp&hl=en&gl=ID"
       }
      ],
      "ll": [
@@ -112396,6 +112565,34 @@
        "src": "https://nginovasi.com/",
        "ic": "JLvdp1JYQbxsneauJihwXEhfFgZZ97h1JzGL71a-90JJE0bpYFfeQQrMtgyA3FA-UbmyI3LXrhVBgsVLtaNBKg",
        "ios": 6749563731
+      },
+      {
+       "name": "Boseh",
+       "cat": "micro",
+       "pkg": "bdg.dishub.app",
+       "note": "Städtische Leihräder in Bandung, Ausleihe per App",
+       "src": "https://uptangkutan-bandung.id/boseh/"
+      },
+      {
+       "name": "Daytrans",
+       "cat": "rail",
+       "pkg": "com.trust.android.daytrans",
+       "note": "Shuttle-Kleinbusse zwischen Bandung und Jakarta",
+       "src": "https://www.daytrans.co.id/"
+      },
+      {
+       "name": "Baraya Travel",
+       "cat": "rail",
+       "pkg": "com.trust.android.baraya",
+       "note": "Shuttle-Tickets für die Strecke Bandung und Jakarta",
+       "src": "http://www.baraya-travel.com"
+      },
+      {
+       "name": "MyLintas+",
+       "cat": "rail",
+       "pkg": "com.mylintas.plus",
+       "note": "Lintas Shuttle ab Bandung nach Jakarta und Flughafen",
+       "src": "https://www.mylintas.co.id/mylintas/"
       }
      ],
      "kunde": [
@@ -112799,6 +112996,13 @@
        "url": "https://play.google.com/store/apps/details?id=com.sasambodeveloper.erinjani",
        "src": "https://www.rinjaninationalpark.id/",
        "ic": "hAedegtABVWj32mZaiTN2Q_HiMF3cT78agv7KtuzjLmMY2JGM3IJ-gLYF5JffXhTRTDgZzHVFphsJ0ra264UbT4"
+      },
+      {
+       "name": "Openferry",
+       "cat": "rail",
+       "pkg": "com.ferrygo_mobile",
+       "note": "Schnellboote zu den Gilis und nach Bali buchen",
+       "src": "https://openferry.com/operators/gili-gili-fast-boat"
       }
      ],
      "kunde": [
@@ -114378,6 +114582,20 @@
        "note": "Tourismus-App der Provinz Jeonnam für Gwangju und Umgebung",
        "src": "https://play.google.com/store/apps/details?id=kr.hmit.jtaas&hl=en&gl=KR",
        "ic": "D7RXromnjGfsQUNoSLMj-WYz04-Q3KWMC-BTeHxr12kBQXfnwxcLkHMfrOYQ5u-Uy5ibuIveVm6YAYQFAPZD"
+      },
+      {
+       "name": "Gwangju Ribbon Taxi",
+       "cat": "taxi",
+       "pkg": "kr.co.tonemobility.gwangju",
+       "note": "Öffentliche Taxi-App der Stadt Gwangju",
+       "src": "https://play.google.com/store/apps/details?id=kr.co.tonemobility.gwangju&hl=en"
+      },
+      {
+       "name": "Gwangju Urban Corp Smart Parking",
+       "cat": "parking",
+       "pkg": "com.goodnet.smartparking.gjdsgs",
+       "note": "Parkhäuser der städtischen Gesellschaft Gwangju",
+       "src": "https://play.google.com/store/apps/details?id=com.goodnet.smartparking.gjdsgs&hl=ko"
       }
      ],
      "ll": [
@@ -114398,6 +114616,13 @@
        "note": "Reise-App der Stadt Gyeongju mit Sehenswürdigkeiten",
        "src": "https://play.google.com/store/apps/details?id=com.gyungju.gyungjuroon&hl=en&gl=KR",
        "ic": "-QfqwTKr2udmF_jwyZy8QAVgC3AKIu3tQIcnhXxtZjOGepNOJLPG2ClhpBAFebW0DDmETWdg2c-hAo0f_gOu"
+      },
+      {
+       "name": "Gyeongju World",
+       "cat": "tourism",
+       "pkg": "kr.co.gjw.gyeongjuworldpass",
+       "note": "Freizeitpark am Bomun-See mit Infos und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=kr.co.gjw.gyeongjuworldpass&hl=en"
       }
      ],
      "ll": [
@@ -114538,6 +114763,22 @@
        "req": "Internationaler Führerschein, Kreditkarte",
        "src": "https://www.jejupass.com/",
        "ic": "slJch7_VJf1rkOcbj_cep3FxxUxhaTYbPtMwfoZbC77ZT92UrOoQFV1kstv8S5-caHp8HMJgnCUqmXUl7sbF2A"
+      },
+      {
+       "name": "Tamnao (탐나오)",
+       "cat": "tourism",
+       "pkg": "kr.or.hijeju.tamnao",
+       "note": "Offizielle Reiseplattform Jejus: Mietwagen, Hotels, Tickets",
+       "use": "limited",
+       "req": "Weitgehend koreanisch",
+       "src": "https://www.tamnao.com/"
+      },
+      {
+       "name": "JEJU IoT",
+       "cat": "parking",
+       "pkg": "kr.go.jeju.jejuiot",
+       "note": "Inselregierung: freie Plätze öffentlicher Parkplätze, Märkte",
+       "src": "https://play.google.com/store/apps/details?id=kr.go.jeju.jejuiot&hl=en&gl=KR"
       }
      ],
      "ll": [
@@ -114847,6 +115088,20 @@
        "note": "Freizeitpark Everland: Tickets, Wartezeiten",
        "src": "https://play.google.com/store/apps/details?id=com.samsung.everland.android.mobileApp&hl=en&gl=KR",
        "ic": "G9rXGU7mqZE2l_0oegHCGTIEbhq7TLq_P1kcoGK5WHko14SWOs6gI_c-nAvPWNlUfZ466USLKzw7MzeJCMdj3w"
+      },
+      {
+       "name": "Yongin App Taxi",
+       "cat": "taxi",
+       "pkg": "net.ezens.yongintaxi",
+       "note": "Städtische Taxi-Ruf-App von Yongin, Ruf ohne Gebühr",
+       "src": "https://play.google.com/store/apps/details?id=net.ezens.yongintaxi&hl=en"
+      },
+      {
+       "name": "Yongin Public Parking",
+       "cat": "parking",
+       "pkg": "kr.co.parkingcloud.yongin",
+       "note": "Öffentliche Parkplätze in Yongin finden und zahlen",
+       "src": "https://play.google.com/store/apps/details?id=kr.co.parkingcloud.yongin&hl=en"
       }
      ],
      "ll": [
@@ -115756,6 +116011,13 @@
        "src": "https://www.tatnews.org/2023/07/tagthai-launches-new-chiang-mai-pass-for-tourists/",
        "ic": "QIV0g0761UEfXthVURL9fWy3kVifWDrNeSDgG6DBuiBPd76KPK2oVtF28Z4rPmqf8h2bXIy3bOYSGQJh3Hk18w",
        "ios": 1457643150
+      },
+      {
+       "name": "CM.PAO Smart Mobility",
+       "cat": "transit",
+       "pkg": "com.thaismilebus.cmsmartmobility",
+       "note": "Busse der Provinz Chiang Mai live, Routen und HOP-Karte",
+       "src": "https://play.google.com/store/apps/details?id=com.thaismilebus.cmsmartmobility"
       }
      ],
      "ll": [
@@ -128728,6 +128990,16 @@
        "use": "limited",
        "req": "Chinesische App, Fahrcode per Alipay oft einfacher",
        "src": "https://english.cq.gov.cn/specials/getaround/PublicTransport/CityBuses/202608/t20260807_15905586.html"
+      },
+      {
+       "name": "Chongqing Citizen Pass (重庆市民通)",
+       "cat": "transit",
+       "note": "Verkehrskarte und Ride Code für Bus und Bahn",
+       "url": "https://sj.qq.com/appdetail/com.cmf.cqwallet",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/com.cmf.cqwallet"
       }
      ],
      "ll": [
@@ -129014,6 +129286,16 @@
        "src": "https://sj.qq.com/appdetail/com.njmetro.njb",
        "ios": 1600886078,
        "nostore": true
+      },
+      {
+       "name": "Nanjing Public Bike (畅行南京)",
+       "cat": "micro",
+       "note": "Offizielle App der städtischen Leihräder",
+       "url": "https://sj.qq.com/appdetail/com.chinarainbow.cxnj.njzxc",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/com.chinarainbow.cxnj.njzxc"
       }
      ],
      "ll": [
@@ -129417,6 +129699,16 @@
        "req": "Anmeldung evtl. nur mit chinesischer Nummer",
        "src": "https://sj.qq.com/appdetail/com.bwton.szfreego",
        "nostore": true
+      },
+      {
+       "name": "Smart Suzhou (智慧苏州)",
+       "cat": "transit",
+       "note": "Verkehrskarte und Ticketbuchung, App aus China",
+       "url": "https://sj.qq.com/appdetail/sz.szsmk.citizencard",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/sz.szsmk.citizencard"
       }
      ],
      "ll": [
@@ -129437,6 +129729,44 @@
        "use": "limited",
        "req": "Bezahlfunktion nur mit chinesischen Zahlungsmitteln belegt",
        "src": "https://apps.apple.com/py/app/%E8%A5%BF%E5%AE%89%E5%9C%B0%E9%93%81-%E5%AE%98%E6%96%B9app/id1325483350?l=en-GB"
+      },
+      {
+       "name": "Xi'an Bus (西安公交出行)",
+       "cat": "transit",
+       "note": "Offizielle Bus App mit Ride Code, Download aus China",
+       "url": "https://sj.qq.com/appdetail/com.cictec.xian.intelligence.travel",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/com.cictec.xian.intelligence.travel"
+      },
+      {
+       "name": "Xi'an Citizen Card (西安市民卡)",
+       "cat": "transit",
+       "note": "App zur Verkehrskarte Chang'an Tong, aus China",
+       "url": "https://sj.qq.com/appdetail/com.xaykt",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/com.xaykt"
+      },
+      {
+       "name": "Xi'an Public Bike (西安城市公共自行车)",
+       "cat": "micro",
+       "note": "Städtische Leihräder per QR Code, App aus China",
+       "url": "https://sj.qq.com/appdetail/com.feilai.bicyclexa",
+       "nostore": true,
+       "use": "limited",
+       "req": "Chinesisches Konto und Zahlungsmittel nötig",
+       "src": "https://sj.qq.com/appdetail/com.feilai.bicyclexa"
+      },
+      {
+       "name": "Terracotta Army Museum (秦始皇帝陵博物院)",
+       "cat": "tourism",
+       "note": "Pflichtbuchung der Tickets auf der Website des Museums",
+       "url": "https://www.bmy.com.cn/",
+       "nostore": true,
+       "src": "https://www.bmy.com.cn/"
       }
      ],
      "ll": [
@@ -131684,6 +132014,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.kuchingmetro.my&hl=en&gl=MY",
        "ic": "Ss6mPILm7oq9V96iXbA4OvRPdSWn96dsgW2z-7_tNL1XxjrkpWJjs4Bq9P8kQFUTPnjLkXLWiBdcbgucDO7kcy4",
        "ios": 1554807277
+      },
+      {
+       "name": "Pay & Go",
+       "cat": "parking",
+       "pkg": "com.FAME.payandgo",
+       "note": "Straßenparken in Kuching per App, QR-Code oder Kiosk",
+       "src": "https://dayakdaily.com/pay-go-takes-charge-of-kuching-smart-parking-from-nov-1-full-rollout-by-january-2026"
       }
      ],
      "kunde": [
@@ -131897,6 +132234,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Melaka River Cruise",
+       "cat": "tourism",
+       "pkg": "com.ppspm.mrc",
+       "note": "Tickets für die Bootsfahrt auf dem Melaka-Fluss",
+       "src": "https://melakarivercruise.my/"
+      },
+      {
+       "name": "VisitMelaka.ai",
+       "cat": "tourism",
+       "pkg": "com.melaka.visitmelaka",
+       "note": "Reiseführer für Melaka mit Karte und Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.melaka.visitmelaka"
       }
      ],
      "kunde": [
@@ -132672,6 +133023,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "When In Baguio Eat",
+       "cat": "delivery",
+       "pkg": "com.wheninbaguio.wibapp",
+       "note": "Essen von Lokalen in Baguio liefern lassen",
+       "src": "https://wheninbaguioeat.com/"
       }
      ],
      "kunde": [
@@ -132756,6 +133114,20 @@
        "cat": "rail",
        "note": "Hafengebühren und Boot nach Boracay vorab per QR",
        "src": "https://www.wheninmanila.com/boracay-all-in-one-digital-ticketing-trip-smoother"
+      },
+      {
+       "name": "Boracay Xpress",
+       "cat": "taxi",
+       "pkg": "com.xpress.boracayuserapp",
+       "note": "E-Trikes und Shuttles auf Boracay per App buchen",
+       "src": "https://xpress.ph"
+      },
+      {
+       "name": "Hop-on Hop-off (Southwest)",
+       "cat": "transit",
+       "pkg": "com.southwesttours.hohoapp",
+       "note": "Inselbus auf Boracay, bargeldlos per QR-Code",
+       "src": "https://play.google.com/store/apps/details?id=com.southwesttours.hohoapp"
       }
      ],
      "ll": [
@@ -141845,6 +142217,22 @@
      "src": "https://www.indusgo.in/",
      "ios": 6443622487,
      "ic": "pRDo_rsxDkzCQEVHQiTmVm8-keFGo39qz0d2dlzhamLwL-UcuP5Dn7Cj1e7zTKNImTLHdIDKCBlB5SokSHYPzQ"
+    },
+    {
+     "name": "eCityBus UP",
+     "cat": "transit",
+     "pkg": "com.up.eCitybus",
+     "note": "Stadtbusse Uttar Pradesh: Tickets und Live-Ortung",
+     "use": "limited",
+     "req": "Anmeldung per OTP, meist indische Nummer nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.up.eCitybus&hl=en&gl=IN"
+    },
+    {
+     "name": "AirSewa",
+     "cat": "flights",
+     "pkg": "aero.aai.airsewa",
+     "note": "Flugstatus und Beschwerden an AAI-Flughäfen",
+     "src": "https://play.google.com/store/apps/details?id=aero.aai.airsewa&hl=en&gl=IN"
     }
    ],
    "cities": [
@@ -141867,6 +142255,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Uttar Pradesh Tourism",
+       "cat": "tourism",
+       "pkg": "com.uptourism",
+       "note": "Offizielle Tourismus-App von Uttar Pradesh",
+       "src": "https://play.google.com/store/apps/details?id=com.uptourism&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -141967,6 +142362,36 @@
        "note": "Staatsbusse Gujarat buchen",
        "src": "https://play.google.com/store/apps/details?id=com.gsrtc.mobileweb",
        "ic": "zg69dGoWLV2wAJbXRvVdAJpP3NyZD4DSdrgU05mPBK4G9WeUSPS6YGifdYVqKRhqJXYCzKpYtxny9fRBXcxdDA"
+      },
+      {
+       "name": "i-Pass Ahmedabad",
+       "cat": "transit",
+       "pkg": "com.amts.ipass",
+       "note": "Digitale Pässe für AMTS-Busse und BRTS der Stadt",
+       "use": "limited",
+       "req": "Vor allem Zeitkarten für Pendler",
+       "src": "https://play.google.com/store/apps/details?id=com.amts.ipass"
+      },
+      {
+       "name": "AmdaPark",
+       "cat": "parking",
+       "pkg": "com.smp.amda_parking",
+       "note": "Parkplätze der Stadt Ahmedabad finden und zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.smp.amda_parking"
+      },
+      {
+       "name": "AMC Smart Parking",
+       "cat": "parking",
+       "pkg": "com.app.smart_parking_app",
+       "note": "Städtische Schrankenparkplätze per App bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.app.smart_parking_app"
+      },
+      {
+       "name": "MYBYK",
+       "cat": "micro",
+       "pkg": "in.greenpedia.mybyk",
+       "note": "Leihräder und E-Bikes per QR-Code ausleihen",
+       "src": "https://www.thetechoutlook.com/current-affairs/business/mybyk-expands-30-bicycle-hubs-in-ahmedabad-with-a-fixed-monthly-subscription/"
       }
      ],
      "ll": [
@@ -142223,6 +142648,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Odisha Yatri",
+       "cat": "taxi",
+       "pkg": "in.mobility.odishayatri",
+       "note": "Auto-Rikscha und Taxi direkt beim Fahrer buchen",
+       "src": "https://play.google.com/store/apps/details?id=in.mobility.odishayatri"
       }
      ],
      "ll": [
@@ -142311,6 +142743,47 @@
        "pkg": "in.mobility.cumta",
        "ic": "5hLulyBM_ALjFiEuclbS5QFf2NMt3PTLetg25tslPETiBYdlZLSW3RQ9yoBgesTeX-gDJe5P2vNuw82ikXLPFw",
        "ios": 6741205665
+      },
+      {
+       "name": "Chennai Metro Rail",
+       "cat": "transit",
+       "pkg": "org.chennaimetrorail.appv1",
+       "note": "Offizielle App der Metro Chennai mit QR-Tickets",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=org.chennaimetrorail.appv1&hl=en&gl=IN"
+      },
+      {
+       "name": "Chennai International Airport",
+       "cat": "flights",
+       "pkg": "aero.aai.maa",
+       "note": "Flughafen-App Chennai: Flüge und Dienste",
+       "src": "https://play.google.com/store/apps/details?id=aero.aai.maa&hl=en&gl=IN"
+      },
+      {
+       "name": "Fasttrack Cabs",
+       "cat": "taxi",
+       "pkg": "com.stpl.fasttrackbooking1",
+       "note": "Große Taxi-Zentrale aus Chennai, auch Flughafen",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://fasttrackcalltaxi.in"
+      },
+      {
+       "name": "SmartBike",
+       "cat": "micro",
+       "pkg": "production.smartbikemobility.customer",
+       "note": "Öffentliche Leihräder an Stationen in Chennai",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=production.smartbikemobility.customer&hl=en&gl=IN"
+      },
+      {
+       "name": "TTDC",
+       "cat": "hotels",
+       "pkg": "com.ttdcbooking.app",
+       "note": "Staatliche Hotels und Touren in Tamil Nadu buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.ttdcbooking.app&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -142627,6 +143100,13 @@
        "src": "https://www.storyboard18.com/brand-marketing/govt-of-goa-urges-taxi-operators-to-join-app-based-platforms-to-enhance-tourist-mobility-and-livelihood-opportunities-68686.htm",
        "pkg": "com.gel.goataxi",
        "ic": "Y5G9Kdjk6LQDisXrrRLWcf7r53jjTC6wE5XY8V-6xpNIIxxn1HwKTBVecEUchRwQYRox9JQu2ltESYQfUJZyeQ"
+      },
+      {
+       "name": "GO (KTCL)",
+       "cat": "transit",
+       "pkg": "com.ktcl.go",
+       "note": "Tickets und Busverfolgung der Kadamba-Busse in Goa",
+       "src": "https://play.google.com/store/apps/details?id=com.ktcl.go"
       }
      ],
      "ll": [
@@ -142880,6 +143360,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.ebix.rsrtcmobileapp",
        "ios": 1509303843,
        "ic": "MKA62MNqeOJwfO1gC3RZ_-kR9wzvoiq4-kwanq_i-ZC65vi3qDdNHYsHUyPUrjeV6mcrpmjexuvLf2pggzUKRA"
+      },
+      {
+       "name": "JCTSL Jaipur City Transport",
+       "cat": "transit",
+       "pkg": "com.jaipurcitybus.mobileticketingapp",
+       "note": "Stadtbus Jaipur: Handyticket und Live-Ortung",
+       "src": "https://play.google.com/store/apps/details?id=com.jaipurcitybus.mobileticketingapp"
+      },
+      {
+       "name": "Parking-JSCL",
+       "cat": "parking",
+       "pkg": "com.jscl.parking",
+       "note": "Freie Parkplätze der Smart City Jaipur finden",
+       "src": "https://play.google.com/store/apps/details?id=com.jscl.parking"
       }
      ],
      "ll": [
@@ -143096,6 +143590,22 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Yatri Sathi",
+       "cat": "taxi",
+       "pkg": "in.juspay.jatrisaathi",
+       "note": "Fahrdienst der Regierung Westbengalens, Taxi und Bike",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://yatrisathi.in"
+      },
+      {
+       "name": "Bondhu Kolkata Police",
+       "cat": "safety",
+       "pkg": "com.kp.bondhuapp",
+       "note": "Notfallknopf und Bürgerdienste der Polizei Kolkata",
+       "src": "https://play.google.com/store/apps/details?id=com.kp.bondhuapp&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -143299,6 +143809,13 @@
        "note": "Staatliche Hotels und Touren Himachal",
        "src": "https://play.google.com/store/apps/details?id=nic.hp.hptdc.app",
        "ic": "PBpQCIjPudDtXg1FRv9IVH2lJlWngU8VqLeA4e_e--b1Zt_2JvWltcYmMoSdvVlgJ3vBnjVT9EIa2BoHOymFe-M"
+      },
+      {
+       "name": "Rohtang Permit",
+       "cat": "tourism",
+       "pkg": "hp.nic.rohtangpermit",
+       "note": "Genehmigung für Autofahrt zum Rohtang-Pass prüfen",
+       "src": "https://play.google.com/store/apps/details?id=hp.nic.rohtangpermit&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -143540,6 +144057,13 @@
        "note": "Stadt Puri: Tempel, Strand, Dienste",
        "src": "https://play.google.com/store/apps/details?id=com.shreejagannatha.dham",
        "ic": "2M2100a2N7HD8dQRA7UnvYGLgFGvKl4EiTd_qhxxVxMua_iiopJXNEohm3WEmf8-xJgftAw_40X5-dIHZJkAcw"
+      },
+      {
+       "name": "Odisha Tourism",
+       "cat": "tourism",
+       "pkg": "com.app.odishatourism",
+       "note": "Offizielle Tourismus-App des Bundesstaats Odisha",
+       "src": "https://play.google.com/store/apps/details?id=com.app.odishatourism&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -143648,6 +144172,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.vscl.varanasipass",
        "ios": 6446243595,
        "ic": "7NapjuyNklqmRXk1JS7HW08q4H61nKEfx70G3YbAzuDNyPV-3DODAS_wqvXK_36omuCfdG3W3FdYVB4HGaNA"
+      },
+      {
+       "name": "Shri Kashi Vishwanath Temple",
+       "cat": "tourism",
+       "pkg": "www.shrikashivishwanath.org.kashivishwanath",
+       "note": "Offizielle Tempel-App: Darshan und Aarti buchen",
+       "src": "https://shrikashivishwanath.org"
       }
      ],
      "ll": [
@@ -146211,6 +146742,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Kinmen Bus (金門公車)",
+       "cat": "transit",
+       "pkg": "com.maxwin.itravel_km",
+       "note": "Busse auf Kinmen in Echtzeit mit Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.maxwin.itravel_km"
       }
      ],
      "kunde": [
@@ -146425,6 +146963,20 @@
        "url": "https://play.google.com/store/apps/details?id=tms.tw.governmentcase.TainanBus&hl=en&gl=TW",
        "src": "https://play.google.com/store/apps/details?id=tms.tw.governmentcase.TainanBus&hl=en&gl=TW",
        "ic": "uVDnFmSWGA83zhCuGemaWAk1UbL3e4ydyoDbEuusZt2hjKI6OH07su-Cohlih0zvPOpL63_nwYK2_huAKZ22gX0"
+      },
+      {
+       "name": "臺南好停 Tainan Easy Parking",
+       "cat": "parking",
+       "pkg": "com.ksdg.tncitypark",
+       "note": "Parkgebühren zahlen und freie Plätze in Tainan finden",
+       "src": "https://play.google.com/store/apps/details?id=com.ksdg.tncitypark&hl=en&gl=TW"
+      },
+      {
+       "name": "中華衛星大車隊 Tainan Taxi",
+       "cat": "taxi",
+       "pkg": "com.tainancht.calltaxi",
+       "note": "Örtliche Taxi-Zentrale in Tainan zum Bestellen per App",
+       "src": "https://play.google.com/store/apps/details?id=com.tainancht.calltaxi&hl=en&gl=TW"
       }
      ],
      "ll": [
@@ -157660,6 +158212,20 @@
        "use": "limited",
        "req": "Registrierung für Ausländer laut Quelle nicht bestätigt",
        "src": "https://pti.org.il/datasites/lightrail/eng"
+      },
+      {
+       "name": "ITravelJerusalem",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app3071",
+       "note": "Audiotouren der Jerusalemer Entwicklungsbehörde JDA",
+       "src": "https://play.google.com/store/apps/details?id=com.mytoursapp.android.app3071"
+      },
+      {
+       "name": "JeruFun",
+       "cat": "micro",
+       "pkg": "com.fsm.jerufun",
+       "note": "Leihräder und E-Bikes im Stadtgebiet von Jerusalem",
+       "src": "https://www.jerufun.co.il/"
       }
      ],
      "ll": [
@@ -158463,6 +159029,13 @@
        "note": "Offizielle Museums-App zur Geschichte der Region Petra",
        "src": "https://apps.apple.com/sa/app/id1645309066",
        "ios": 1645309066
+      },
+      {
+       "name": "Visit Petra",
+       "cat": "tourism",
+       "pkg": "com.petra.visitPetra",
+       "note": "Offizieller Begleiter für die Felsenstadt Petra",
+       "src": "https://www.visitpetra.jo/"
       }
      ],
      "ll": [
@@ -159978,7 +160551,9 @@
        "note": "Rufbus der Royal Commission in AlUla",
        "src": "https://play.google.com/store/apps/details?id=ridewithvia.rac.rekabnewroyalcommission",
        "ios": 6476149113,
-       "ic": "AEyVctp6f16j-YgHnekPc7vEjwDz5S2CF3X_fpudG4ZAex6sAn2F8lVbtOywoUNe52cDHBWq4kvCyxPb00EuIA"
+       "ic": "AEyVctp6f16j-YgHnekPc7vEjwDz5S2CF3X_fpudG4ZAex6sAn2F8lVbtOywoUNe52cDHBWq4kvCyxPb00EuIA",
+       "use": "no",
+       "req": "Laut Store nur für Mitarbeiter der Royal Commission"
       }
      ],
      "kunde": [
@@ -160022,6 +160597,13 @@
        "note": "Stadtbusse in Dammam, Khobar und Umgebung",
        "src": "https://play.google.com/store/apps/details?id=com.saptco.android.afc",
        "ic": "lizy02cAGuM_ne2fIz9mSh0yZx1QWN0UosR2K9Hlp_q6vdJ3ozf419fVbDKv8lyQPch1XA-maGnp1Xu9gkADO5A"
+      },
+      {
+       "name": "Ithra",
+       "cat": "tourism",
+       "pkg": "com.aramco.ithraapp",
+       "note": "Kulturzentrum Ithra in Dhahran: Programm und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.aramco.ithraapp"
       }
      ],
      "kunde": [
@@ -164737,6 +165319,13 @@
      "pn": [
       "*"
      ]
+    },
+    {
+     "name": "FAAN VPass",
+     "cat": "flights",
+     "pkg": "com.verxid.vpass.selfservice",
+     "note": "Biometrische Vorab-Registrierung für Inlandsflüge, FAAN",
+     "src": "https://nairametrics.com/2026/07/16/faan-unveils-facial-recognition-system-for-domestic-airports/"
     }
    ],
    "cities": [
@@ -165623,6 +166212,13 @@
        "note": "Busnetz der Westküste mit Abfahrten und Störungen",
        "src": "https://apps.apple.com/jp/app/karouest/id1475766354?l=en",
        "ios": 1475766354
+      },
+      {
+       "name": "Roulib",
+       "cat": "micro",
+       "pkg": "com.laperriere.roulib",
+       "note": "E-Leihräder an rund 25 Stationen in Saint-Paul",
+       "src": "https://roulib.re/"
       }
      ],
      "ll": [
@@ -174434,6 +175030,15 @@
        "req": "Nur mit SIM-Karte von A-Mobile",
        "src": "https://en.wikipedia.org/wiki/A-Mobile",
        "ic": "huVcquLwoyAUOfvylDXSn5GrpYjfENW6NntPHaTrsY_u_GZ5ksfrWlpsGIbsRinrOBYxfw3_rHXzg0_WnPvzeg"
+      },
+      {
+       "name": "Garuda Taxi Abkhazia",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id3231",
+       "note": "Taxi bestellen in Sochumi, Gagra, Pizunda und Umgebung",
+       "use": "limited",
+       "req": "Reisewarnung des Auswärtigen Amts beachten",
+       "src": "https://play.google.com/store/apps/details?id=ru.taximaster.tmtaxicaller.id3231"
       }
      ],
      "kunde": [
@@ -187367,7 +187972,15 @@
      "match": [
       "Limassol"
      ],
-     "apps": [],
+     "apps": [
+      {
+       "name": "Municipality of Limassol",
+       "cat": "parking",
+       "pkg": "gr.noveltech.cityzen.limassol",
+       "note": "Stadt-App mit freien Parkplätzen live und Infos",
+       "src": "https://play.google.com/store/apps/details?id=gr.noveltech.cityzen.limassol"
+      }
+     ],
      "ll": [
       34.6841,
       33.0379
@@ -187640,6 +188253,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.unesco.pafos",
        "ic": "-MVNBocsoqgx8OSDepM4zRFRN3zaX6-fIv3ZksA4cIo0rf2Bq7EjBxtg9AEXW230tIaKEGDH2LAo4VBsxoL74Qo",
        "ios": 1493919638
+      },
+      {
+       "name": "PafosNow",
+       "cat": "tourism",
+       "pkg": "com.pafosnow.pafos_now",
+       "note": "App der Stadt Paphos mit Ortsinfos und Parkgebühren",
+       "src": "https://www.pafos.org.cy"
       }
      ],
      "ll": [
@@ -188544,6 +189164,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Cambodia Airports",
+       "cat": "flights",
+       "pkg": "com.cammob.airportsproduction",
+       "note": "App des Flughafenbetreibers, u. a. Flughafen Sihanoukville",
+       "src": "https://www.cambodia-airports.aero/en"
       }
      ],
      "ll": [
@@ -209375,6 +210002,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "KP Tourism",
+       "cat": "tourism",
+       "pkg": "com.kptourism",
+       "note": "Reiseführer der Provinz Khyber Pakhtunkhwa mit Zielen",
+       "src": "https://kptourism.com/"
       }
      ],
      "ll": [
