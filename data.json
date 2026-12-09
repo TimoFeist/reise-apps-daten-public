@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-09 08:36",
+ "version": "2026-12-09 08:37",
  "categories": [
   {
    "id": "entry",
@@ -3699,6 +3699,13 @@
      ]
     },
     {
+     "name": "Scottish Citylink",
+     "cat": "rail",
+     "pkg": "com.versko.citylinkapp",
+     "note": "Fernbusse in Schottland, etwa nach Inverness",
+     "src": "https://www.citylink.co.uk/"
+    },
+    {
      "name": "Donkey Republic",
      "cat": "micro",
      "pkg": "com.donkeyrepublic.bike.android",
@@ -3983,6 +3990,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.icabbi.brightonandhove",
        "ios": 1513238725,
        "ic": "-C4CBOlpdEuVAF4v6Gs2-_UU9xK7I8C6ZZLUfcB9WDorIRwpfYMe3xNIvE4pJ_mWFZY32NzJtQOlyMJYxsrR9Q"
+      },
+      {
+       "name": "Brighton & Hove Streamline Taxis",
+       "cat": "taxi",
+       "pkg": "com.haulmont.sherlock.mobile.client.streamline",
+       "note": "Taxi bestellen bei Streamline in Brighton und Hove",
+       "src": "https://www.streamlinetaxis.org"
+      },
+      {
+       "name": "Southern Brighton Taxis",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.citycabssouthernbrighton.brighton",
+       "note": "Taxizentrale Southern Taxis für Brighton",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.citycabssouthernbrighton.brighton"
       }
      ],
      "ll": [
@@ -4119,6 +4140,20 @@
        "src": "https://play.google.com/store/apps/details?id=uk.co.transportforcornwall",
        "ios": 1556233096,
        "ic": "fqEx2d7pJ0bJFKClhirTbOo-DXtvpeNt5VbDuADvN_tQaZNqMN8gnyZJTnrquxcfT89DV2-ufhLW-KEB3HWBhA"
+      },
+      {
+       "name": "A2B Taxis Truro",
+       "cat": "taxi",
+       "pkg": "com.a2btaxistruro.passengerapp",
+       "note": "Taxi in Truro und Umgebung in Cornwall",
+       "src": "https://play.google.com/store/apps/details?id=com.a2btaxistruro.passengerapp"
+      },
+      {
+       "name": "iWalk Cornwall",
+       "cat": "tourism",
+       "pkg": "uk.co.workingedge.iwalk.cornwall",
+       "note": "Geführte Wanderungen an Küste und im Land",
+       "src": "https://www.iwalkcornwall.co.uk/"
       }
      ]
     },
@@ -4360,6 +4395,13 @@
        "note": "Taxizentrale Inverness, Tor zu den Highlands",
        "src": "https://play.google.com/store/apps/details?id=com.icabbi.invernesscitytaxis",
        "ic": "mnE7Qq11qptnZXoELRhXqcZHi070NOEvWDwNa-MqdLltwJKwCWtQWVIs39l4RltC9cal_6-xQphl7I5XSdQJYtU"
+      },
+      {
+       "name": "Capital Taxis Inverness",
+       "cat": "taxi",
+       "pkg": "com.icabbi.capitaltaxisinverness",
+       "note": "Taxi in Inverness, Buchung per App",
+       "src": "https://www.capitaltaxisinverness.co.uk/"
       }
      ],
      "ll": [
@@ -4390,6 +4432,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.wightlink.mobile",
        "ios": 1346806160,
        "ic": "195R_JsNvtlSThw2h1XpH2fVgivs3fjPh3ip3rCMKUOE3kZMU02P5xpWbT37h7yFowjfJ0bp7CEucLMm6Q_c"
+      },
+      {
+       "name": "Go Taxi Isle of Wight",
+       "cat": "taxi",
+       "pkg": "com.gotaxi.users",
+       "note": "Taxi auf der Isle of Wight per App buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.gotaxi.users"
       }
      ],
      "ll": [
@@ -4860,6 +4909,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "morebus",
+       "cat": "transit",
+       "pkg": "uk.co.morebus",
+       "note": "Busse und New Forest Tour, Tickets in der App",
+       "src": "https://www.newforestnpa.gov.uk/things-to-do/family-activities/new-forest-tour/"
       }
      ]
     },
@@ -4877,6 +4933,36 @@
        "mine": true,
        "ios": 1557701241,
        "ic": "fGF6IPUpk5wiyjUWII7EXlOGJCwPOe6kuGYIPq5DPDWdehbLRiT3sa8lTKzxzj0opekpI-TQzwfsVu8wZqEoQkE"
+      },
+      {
+       "name": "Royal Cars Oxford",
+       "cat": "taxi",
+       "pkg": "com.icabbi.royalcarsoxfordApp",
+       "note": "Größte Taxifirma in Oxford und Oxfordshire",
+       "src": "https://www.royal-cars.com/"
+      },
+      {
+       "name": "001 Taxis",
+       "cat": "taxi",
+       "pkg": "uk.riide.zerozeroone",
+       "note": "Taxi in Oxford und Umgebung, schnelle Buchung",
+       "src": "https://www.001taxis.com/"
+      },
+      {
+       "name": "Oxford Tube",
+       "cat": "rail",
+       "pkg": "com.oxfordtube",
+       "note": "Schnellbus Oxford nach London rund um die Uhr",
+       "src": "https://play.google.com/store/apps/details?id=com.oxfordtube"
+      },
+      {
+       "name": "Pony",
+       "cat": "micro",
+       "pkg": "co.ponybikes.mercury",
+       "note": "Leihräder und E-Scooter in Oxford",
+       "src": "https://play.google.com/store/apps/details?id=co.ponybikes.mercury",
+       "ios": 1273866794,
+       "ic": "72cb1Idqz24s6WEXFy0DBfW33RcjWYDULcaLwHJsN6kh8SAy3AnzL5BZdTAGs00kGjfJo6AXyCnQgWwckOuZDA"
       }
      ],
      "ll": [
@@ -4965,6 +5051,34 @@
        "src": "https://play.google.com/store/apps/details?id=uk.co.plymouthbus",
        "ios": 1558093731,
        "ic": "DKHOMLkgZjX74w4uBVbPgQDgfO8sSOSfbLZo_lg4O9S9UJc6sajhZ3IFa6n0vMoyPnkx5PMNEAKaqgMZ03PH"
+      },
+      {
+       "name": "Taxi First",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.taxifirst.plymouth",
+       "note": "Taxi in Plymouth, Devon und Cornwall",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.taxifirst.plymouth"
+      },
+      {
+       "name": "Need A Cab",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.needacab.plymouth",
+       "note": "Örtliche Taxifirma in Plymouth",
+       "src": "https://www.needacab247.com/"
+      },
+      {
+       "name": "Tower Cabs Plymouth",
+       "cat": "taxi",
+       "pkg": "com.towercabsplymouth.plymouth",
+       "note": "Taxi in Plymouth mit Ortung und Kartenzahlung",
+       "src": "https://play.google.com/store/apps/details?id=com.towercabsplymouth.plymouth"
+      },
+      {
+       "name": "Plymouth Trails",
+       "cat": "tourism",
+       "pkg": "uk.co.audiotrails.plymouth",
+       "note": "Stadtrundgänge zur Geschichte von Plymouth",
+       "src": "https://www.visitplymouth.co.uk/"
       }
      ],
      "ll": [
@@ -4986,6 +5100,20 @@
        "src": "https://play.google.com/store/apps/details?id=wales.gov.snowdonia.paths",
        "ios": 1522259939,
        "ic": "zfWTl4FkvAr3vTI3wZfpPsCf6GnSShFsZ7QA-Y07fVb1r44PT99eIqAmprvm8Oudq8Zse8kM91ucGGEQKoEx62g"
+      },
+      {
+       "name": "Snowdon Mountain Railway",
+       "cat": "tourism",
+       "pkg": "kodinko.smrailway",
+       "note": "Begleiter zur Zahnradbahn auf den Snowdon",
+       "src": "https://snowdonrailway.co.uk/news/snowdon-mountain-railway-launches-interactive-smartphone-app/"
+      },
+      {
+       "name": "FfWHR Explore",
+       "cat": "tourism",
+       "pkg": "uk.co.heritageinteractive.ffr",
+       "note": "Ffestiniog und Welsh Highland Railway, Infos",
+       "src": "https://www.festrail.co.uk/"
       }
      ],
      "ll": [
@@ -5006,6 +5134,13 @@
        "note": "Taxi ab Bahnhof York buchen",
        "src": "https://play.google.com/store/apps/details?id=com.cordic.yorkstation",
        "ic": "_-cyV72Hgo9Rl_42X1Q9InVSxThfyGq1Sn-Vg2l5v7s7bzZZzeawii7E8NjBw0nUD7zVCChM1wqVGDzkzF9BGg"
+      },
+      {
+       "name": "Streamline Taxis York",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.streamline.york",
+       "note": "Taxizentrale in York, Buchung und Ortung per App",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.streamline.york"
       }
      ],
      "ll": [
@@ -5027,6 +5162,13 @@
        "src": "https://play.google.com/store/apps/details?id=uk.org.yorkshiredales.nationalpark",
        "ios": 1577747961,
        "ic": "cfMbKX1k521QJiIESA-5Njs6Z474Y2VNxf0qBQvCxwM4D-HANb07Ce0chHnQwvIUlKt3NVye5AjrYBpSFbK9YQ"
+      },
+      {
+       "name": "Yorkshire Three Peaks",
+       "cat": "tourism",
+       "pkg": "com.yorkshiredales.threepeaks",
+       "note": "Offizielle Routen der Three Peaks Wanderung",
+       "src": "https://play.google.com/store/apps/details?id=com.yorkshiredales.threepeaks"
       }
      ],
      "ll": [
@@ -7174,6 +7316,21 @@
        "src": "https://play.google.com/store/apps/details?id=de.alpstein.alpregio.BGL&hl=en&gl=DE",
        "ios": 445592938,
        "ic": "snd_L9xqfIi9-EcGVuNXh8DXQ8EQ45PY9O2Xfn0O44eWjazqUM3wgxfFaiUIPQ6y_V-p9u0Gt-hAddELeXya0A"
+      },
+      {
+       "name": "WatzMobil",
+       "cat": "transit",
+       "pkg": "com.ioki.watzmobil",
+       "note": "Rufbus im Berchtesgadener Land, Fahrt per App buchen",
+       "src": "https://watz-mobil.de/"
+      },
+      {
+       "name": "MAXL",
+       "cat": "tourism",
+       "note": "Web App der Region mit digitaler Gästekarte",
+       "url": "https://www.berchtesgaden.de/maxl",
+       "nostore": true,
+       "src": "https://www.berchtesgaden.de/maxl"
       }
      ],
      "ll": [
@@ -7371,6 +7528,13 @@
        "src": "https://play.google.com/store/apps/details?id=de.hafas.android.vbn&hl=en&gl=DE",
        "ios": 478311038,
        "ic": "mFpFil81-5_O_BG5-MXJwS3Zog7YROP9A-WodmnErku9a5kDR40i5asMe1HiJpJFG05foeWG1byCQhgTosdyrA"
+      },
+      {
+       "name": "BREPARK",
+       "cat": "parking",
+       "pkg": "de.brepark.app",
+       "note": "Freie Plätze in den städtischen Parkhäusern Bremens",
+       "src": "https://play.google.com/store/apps/details?id=de.brepark.app&hl=en&gl=DE"
       }
      ],
      "ll": [
@@ -7541,6 +7705,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Visit Düsseldorf",
+       "cat": "tourism",
+       "pkg": "de.visitduesseldorf.app",
+       "note": "Offizieller Stadtführer mit DüsseldorfCard, auch offline",
+       "src": "https://play.google.com/store/apps/details?id=de.visitduesseldorf.app"
       }
      ],
      "ll": [
@@ -7796,6 +7967,14 @@
        "src": "https://play.google.com/store/apps/details?id=com.outdooractive.zugspitzregion&hl=en&gl=DE",
        "ios": 1442827976,
        "ic": "COulTz9dLpMFZ9LvP6WmPxZU3vBtf1QbOcoyFHsGLKui9OR6V4HupWCm6UryFFv5y28TezoPCacukot-Lv9qWA"
+      },
+      {
+       "name": "Loisl",
+       "cat": "tourism",
+       "note": "Web App mit digitaler Gästekarte, im Browser nutzbar",
+       "url": "https://gapa-tourismus.de/en/loisl",
+       "nostore": true,
+       "src": "https://gapa-tourismus.de/en/loisl"
       }
      ],
      "ll": [
@@ -7946,6 +8125,13 @@
        "src": "https://uestra.de/en/tickets-prices/where-to-get-tickets",
        "ios": 1521719281,
        "ic": "HzOJdaaiyTHUVc34UXyhsjxZUVxIyvJaYzrggpXHOHqn0j7LkCeCH8J1rIM28xbKZYTelR8q9-iWoKMm4fIz"
+      },
+      {
+       "name": "Erlebnis-Zoo Hannover",
+       "cat": "tourism",
+       "pkg": "de.zoo_hannover.app",
+       "note": "Offizielle Zoo-App mit Plan, Fütterungszeiten, Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.zoo_hannover.app&hl=en&gl=DE"
       }
      ],
      "ll": [
@@ -8034,6 +8220,13 @@
        "src": "https://hvb-harz.de",
        "ios": 6499266900,
        "ic": "BeY2IPuNft1NeKxAcULNIDmXCZsWilgRshM2WP-_01z4BtrBxbFwpFBs8GVWu3-fKOxAYo82pWhmo1Lu7IWPAAA"
+      },
+      {
+       "name": "Harz",
+       "cat": "tourism",
+       "pkg": "de.alpstein.alpregio.Harz",
+       "note": "Offizielle Touren und Ausflugsziele im Harz",
+       "src": "https://www.harzinfo.de/service/harz-app"
       }
      ],
      "ll": [
@@ -8087,6 +8280,108 @@
        "ic": "yPfQkHcWXigTktwDl9jfZ4HFyollUw_FAVGztqP4DfaK2jRGK7kKpqGSHBFsyQuWLfXlAkt2jGmaFXZ9YP_zcQ",
        "an": [
         "UA"
+       ]
+      },
+      {
+       "name": "mein.Kiel",
+       "cat": "tourism",
+       "pkg": "de.mein.kiel",
+       "note": "Offizielle Kiel App mit Events, Tipps und Stadtinfos",
+       "src": "https://kiel-sailing-city.de/en/app"
+      },
+      {
+       "name": "Peuka",
+       "cat": "parking",
+       "pkg": "com.peuka.parking",
+       "note": "Parkschein und Parkplätze per App in Kiel und Lübeck",
+       "src": "https://kiel-sailing-city.de/en/service/mobility/parking-kiel"
+      },
+      {
+       "name": "Color Line",
+       "cat": "rail",
+       "pkg": "com.colorline",
+       "note": "Fähre Kiel nach Oslo, Buchung und Bordkarte",
+       "src": "https://play.google.com/store/apps/details?id=com.colorline&hl=en&gl=DE",
+       "ios": 1229997946,
+       "ic": "72CaaN_lnulwH0Ae-yNuWybE5HSM7kwy1d4E75IrTG6po2lF-ClGAg0OD2Keu7xQ1WZhPoS8AnULH2RfEquvN8g",
+       "pn": [
+        "AU",
+        "BR",
+        "CA",
+        "CY",
+        "US"
+       ],
+       "an": [
+        "AU",
+        "BR",
+        "CA",
+        "CZ",
+        "RS",
+        "UA",
+        "US"
+       ]
+      },
+      {
+       "name": "Stena Line",
+       "cat": "rail",
+       "pkg": "com.digitaltravelassistant",
+       "note": "Fähren Kiel nach Göteborg und Rostock nach Trelleborg",
+       "src": "https://www.stenaline.de/die-stena-line-app",
+       "ios": 6449490375,
+       "ic": "Kho7nDhbWvA7g2fwJnMYBsrhrpj1kJ1kRemDB6ngo0BQmmhfeheoOTE4iidGghHyHciJ0hZVXyiYxlvmyNNlQg",
+       "pn": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CA",
+        "CH",
+        "CY",
+        "ES",
+        "FI",
+        "GR",
+        "HR",
+        "HU",
+        "IS",
+        "LU",
+        "MT",
+        "PT",
+        "RO",
+        "RS",
+        "SI",
+        "SK",
+        "TR",
+        "UA",
+        "US"
+       ],
+       "an": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CA",
+        "CH",
+        "CY",
+        "ES",
+        "FI",
+        "GR",
+        "HR",
+        "HU",
+        "IS",
+        "LU",
+        "MT",
+        "PT",
+        "RO",
+        "RS",
+        "SI",
+        "SK",
+        "TR",
+        "UA",
+        "US"
        ]
       }
      ],
@@ -8219,6 +8514,20 @@
        "src": "https://play.google.com/store/apps/details?id=de.bodo.deinbodo&hl=en&gl=DE",
        "ios": 6480118893,
        "ic": "VRyvLt_yHg6XFUSNdTWXK16Jz2bnBP2jUVkvq7IlC7dN-rdSvYewTihNZCZMY2IgEpWWK5_0mpO_gno0WFjlRnA"
+      },
+      {
+       "name": "Mein Konstanz",
+       "cat": "transit",
+       "pkg": "de.endios.stappy.konstanz",
+       "note": "Bus und Fähre Konstanz Meersburg, Stadtwerke Konstanz",
+       "src": "https://www.stadtwerke-konstanz.de/service/meinkonstanzapp/"
+      },
+      {
+       "name": "Mein konrad",
+       "cat": "micro",
+       "pkg": "net.nextbike.konrad",
+       "note": "Leihräder und Lastenräder in Konstanz",
+       "src": "https://www.stadtwerke-konstanz.de/fahrrad/fahrradmietsystem/"
       }
      ]
     },
@@ -8335,6 +8644,40 @@
        "src": "https://play.google.com/store/apps/details?id=de.tafmobile.mobility.luemaas&hl=en&gl=DE",
        "ios": 6778304569,
        "ic": "vd-6OnfSHKTnD-ITmfUIlH1OFHaqsMUFwrbE4cEq7guSp930-S5vm-Gt9xQRnVr4HsBz21unmBiUX3QngH923g"
+      },
+      {
+       "name": "lümo",
+       "cat": "transit",
+       "pkg": "lubeck.lumo",
+       "note": "Rufbus der Stadtwerke Lübeck, Fahrt per App buchen",
+       "src": "https://www.swhl.de/mobil/luemo/"
+      },
+      {
+       "name": "MeinLÜBECK",
+       "cat": "tourism",
+       "pkg": "de.swhl.swhl",
+       "note": "Stadt App mit Busabfahrten, Events und Parkplätzen",
+       "src": "https://play.google.com/store/apps/details?id=de.swhl.swhl&hl=en&gl=DE"
+      },
+      {
+       "name": "cab4me",
+       "cat": "taxi",
+       "pkg": "com.cab4me.android",
+       "note": "Taxi bestellen, vermittelt Lübecker Funktaxen",
+       "src": "https://luebeckerfunktaxen.de/"
+      },
+      {
+       "name": "Finnlines",
+       "cat": "rail",
+       "pkg": "fi.finnlines",
+       "note": "Fähren ab Travemünde nach Helsinki und Malmö",
+       "src": "https://play.google.com/store/apps/details?id=fi.finnlines&hl=en&gl=DE",
+       "ios": 6768545037,
+       "ic": "Qe7er63oI3z9JUQqJmO558ntxZV--rrMuQ24Ndy8MdH5VWT5KB3z9jICLpyPaiUUQUGbx4kWqht2qd1GYqO0aw",
+       "an": [
+        "AU",
+        "BR"
+       ]
       }
      ],
      "ll": [
@@ -8516,6 +8859,55 @@
        "mine": true,
        "ios": 1588243043,
        "ic": "48KUJvGtZnyE-fuQ-bWhsFgyGBRbJC_5WVi_LGToeRPdVKh9axe97PNP8loScW_q31UKJG588NozuVtTyaL6iA"
+      },
+      {
+       "name": "VRR App & eezy.nrw",
+       "cat": "transit",
+       "pkg": "mentz.com.vrr_cibo_app",
+       "note": "Bus und Bahn an Rhein und Ruhr, Tickets per App",
+       "src": "https://www.vrr.de/de/fahrplan-mobilitaet/vrr-app/"
+      },
+      {
+       "name": "Westfalen Mobil",
+       "cat": "transit",
+       "pkg": "com.westfalen.mobil.tickets",
+       "note": "Bus und Bahn in Westfalen, Münsterland und OWL",
+       "src": "https://play.google.com/store/apps/details?id=com.westfalen.mobil.tickets&hl=en&gl=DE"
+      },
+      {
+       "name": "movA & eezy.nrw",
+       "cat": "transit",
+       "pkg": "de.aseag.mova",
+       "note": "Busse und Tickets in Aachen und Umgebung",
+       "src": "https://www.aseag.de/"
+      },
+      {
+       "name": "DSW21",
+       "cat": "transit",
+       "pkg": "com.mdv.DSW21Companion",
+       "note": "Stadtbahn und Bus Dortmund, Fahrplan und Tickets",
+       "src": "https://www.dsw21.de/"
+      },
+      {
+       "name": "münster:app",
+       "cat": "transit",
+       "pkg": "de.swms.muenster",
+       "note": "Busse der Stadtwerke Münster, Tickets und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=de.swms.muenster&hl=en&gl=DE"
+      },
+      {
+       "name": "RUHR.TOPCARD",
+       "cat": "tourism",
+       "pkg": "de.ruhrtopcard.app",
+       "note": "Freizeitkarte fürs Ruhrgebiet mit vielen Zielen",
+       "src": "https://www.ruhrtopcard.de/app"
+      },
+      {
+       "name": "Phantasialand",
+       "cat": "tourism",
+       "pkg": "de.phantasialand",
+       "note": "Freizeitpark in Brühl, Wartezeiten und Parkplan",
+       "src": "https://www.phantasialand.de/de/app/"
       }
      ],
      "kunde": [
@@ -8646,6 +9038,22 @@
        "src": "https://play.google.com/store/apps/details?id=net.mentz.sbsgullivrapp&hl=en&gl=DE",
        "ios": 6757695978,
        "ic": "Vxn2xFL7mn7wmmUkx61L4CyNKKBlmqP6qcgwXHVtKPQda5S8VQw398jLuTVSFZxhWPASFiPcMUr7vFVxRQsSPQ"
+      },
+      {
+       "name": "OK Bergbahnen",
+       "cat": "tourism",
+       "pkg": "de.tramino.okbergbahnenapp",
+       "note": "Bergbahnen Oberstdorf: Liftstatus, Pistenplan, Ticketshop",
+       "src": "https://www.ok-bergbahnen.com/en/service/mit-app-immer-obenauf/"
+      },
+      {
+       "name": "Allgäu Walser Pass",
+       "cat": "tourism",
+       "pkg": "de.awservice.awpass",
+       "note": "Digitale Gästekarte mit Ticketshop für Bus, Bahn und Lifte",
+       "use": "limited",
+       "req": "Nur mit Gästekarte der Unterkunft",
+       "src": "https://www.awpass.de/"
       }
      ],
      "ll": [
@@ -8670,6 +9078,22 @@
        "an": [
         "UA"
        ]
+      },
+      {
+       "name": "ViP Potsdam",
+       "cat": "transit",
+       "pkg": "de.ivanto.potsdam",
+       "note": "App des Verkehrsbetriebs Potsdam, Fahrplan und Abo",
+       "use": "limited",
+       "req": "Tickets vor allem Abo und Deutschlandticket",
+       "src": "https://www.swp-potsdam.de/abonnement/app-vip-potsdam/"
+      },
+      {
+       "name": "SANSSOUCI",
+       "cat": "tourism",
+       "pkg": "de.droidsolutions.spsg.aggregator",
+       "note": "Rundgänge der Preußischen Schlösserstiftung in Potsdam",
+       "src": "https://play.google.com/store/apps/details?id=de.droidsolutions.spsg.aggregator&hl=en&gl=DE"
       }
      ],
      "ll": [
@@ -8694,6 +9118,20 @@
        "an": [
         "UA"
        ]
+      },
+      {
+       "name": "RSAG Fahrplan",
+       "cat": "transit",
+       "pkg": "de.rsagonline.app",
+       "note": "Fahrplan der Rostocker Straßenbahn mit Echtzeit",
+       "src": "https://www.rsag-online.de/fahrplan/rsag-app"
+      },
+      {
+       "name": "Rostock-App",
+       "cat": "tourism",
+       "pkg": "de.rostock.app",
+       "note": "Offizielle Stadt App mit Events, Orten und Warnungen",
+       "src": "https://play.google.com/store/apps/details?id=de.rostock.app&hl=en&gl=DE"
       }
      ],
      "ll": [
@@ -8715,6 +9153,13 @@
        "mine": true,
        "ios": 378319816,
        "ic": "Q6ZYZvOAmag3dt9rj9CuzdvPEt5fUKEx_-k2AIWyS5svAZNgB0hqZ2cZry071tr_cJogke3oil0vIiviNmQjJQ"
+      },
+      {
+       "name": "Europa-Park Hotels",
+       "cat": "hotels",
+       "pkg": "com.onm.ep.hotel",
+       "note": "Begleiter für den Aufenthalt in den Parkhotels",
+       "src": "https://www.europapark.de/de/uebernachten/infos/europa-park-hotels-app"
       }
      ],
      "ll": [
@@ -8803,6 +9248,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.mdv.VMVCompanion&hl=en&gl=DE",
        "ios": 1022785965,
        "ic": "VTXdTxW4uN-WOaOV2z10tId1I2-6KkuCFbXzHjfwHjWKLPMO1btm9Af_Fpc7A69bdgAUbzbrVecwDRoMUclbGOU"
+      },
+      {
+       "name": "Rügen-App",
+       "cat": "tourism",
+       "pkg": "com.padersync.appbase",
+       "note": "Inselführer Rügen mit Orten, Ausflugszielen und Infos",
+       "src": "https://play.google.com/store/apps/details?id=com.padersync.appbase&hl=en&gl=DE"
+      },
+      {
+       "name": "Ostseebad Sellin",
+       "cat": "tourism",
+       "pkg": "com.uHorn.sellinapp",
+       "note": "Offizielle App des Ostseebads Sellin auf Rügen",
+       "src": "https://www.ostseebad-sellin.de/"
       }
      ],
      "ll": [
@@ -14973,6 +15432,13 @@
        "src": "https://alicanteturismo.com/en/?p=175278",
        "ios": 1323984276,
        "ic": "JF5C9LMhtsG7qXjDKNfu9nyIATrGz9U-rQy64zxne_yPnD4Udfiy1iQ3BhsMGvBFjwZ25ObwCqTmgyIEU-wyAQ"
+      },
+      {
+       "name": "Moviltik",
+       "cat": "parking",
+       "pkg": "com.moviltik.app",
+       "note": "Blaue Zone (ORA) in Alicante per Handy zahlen",
+       "src": "https://cuatroochenta.com/en/success-stories/moviltik/"
       }
      ],
      "ll": [
@@ -15060,6 +15526,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.spotlio.baqueira&hl=en&gl=ES",
        "ios": 573448810,
        "ic": "rfPMYYUfWVu8qrQvtxJxpWUf7LnXr4Cxyp0oX0knflXbVWret0nv7SA6vLuvcrTsHxIOO7rrS21ZVS1MnBxnWw"
+      },
+      {
+       "name": "GuidAran",
+       "cat": "tourism",
+       "pkg": "com.alvaroarinocabau.guidaran",
+       "note": "Offizieller Reiseführer für das Val d'Aran",
+       "src": "https://www.visitvaldaran.com/"
       }
      ],
      "ll": [
@@ -15477,6 +15950,13 @@
        "note": "Skigebiete Formigal, Cerler, Panticosa und mehr",
        "src": "https://play.google.com/store/apps/details?id=com.skitudeservices.Aramon&hl=en&gl=ES",
        "ic": "aTd6bdK6l7IEUaU3qcA5dpCAIQmEhdwiz8GPdzmsJ8EMkoj4GFD_9vSLwGGYrv-OL21w3nXe4UvwUK3dHWDh0g"
+      },
+      {
+       "name": "Valle de Tena Guía Oficial",
+       "cat": "tourism",
+       "pkg": "com.valledetena",
+       "note": "Offizieller Talführer rund um Formigal",
+       "src": "https://play.google.com/store/apps/details?id=com.valledetena&hl=en&gl=ES"
       }
      ],
      "ll": [
@@ -15498,6 +15978,34 @@
        "src": "https://play.google.com/store/apps/details?id=com.appsproyectos.girona&hl=en&gl=ES",
        "ios": 1331385222,
        "ic": "syrK4WA-cuffHLn9SjptoAbW9-MY7854gIeayy7J5Y4YjzvspwtnwYbVDjb_lNQU0KR2fkwzgTsP92jNPgFn"
+      },
+      {
+       "name": "GiTaxi",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.gitaxi.girona",
+       "note": "Taxi in Girona per App bestellen",
+       "src": "https://www.gitaxi.cat/"
+      },
+      {
+       "name": "Teisa",
+       "cat": "transit",
+       "pkg": "com.sixtemia.teisa",
+       "note": "Busse rund um Girona, Fahrplan und Tickets",
+       "src": "https://www.teisa-bus.com/"
+      },
+      {
+       "name": "Sagalés",
+       "cat": "rail",
+       "pkg": "com.sagales.appcorporativa",
+       "note": "Fahrpläne und Haltestellen der Sagalés-Busse",
+       "src": "https://play.google.com/store/apps/details?id=com.sagales.appcorporativa&hl=en&gl=ES"
+      },
+      {
+       "name": "MOT: Aparcar",
+       "cat": "parking",
+       "pkg": "com.amersamparking",
+       "note": "Blaue und grüne Zone in Girona per App zahlen",
+       "src": "https://web.girona.cat/mobilitat"
       }
      ],
      "ll": [
@@ -15529,6 +16037,13 @@
        "src": "https://play.google.com/store/apps/details?id=es.juntadeandalucia.espacioalhambra",
        "ios": 6771262683,
        "ic": "KTYUjQGjiRIACgkt3FQ86_5p4p8ao7R_FHtjJh6PLsYYtNNrBBrgfBU3y18Tx08C5HjaCfV5czu7Lrjnb2DRKw"
+      },
+      {
+       "name": "Metropolitano de Granada",
+       "cat": "transit",
+       "pkg": "io.metropolitano.granada",
+       "note": "Metro Granada: Fahrpläne, Tarife, nächste Züge",
+       "src": "https://play.google.com/store/apps/details?id=io.metropolitano.granada&hl=en&gl=ES"
       }
      ],
      "ll": [
@@ -15621,6 +16136,15 @@
         "CA",
         "US"
        ]
+      },
+      {
+       "name": "Ibiza Smart Island",
+       "cat": "tourism",
+       "pkg": "com.ibiza.ibizasmartisland",
+       "note": "Insel-App des Consell mit Echtzeitinfos, noch lückenhaft",
+       "use": "limited",
+       "req": "Funktionen teils unvollständig",
+       "src": "https://lavozdeibiza.com/actualidad/ibiza-smart-island-casi-un-ano-de-retraso-y-sin-fecha-para-quedar-completamente-operativa/"
       }
      ],
      "ll": [
@@ -15744,6 +16268,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.desicsl.iblz&hl=en&gl=ES",
        "ios": 1489698096,
        "ic": "bHDjbWhQ9znTxdp4EQ-nVLuDGimr3r2sdMY2LsAXS6yXQOkUgIyKCjg0If4X-K6uDgUuYbd3CTxdLQqmFXWfMIw"
+      },
+      {
+       "name": "Cultura Lanzarote",
+       "cat": "tourism",
+       "pkg": "com.lztic.cultura",
+       "note": "Kulturkalender des Cabildo für Lanzarote und La Graciosa",
+       "src": "https://culturalanzarote.com/"
       }
      ],
      "ll": [
@@ -15881,6 +16412,20 @@
        "note": "Stadtbus Lloret de Mar an der Costa Brava",
        "src": "https://play.google.com/store/apps/details?id=cat.lloret.buslloretdemar&hl=en&gl=ES",
        "ic": "IpkbBmi_TOQ4ftdfzLNBlwErqzIajJnqXTjPjmozdYNz3-YdO-IvgKHuiLrkHeHXBl4nVEt4AS3Uakx8hqa1QA"
+      },
+      {
+       "name": "iParkCity",
+       "cat": "parking",
+       "pkg": "es.iparkcity.app",
+       "note": "Blaue und grüne Zone in Lloret bezahlen",
+       "src": "https://www.lloret.cat/ca/seccions/mobilitat/aparcaments/ipark-app-zona-regulada"
+      },
+      {
+       "name": "Lloret Smart",
+       "cat": "tourism",
+       "pkg": "com.mostrarium.organization.lloretdemar",
+       "note": "Stadt-App mit Terminen, Kultur und Läden",
+       "src": "https://www.lloret.cat/ca"
       }
      ],
      "ll": [
@@ -16402,6 +16947,13 @@
        "src": "https://play.google.com/store/apps/details?id=portaventura.android&hl=en&gl=ES",
        "ios": 589858633,
        "ic": "kH8xa4Hakjg4LaOgJMYTsFLxJHQYgf0tClKVpVGRhQY_EFQdeqBouRybjGAdCf5pAfkN12NVsRgkARFETp5hL7U"
+      },
+      {
+       "name": "Move by Taxi",
+       "cat": "taxi",
+       "pkg": "com.demesix.movebytaxi",
+       "note": "Taxi Salou ohne Anruf bestellen",
+       "src": "https://www.visitsalou.eu/en/during-your-visit/useful-information/getting-to-salou"
       }
      ],
      "ll": [
@@ -16435,6 +16987,27 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Donostia Transport",
+       "cat": "transit",
+       "pkg": "com.eurosintesis.donostia_transport",
+       "note": "Stadt-App: Bus, Leihrad, Taxi, Parkhäuser",
+       "src": "https://sansebastianturismoa.eus/en/come/how-to-get-around/"
+      },
+      {
+       "name": "Mugi APP Gipuzkoa",
+       "cat": "transit",
+       "pkg": "com.merkatu.attgmugi",
+       "note": "Mugi Karte aufladen, ÖPNV in Gipuzkoa",
+       "src": "https://sansebastianturismoa.eus/en/come/how-to-get-around/"
+      },
+      {
+       "name": "LURRALDEBUS",
+       "cat": "transit",
+       "pkg": "eu.akting.lurraldebus",
+       "note": "Überlandbusse Gipuzkoa mit Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=eu.akting.lurraldebus&hl=en&gl=ES"
       }
      ],
      "ll": [
@@ -18413,6 +18986,13 @@
      "ic": "RO08JgFG3Sv08N7rrzdKAnLsPzNElqNpr9hZlCqinWeS-brfVP0t7RDxtIxbgpNyHZYHtvUcxKZyEOj3Gad7NlQ"
     },
     {
+     "name": "UnipolMove",
+     "cat": "parking",
+     "pkg": "it.unipolsai.move",
+     "note": "Blaue Zonen in über 500 Orten Italiens per App zahlen",
+     "src": "https://www.unipolmove.it/servizi/parcheggi-strisce-blu/"
+    },
+    {
      "name": "felyx",
      "cat": "micro",
      "pkg": "com.felyx.android",
@@ -18448,6 +19028,20 @@
        "src": "https://play.google.com/store/apps/details?id=it.aostavalleycard.mobile",
        "ios": 6448799269,
        "ic": "AhqFj4dDC7qAK-9uENG99XPzoWRdq8cZs8UK88U7HIUAZ-Kk425W8WEaOfT6xwYrp24is-IqsconclFofultIA"
+      },
+      {
+       "name": "#vdatransports",
+       "cat": "transit",
+       "pkg": "com.kentkart.aosta",
+       "note": "Bustickets und Routen im Aostatal",
+       "src": "https://trasporti.regione.vda.it/"
+      },
+      {
+       "name": "Valle d'Aosta Events",
+       "cat": "tourism",
+       "pkg": "it.vda.turismo.vdaevents",
+       "note": "Veranstaltungen im Aostatal vom Tourismusamt",
+       "src": "https://play.google.com/store/apps/details?id=it.vda.turismo.vdaevents"
       }
      ],
      "ll": [
@@ -18774,6 +19368,13 @@
        "src": "https://play.google.com/store/apps/details?id=it.sogaer.cagliariairportapp",
        "ios": 6741474750,
        "ic": "irwXWuvpFQaCw5fqqeKDTm7dse5VfKSmD6YribZuDgVFM4zAkAcYSF4hIzmUSG-JLwSV9EEjod3ZFiFBEmwy5m0"
+      },
+      {
+       "name": "Playcar Car Sharing",
+       "cat": "carshare",
+       "pkg": "com.playmoove.playcar3",
+       "note": "Carsharing in Cagliari, auch am Flughafen Elmas",
+       "src": "https://www.playcar.net/"
       }
      ],
      "ll": [
@@ -18929,6 +19530,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.skitude.cervino",
        "ios": 1537364601,
        "ic": "LvavRJXNPL5fMdfngqG3bWbZo0vi8kvXvkpug_xPownJ8XayVB8crYqPq35jkjRIaeco1FCbjBx9HwUM3c3ITQ"
+      },
+      {
+       "name": "#vdatransports",
+       "cat": "transit",
+       "pkg": "com.kentkart.aosta",
+       "note": "Bustickets für das Aostatal, auch Linie nach Cervinia",
+       "src": "https://aosta.arriva.it/en/electronic-ticketing-system/"
       }
      ]
     },
@@ -18946,6 +19554,20 @@
        "src": "https://play.google.com/store/apps/details?id=net.pluservice.atcls",
        "ios": 1490276774,
        "ic": "GKa3YFsOnUsVZGhm_j0EIsyJT5TjnuhrPc05ENBYOmWj3FS9NJg-BISSS_OiSPXTkTuVkuybF4W5lfPOtoHcFw"
+      },
+      {
+       "name": "PN5T Hiking Guide",
+       "cat": "tourism",
+       "pkg": "it.pn5t.www.twa",
+       "note": "Offizielle Wanderkarte des Nationalparks",
+       "src": "https://www.parconazionale5terre.it/sentieri-outdoor.php"
+      },
+      {
+       "name": "Navigazione Golfo dei Poeti",
+       "cat": "rail",
+       "pkg": "it.navigazionegolfodeipoeti.audioguida",
+       "note": "Ausflugsboote Cinque Terre, Infos und Audioguide",
+       "src": "https://play.google.com/store/apps/details?id=it.navigazionegolfodeipoeti.audioguida"
       }
      ]
     },
@@ -19177,6 +19799,13 @@
        "url": "https://www.5966.it",
        "src": "https://www.5966.it",
        "ic": "btg1zI5upNS2ncXOH6uQRna53nuAfgkbYKd1MYSxKkgxZ-XOfJ0RIPSLKbpWRs925x9tAEEGHUwRe2gWQz1_Fg"
+      },
+      {
+       "name": "La Mia Liguria",
+       "cat": "tourism",
+       "pkg": "it.fabbricadigitale.android.lamialiguria",
+       "note": "Offizielle Tourismus-App Liguriens: Orte, Strände, Wege",
+       "src": "https://play.google.com/store/apps/details?id=it.fabbricadigitale.android.lamialiguria"
       }
      ],
      "ll": [
@@ -19321,6 +19950,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.merlin.gardaland",
        "ios": 442647354,
        "ic": "7mhwKXjptxVNSHIksvf-RmYPLCzGFabJt0WlJ3x4Edyw-DvzKrr4g-II48JOjl1M_-14LtLu8H04wSFRrM7AlMs"
+      },
+      {
+       "name": "Funivie del Baldo",
+       "cat": "tourism",
+       "pkg": "com.jointag.app.funiviedelbaldo",
+       "note": "Seilbahn Malcesine auf den Monte Baldo",
+       "src": "https://www.funiviedelbaldo.it/it/app-funivie-del-baldo"
       }
      ]
     },
@@ -19347,6 +19983,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.skitude.livigno",
        "ios": 1550579648,
        "ic": "Cy9WqteLNOy8_fIMzqF3DDMWYPk1p6v4wlMSm4FiBWlAjAyrnBU9IeR4cxGVnYSV5tFFK8Hq0cTTphCj2bsOQn4"
+      },
+      {
+       "name": "Livigno Express",
+       "cat": "rail",
+       "pkg": "com.sitrap.livignoexpress",
+       "note": "Busverbindung nach Livigno, Tickets mit QR-Code",
+       "src": "https://www.livigno.eu/livigno-express"
       }
      ],
      "ll": [
@@ -19368,6 +20011,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.skitudeservices.SkiareaCampiglio",
        "ios": 1289251981,
        "ic": "rkTJzwgRy2FzyEKt_PfUOGUg6vSVJ0Il5yQlBZUPaz3yOxBp388Filifwe9otFqbhlTcXj_EDqFCwGeQ1vxO8A"
+      },
+      {
+       "name": "Outdoor Trentino",
+       "cat": "tourism",
+       "pkg": "de.alpstein.alpregio.Trentino",
+       "note": "Offizielle Wander- und Radtouren im Trentino",
+       "src": "https://play.google.com/store/apps/details?id=de.alpstein.alpregio.Trentino&hl=en&gl=IT"
       }
      ],
      "ll": [
@@ -19662,6 +20312,15 @@
        "note": "Stadtbus Olbia mit Handyticket",
        "src": "https://play.google.com/store/apps/details?id=net.pluservice.aspoolbia",
        "ic": "DVdLiO31M5Wkmiyp3Z-mHlXWps0dgu360k6-KHtBU2uJDqIEEWSvRJp_u4aNryOnb-V8Ll2LxduF3E8LRYof8sY"
+      },
+      {
+       "name": "Corsica Ferries",
+       "cat": "rail",
+       "pkg": "fr.corsicaweb.corsicaferries",
+       "note": "Fähren nach Sardinien und Korsika buchen",
+       "src": "https://play.google.com/store/apps/details?id=fr.corsicaweb.corsicaferries",
+       "ios": 1072157006,
+       "ic": "lzWYkqtfavopMfGIixBMI8BXaNdFFuIzKJ_1SAesAjUYdbRNFXLPesPtCWQFRhQHfVNwazifRY737f6VWVy6"
       }
      ],
      "ll": [
@@ -19683,6 +20342,13 @@
        "src": "https://www.balarm.it/news/dall-aeroporto-al-mare-col-bus-e-il-treno-come-funziona-la-nuova-app-a-palermo-164895",
        "ios": 6478278474,
        "ic": "kFJYOQSXHBNPQYCddGW-kVrGiJ1_-bS1YKb01YmTgWExEKqpSgh3iUyNwJUeSwbFYRusghvBd78Q_emTkVqP4o4"
+      },
+      {
+       "name": "PalerMobilità",
+       "cat": "parking",
+       "pkg": "com.cittadigitale",
+       "note": "AMAT Parken, Bus und Tram Tickets, ZTL Pass",
+       "src": "https://www.amat.pa.it/app-mobile-palermobilita/"
       }
      ],
      "ll": [
@@ -19770,6 +20436,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.voxtours.riminipassapp",
        "ios": 6746116986,
        "ic": "zthI9geCir3FaVOsQFVekMmtRiQeDoK4U09bghrOrS5a7cqHjiQZ0zPWp-RsE4tl9EKtOKuqbWbC-kRBJRwl"
+      },
+      {
+       "name": "Taxi Rimini",
+       "cat": "taxi",
+       "pkg": "it.ud.microtek.rimini",
+       "note": "Taxi der Radio Taxi Rimini per App rufen",
+       "src": "https://www.radiotaxirimini.it/"
       }
      ],
      "ll": [
@@ -20048,6 +20721,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Etnatrasporti",
+       "cat": "rail",
+       "pkg": "it.etnatrasporti.mobile",
+       "note": "Bustickets Catania, Flughafen und Taormina",
+       "src": "https://play.google.com/store/apps/details?id=it.etnatrasporti.mobile"
+      },
+      {
+       "name": "Città di Taormina",
+       "cat": "tourism",
+       "pkg": "com.goodbarber.taormina",
+       "note": "Stadt App mit Events, Sehenswertem und Hinweisen",
+       "src": "https://www.comune.taormina.me.it/altri-contenuti/app-taormina.aspx"
       }
      ],
      "ll": [
@@ -20089,6 +20776,20 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "My Trento",
+       "cat": "tourism",
+       "pkg": "it.smartcommunitylab.comuneintasca.trento",
+       "note": "Offizielle Stadt-App mit Infos für Touristen",
+       "src": "https://play.google.com/store/apps/details?id=it.smartcommunitylab.comuneintasca.trento"
+      },
+      {
+       "name": "OnOff Trento",
+       "cat": "transit",
+       "pkg": "com.caminalab.onoff",
+       "note": "Nachtbus auf Bestellung in Trento, 23 bis 3 Uhr",
+       "src": "https://www.ladige.it/territori/trento/bus-notturno-a-chiamata-a-trento-on-off-parte-alla-grande-818-utenti-nel-primo-mese-bpqrcmdo"
       }
      ],
      "ll": [
@@ -20110,6 +20811,20 @@
        "src": "https://play.google.com/store/apps/details?id=it.ud.microtek.trieste",
        "ios": 1605745200,
        "ic": "lTJaZbZhUVVMm8crVDV-Xf0lF5nofW7zbfnP_Fwq5uKUOW_3gR6WPkcvZ6qSYPrt0TLiDD1OxBU4rk4IIQxMBcY"
+      },
+      {
+       "name": "Tpl Fvg",
+       "cat": "transit",
+       "pkg": "net.pluservice.tplfvg",
+       "note": "Bustickets Trieste und Friaul, Fahrplan",
+       "src": "https://tplfvg.it/it/app/tplfvg/"
+      },
+      {
+       "name": "My Delfino Verde",
+       "cat": "rail",
+       "pkg": "com.mercurio.vendite.b2c.delfinoverde",
+       "note": "Tickets Boote Trieste nach Muggia und Sistiana",
+       "src": "https://www.delfinoverde.it/"
       }
      ],
      "ll": [
@@ -20141,6 +20856,20 @@
        "src": "https://www.wetaxi.it",
        "ios": 1011103009,
        "ic": "Fnpx6RiQFR29cGUqwzSubhpmV_OMeZ_z1zH7mdwlFZm1HXXjLLs0eQ6oNhIk5Du5L6yvy1hh4tL-wQTNlz7V5Q"
+      },
+      {
+       "name": "Torino Airport",
+       "cat": "flights",
+       "pkg": "it.sagat.aeroportoTOApp",
+       "note": "Flughafen Turin: Flüge, Parken und Services",
+       "src": "https://www.aeroportoditorino.it/it/tolive/news-e-servizi/app-torino-airport"
+      },
+      {
+       "name": "GTT SostAPP",
+       "cat": "parking",
+       "pkg": "com.brav.gttapp",
+       "note": "Blaue Zonen in Turin minutengenau per App zahlen",
+       "src": "https://www.gtt.to.it/cms/parcheggi/sosta"
       }
      ],
      "ll": [
@@ -20228,6 +20957,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.perkmann.dolomitesvalgardena",
        "ios": 1413264220,
        "ic": "uFSh7XZN_bh81xAHS_PvKvJ6oXtVR19-aTKHK4oV8lOzG0wFGKC9ABXTL_uIouGaOlFNDmBc8EKWS_A6FPKDGZw"
+      },
+      {
+       "name": "Val Gardena Outdoor",
+       "cat": "tourism",
+       "pkg": "com.outdooractive.groeden",
+       "note": "Offizielle Wander und Tourenkarte Gröden",
+       "src": "https://www.valgardena.it/it/app/"
       }
      ]
     },
@@ -20260,6 +20996,20 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "MuVe",
+       "cat": "tourism",
+       "pkg": "it.amuseapp.muve",
+       "note": "Audioguide der städtischen Museen, z. B. Dogenpalast",
+       "src": "https://www.visitmuve.it/en/visit/muve-app-audioguide/"
+      },
+      {
+       "name": "Milione Club Venice Airport",
+       "cat": "flights",
+       "pkg": "it.veniceairport.save",
+       "note": "Flughafen Venedig: Fast Track, Lounge, Parkrabatte",
+       "src": "https://play.google.com/store/apps/details?id=it.veniceairport.save"
       }
      ],
      "ll": [
@@ -21260,6 +22010,20 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Atlânticoline",
+       "cat": "rail",
+       "pkg": "com.atlanticoline.mobile",
+       "note": "Offizielle App der Azoren-Fähren: Tickets und Fahrten",
+       "src": "https://play.google.com/store/apps/details?id=com.atlanticoline.mobile&hl=en&gl=PT"
+      },
+      {
+       "name": "Azoresbus",
+       "cat": "transit",
+       "pkg": "pt.eleven.azb",
+       "note": "Inselbusse auf São Miguel: Linien, Haltestellen, Live",
+       "src": "https://www.azoresbus.pt/"
       }
      ],
      "kunde": [
@@ -21348,6 +22112,13 @@
        "src": "https://www.tub.pt",
        "ios": 1280499795,
        "ic": "ZWkopIzUd6wk9AdqPCkNlGOBsnSYO4VnjWU79VK6PyqXyZDqGeU71tiidxqbi0m9Z7M9oT2N9eCrYjEJe4G5"
+      },
+      {
+       "name": "Visit Braga",
+       "cat": "tourism",
+       "pkg": "com.travel.visit.braga",
+       "note": "Offizielle Tourismus App von Braga mit Terminen",
+       "src": "https://visitbraga.travel/app-movel-visit-braga/"
       }
      ],
      "kunde": [
@@ -21436,6 +22207,13 @@
        "src": "https://www.smtuc.pt",
        "ios": 6630385756,
        "ic": "TJFlFMY6lzBrlrzsNx_SKcJHx2A7igqInrxJBdAn3nMeXAhXU2i7RD6LXI1Z7o-WpX7nYYiJGb6RSJVkSGiicg"
+      },
+      {
+       "name": "@Coimbra",
+       "cat": "misc",
+       "pkg": "pt.airc.ourcity.teste.cm.coimbra",
+       "note": "Stadt App Coimbra: Termine, Orte, Hinweise",
+       "src": "https://play.google.com/store/apps/details?id=pt.airc.ourcity.teste.cm.coimbra&hl=en&gl=PT"
       }
      ],
      "kunde": [
@@ -21523,6 +22301,13 @@
        "src": "https://www.vamusalgarve.pt/",
        "ios": 6774577051,
        "ic": "m5yuHoGDVaDxDaZtuxEUlKT2I5RZ1fObAQoQrt-oDplYO3yWOHW5uXrlUvzo589cyPEWKsAN6CVeqcdbukntf1E"
+      },
+      {
+       "name": "myUTC-Via Faro",
+       "cat": "transit",
+       "pkg": "pt.card4b.utcfaro",
+       "note": "Fahrpläne, Haltestellen und Linien der Busse Via Faro",
+       "src": "https://play.google.com/store/apps/details?id=pt.card4b.utcfaro&hl=en&gl=PT"
       }
      ],
      "ll": [
@@ -21614,6 +22399,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "VisitGuimarães",
+       "cat": "tourism",
+       "pkg": "com.guimaraes.cityfytourism",
+       "note": "Tourismus App der Stadt Guimarães",
+       "src": "https://play.google.com/store/apps/details?id=com.guimaraes.cityfytourism&hl=en&gl=PT"
       }
      ],
      "kunde": [
@@ -22005,6 +22797,13 @@
        "src": "https://pdlminibus.pt",
        "ios": 1601219824,
        "ic": "E_7U0-dltSpGqWxga-bGAjGeJIg5C8RP1UQOdUo7YaxZ4QuWfwAWkjMXyjNDb5BQwRZl-pkbbjZ6qfZP4rGVLA"
+      },
+      {
+       "name": "VisitPontaDelgada",
+       "cat": "tourism",
+       "pkg": "pt.cmpontadelgada.tourism",
+       "note": "Tourismus-App der Stadt Ponta Delgada",
+       "src": "https://play.google.com/store/apps/details?id=pt.cmpontadelgada.tourism&hl=en&gl=PT"
       }
      ],
      "kunde": [
@@ -22094,6 +22893,13 @@
        "req": "Fahrten nur mit Android Handy mit NFC und Bluetooth, iPhone nur Aufladen",
        "ios": 6480051027,
        "ic": "RUW7nb-Ar_QPvbBuaarBX_wSIvQpFqA-FB7jteRHIPyawV6WggSU_SehhuDyWKXeYjmQIu4qap6gF8sxTaRXBw"
+      },
+      {
+       "name": "ZAAC",
+       "cat": "parking",
+       "pkg": "com.porto.zaac",
+       "note": "Stadt Porto: Anmeldung zum Parken in Sperrzonen ZAAC",
+       "src": "https://play.google.com/store/apps/details?id=com.porto.zaac&hl=en&gl=PT"
       }
      ],
      "ll": [
@@ -24050,6 +24856,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Taxi Aixois",
+       "cat": "taxi",
+       "pkg": "com.lanoosphere.tessa.taxi_aixois",
+       "note": "Taxis Radio Aixois bestellen, offizielle Taxis der Stadt",
+       "src": "https://www.taxiaix.fr/"
       }
      ],
      "ll": [
@@ -24080,6 +24893,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.otipass.ajaccio&hl=en&gl=FR",
        "ios": 1558096200,
        "ic": "T8izMK8E6jW8T3Fsa6vdSHBS6xNqBW08sqe0gvLghrZBKWjIi_vdf_kBQSpywcz0Y0Mk0Y06JNpRnbnQm5j_"
+      },
+      {
+       "name": "Aéroports de Corse",
+       "cat": "flights",
+       "pkg": "fr.ccic.aeroportcorse",
+       "note": "Flüge und Infos der Flughäfen Korsikas",
+       "src": "https://play.google.com/store/apps/details?id=fr.ccic.aeroportcorse&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24100,6 +24920,20 @@
        "note": "Skigebiet Alpe d'Huez, Betreiber SATA",
        "src": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.alpedhuez&hl=en&gl=FR",
        "ic": "79YnjodupmlPR6HAYcOlM4NTKMSMtz3-WLebGDVYB3dlM__MdqIKDRdXLxQU1-P4vOJti9hreEBciqXaG3Fc85E"
+      },
+      {
+       "name": "Transaltitude",
+       "cat": "rail",
+       "pkg": "com.kernix.busandclic.transaltitude",
+       "note": "Busse von Grenoble in die Isère-Skiorte buchen",
+       "src": "https://www.transaltitude.fr/"
+      },
+      {
+       "name": "Oisans, les Alpes mythiques",
+       "cat": "tourism",
+       "pkg": "fr.kalkin.oisans",
+       "note": "Offizielle Tourismus-App der Region Oisans",
+       "src": "https://www.oisans.com/"
       }
      ],
      "ll": [
@@ -24154,6 +24988,20 @@
        ]
       },
       {
+       "name": "Agate",
+       "cat": "tourism",
+       "pkg": "com.lumiplan.annecy",
+       "note": "Stadt-App Grand Annecy: Busse, Parken, Termine",
+       "src": "https://www.grandannecy.fr/"
+      },
+      {
+       "name": "Lac Annecy Aravis Outdoor",
+       "cat": "tourism",
+       "pkg": "com.tracedetrail.annecy",
+       "note": "Wander- und Radwege rund um den Lac d'Annecy",
+       "src": "https://play.google.com/store/apps/details?id=com.tracedetrail.annecy&hl=en&gl=FR"
+      },
+      {
        "name": "Vélonecy 60 minutes",
        "cat": "micro",
        "pkg": "fr.franceveloconnecte.grandannecy",
@@ -24186,6 +25034,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Avignon City Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.avignon",
+       "note": "Stadtpass Avignon für Museen und Sehenswertes",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.avignon&hl=en&gl=FR"
       },
       {
        "name": "Vélopop'",
@@ -24225,6 +25080,13 @@
        "note": "Stadt-App Biarritz mit Stränden und Parken",
        "src": "https://play.google.com/store/apps/details?id=com.lumiplan.biarritz&hl=en&gl=FR",
        "ic": "rpcUkOLZabS6YJ6e1gOYPmXivbm1RHotmb45dHlXEBDP3DARqq6L4Q0Hfn61JNuT9sFqOOEoB-I5k-HCCJYH9CQ"
+      },
+      {
+       "name": "Imagine Biarritz",
+       "cat": "tourism",
+       "pkg": "fr.biarritz.imagine",
+       "note": "Stadtrundgänge der Stadt Biarritz",
+       "src": "https://play.google.com/store/apps/details?id=fr.biarritz.imagine&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24246,6 +25108,13 @@
        "src": "https://www.infotbm.com/en/visit/tickets-and-fares-visitors.html",
        "ios": 1492096341,
        "ic": "JLaWWV223JF5VpnRtUISOMCECbcccZkmn4TxhaKzPNMGa7V0jZ9DXkda8FJsJP_PZZH19Np6npHBNeKyBWJNBw"
+      },
+      {
+       "name": "Bordeaux City Pass",
+       "cat": "tourism",
+       "pkg": "biz.otipass.bordeaux",
+       "note": "Begleit-App zum City Pass mit Museen und ÖPNV",
+       "src": "https://play.google.com/store/apps/details?id=biz.otipass.bordeaux&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24332,6 +25201,20 @@
        "note": "Busse Cannes und Umgebung",
        "src": "https://play.google.com/store/apps/details?id=com.is.android.cannes&hl=en&gl=FR",
        "ic": "T4mV1-w4JG5lPhDSITBoZfJWMNZpBmCOx47iEnMf-tvtF7Ov0JanTIQdch3BnpaedjZTLOUXCp9xKUvMX5u4Vr0"
+      },
+      {
+       "name": "Cannes Lérins & Moi",
+       "cat": "tourism",
+       "pkg": "com.explorgames.onf.ilesaintemarguerite",
+       "note": "Inselführer Sainte-Marguerite vom Forstamt ONF",
+       "src": "https://play.google.com/store/apps/details?id=com.explorgames.onf.ilesaintemarguerite&hl=en&gl=FR"
+      },
+      {
+       "name": "Cannes Agenda",
+       "cat": "tourism",
+       "pkg": "fr.cannes.agenda",
+       "note": "Veranstaltungskalender der Stadt Cannes",
+       "src": "https://play.google.com/store/apps/details?id=fr.cannes.agenda&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24361,6 +25244,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.mbnr.app&hl=en&gl=FR",
        "ios": 6478156777,
        "ic": "0ROmEfVL-skIvhiwBj8MnFPHewz36aMiPiNr1iWtuOzaqN5xj6dRnE1BlVqMHDuklstouaVex6kOCFrZlA3KsA"
+      },
+      {
+       "name": "Chamonix mobilité",
+       "cat": "transit",
+       "pkg": "com.antidots.smartcitiizmobile",
+       "note": "Busse im Tal Chamonix, Tickets und Rufbus",
+       "src": "https://en.chamonix.com/usual-information-services/transports/shuttles-and-public-transport/chamonix-mobilite"
+      },
+      {
+       "name": "ViaCham",
+       "cat": "tourism",
+       "pkg": "com.otipass.chamonix",
+       "note": "Gästepass ViaCham für das Tal von Chamonix",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.chamonix&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24381,6 +25278,20 @@
        "note": "Bus, Boot und Rad La Rochelle",
        "src": "https://play.google.com/store/apps/details?id=fr.airweb.rochelle&hl=en&gl=FR",
        "ic": "3pVR1zlRAK0LaoqDw8CzNA-FIOcTMFCPOzlRguZ0sBm7IPazFonvjJJ0okcwElh30kYUl6V93yAvSQASTI8W"
+      },
+      {
+       "name": "La Rochelle Océan Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.larochelle",
+       "note": "Digitaler Gästepass mit Bus, Seebus und Eintritten",
+       "src": "https://www.larochelleoceanpass.com/"
+      },
+      {
+       "name": "La Rochelle au bout des doigts",
+       "cat": "tourism",
+       "pkg": "com.larochelle",
+       "note": "Stadt-App mit Busabfahrten, freien Parkplätzen, Terminen",
+       "src": "https://play.google.com/store/apps/details?id=com.larochelle&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24421,6 +25332,13 @@
        "note": "M-Ticket für Metro, Tram und Bus in Lille",
        "src": "https://apps.apple.com/app/id429143032",
        "ic": "fO_9SUXMZkUFIKwvhoEsSRXCI9oKEI8Umtxejxpy3c_QvJBefRoqQzwzt4SiAXIdp0yIMh_LMHos8Ik9RoB4"
+      },
+      {
+       "name": "Lille City Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.lille",
+       "note": "Alle Leistungen des Lille City Pass im Überblick",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.lille&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -24884,6 +25802,27 @@
        "ic": "xb8hCOFCNHSnAJDLtnwU0RNqmcsf5oTxIPtjgN-B56_1GuhnQVp3yDXE4rioaPrkv5KRp8J1KypdCNW5luaLbw"
       },
       {
+       "name": "Soléa",
+       "cat": "transit",
+       "pkg": "fr.nartex.solea",
+       "note": "Bus und Tram Mulhouse, Echtzeit und Routen",
+       "src": "https://www.solea.info/application-solea"
+      },
+      {
+       "name": "m2A Mobilités",
+       "cat": "transit",
+       "pkg": "m2a.mobilites",
+       "note": "Handytickets für Bus und Tram in Mulhouse",
+       "src": "https://play.google.com/store/apps/details?id=m2a.mobilites&hl=en&gl=FR"
+      },
+      {
+       "name": "Mulhouse City Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.mulhousecitypass",
+       "note": "Stadtpass Mulhouse mit Museen und Ausflügen",
+       "src": "https://www.tourisme-mulhouse.com/"
+      },
+      {
        "name": "nextbike",
        "cat": "micro",
        "pkg": "de.nextbike",
@@ -24913,6 +25852,27 @@
        "src": "https://naolib.fr/en/application-naolib-tram-bus",
        "ios": 502653639,
        "ic": "NXf-uLFHm8rELqSMDi3fkqVBLk7JzNb7rqBUL_kxFaWf_IHXQGotj9wFzjiGp1gllvih1BtgCuRv10ktVbmFyw"
+      },
+      {
+       "name": "Pass Nantes",
+       "cat": "tourism",
+       "pkg": "com.otipass.passnantes",
+       "note": "Stadtpass Nantes für Museen und Sehenswertes",
+       "src": "https://www.levoyageanantes.fr/en/pass-nantes/"
+      },
+      {
+       "name": "Nantes Métropole Dans Ma Poche",
+       "cat": "tourism",
+       "pkg": "fr.nantesmetropole.ndmp",
+       "note": "Stadt-App Nantes: Tram, freie Parkplätze, Termine",
+       "src": "https://play.google.com/store/apps/details?id=fr.nantesmetropole.ndmp&hl=en&gl=FR"
+      },
+      {
+       "name": "Taxi Nantes",
+       "cat": "taxi",
+       "pkg": "com.lanoosphere.tessa.taxi_nantes",
+       "note": "Taxizentrale Nantes mit rund 130 Wagen",
+       "src": "https://www.taxis-nantes.com/"
       },
       {
        "name": "Naolib vélo",
@@ -25355,6 +26315,13 @@
        "src": "https://play.google.com/store/apps/details?id=fr.neocity.sainttropez&hl=en&gl=FR",
        "ios": 1569202938,
        "ic": "lHmgptE1TjeUcjQQH4_OSU3dV53zreWW-MNm50eSkGFAbz5GL6FWk1ZE8rgysi4LP_BZZK6lyBATEVDffnwPGw"
+      },
+      {
+       "name": "Saint-Tropez Tourisme",
+       "cat": "tourism",
+       "pkg": "fr.kalkin.sainttropez",
+       "note": "App des Fremdenverkehrsamts mit Terminen und Tipps",
+       "src": "https://play.google.com/store/apps/details?id=fr.kalkin.sainttropez&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -25375,6 +26342,41 @@
        "note": "QR Tickets auch ohne Konto, Routen und Störungen",
        "src": "https://cts-strasbourg.eu/en/faq/mobile-application/",
        "ic": "rjmO5ltehnF9Y_XMWRArjBC1puyk7pIiwolNvrgbFLCDnbaBmAsdbZCyv4xy6uQajLPpRXRelOLxyN9j5MCzukU"
+      },
+      {
+       "name": "StrasApp",
+       "cat": "tourism",
+       "pkg": "eu.strasbourg.strasapp",
+       "note": "Stadt-App Strasbourg: Termine, Tram, Verkehr",
+       "src": "https://play.google.com/store/apps/details?id=eu.strasbourg.strasapp&hl=en&gl=FR"
+      },
+      {
+       "name": "Aéroport Strasbourg",
+       "cat": "flights",
+       "pkg": "fr.aeroportstrasbourg.app",
+       "note": "Offizielle App des Flughafens Strasbourg",
+       "src": "https://www.strasbourg.aeroport.fr/passagers/telechargez-notre-application-mobile/"
+      },
+      {
+       "name": "Taxi 13",
+       "cat": "taxi",
+       "pkg": "com.taxitec.taxi13client",
+       "note": "Taxizentrale Strasbourg, rund um die Uhr",
+       "src": "https://www.taxi13.fr/"
+      },
+      {
+       "name": "Parcus+",
+       "cat": "parking",
+       "pkg": "com.parcus.plus",
+       "note": "Parken in Strasbourg an Straße und Parkhaus zahlen",
+       "src": "https://www.strasbourg.eu/-/parcus-le-stationnement-facile"
+      },
+      {
+       "name": "Pass'Alsace",
+       "cat": "tourism",
+       "pkg": "com.otipass.passalsace",
+       "note": "Elsass-Pass mit freiem Eintritt in viele Ziele",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.passalsace&hl=en&gl=FR"
       },
       {
        "name": "Vélhop libre-service",
@@ -25473,6 +26475,13 @@
        "src": "https://www.tignes.net",
        "ios": 1053969460,
        "ic": "FaqtplVQb2d_3-cUDfpvgHht5SxidYKDUMNxawccePFiuJlZvLkdE-2jGhej91NZzNblU385j9C5uCNWbiv8xw"
+      },
+      {
+       "name": "Zenbus",
+       "cat": "transit",
+       "pkg": "com.byjoul.code.zenbus.android",
+       "note": "Gratis Ortsbusse in Tignes live verfolgen",
+       "src": "https://www.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-des-navettes-de-la-station-de-tignes-gtfs-gtfs-rt"
       }
      ],
      "ll": [
@@ -27049,6 +28058,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.outdooractive.hemsedal",
        "ios": 1660506950,
        "ic": "ugEBA-n-nKBEZvpZL4sXbUMYK7G4tq1BUsiC8ntHAt9YTdpr6H7TtGRST6FAquAw8hAXo0pl9PAWR1lMHYgY0w"
+      },
+      {
+       "name": "Brakar",
+       "cat": "transit",
+       "pkg": "no.brakar.brakarbillett",
+       "note": "Bustickets Buskerud, Linie 360 Gol nach Hemsedal",
+       "src": "https://hemsedal.com/en/vy/tog-oslo-bergen"
+      },
+      {
+       "name": "Hemsedal Taxi",
+       "cat": "taxi",
+       "pkg": "eu.hemsedaltaxi.app",
+       "note": "Örtliches Taxi in Hemsedal, auch Vorbestellung",
+       "src": "https://hemsedaltaxi.eu"
       }
      ],
      "ll": [
@@ -27081,6 +28104,13 @@
        "src": "https://play.google.com/store/apps/details?id=no.giantleap.parko.kristiansand",
        "ios": 6756411625,
        "ic": "3cZHzKUimDlBnCwVGxchoUEXro3VZDDPeWXUN3zkaU29QaZj-J0ZNxRtzJQhqwgLMSsG5RQ68OQDnFHSFhawpg"
+      },
+      {
+       "name": "Dyreparken",
+       "cat": "tourism",
+       "pkg": "com.yonoton.dyreparken",
+       "note": "Tierpark Kristiansand: Tickets, Karte, Wartezeiten",
+       "src": "https://www.dyreparken.no/app"
       }
      ],
      "ll": [
@@ -27278,6 +28308,13 @@
        "ios": 1286715202,
        "pkg": "no.kolumbus.kolumbusbillett",
        "ic": "XyvuCba3qwNkGSeq4Rd4Sc8uHhjGRa4_XBsE00uB_XqwWs-P82a2RHMwAnhmyjea5H7OTHfgjO7TlMqCFqqk"
+      },
+      {
+       "name": "Kolumbus Sanntid",
+       "cat": "transit",
+       "pkg": "Kolumbus.Sanntid.Android",
+       "note": "Reiseplaner und Echtzeit für Bus und Boot in Rogaland",
+       "src": "https://play.google.com/store/apps/details?id=Kolumbus.Sanntid.Android"
       }
      ],
      "ll": [
@@ -28896,6 +29933,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.skistar.SKISTAR1",
        "ios": 406481077,
        "ic": "f16j4kzoqzjTpdQbwfTxzUkeKIOltRRb633vIQdzgrjTJicI6yS2zbcD7PbF4P7cW9q1ykFQ6zX9kmwbxfwlGqM"
+      },
+      {
+       "name": "Åretaxi",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.retaxi.app",
+       "note": "Örtliches Taxi in Åre per App bestellen",
+       "src": "https://aresweden.com/en/taxi-are/"
       }
      ],
      "ll": [
@@ -29045,6 +30089,13 @@
         "CA",
         "US"
        ]
+      },
+      {
+       "name": "Taxi Jönköping",
+       "cat": "taxi",
+       "pkg": "com.cabonline.taxijonkoping",
+       "note": "Taxi in Jönköping bestellen, Festpreis vorab",
+       "src": "https://play.google.com/store/apps/details?id=com.cabonline.taxijonkoping&hl=en&gl=SE"
       }
      ],
      "ll": [
@@ -29111,6 +30162,20 @@
        "src": "https://play.google.com/store/apps/details?id=se.ostgotatrafiken.washington",
        "ios": 1472976003,
        "ic": "EsD2WkLnoXptK4gVWhuadndBZNeqDXS18kX--D4i327M4iFirZDCjVfhkrDYXAHqboBGS9YYZQ9dLZcnECjJnw"
+      },
+      {
+       "name": "LinPark",
+       "cat": "parking",
+       "pkg": "se.knowit.dukaten.parkering.android",
+       "note": "Parken in Linköping, App der städtischen Dukaten",
+       "src": "https://www.dukaten.se/linpark/"
+      },
+      {
+       "name": "Linköping 013 Taxi",
+       "cat": "taxi",
+       "pkg": "se.linkoping.bookingapp",
+       "note": "Gripen Taxi in Linköping per App bestellen",
+       "src": "https://www.gripentaxi.se/"
       }
      ],
      "ll": [
@@ -29135,6 +30200,13 @@
        "pn": [
         "US"
        ]
+      },
+      {
+       "name": "Min Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxibokning.ecotaxi",
+       "note": "Taxi in Luleå, Umeå und Örnsköldsvik buchen",
+       "src": "https://mintaxi.se/lulea/"
       }
      ],
      "ll": [
@@ -29433,6 +30505,13 @@
        "src": "https://www.bento.travel/sweden",
        "ios": 885812551,
        "ic": "9jNxM2ETzcu0DkxWjYghVUSrzR-cD-7qEhaug33FQG3cB6071HpoT9rhCTRQYawrqV9mUDKOscBXdKy9olHP-w"
+      },
+      {
+       "name": "Uppsala Taxi 100 000",
+       "cat": "taxi",
+       "pkg": "dk.frogne.mobility.upp.prod",
+       "note": "Örtliche Taxi-Zentrale Uppsala, Buchung per App",
+       "src": "https://uppsalataxi.se/"
       }
      ],
      "ll": [
@@ -29546,6 +30625,13 @@
        "an": [
         "FR"
        ]
+      },
+      {
+       "name": "Gotlands Museum",
+       "cat": "tourism",
+       "pkg": "com.onspotstory.gotland",
+       "note": "Audioguide des Gotlands Museum, auch auf Deutsch",
+       "src": "https://play.google.com/store/apps/details?id=com.onspotstory.gotland"
       }
      ],
      "ll": [
@@ -30418,6 +31504,13 @@
      "ic": "13-r1GKwHGl8FdP9-MVZvRUQcDCS37cM62Wr93LCa6676Qh3fWeSKbBHTnvRBGERFKKidFRnAe0H4q30H0Zhmc0"
     },
     {
+     "name": "Lähitaksi",
+     "cat": "taxi",
+     "pkg": "com.lahitaksi.passengerapp",
+     "note": "Taxi in Levi, Rovaniemi und Uusimaa mit Festpreis",
+     "src": "https://www.lahitaksi.fi/en/prices/levi-and-kittila/"
+    },
+    {
      "name": "Joe Scooter",
      "cat": "micro",
      "pkg": "joe.app",
@@ -30695,6 +31788,13 @@
        "src": "https://vilkku.kuopio.fi",
        "ios": 6753071019,
        "ic": "q7tpYaILeQlaTThUmNsuyLVa0DavZBMDFgqeyRSMH2oC4mtaLRi5TDhT30t2fWKjRXYvKpz9tCOEWkEACGhGuxo"
+      },
+      {
+       "name": "Taksi1",
+       "cat": "taxi",
+       "pkg": "com.hurjasolutions.taksi1mobileapp",
+       "note": "Taxi in Kuopio und Joensuu, auch Vorbestellung",
+       "src": "https://taksi1.fi/sovellus/"
       }
      ],
      "kunde": [
@@ -30884,6 +31984,13 @@
        "note": "Taxizentrale in Oulu",
        "src": "https://play.google.com/store/apps/details?id=digital.dispatch.mobilebooker.OTAXIOulu",
        "ic": "FkGGYIOyKLhlV5eWiygYoptcyggUUSPaj94E2Q092WSNPxTNfY7V-onKyl3pveT37GJ4IgUknkKR97C0fFNldw"
+      },
+      {
+       "name": "OSL",
+       "cat": "transit",
+       "pkg": "osl.fi.mobiili",
+       "note": "Offizielle App für Bus in Oulu: Tickets und Routen",
+       "src": "https://www.osl.fi/liput-ja-hinnat/osl-sovellus/"
       }
      ],
      "kunde": [
@@ -31289,6 +32396,20 @@
        "src": "https://www.foli.fi/en/tickets/föli-application",
        "ios": 853235899,
        "ic": "bBkT0BiysTulpb0TgDnKYYnOxmjQSH5skHEskHMzs0myQAtrey3QrIQwFYmxXCspq9mB6P7AvLVg9Od9iK-8"
+      },
+      {
+       "name": "Taxidata",
+       "cat": "taxi",
+       "pkg": "fi.semel.taxidata",
+       "note": "Taxi-Zentrale Turku mit Festpreis und Zahlung in der App",
+       "src": "https://taxidata.fi/"
+      },
+      {
+       "name": "Turku - Åbo",
+       "cat": "tourism",
+       "pkg": "fi.turku.mobileapp",
+       "note": "Stadt-App mit Veranstaltungen, News und Föli-Routen",
+       "src": "https://play.google.com/store/apps/details?id=fi.turku.mobileapp"
       }
      ],
      "ll": [
@@ -32985,6 +34106,13 @@
        "pkg": "lv.citadele.mobile",
        "ic": "X2jRjQ73U9FzeCSHC-81YOzd6LtspW6EUXWxF9-DvN8bhKY3ZB4ocLIBirFBx24duyOGZtY_KBYap9Xb0HLV",
        "ios": 495139240
+      },
+      {
+       "name": "Tours Across Baltics",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app2145",
+       "note": "Kostloser GPS-Stadtrundgang durch Jūrmala, 33 Stationen",
+       "src": "https://www.visitjurmala.lv/en/see-and-do/routes-and-excursions/digital-routes/7359"
       }
      ],
      "ll": [
@@ -34115,6 +35243,13 @@
        "src": "https://www.bento.travel/lithuania",
        "ios": 6744247679,
        "ic": "UUe0kDx35UpZTWnSHPvFEKV0GNZTP7vhxert2lcpF57QdtuqckDO_0FslXBv2at7SxGNnN1Dy6YCfunQa7ubow"
+      },
+      {
+       "name": "Švyturio Taxi Klaipėda",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id2862",
+       "note": "Taxi in Klaipėda per App bestellen",
+       "src": "https://svyturiotaksi.lt"
       }
      ],
      "ll": [
@@ -34357,6 +35492,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.ridango.siauliai.app",
        "ios": 6759036935,
        "ic": "FFIPjsEn4ZM0mtlHsv3JDSHvBIoKZ3XDelOUP5-MEmI0pYrBioABs4hc656ihfevMLLLZZG7crsgqhCdfWhEjw"
+      },
+      {
+       "name": "NEO taksi",
+       "cat": "taxi",
+       "pkg": "taxi.neotaksi",
+       "note": "Taxi in Šiauliai per App rufen",
+       "src": "https://www.visitsiauliai.lt/puslapis/taksi/"
+      },
+      {
+       "name": "Šiaulių regiono gidas",
+       "cat": "tourism",
+       "pkg": "com.freshgun.siauliai",
+       "note": "Offizieller Reiseführer für Šiauliai und Region",
+       "src": "https://www.visitsiauliai.lt/puslapis/mobili-aplikacija/"
       }
      ],
      "kunde": [
@@ -38942,6 +40091,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.vhftaxi.vhftaxi",
        "ios": 6449025019,
        "ic": "PZIqeZcvWrF4hVu12FkGDvRyT_iG5Xl-o2DvgvpH0RwTgUyCmWykRZNTtQl_6cxLkiAfMWDFL51-K2uSu8bX5A"
+      },
+      {
+       "name": "Lens on Ghent",
+       "cat": "tourism",
+       "pkg": "be.proximus.lensonghent",
+       "note": "Kostenlose Stadtführung von Visit Gent mit Audio und Karte",
+       "src": "https://visit.gent.be/en/see-do/lens-ghent"
       }
      ],
      "ll": [
@@ -41399,6 +42555,20 @@
        "src": "https://play.google.com/store/apps/details?id=pl.gdynia.app",
        "ios": 1254516980,
        "ic": "McvubW-XhLiWyQKfFfzjClH5FppcY2L22lAZm-O4Tq-UveZxijotkE_fenha14hrrQ5JWQIimFCPDlwx7sKO"
+      },
+      {
+       "name": "Gdynia City Guide",
+       "cat": "tourism",
+       "pkg": "pl.treespot.gdynia",
+       "note": "Offizieller Stadtführer mit Events und Routen",
+       "src": "https://www.gdynia.pl/tourism,6494/gdynia-city-guide-app,426843"
+      },
+      {
+       "name": "Hallo Express Taxi Gdynia",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.halloexpresstaxigdynia",
+       "note": "Taxi-Zentrale in Gdynia per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.halloexpresstaxigdynia&hl=en&gl=PL"
       }
      ],
      "ll": [
@@ -41446,6 +42616,27 @@
         "TR",
         "US"
        ]
+      },
+      {
+       "name": "Metrorower",
+       "cat": "micro",
+       "pkg": "com.nextbike.gzm",
+       "note": "Leihräder der Metropole GZM rund um Katowice",
+       "src": "https://metrorower.transportgzm.pl/en"
+      },
+      {
+       "name": "Echo Taxi Katowice",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.echotaxikatowice",
+       "note": "Funktaxi in Katowice per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.echotaxikatowice&hl=en&gl=PL"
+      },
+      {
+       "name": "SLASKIE.travel",
+       "cat": "tourism",
+       "pkg": "com.slaskietravel",
+       "note": "Regionale Tourismus-App für Schlesien",
+       "src": "https://www.slaskie.travel/"
       }
      ],
      "ll": [
@@ -41467,6 +42658,13 @@
        "src": "https://play.google.com/store/apps/details?id=pl.amistad.treespot.kolobrzeg",
        "ios": 906634182,
        "ic": "908e1p6g4WlZ3dq9pPRPhiJVwl41SitX9Ghs2tI7RvmcEPBSV0kK6kRk3RaxlBlm7vJlcNKw2FYPnSN_Cem1zas"
+      },
+      {
+       "name": "STW TAXI Kołobrzeg",
+       "cat": "taxi",
+       "pkg": "pl.esyscoder.esystaxi.client.kolobrzeg.stw",
+       "note": "Taxi in Kolberg per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=pl.esyscoder.esystaxi.client.kolobrzeg.stw&hl=en&gl=PL"
       }
      ],
      "ll": [
@@ -41642,6 +42840,27 @@
        "note": "Touristenkarte Łódź",
        "src": "https://play.google.com/store/apps/details?id=com.qbmobile.karty.ktlodz",
        "ic": "ZcPmsR1RRBcvBOSXWWJXCMcAEeejeoRgpwi_jF6kzOnPoSNHSaXr8iqlF4D3-WOMx1In39TYAFgUcNN3zyf0Ww"
+      },
+      {
+       "name": "Taxi Zielone",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.lodzgreencab",
+       "note": "Taxi in Łódź bestellen, auch vorab buchbar",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.lodzgreencab"
+      },
+      {
+       "name": "Taxi 400400",
+       "cat": "taxi",
+       "pkg": "pl.taxi800400400",
+       "note": "Taxizentrale aus Łódź mit Preis vorab",
+       "src": "http://400.pl"
+      },
+      {
+       "name": "TAXI DWA DWA Łódź",
+       "cat": "taxi",
+       "pkg": "pl.opst.dwadwal1",
+       "note": "Funktaxi 19622 in Łódź per App rufen",
+       "src": "https://taxidwadwa.pl/"
       }
      ],
      "ll": [
@@ -41663,6 +42882,34 @@
        "src": "https://play.google.com/store/apps/details?id=eu.lublin.ztm.lubika",
        "ios": 1572451166,
        "ic": "gA-y8H7HHpOM8O6i9e6NCQ_uzMn2BFgKTje27jQpqkgeS_Ftk_ehgxM1xVN3u7sI-66yY3eWcm5IHS_e6dEPDw"
+      },
+      {
+       "name": "Lubelski Rower Miejski",
+       "cat": "micro",
+       "pkg": "pl.lublin.lrm.temp",
+       "note": "Städtisches Leihradsystem in Lublin",
+       "src": "https://play.google.com/store/apps/details?id=pl.lublin.lrm.temp&hl=en&gl=PL"
+      },
+      {
+       "name": "19626 Damel Taxi Lublin",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.dameltaxilublin",
+       "note": "Taxi-Zentrale Damel in Lublin",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.dameltaxilublin&hl=en&gl=PL"
+      },
+      {
+       "name": "CityParkApp",
+       "cat": "parking",
+       "pkg": "com.nomasolutions.cpg",
+       "note": "Parkzone Lublin und weitere Städte bezahlen",
+       "src": "https://www.cityparkapp.pl"
+      },
+      {
+       "name": "Audioguide Lublin Old Town",
+       "cat": "tourism",
+       "pkg": "pl.audiotour.lublin",
+       "note": "Audioguide durch die Altstadt von Lublin",
+       "src": "https://www.lublintravel.pl/en/regiony/lublin-i-okolice/lublin-i-okolice-co-robic/aplikacja-lublin-stare-miasto"
       }
      ],
      "ll": [
@@ -41693,6 +42940,20 @@
        "src": "https://www.ztm.poznan.pl/",
        "ios": 6444045517,
        "ic": "JCtcWDFBBycfX4tfgs4VbBQ91BXoxCEL2d2EqedcPeWSdJDONNuvolrSAkiwLphhStj_IEvph7bHaPLZtc-o"
+      },
+      {
+       "name": "M1 Taxi Poznań",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.m1taxi",
+       "note": "Taxibestellung in Poznań",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.m1taxi"
+      },
+      {
+       "name": "RMI TAXI Poznań",
+       "cat": "taxi",
+       "pkg": "pl.opst.rmip",
+       "note": "Funktaxi 19668 in Poznań per App",
+       "src": "https://play.google.com/store/apps/details?id=pl.opst.rmip"
       }
      ],
      "ll": [
@@ -41844,6 +43105,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Hallo Taxi Świnoujście",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.hallotaxiswinoujscie",
+       "note": "Taxi-Zentrale in Swinemünde",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.hallotaxiswinoujscie&hl=en&gl=PL"
       }
      ],
      "ll": [
@@ -41865,6 +43133,21 @@
        "src": "https://play.google.com/store/apps/details?id=pl.gopay24.mkm.szczecin",
        "ios": 6483807151,
        "ic": "quYkjcYPJCmY8kt5DCS1wB1hkBsl6hREgKzIoMxFUJaxoXc9q8f4S38Bo1xWu6jeWAbohSC1EUmZcaBxdobm7Q"
+      },
+      {
+       "name": "City Taxi Szczecin",
+       "cat": "taxi",
+       "pkg": "pl.szczecin.citytaxi",
+       "note": "Große Taxi-Zentrale in Stettin",
+       "src": "https://citytaxi.szczecin.pl"
+      },
+      {
+       "name": "Flowbird Parking",
+       "cat": "parking",
+       "pkg": "group.flowbird.mpp",
+       "note": "Parkgebühren in Stettin und vielen Städten zahlen",
+       "src": "https://wiadomosci.szczecin.eu/artykul/english/two-new-parking-apps-in-szczecin",
+       "ic": "YCM8LuDou3SDcQ4oTlbdNjVwQJt9f8Q5qSQkp96PULAV27ZyqC3lraxitLxDij8cKIA9TS4NmKE6kfLJG4SE"
       }
      ],
      "ll": [
@@ -41896,6 +43179,27 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "JO-TORUŃ",
+       "cat": "transit",
+       "pkg": "com.mera.systemy.torun",
+       "note": "Stadtkarte Toruń: Bustickets und Parkgebühren",
+       "src": "https://torun.pl/pl/aktualnosc/bilety-mzk-w-toruniu"
+      },
+      {
+       "name": "Copernicus Taxi Toruń",
+       "cat": "taxi",
+       "pkg": "com.taxity.copernicus",
+       "note": "Taxi in Toruń per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxity.copernicus"
+      },
+      {
+       "name": "Toruń City Bike",
+       "cat": "micro",
+       "pkg": "com.nextbike.torun",
+       "note": "Städtisches Leihradsystem von Toruń",
+       "src": "https://torunskirower.pl/"
       }
      ],
      "ll": [
@@ -42075,6 +43379,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.wroclawrybataxi",
        "ios": 1098903449,
        "ic": "G38maKsLAxykEbBA4cz3BR7uLBysruw8H0qnGIw_2z4OKbxJKGtDGo9zOcV3K4Fl-oEcz8--UQbMFQ6-T2FLvA"
+      },
+      {
+       "name": "Radio Taxi Serc Wrocław",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.wroclawtaxiserc",
+       "note": "Funktaxi in Wrocław per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.wroclawtaxiserc"
       }
      ],
      "ll": [
@@ -42675,6 +43986,13 @@
        "an": [
         "NL"
        ]
+      },
+      {
+       "name": "Akureyri Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.AkureyriTaxi.app",
+       "note": "Örtliches Taxiunternehmen, auch Ausflugsfahrten im Norden",
+       "src": "https://play.google.com/store/apps/details?id=com.taxicaller.AkureyriTaxi.app"
       }
      ],
      "ll": [
@@ -43947,6 +45265,20 @@
      "src": "https://www.yescapa.ie",
      "ios": 1043554869,
      "ic": "wqHh9GYGQIgFuagM56M8CI1cI6EMhX0xTCTCjQ14Odkti68-zgvZAPtNmrQYN6J1bc8aG9JEJcauUttbygaKKg"
+    },
+    {
+     "name": "Tap a Taxi Ireland",
+     "cat": "taxi",
+     "pkg": "tapataxi.ireland.ride.passenger",
+     "note": "Taxi von Fahrergenossenschaft, auch in Limerick",
+     "src": "https://tapataxi.ie/"
+    },
+    {
+     "name": "Shannon Ferry",
+     "cat": "rail",
+     "pkg": "com.eirpoint.shannonferry",
+     "note": "Autofähre Killimer nach Tarbert am Shannon",
+     "src": "https://www.shannonferries.com/"
     },
     {
      "name": "Beryl Bikes",
@@ -45327,6 +46659,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.chania.ipark",
        "ios": 1626987062,
        "ic": "UQqDUUuhnIbGS4JNPQr8x-gnoXbiP7c2sfXFcE-2La05c-hRAhdIDLWogOio33uEZqmy4kJto8jCdAlqIQ6sCL0"
+      },
+      {
+       "name": "Αστικές Συγκοινωνίες Χανίων",
+       "cat": "transit",
+       "pkg": "gr.citybus.urbantransit.chania",
+       "note": "Stadtbusse Chania, Linien, Halte und Fahrpläne",
+       "src": "https://chaniabus.gr"
+      },
+      {
+       "name": "i-bike Chania",
+       "cat": "micro",
+       "pkg": "gr.ibike.app",
+       "note": "Städtische E-Leihräder in Chania per QR-Code",
+       "src": "https://chania.cyclopolis.gr/instructions"
       }
      ],
      "kunde": [
@@ -45414,6 +46760,13 @@
        "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.ker",
        "ios": 6473402758,
        "ic": "YaDDWvklsN1dA6lV9-6dEG2ZYk6T3KQ2fmmR7ZIKzevMWWrHjpSY8SBsrFmI2kHw63LJCp0BUIJs0DodE9MX4A"
+      },
+      {
+       "name": "Αστικές Συγκοινωνίες Κέρκυρας",
+       "cat": "transit",
+       "pkg": "gr.citybus.urbantransit.corfu",
+       "note": "Stadtbusse Korfu, Linien, Halte und Fahrpläne",
+       "src": "https://www.astikoktelkerkyras.gr"
       }
      ],
      "kunde": [
@@ -56454,6 +57807,50 @@
      "src": "https://turo.com/au/en",
      "ios": 555063314,
      "ic": "VohoDfInMn_hpCOkdY8yzBPS2x_uMRNFyAbVo68dQ8iF2baKWLfLm875Qt6MSTgo2efggW2k-Kg2pKI47qK_"
+    },
+    {
+     "name": "Citymapper",
+     "cat": "transit",
+     "pkg": "com.citymapper.app.release",
+     "note": "Routenplaner für den ÖPNV in Sydney und Melbourne",
+     "src": "https://citymapper.com/sydney",
+     "ios": 469463298,
+     "ic": "U0baiS5SFsdl6hU6WW2Rq94xd5lIscxgwVZNw0rsN2G7Tqlg3m86KieOuhgR9GTQZMYngD_ilppCeot9lBuBPQ"
+    },
+    {
+     "name": "Fires Near Me Australia",
+     "cat": "safety",
+     "pkg": "au.gov.nsw.rfs.firesnearme.national",
+     "note": "Buschbrände in ganz Australien auf der Karte",
+     "src": "https://play.google.com/store/apps/details?id=au.gov.nsw.rfs.firesnearme.national&hl=en&gl=AU"
+    },
+    {
+     "name": "Petrol Spy",
+     "cat": "maps",
+     "pkg": "com.pineconesoft.petrolspy",
+     "note": "Spritpreise an Tankstellen im ganzen Land",
+     "src": "https://petrolspy.com.au/"
+    },
+    {
+     "name": "YHA Explorer",
+     "cat": "hotels",
+     "pkg": "au.com.yha.app",
+     "note": "Jugendherbergen in Australien buchen",
+     "src": "https://www.yha.com.au/explorer-app/"
+    },
+    {
+     "name": "IGA",
+     "cat": "shopping",
+     "pkg": "com.metcash.igashop.app",
+     "note": "Supermarktkette, auch in kleinen Orten",
+     "src": "https://play.google.com/store/apps/details?id=com.metcash.igashop.app&hl=en&gl=AU"
+    },
+    {
+     "name": "BIG W",
+     "cat": "shopping",
+     "pkg": "com.woolworths.bigw.shop.android",
+     "note": "Kaufhauskette für günstige Alltagsartikel",
+     "src": "https://play.google.com/store/apps/details?id=com.woolworths.bigw.shop.android&hl=en&gl=AU"
     }
    ],
    "cities": [
@@ -56493,6 +57890,20 @@
        "cat": "parking",
        "note": "Web-App per QR am Automaten, auch als Gast",
        "src": "https://www.cityofadelaide.com.au/transport-parking/parking/pay-for-parking-in-the-city"
+      },
+      {
+       "name": "Suburban Taxis Adelaide",
+       "cat": "taxi",
+       "pkg": "com.mtdata.android.suburbancabs",
+       "note": "Taxi in Adelaide per App bestellen",
+       "src": "https://www.suburbantaxis.com.au/"
+      },
+      {
+       "name": "Adelaide Independent Taxis",
+       "cat": "taxi",
+       "pkg": "com.mtdata.android.ait",
+       "note": "Taxi-Zentrale in Adelaide, Buchung per App",
+       "src": "https://aitaxis.com.au/"
       }
      ],
      "ll": [
@@ -56720,6 +58131,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.cairnstaxis.cairns",
        "ios": 1541964424,
        "ic": "DNpNHQx_bjafcVAxWCaQPx4GN5CFzMcLXL8jgP0_2r6-2-LrCUUYQXsxaWrE_xHQjXqTk5cqbtql78LKmIrq"
+      },
+      {
+       "name": "Eye on the Reef",
+       "cat": "tourism",
+       "pkg": "au.gov.gbrmpa.eotr_app.twa",
+       "note": "Sichtungen am Great Barrier Reef melden",
+       "src": "https://play.google.com/store/apps/details?id=au.gov.gbrmpa.eotr_app.twa&hl=en&gl=AU"
       }
      ],
      "ll": [
@@ -56747,6 +58165,13 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "ACT Cabs",
+       "cat": "taxi",
+       "pkg": "com.smartmovetaxis.smarthailapp.actcabs",
+       "note": "Taxis in Canberra buchen",
+       "src": "https://www.actcabs.com.au/"
       }
      ],
      "ll": [
@@ -56836,6 +58261,21 @@
        "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.darwin.australia",
        "ios": 734337880,
        "ic": "SmrQDEgSUfEAoETKKi549oUyvk0XKKbz_2DIcaEHGRGhQZSPBGocr6rBCqiD77Og2NBDk32s5Q-nWpUfNh9G_w"
+      },
+      {
+       "name": "PayStay",
+       "cat": "parking",
+       "pkg": "au.com.paystay",
+       "note": "Parkuhren in Darwin per App bezahlen",
+       "src": "https://www.darwin.nt.gov.au/resident-services/parking/parking-meters",
+       "ios": 879997168,
+       "ic": "b22GgrHr1487DP70FgBkPM7Pisq4fVH_h4zFwMn7Sq_tOdsdG6h4gqv8yw7lzemVmAF7_r-yyOt_xXc1uhzA0Q",
+       "pn": [
+        "*"
+       ],
+       "an": [
+        "*"
+       ]
       }
      ],
      "ll": [
@@ -56889,6 +58329,18 @@
        "src": "https://play.google.com/store/apps/details?id=au.com.vrtp.goldcoast",
        "ios": 1482744816,
        "ic": "K2jxRXt91l4wjps9lhDsqjLL5ugrAUP23GJbYStfQPm6xBLUhmOriQ735Hz3pPGaAbAGDhUULIpYcAlUgLI-"
+      },
+      {
+       "name": "EasyPark",
+       "cat": "parking",
+       "pkg": "net.easypark.android",
+       "note": "Parkuhren der Stadt per App bezahlen",
+       "src": "https://www.goldcoast.qld.gov.au/Services/Roads-transport-parking/Parking/Metered-parking",
+       "ios": 449594317,
+       "ic": "oynrl-CPadmiUoAh4tWftopFVF6U5C9U39UWuo-8cHMBNY5z9vB7JGGyJZkxwMlbN6ypgBQhe9cU_gRmbAO2",
+       "an": [
+        "NL"
+       ]
       }
      ],
      "ll": [
@@ -56977,11 +58429,45 @@
        "url": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.hobarttaxis1310088.hobart",
        "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.hobarttaxis1310088.hobart",
        "ic": "-dpnEkUw1bjXqKOAmpgHPnqMVqDyKpShvw2gAClaVhyMnNWSTqpxjFUNtAzgbB79lPTFc1WR1oiyYZCiR3a2zgE"
+      },
+      {
+       "name": "The O (Mona)",
+       "cat": "tourism",
+       "pkg": "net.artprocessors.mona",
+       "note": "Museumsführer für das Mona in Hobart",
+       "src": "https://mona.net.au/other-stuff/the-o"
+      },
+      {
+       "name": "EasyPark",
+       "cat": "parking",
+       "pkg": "net.easypark.android",
+       "note": "Parkuhren der Stadt per App bezahlen",
+       "src": "https://www.hobartcity.com.au/City-services/Parking/Paying-for-parking",
+       "ios": 449594317,
+       "ic": "oynrl-CPadmiUoAh4tWftopFVF6U5C9U39UWuo-8cHMBNY5z9vB7JGGyJZkxwMlbN6ypgBQhe9cU_gRmbAO2",
+       "an": [
+        "NL"
+       ]
       }
      ],
      "ll": [
       -42.8794,
       147.3294
+     ]
+    },
+    {
+     "name": "Kakadu",
+     "match": [
+      "Kakadu"
+     ],
+     "apps": [
+      {
+       "name": "Kakadu National Park",
+       "cat": "tourism",
+       "pkg": "com.parksaustralia.knp",
+       "note": "Offizielle Park-App mit Karten und Hinweisen",
+       "src": "https://play.google.com/store/apps/details?id=com.parksaustralia.knp&hl=en&gl=AU"
+      }
      ]
     },
     {
@@ -57028,6 +58514,13 @@
        "src": "https://play.google.com/store/apps/details?id=au.com.skybus",
        "ios": 1465065416,
        "ic": "JvDhtvgWENjdAK_xcwaeFCcyluQ1sQvuva0EZdIkR1vIoSQa0OijQ4eUoBp0cI0c9wXzSyblSgHbAsSO0stc"
+      },
+      {
+       "name": "tramTRACKER",
+       "cat": "transit",
+       "pkg": "com.yarratrams.tramtracker",
+       "note": "Echtzeit Abfahrten der Melbourner Straßenbahn",
+       "src": "https://yarratrams.com.au/tramtracker"
       }
      ],
      "ll": [
@@ -57193,6 +58686,20 @@
        "pn": [
         "US"
        ]
+      },
+      {
+       "name": "Perth Radio Taxis",
+       "cat": "taxi",
+       "pkg": "com.perthradiotaxis.passengerapp",
+       "note": "Taxi-Zentrale in Perth per App",
+       "src": "https://play.google.com/store/apps/details?id=com.perthradiotaxis.passengerapp&hl=en&gl=AU"
+      },
+      {
+       "name": "Live Traffic WA",
+       "cat": "maps",
+       "pkg": "com.skedgo.client.mrwa",
+       "note": "Verkehrswarnungen von Main Roads WA",
+       "src": "https://www.mainroads.wa.gov.au/4aacf3/globalassets/aaa-test/traffic-alt-faqs.pdf"
       }
      ],
      "ll": [
@@ -57300,6 +58807,27 @@
        "src": "https://drivemate.au/",
        "ios": 1534972421,
        "ic": "7qK_4s89n_Xfne1CHVJm3wI481P22KZdOmWj0ZJtCY2R0KSLYBGM1JiE58hK_9wzoS_f9dw1EhaQzqfQkXQY"
+      },
+      {
+       "name": "TripView",
+       "cat": "transit",
+       "pkg": "com.grofsoft.tripview",
+       "note": "Fahrpläne und Echtzeit für Sydney, Melbourne, Brisbane",
+       "src": "https://www.tripview.com.au/"
+      },
+      {
+       "name": "Taronga Zoo",
+       "cat": "tourism",
+       "pkg": "com.specialistapps.taronga_zoo",
+       "note": "Offizielle App des Zoos mit Karte und Tierzeiten",
+       "src": "https://www.taronga.org.au/sydney-zoo/plan/visitor-information"
+      },
+      {
+       "name": "Sydney Culture Walks",
+       "cat": "tourism",
+       "pkg": "au.gov.nsw.cityofsydney.culturewalks",
+       "note": "Stadtspaziergänge der Stadt Sydney mit Audio",
+       "src": "https://play.google.com/store/apps/details?id=au.gov.nsw.cityofsydney.culturewalks&hl=en&gl=AU"
       }
      ],
      "ll": [
@@ -57394,6 +58922,21 @@
      "ll": [
       -36.5068,
       148.3055
+     ]
+    },
+    {
+     "name": "Townsville",
+     "match": [
+      "Townsville"
+     ],
+     "apps": [
+      {
+       "name": "Townsville Parking",
+       "cat": "parking",
+       "pkg": "com.ubipark.app.Townsville",
+       "note": "Parken der Stadt Townsville per App zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.ubipark.app.Townsville&hl=en&gl=AU"
+      }
      ]
     },
     {
@@ -58546,6 +60089,62 @@
      "req": "Führerscheinprüfung in der App, Kreditkarte",
      "src": "https://play.google.com/store/apps/details?id=com.shariot_app",
      "ic": "bT-rKmYb4Bwvrdy-Nv9r48m4nDSCir7myabWe4jD0pO8RsH8ZdHsZv8ok7fQHIvS1UiKZrJh7HcclUtW7QoUMyI"
+    },
+    {
+     "name": "Majestic Fast Ferry",
+     "cat": "rail",
+     "pkg": "com.mobile.majesticfastferry",
+     "note": "Fährtickets von Singapur nach Batam buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.mobile.majesticfastferry"
+    },
+    {
+     "name": "Transtar Travel",
+     "cat": "rail",
+     "pkg": "com.transtar.app",
+     "note": "Fernbusse nach Malaysia direkt beim Betreiber buchen",
+     "src": "https://play.google.com/store/apps/details?id=com.transtar.app"
+    },
+    {
+     "name": "KINTO Singapore",
+     "cat": "carshare",
+     "pkg": "com.kintosg.android",
+     "note": "Autos stunden- oder tageweise per App mieten",
+     "src": "https://play.google.com/store/apps/details?id=com.kintosg.android"
+    },
+    {
+     "name": "Singapore GP",
+     "cat": "tourism",
+     "pkg": "com.singaporegp",
+     "note": "Offizielle App zum Formel-1-Rennen in Singapur",
+     "src": "https://play.google.com/store/apps/details?id=com.singaporegp"
+    },
+    {
+     "name": "myResponder",
+     "cat": "safety",
+     "pkg": "sg.gov.scdf.myr2",
+     "note": "Zivilschutz-App: Notruf 995 mit Standort, AED-Karte",
+     "src": "https://play.google.com/store/apps/details?id=sg.gov.scdf.myr2"
+    },
+    {
+     "name": "Watsons SG",
+     "cat": "shopping",
+     "pkg": "com.watsons.sg.android",
+     "note": "Drogerie und Apotheke mit vielen Filialen",
+     "src": "https://play.google.com/store/apps/details?id=com.watsons.sg.android"
+    },
+    {
+     "name": "Guardian SG",
+     "cat": "shopping",
+     "pkg": "com.guardian.sg",
+     "note": "Drogerie- und Apothekenkette mit Angeboten",
+     "src": "https://play.google.com/store/apps/details?id=com.guardian.sg"
+    },
+    {
+     "name": "7-Eleven SG",
+     "cat": "shopping",
+     "pkg": "com.rtasg.seveneleven",
+     "note": "Läden rund um die Uhr, Angebote und Prämien",
+     "src": "https://play.google.com/store/apps/details?id=com.rtasg.seveneleven"
     }
    ],
    "cities": [
@@ -63001,6 +64600,20 @@
        "pn": [
         "US"
        ]
+      },
+      {
+       "name": "CBkolo",
+       "cat": "micro",
+       "pkg": "cz.dpmcb.bikesh",
+       "note": "Leihräder des Verkehrsbetriebs in Budweis",
+       "src": "https://cbkolo.cz/"
+      },
+      {
+       "name": "Budějce v mobilu",
+       "cat": "tourism",
+       "pkg": "cz.budejce.app",
+       "note": "Stadt-App von Budweis mit Veranstaltungen und Verkehr",
+       "src": "https://www.c-budejovice.cz/budejce-v-mobilu"
       }
      ],
      "kunde": [
@@ -63277,6 +64890,13 @@
        "src": "https://play.google.com/store/apps/details?id=cz.oict.idolka",
        "ios": 1576669886,
        "ic": "ACQosrtdr4xGH0kJ-LLwzDC_ObEghFjCetEscmKjKgi5EnJiQAcV-Io4_wGwODh1-Mw-yHUWFfCEOd37XF1eeA"
+      },
+      {
+       "name": "CITY TAXI Liberec",
+       "cat": "taxi",
+       "pkg": "cz.esol.CityTaxiLib",
+       "note": "Taxi in Liberec bestellen, Preis vorab sehen",
+       "src": "https://play.google.com/store/apps/details?id=cz.esol.CityTaxiLib"
       }
      ],
      "kunde": [
@@ -63365,6 +64985,20 @@
        "src": "https://www.olomoucregioncard.cz",
        "ios": 6443428926,
        "ic": "9qUoY7GBvBujU2s4VCqBt25zj4nZTRLLzQ-KxZ1bh_fFxrkz2xi0Xd_aF8ue__OmLfxt0drojnEJkm9IdYv6O90"
+      },
+      {
+       "name": "DPMO",
+       "cat": "transit",
+       "pkg": "cz.globdata.dpmoinfo",
+       "note": "E-Tickets und Verkehrsinfos für Bus und Tram in Olmütz",
+       "src": "https://www.dpmo.cz/aplikace/"
+      },
+      {
+       "name": "Moje Olomouc",
+       "cat": "tourism",
+       "pkg": "eu.olomouc.app",
+       "note": "Stadt-App mit Touristenmodus, Parken und Tickets",
+       "src": "https://www.olomouc.eu/media/tiskove-zpravy/28038"
       }
      ],
      "kunde": [
@@ -63544,6 +65178,20 @@
        "ios": 6738981261,
        "pkg": "cz.odp.vpkng",
        "ic": "aQfHmbt3ry6K7-LlCWjscG1pkFS2uKuPWfzT3YcTnPifMBQDyXSzaZqTE8mEjXqRnGCejkGej9yYXYG-39I-"
+      },
+      {
+       "name": "ParkSimply Plzeň",
+       "cat": "parking",
+       "pkg": "cz.globdata.parksimply.plzen",
+       "note": "Parkgebühren in allen Zonen von Pilsen per Kennzeichen",
+       "src": "https://plzen.eu/doprava/parkovani/"
+      },
+      {
+       "name": "Tuta Plzeň",
+       "cat": "tourism",
+       "pkg": "cz.plzen.app",
+       "note": "Offizielle Stadt-App von Pilsen mit Veranstaltungskalender",
+       "src": "https://tuta.plzen.eu/"
       }
      ],
      "ll": [
@@ -65889,6 +67537,13 @@
        "src": "https://play.google.com/store/apps/details?id=hr.com.pickapp.client",
        "ios": 1392396526,
        "ic": "7XbWqS8UbzVl8kE9lpvM6zOXDYrNZu0o6fdG4Wdja1Vvj2mrJTu0o4Cis-R6XNuTwTzB5Zf4uqMnaz7GXxnL"
+      },
+      {
+       "name": "Hvar Guide",
+       "cat": "tourism",
+       "pkg": "magicmarinac.hvar.guide",
+       "note": "Inselführer, vom Tourismusverband Hvar verlinkt",
+       "src": "https://visithvar.hr"
       }
      ],
      "kunde": [
@@ -66169,6 +67824,20 @@
        "src": "https://www.bento.travel/croatia",
        "ios": 6760289920,
        "ic": "7qZ-WqMomn2lU702VNz1pfczCYlKnPkz8Vb1nLdC_YAmBMEJze1VhweiORIq6qAFJ-eyjbcNi7a5ah0fckHkMA"
+      },
+      {
+       "name": "Taxi Fiume",
+       "cat": "taxi",
+       "pkg": "com.taxifiume.customer",
+       "note": "Örtliches Taxiunternehmen in Rijeka, Buchung per App",
+       "src": "https://taxifiume.com/"
+      },
+      {
+       "name": "Visit Kvarner",
+       "cat": "tourism",
+       "pkg": "com.exevio.visit_kvarner",
+       "note": "Regionale Tourismus-App für Kvarner rund um Rijeka",
+       "src": "https://play.google.com/store/apps/details?id=com.exevio.visit_kvarner"
       }
      ],
      "ll": [
@@ -66256,6 +67925,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.etranet.gpsh",
        "ios": 6443560014,
        "ic": "Jf2aUABxunPPNFIv6RsUyMg4R4lpmsP8uEhi8BMlE0x17Fl0zoiLNGIs4u36nCQjXtAxdEO902KAHj2MA_vU-vM"
+      },
+      {
+       "name": "Visit Sibenik",
+       "cat": "tourism",
+       "pkg": "hr.sibeniktourism.visitsibenik",
+       "note": "App des Tourismusverbands Šibenik, Unterkünfte und Tipps",
+       "src": "https://play.google.com/store/apps/details?id=hr.sibeniktourism.visitsibenik"
       }
      ],
      "kunde": [
@@ -66357,6 +68033,13 @@
        "ios": 1233818111,
        "pkg": "profico.splitparking",
        "ic": "pmkjT69mARxZOfiri9N32G_htxif3Hkn6igWUdKraQ4Ik8ZBvJ34Uw2VrWGuIYUV2d8p9KfUI_92IilMJlU9KQ"
+      },
+      {
+       "name": "ITS Split",
+       "cat": "maps",
+       "pkg": "hr.split.its",
+       "note": "Stadt Split: Verkehr, Busse und Parkplätze live",
+       "src": "https://play.google.com/store/apps/details?id=hr.split.its"
       }
      ],
      "ll": [
@@ -67325,6 +69008,13 @@
        "url": "https://play.google.com/store/apps/details?id=com.sl.orderclient.ctdebrecen",
        "src": "https://play.google.com/store/apps/details?id=com.sl.orderclient.ctdebrecen",
        "ic": "MrXiszxmC4zHz6r7KJimb_5MkAaY5bxfLXfuO3LY-FNZMSFvVOLpy9YJKiB6DmpKa8AAcwN-CSqsXsIrXpsRGw"
+      },
+      {
+       "name": "Főnix Taxi Debrecen",
+       "cat": "taxi",
+       "pkg": "com.nerddevelopments.taxidriver.fonixtaxi.orderapp",
+       "note": "Taxi in Debrecen bestellen und Anfahrt verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.nerddevelopments.taxidriver.fonixtaxi.orderapp"
       }
      ],
      "ll": [
@@ -67406,6 +69096,20 @@
        "src": "https://play.google.com/store/apps/details?id=hu.cycleme.egerbringa",
        "ios": 1639109011,
        "ic": "PSIiMMDV5wTniXuQ9CRPFdq0Cg34OMMmurO38ropz4H6GYD_B_kkzgBAPVq4fB-6Gcs_aBfvq57gYokfkAbo4g"
+      },
+      {
+       "name": "City Taxi Eger",
+       "cat": "taxi",
+       "pkg": "com.mobilelbs.orderclient.cteger",
+       "note": "Taxi in Eger per App bestellen",
+       "src": "https://www.citytaxieger.hu/"
+      },
+      {
+       "name": "Visit Eger",
+       "cat": "tourism",
+       "pkg": "com.petadev.visiteger",
+       "note": "Stadtführer von Eger mit Sehenswürdigkeiten und Programmen",
+       "src": "https://play.google.com/store/apps/details?id=com.petadev.visiteger"
       }
      ],
      "kunde": [
@@ -67505,6 +69209,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "BalatonHelp",
+       "cat": "safety",
+       "pkg": "com.codevision.balatonhelp",
+       "note": "Hilfeknopf der Wasserrettung für Boote am Balaton",
+       "use": "limited",
+       "req": "Für Bootsfahrer, Hilfepakete kostenpflichtig",
+       "src": "https://play.google.com/store/apps/details?id=com.codevision.balatonhelp"
       }
      ],
      "kunde": [
@@ -67548,6 +69261,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.hclinear.metaccaze_miskolc",
        "ios": 6757472014,
        "ic": "Boc60CuADETGp6az_H-uCCNx9FH7LaFaumVog3TANxLnexTq_hpyV4uIQmWF_m-nfH8D_rmeFz3xNOZEQQMwfw"
+      },
+      {
+       "name": "Best of Taxi Miskolc",
+       "cat": "taxi",
+       "pkg": "com.nerddevelopments.taxidriver.bestoftaxi.orderapp",
+       "note": "Taxibestellung für Miskolc per App",
+       "src": "https://play.google.com/store/apps/details?id=com.nerddevelopments.taxidriver.bestoftaxi.orderapp"
       }
      ],
      "ll": [
@@ -67746,6 +69466,20 @@
        "url": "https://play.google.com/store/apps/details?id=com.nerddevelopments.taxidriver.taxiplusz.orderapp",
        "src": "https://play.google.com/store/apps/details?id=com.nerddevelopments.taxidriver.taxiplusz.orderapp",
        "ic": "IVgrKtjDNg8GMBEhy7YW1EPOSa-YsFuLGXngNTPjOySv__p0uvk2_yZDEbJrHz4Ay8z1eZtaQxwre3YuyT2amw"
+      },
+      {
+       "name": "menetrend.app",
+       "cat": "transit",
+       "pkg": "hu.donmade.menetrend.budapest",
+       "note": "Fahrplan und Routen für Bus, Tram und Obus in Szeged",
+       "src": "https://www.szkt.hu/"
+      },
+      {
+       "name": "Tempó Taxi Szeged",
+       "cat": "taxi",
+       "pkg": "com.nerddevelopments.taxidriver.szegedtempotaxi.orderapp",
+       "note": "Taxi in Szeged per App bestellen",
+       "src": "https://www.tempotaxi.hu/"
       }
      ],
      "ll": [
@@ -67851,6 +69585,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Skanzen",
+       "cat": "tourism",
+       "pkg": "eu.appcorner.skanzen",
+       "note": "Offizielle App des Freilichtmuseums in Szentendre",
+       "src": "https://skanzen.hu/"
       }
      ],
      "ll": [
@@ -72142,6 +73883,81 @@
      "ic": "BY3_GniYzjNOy09YPXT5hM1gN9YqcU4tLcwJtilHLk5fNJFqruVLbxUlpT3nP7MH7YXiJ6evBBbdBhNASRZe2A"
     },
     {
+     "name": "BC Wildfire Service",
+     "cat": "safety",
+     "pkg": "ca.bc.gov.WildfireInformation",
+     "note": "Waldbrände und Feuerverbote in British Columbia",
+     "src": "https://www2.gov.bc.ca/gov/content/safety/wildfire-status"
+    },
+    {
+     "name": "AB Wildfire Status",
+     "cat": "safety",
+     "pkg": "com.ab.wildfire",
+     "note": "Waldbrände und Feuerverbote in Alberta",
+     "src": "https://www.alberta.ca/fire-bans"
+    },
+    {
+     "name": "Busbud",
+     "cat": "rail",
+     "pkg": "com.busbud.android",
+     "note": "Fernbustickets vieler Anbieter, Firma aus Montreal",
+     "src": "https://play.google.com/store/apps/details?id=com.busbud.android&hl=en&gl=CA",
+     "ios": 569615989,
+     "ic": "RIhiVzhBhhiG0HoQt3Rz9kExIVwBQBv3eSpX6KImnJuBTx0kdojCyF0zfbuR6pYQNM7Wwqdj-bHhePU2KCGIRQ",
+     "an": [
+      "TR"
+     ]
+    },
+    {
+     "name": "Harbour Air",
+     "cat": "flights",
+     "pkg": "com.harbourair.harbourair",
+     "note": "Wasserflugzeuge Vancouver, Victoria, Whistler",
+     "src": "https://play.google.com/store/apps/details?id=com.harbourair.harbourair&hl=en&gl=CA"
+    },
+    {
+     "name": "My Metro",
+     "cat": "shopping",
+     "pkg": "metro.mobile",
+     "note": "Supermarktkette in Québec und Ontario, Angebote",
+     "src": "https://www.metro.ca/en"
+    },
+    {
+     "name": "Save-On-Foods",
+     "cat": "shopping",
+     "pkg": "com.mywebgrocer.saveonfoodsshopping",
+     "note": "Supermarktkette im Westen Kanadas",
+     "src": "https://play.google.com/store/apps/details?id=com.mywebgrocer.saveonfoodsshopping&hl=en&gl=CA"
+    },
+    {
+     "name": "Safeway",
+     "cat": "shopping",
+     "pkg": "ca.safeway.app",
+     "note": "Safeway Supermärkte im Westen, Angebote",
+     "src": "https://play.google.com/store/apps/details?id=ca.safeway.app&hl=en&gl=CA"
+    },
+    {
+     "name": "Jean Coutu Santé",
+     "cat": "shopping",
+     "pkg": "com.jeancoutu.pjc",
+     "note": "Apothekenkette in Québec",
+     "src": "https://play.google.com/store/apps/details?id=com.jeancoutu.pjc&hl=en&gl=CA"
+    },
+    {
+     "name": "Circle K Canada",
+     "cat": "shopping",
+     "pkg": "com.couche_tard.ca.android",
+     "note": "Tankstellen und Läden, Couche-Tard in Québec",
+     "src": "https://play.google.com/store/apps/details?id=com.couche_tard.ca.android&hl=en&gl=CA"
+    },
+    {
+     "name": "511 Manitoba",
+     "cat": "maps",
+     "pkg": "ca.telenium.rcrs.manitoba.app",
+     "note": "Straßenzustand und Baustellen in Manitoba",
+     "src": "https://play.google.com/store/apps/details?id=ca.telenium.rcrs.manitoba.app&hl=en&gl=CA"
+    },
+    {
      "name": "àVélo",
      "cat": "micro",
      "pkg": "com.publicbikesystem.avelo",
@@ -72187,6 +74003,15 @@
        "src": "https://play.google.com/store/apps/details?id=com.skibig3.guide",
        "ios": 1451298005,
        "ic": "8NJYdLpzZ4aQDDicgMAtqgk_vtbjOU8LgfEb0E7qdaHbT-INwIllrLJVSE42fpGYtNrYMimL8j6l1KcY9BgnYfM"
+      },
+      {
+       "name": "Blinkay",
+       "cat": "parking",
+       "pkg": "com.integrapark.iparkmerel",
+       "note": "Parkgebühr im Zentrum von Banff per Kennzeichen",
+       "src": "https://banff.ca/1184/Visitor-Pay-Parking",
+       "ios": 958170386,
+       "ic": "041CI1z32CTjybzKNe50lyIWK8HjSlq1A0N3tg3tbtIOGDOGRBCAZUbuif2YsD3kdZw2Te2LQ168ESRCd3CxDLs"
       }
      ],
      "ll": [
@@ -72304,6 +74129,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.autocab.checkercabs.calgary",
        "ios": 6472682994,
        "ic": "mMeSejbo5MNmovHGwLjXLJKtS6E10aRUtpuRJhkyX7U5TGk_hVvuzCchPGz8qn9BrvbC0GkQjZdLNw4CTeDPhqY"
+      },
+      {
+       "name": "Associated Cabs Calgary",
+       "cat": "taxi",
+       "pkg": "com.associatedcab.passengerapp",
+       "note": "Großes Taxiunternehmen in Calgary",
+       "src": "https://play.google.com/store/apps/details?id=com.associatedcab.passengerapp&hl=en&gl=CA"
+      },
+      {
+       "name": "Calgary United Cabs",
+       "cat": "taxi",
+       "pkg": "com.limolabs.calgaryunitedcabs",
+       "note": "Taxi in Calgary bestellen und verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.limolabs.calgaryunitedcabs&hl=en&gl=CA"
       }
      ],
      "ll": [
@@ -72393,6 +74232,107 @@
        "src": "https://play.google.com/store/apps/details?id=edmonton.rider",
        "ios": 1557097941,
        "ic": "MUeAgRiqjLOanNzgNnhTWcAMuVLPRwGDJGSnNPQBAwZXhBF4iwffgfLrR6DsK9GxJpBQmCFvlD5HRwg8TJpK3A"
+      },
+      {
+       "name": "Co-op Taxi",
+       "cat": "taxi",
+       "pkg": "com.apcurium.MK.Alberta",
+       "note": "Taxi-Genossenschaft in Edmonton, Bestellung per App",
+       "src": "https://www.co-optaxi.com/"
+      },
+      {
+       "name": "Greater Edmonton Yellow Cab",
+       "cat": "taxi",
+       "pkg": "com.limolabs.edmonton",
+       "note": "Yellow Cab in Edmonton per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=com.limolabs.edmonton&hl=en&gl=CA"
+      },
+      {
+       "name": "HotSpot",
+       "cat": "parking",
+       "pkg": "com.hotspot.hotspotmobile",
+       "note": "Offizielle App für das EPark-System der Stadt",
+       "src": "https://www.edmonton.ca/transportation/driving_carpooling/using-epark",
+       "ios": 723185236,
+       "ic": "4G2Wn3ZOPlI7rjjF6P30FJLoBaDct0L_dkWJqhiYkoLtH40GIDgwJYWe3VPNK8I4pf56kvUn0LpIKVUbe8i5",
+       "pn": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ],
+       "an": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ]
       }
      ],
      "ll": [
@@ -72414,6 +74354,13 @@
        "src": "https://www.bento.travel/canada",
        "ios": 6467422156,
        "ic": "GXEBCtQPNpejTvVEKcMWpThNRLH-KiovdJl-8g72A1gmBPCwFXGBty-Khfd7swem63Q8ib2lRy27mbPd1GISmg"
+      },
+      {
+       "name": "Casino Taxi",
+       "cat": "taxi",
+       "pkg": "com.apcurium.MK.CasinoTaxi",
+       "note": "Größte Taxizentrale in Halifax",
+       "src": "https://www.casinotaxi.ca/"
       }
      ],
      "ll": [
@@ -72540,11 +74487,115 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Umo",
+       "cat": "transit",
+       "pkg": "com.cubic.ctp.app",
+       "note": "Bustickets von BC Transit per App",
+       "src": "https://www.bctransit.com/umo",
+       "ios": 1540611257,
+       "ic": "fi75cR5ClfaSNveDGMoctBXbbC9IKhaa1aHJhTR-Vy7DLpvUlsaMGZRQgNsRIVk06ldAEFbMPb4jhT8A92XYYg",
+       "pn": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ],
+       "an": [
+        "AL",
+        "AT",
+        "AU",
+        "BE",
+        "BG",
+        "BR",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ]
       }
      ],
      "ll": [
       49.8831,
       -119.4857
+     ]
+    },
+    {
+     "name": "Mont-Tremblant",
+     "match": [
+      "Mont-Tremblant"
+     ],
+     "apps": [
+      {
+       "name": "Ikon Pass",
+       "cat": "tourism",
+       "pkg": "com.alterramtnco.ikonpass",
+       "note": "Pistenplan und Infos für Tremblant, ersetzt die Ortsapp",
+       "src": "https://blogue.tremblant.ca/tremblant-mobile-app",
+       "ios": 1482191120,
+       "ic": "hISm_gGDJfIPYaCPOUpTBg2M4f1mRllOS3l2weT6A-Zes-2EIMRsyDAZ2703VM3icpkTZd0uOIOOSGGxU_40FXY"
+      }
      ]
     },
     {
@@ -73008,6 +75059,13 @@
        "src": "https://www.taxicoop-quebec.com",
        "ios": 712357896,
        "ic": "mhVRx6srFBjRN-irXjIDC-UN_K3pErfuTbeBhX29GLpWWqS088dzqM8X2xb39D72LKYQeqowLS4k6k4rL4EC"
+      },
+      {
+       "name": "Copilote+",
+       "cat": "parking",
+       "pkg": "com.copilote",
+       "note": "Offizielle App der Stadt zum Parken per Kennzeichen",
+       "src": "https://www.ville.quebec.qc.ca/citoyens/mobilite/stationnement/copilote-plus/index.aspx"
       }
      ],
      "kunde": [
@@ -73131,6 +75189,29 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Taxi.club Co-op/Crown/Royal",
+       "cat": "taxi",
+       "pkg": "com.apcurium.mk.TorontoCoOp2",
+       "note": "Co-op Cabs Toronto, Taxi per App",
+       "src": "https://www.co-opcabs.com/"
+      },
+      {
+       "name": "SafeTTC",
+       "cat": "safety",
+       "pkg": "com.elerts.ttc",
+       "note": "Vorfälle in U-Bahn und Bus der TTC melden",
+       "src": "https://www.ttc.ca/"
+      },
+      {
+       "name": "My CityPASS",
+       "cat": "tourism",
+       "pkg": "com.citypass.my",
+       "note": "Toronto CityPASS mit CN Tower und Museen",
+       "src": "https://www.citypass.com/toronto",
+       "ios": 1612279736,
+       "ic": "4RKaiIeUwZcUDsejm5yykcAuPkXMXkQV0jq7ypJoEFaeWmjISF15r9Vd0HMEPIqdDO06JFv5E7GAQ0yUNB44pJ8"
       }
      ],
      "ll": [
@@ -73418,6 +75499,20 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Black Top Cabs",
+       "cat": "taxi",
+       "pkg": "com.blacktop.vancouver",
+       "note": "Black Top und Checker Cabs in Vancouver",
+       "src": "https://www.btccabs.ca/"
+      },
+      {
+       "name": "Cypress Mountain",
+       "cat": "tourism",
+       "pkg": "com.boyneresorts.cypressmtn",
+       "note": "Skigebiet am Stadtrand, Pisten und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.boyneresorts.cypressmtn&hl=en&gl=CA"
       }
      ],
      "ll": [
@@ -73643,6 +75738,20 @@
        "src": "https://www.victoria.ca",
        "ios": 935294046,
        "ic": "KFaZr_4wyLdJMZLc-zKK9MnnXKnGHafb_hvha5gsiErDIbiKNgNhprGXF-hQtwB9pJJTw20n8FwyWZKQLuQo"
+      },
+      {
+       "name": "Bluebird Cabs",
+       "cat": "taxi",
+       "pkg": "com.bluebirdcab.passengerapp",
+       "note": "Taxi in Victoria und Umgebung",
+       "src": "https://www.bluebirdcabs.com/"
+      },
+      {
+       "name": "Victoria Taxi",
+       "cat": "taxi",
+       "pkg": "com.victoriataxi.passengerapp",
+       "note": "Taxizentrale in Victoria",
+       "src": "https://www.victoriataxi.com/"
       }
      ],
      "ll": [
@@ -73917,6 +76026,50 @@
        "src": "https://play.google.com/store/apps/details?id=com.winnipegtransit.busguide",
        "ios": 1546897937,
        "ic": "IhEvtL5tDvW4_QJG21sJh3Hn7F0QFUeaQHu0sxxm0LG83HGAqgZ-brbKcpwtb-Fh5_zyHLBpxY7kmWrUPIL9"
+      },
+      {
+       "name": "Unicity Taxi",
+       "cat": "taxi",
+       "pkg": "com.mtdata.UnicityWinnipeg",
+       "note": "Taxi in Winnipeg per App bestellen",
+       "src": "https://www.unicitytaxi.mb.ca/"
+      },
+      {
+       "name": "PayByPhone",
+       "cat": "parking",
+       "pkg": "com.paybyphone",
+       "note": "Städtische Parkplätze per App bezahlen",
+       "src": "https://www.winnipeg.ca/parking",
+       "ios": 448474183,
+       "ic": "3oCKnsiljMhX4KO-ZDxqCZOB9oLD_iqj7sTNlkzQXdDA5B2dU-mJjHUriudHax_WrlPXrKBe0rVQdm4NbHwj6w",
+       "an": [
+        "AL",
+        "BG",
+        "BR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "GR",
+        "HR",
+        "HU",
+        "IS",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "TR",
+        "UA"
+       ]
       }
      ],
      "ll": [
@@ -83573,15 +85726,6 @@
      ]
     },
     {
-     "name": "Bookme",
-     "cat": "tourism",
-     "pkg": "air.com.wBOOKMEDISCOUNTS7734925",
-     "note": "Aktivitäten und Attraktionen mit Rabatt buchen",
-     "src": "https://www.bento.travel/new-zealand",
-     "ios": 1435862603,
-     "ic": "bbqv9UoTSV13ojkTd6a58STo35HRLtUnZTv-F_uNuMTGSkJlZ7IpPV9PTpXYEOyF3636zCYkseiQ7-tlitmOTQ"
-    },
-    {
      "name": "DOC Booking Service",
      "cat": "tourism",
      "note": "Offizielle Buchung für DOC-Hütten und Campingplätze",
@@ -84209,6 +86353,72 @@
      ]
     },
     {
+     "name": "Bookme.co.nz",
+     "cat": "tourism",
+     "note": "Aktivitäten mit Rabatt buchen, nur noch als Webseite",
+     "url": "https://www.bookme.co.nz/",
+     "nostore": true,
+     "src": "https://www.bookme.co.nz/"
+    },
+    {
+     "name": "Great Journeys New Zealand",
+     "cat": "rail",
+     "pkg": "com.passengera.gjnz.infotainment",
+     "note": "Bordprogramm für TranzAlpine und Co, vorab laden",
+     "src": "https://www.greatjourneysnz.com/infotainment-app/"
+    },
+    {
+     "name": "Corporate Cabs",
+     "cat": "taxi",
+     "pkg": "nz.co.corporatecabs.app",
+     "note": "Taxi in Auckland, Wellington, Christchurch, Queenstown",
+     "src": "https://www.corporatecabs.co.nz/"
+    },
+    {
+     "name": "GO Rentals",
+     "cat": "carshare",
+     "pkg": "com.gorentals.mobile",
+     "note": "Mietwagen buchen und Flughafenshuttle rufen",
+     "src": "https://www.gorentals.co.nz/app/"
+    },
+    {
+     "name": "thl Roadtrip",
+     "cat": "carshare",
+     "pkg": "nz.co.britz",
+     "note": "Begleiter für Maui, Britz und Mighty Wohnmobile",
+     "src": "https://www.maui-rentals.com/travel-info/travel-app"
+    },
+    {
+     "name": "NZ Police",
+     "cat": "safety",
+     "pkg": "nz.govt.police.android.nzpolice",
+     "note": "Polizeimeldungen, Warnungen und Vorfälle melden",
+     "src": "https://play.google.com/store/apps/details?id=nz.govt.police.android.nzpolice"
+    },
+    {
+     "name": "Grabaseat",
+     "cat": "flights",
+     "pkg": "com.airnewzealand.android.grabaseat",
+     "note": "Günstige Inlandsflüge von Air NZ mit Preisalarm",
+     "src": "https://play.google.com/store/apps/details?id=com.airnewzealand.android.grabaseat"
+    },
+    {
+     "name": "NZMCA",
+     "cat": "hotels",
+     "pkg": "nz.org.nzmca.app",
+     "note": "Stellplätze des Wohnmobilclubs für Mitglieder",
+     "use": "limited",
+     "req": "NZMCA-Mitgliedschaft nötig",
+     "src": "https://play.google.com/store/apps/details?id=nz.org.nzmca.app"
+    },
+    {
+     "name": "ChargeNet",
+     "cat": "shopping",
+     "pkg": "nz.net.charge.app",
+     "note": "Größtes Ladenetz für E-Autos, Säulen live sehen",
+     "src": "https://charge.net.nz/"
+    },
+    {
      "name": "JOLT",
      "cat": "micro",
      "pkg": "co.nz.joltscooters.rider",
@@ -84230,8 +86440,8 @@
        "name": "Bolt",
        "cat": "taxi",
        "pkg": "ee.mtakso.client",
-       "note": "Fahrdienst nur in Auckland, Abholzeit prüfen",
-       "src": "https://www.bento.travel/new-zealand",
+       "note": "Fahrdienst in Auckland, Abholzeit prüfen",
+       "src": "https://bolt.eu/en-nz/cities/",
        "ios": 675033630,
        "ic": "iiEjUHqz2W3uHQ0wFchSGFYNMwBMazonXpq9e2j_P81Tbq32iJqsy1VzMmUhzfjnOrO4oTQLbD3ki7zXIOIihlM"
       },
@@ -84485,6 +86695,21 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "MetroGo",
+       "cat": "transit",
+       "note": "Offizieller Web-Planer von Metro mit Echtzeit",
+       "url": "https://go.metroinfo.co.nz/",
+       "nostore": true,
+       "src": "https://www.metroinfo.co.nz/travel-information/real-time-bus-information-apps/"
+      },
+      {
+       "name": "What's On Christchurch",
+       "cat": "tourism",
+       "pkg": "nz.govt.ccc.chchevents",
+       "note": "Veranstaltungskalender der Stadt, auch Gratis-Events",
+       "src": "https://play.google.com/store/apps/details?id=nz.govt.ccc.chchevents"
       }
      ],
      "ll": [
@@ -84559,6 +86784,32 @@
      }
     },
     {
+     "name": "Dunedin",
+     "match": [
+      "Dunedin"
+     ],
+     "apps": [
+      {
+       "name": "Transit App",
+       "cat": "transit",
+       "pkg": "com.thetransitapp.droid",
+       "note": "Von Orbus empfohlen, Busse live verfolgen",
+       "src": "https://www.orc.govt.nz/orbus/travel-with-us/using-the-bus/transit-app",
+       "ios": 589549928,
+       "ic": "IWM9FT5AqJhDWh9NQu33DEW1Bb584JfeBfKWHXdsDiyug0_qbDjAo5wj1eVScunxHf_J1LBmz3vup8XYuo6ibA"
+      },
+      {
+       "name": "PayMyPark",
+       "cat": "parking",
+       "pkg": "nz.co.adriley.paymypark",
+       "note": "Parkgebühren der Stadt Dunedin per App zahlen",
+       "src": "https://www.odt.co.nz/news/dunedin/dunedin-parking-app-glitch-fixed",
+       "ios": 1039736488,
+       "ic": "5EvAf93tdLmXpvkYQgv5D_eoi_5XH7c_RRBQZZp9ZsGCr3pLzajtOvbvFL-LA-IZ04ZI5Nk4N8spPU4W38lEpg"
+      }
+     ]
+    },
+    {
      "name": "Milford Sound",
      "match": [
       "Milford Sound"
@@ -84573,6 +86824,13 @@
        "src": "https://www.realnz.com",
        "ios": 6471072990,
        "ic": "DK-0KgYRirf7n0_IJV5VUCeLHVW-zF5sk5tN0Y8hegPZiGmYAPy7kYfCrz00wmMV6JLf7Rf4ridoopJghH4UkA"
+      },
+      {
+       "name": "Southern Discoveries",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app7536",
+       "note": "Mehrsprachiger Reiseführer Queenstown bis Milford",
+       "src": "https://www.southerndiscoveries.co.nz/"
       }
      ],
      "ll": [
@@ -84603,6 +86861,22 @@
        "src": "https://qldc.govt.nz/services/transport-and-parking/parking/paymypark-smartphone-app",
        "ios": 1039736488,
        "ic": "5EvAf93tdLmXpvkYQgv5D_eoi_5XH7c_RRBQZZp9ZsGCr3pLzajtOvbvFL-LA-IZ04ZI5Nk4N8spPU4W38lEpg"
+      },
+      {
+       "name": "Green Cabs",
+       "cat": "taxi",
+       "pkg": "com.greencabs.passengerapp",
+       "note": "Lokales Taxi in Queenstown per App buchen",
+       "src": "https://greencabs.co.nz/"
+      },
+      {
+       "name": "Bolt",
+       "cat": "taxi",
+       "pkg": "ee.mtakso.client",
+       "note": "Fahrdienst auch in Queenstown, Preis vergleichen",
+       "src": "https://bolt.eu/en-nz/cities/queenstown/",
+       "ios": 675033630,
+       "ic": "iiEjUHqz2W3uHQ0wFchSGFYNMwBMazonXpq9e2j_P81Tbq32iJqsy1VzMmUhzfjnOrO4oTQLbD3ki7zXIOIihlM"
       }
      ],
      "ll": [
@@ -84770,6 +87044,14 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Baybus",
+       "cat": "transit",
+       "note": "Web-App mit Fahrplan und Echtzeit, keine Store-App",
+       "url": "https://www.baybus.co.nz/",
+       "nostore": true,
+       "src": "https://www.baybus.co.nz/help-and-contact/features-of-this-website"
       }
      ],
      "ll": [
@@ -84842,6 +87124,31 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Tauranga",
+     "match": [
+      "Tauranga"
+     ],
+     "apps": [
+      {
+       "name": "Baybus",
+       "cat": "transit",
+       "note": "Web-App mit Fahrplan und Echtzeit, keine Store-App",
+       "url": "https://www.baybus.co.nz/",
+       "nostore": true,
+       "src": "https://www.baybus.co.nz/help-and-contact/features-of-this-website"
+      },
+      {
+       "name": "PayMyPark",
+       "cat": "parking",
+       "pkg": "nz.co.adriley.paymypark",
+       "note": "Parken in der Innenstadt und in Parkhäusern",
+       "src": "https://www.tauranga.govt.nz/transport/parking/where-to-park-in-the-city",
+       "ios": 1039736488,
+       "ic": "5EvAf93tdLmXpvkYQgv5D_eoi_5XH7c_RRBQZZp9ZsGCr3pLzajtOvbvFL-LA-IZ04ZI5Nk4N8spPU4W38lEpg"
+      }
+     ]
     },
     {
      "name": "Wanaka",
@@ -114081,11 +116388,13 @@
     {
      "name": "VNPAY",
      "cat": "payment",
-     "note": "QR-Zahlungen, Anmeldung mit Reisepass und Visa-Karte",
-     "src": "https://danangfantasticity.com/discovery/how-to-use-the-vnpay-app-for-international-visitors",
+     "note": "QR-Zahlungen, Anmeldung für Touristen schwierig",
+     "src": "https://www.vietnamtourism.com/en/how-to-pay-with-a-qr-code-in-vietnam-vietqr-the-apps",
      "pkg": "vnpay.smartacccount",
      "ic": "AtYsTFSOHpfVcP_N68foG7QWhwC0y9ZYMWUe9hMtF5YCBiTM3AlEMNmAWoqMr2Kd0W97g18L0CeFwgaXP1DRZA",
-     "ios": 1470378562
+     "ios": 1470378562,
+     "use": "limited",
+     "req": "Für Ausländer oft nicht nutzbar, meist vietnamesisches Konto nötig"
     },
     {
      "name": "MoMo",
@@ -114472,6 +116781,64 @@
      "src": "https://play.google.com/store/apps/details?id=com.bachhoaxanh",
      "ios": 1207511445,
      "ic": "KJpUVnzunDn6xaNlrby_HlI4AH3xOR7GF-2Ta2prADTgkqDa8LSyp6HUEl0T97zEq6ZQcLmRKJECUWAKnqfy8Ps"
+    },
+    {
+     "name": "G7 Taxi",
+     "cat": "taxi",
+     "pkg": "com.binhanh.g7taxi",
+     "note": "Taxi bestellen bei G7, vor allem in Hanoi",
+     "src": "https://g7taxi.vn/app-dat-xe-taxi-g7/"
+    },
+    {
+     "name": "VinWonders",
+     "cat": "tourism",
+     "pkg": "com.vinwonders.app",
+     "note": "Tickets und Karten für die VinWonders Freizeitparks",
+     "src": "https://vinwonders.com/en/"
+    },
+    {
+     "name": "Sun Paradise Land",
+     "cat": "tourism",
+     "pkg": "sun.paradise.land",
+     "note": "Parks der Sun Group wie Ba Na Hills, Karte und Shows",
+     "src": "https://www.sunparadiseland.com/"
+    },
+    {
+     "name": "Thời tiết Việt Nam KTTV",
+     "cat": "safety",
+     "pkg": "com.vuongmphuong.thoitietvn",
+     "note": "Amtliche Wetterdaten, Vorhersagen und Unwetterwarnungen",
+     "src": "https://play.google.com/store/apps/details?id=com.vuongmphuong.thoitietvn"
+    },
+    {
+     "name": "Agoda",
+     "cat": "hotels",
+     "pkg": "com.agoda.mobile.consumer",
+     "note": "In Vietnam sehr verbreitete Hotelbuchung",
+     "src": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer",
+     "ios": 440676901,
+     "ic": "OnX2KsVpNq1vK-18zV86P8eBxep0IlwvC1SaafZtYcrAb7TbP6F2W87AKzqOAZQku9oBslCxfD8UEVC0abhqrQ"
+    },
+    {
+     "name": "Co.op Online",
+     "cat": "shopping",
+     "pkg": "vn.android.consumer.sgc",
+     "note": "Online Supermarkt von Co.opmart und Co.opXtra",
+     "src": "https://play.google.com/store/apps/details?id=vn.android.consumer.sgc"
+    },
+    {
+     "name": "Long Châu",
+     "cat": "shopping",
+     "pkg": "vn.frt.longchau.app",
+     "note": "Große Apothekenkette, Produkte und Filialen",
+     "src": "https://play.google.com/store/apps/details?id=vn.frt.longchau.app"
+    },
+    {
+     "name": "7-Eleven Viet Nam",
+     "cat": "shopping",
+     "pkg": "vn.sevensystem.rewards",
+     "note": "Punkte, Angebote und Lieferung von 7-Eleven",
+     "src": "https://play.google.com/store/apps/details?id=vn.sevensystem.rewards"
     }
    ],
    "cities": [
@@ -114501,6 +116868,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.smartdngapp",
        "ic": "e4Z-ufwpBZcd2rEytpsyCCYm6CGsgGcoXkHE2flPGYhohuloI2lXo5CwFmyvEHYMIP80mZBILGmEEU2heQyE",
        "ios": 1533910512
+      },
+      {
+       "name": "Taxi Tiên Sa",
+       "cat": "taxi",
+       "pkg": "com.tsdanang.customer",
+       "note": "Örtliche Taxifirma, Preis vorab in der App",
+       "src": "https://play.google.com/store/apps/details?id=com.tsdanang.customer"
       }
      ],
      "kunde": [
@@ -114633,6 +117007,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Tìm Buýt",
+       "cat": "transit",
+       "pkg": "com.binhanh.bushanoi",
+       "note": "Busrouten und Ankunftszeiten des Betreibers Transerco",
+       "src": "https://play.google.com/store/apps/details?id=com.binhanh.bushanoi"
       }
      ],
      "ll": [
@@ -114734,7 +117115,8 @@
        "use": "limited",
        "req": "Nutzung durch Ausländer unklar, Bankkarte an der Sperre als Alternative",
        "src": "https://e.vnexpress.net/news/news/traffic/no-more-paper-tickets-at-4-ho-chi-minh-city-metro-stations-as-cashless-push-begins-4939300.html",
-       "ios": 6449395180
+       "ios": 6449395180,
+       "pkg": "com.fts.metro"
       },
       {
        "name": "MyParking",
@@ -114754,6 +117136,20 @@
        "note": "Busse Ho Chi Minh Stadt, Echtzeit",
        "src": "https://play.google.com/store/apps/details?id=com.fts.mybus",
        "ic": "06dZqwgwFLAo7RAKwk8bD0zPmSCKl_mShDZ_1kLPNQz0xAnAIOT0kYu-XZLc8B1kXGuYvvoX8LGNeT5_QUv0xw"
+      },
+      {
+       "name": "MultiGo",
+       "cat": "transit",
+       "pkg": "vn.golabs.multigo",
+       "note": "Offizielle ÖPNV App: Bus, Metro, Wasserbus, Routen",
+       "src": "https://nhandan.vn/multigo-ung-dung-giao-thong-cong-cong-da-phuong-thuc-cua-thanh-pho-ho-chi-minh-post970195.html"
+      },
+      {
+       "name": "Saigon Waterbus",
+       "cat": "rail",
+       "pkg": "com.vexere.saigonwaterbus",
+       "note": "Fahrplan und Tickets für den Wasserbus auf dem Saigon",
+       "src": "https://play.google.com/store/apps/details?id=com.vexere.saigonwaterbus"
       }
      ],
      "ll": [
@@ -114826,6 +117222,21 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Hoi An",
+     "match": [
+      "Hoi An"
+     ],
+     "apps": [
+      {
+       "name": "HoianGo",
+       "cat": "taxi",
+       "pkg": "com.hoiango.app",
+       "note": "Elektro Shuttles in der Altstadt buchen, feste Preise",
+       "src": "https://play.google.com/store/apps/details?id=com.hoiango.app"
+      }
+     ]
     },
     {
      "name": "Hue",
@@ -114912,6 +117323,37 @@
       ],
       "q": "nasa"
      }
+    },
+    {
+     "name": "Nha Trang",
+     "match": [
+      "Nha Trang"
+     ],
+     "apps": [
+      {
+       "name": "Du lịch số Khánh Hòa",
+       "cat": "tourism",
+       "note": "Offizielles Reiseportal der Provinz, nur im Browser",
+       "url": "https://dulichso.khanhhoa.gov.vn/",
+       "nostore": true,
+       "src": "https://ovietnam.vietnamnews.vn/khanh-hoa-launches-digital-tourism-platform-to-boost-smart-travel-post408980.html"
+      }
+     ]
+    },
+    {
+     "name": "Ninh Binh",
+     "match": [
+      "Ninh Binh"
+     ],
+     "apps": [
+      {
+       "name": "NinhBinhTourismInfo",
+       "cat": "tourism",
+       "pkg": "com.bkholding.tourism",
+       "note": "Infos zu Ausflugszielen, Hotels und Lokalen der Provinz",
+       "src": "https://play.google.com/store/apps/details?id=com.bkholding.tourism"
+      }
+     ]
     },
     {
      "name": "Phu Quoc",
@@ -167672,6 +170114,13 @@
        "src": "https://brasovtourism.app/",
        "ic": "oC1ZM5QoN-WHJdMeutczBcY8vAE5E6e_mVB1OaHGwMdSOnibJWjyQAghYLP5tiI3_BNh11aAufFMc6Qf7RCaQm4",
        "ios": 1413118262
+      },
+      {
+       "name": "Online TAXI BRAȘOV",
+       "cat": "taxi",
+       "pkg": "ro.ette.TaxiOnlineBrasov",
+       "note": "Taxi in Brașov per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=ro.ette.TaxiOnlineBrasov"
       }
      ],
      "kunde": [
@@ -167941,6 +170390,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.cluj.taxi",
        "ic": "jVMkTbZ34zjwjLJfo3TX3em98DD76QKMl4s4ub_Ja9DWK7xEIv0zCQFtRtIfzoQLbwP5kXfFvODsv4bRsFxBiw",
        "ios": 1585849176
+      },
+      {
+       "name": "Cluj Tourism App",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.clujtourism",
+       "note": "Tourismus App des Kreises Cluj mit Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=net.eventya.android.clujtourism"
       }
      ],
      "ll": [
@@ -168149,6 +170605,20 @@
        "src": "https://www.sctpiasi.ro/",
        "ic": "phGuYWoDumk4NHUGpaz4-qh3UEEj6wBDEstTgQ8AB0gAH4Q-fC_q5Y202UEH727jv_wgdXKYPQXEPw3aypJTQQ",
        "ios": 6503608327
+      },
+      {
+       "name": "TAXI IAȘI ONLINE",
+       "cat": "taxi",
+       "pkg": "ro.ette.TaxiIasiOnline",
+       "note": "Taxi in Iași per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=ro.ette.TaxiIasiOnline&hl=en&gl=RO"
+      },
+      {
+       "name": "Iasi Official App",
+       "cat": "tourism",
+       "pkg": "com.schubertundfranzke.cityapp.iasi",
+       "note": "Stadtführer mit Sehenswürdigkeiten und Events",
+       "src": "https://play.google.com/store/apps/details?id=com.schubertundfranzke.cityapp.iasi&hl=en&gl=RO"
       }
      ],
      "kunde": [
@@ -168246,6 +170716,34 @@
        "url": "https://play.google.com/store/apps/details?id=snt.eticketing.mobileapp",
        "src": "https://play.google.com/store/apps/details?id=snt.eticketing.mobileapp",
        "ic": "UaUTuV0IPq74sC5v0-5zG3sQC-yjTfLyfncn3GOfZKZgtoRFJuYKfhzbNuCS_whdsKee_DHB4VeQ26vRSbjw"
+      },
+      {
+       "name": "Parcare Sibiu",
+       "cat": "parking",
+       "pkg": "com.indsoft.carparking",
+       "note": "Städtische App zum Bezahlen des Parkens in Sibiu",
+       "src": "https://play.google.com/store/apps/details?id=com.indsoft.carparking"
+      },
+      {
+       "name": "PBSC",
+       "cat": "micro",
+       "pkg": "pbsc.bikes",
+       "note": "App für das Leihradsystem der Stadt Sibiu",
+       "src": "https://www.sibiu.ro"
+      },
+      {
+       "name": "Taxi 942 Sibiu",
+       "cat": "taxi",
+       "pkg": "ro.sm.taxi942sibiu",
+       "note": "Taxizentrale 942 in Sibiu",
+       "src": "https://play.google.com/store/apps/details?id=ro.sm.taxi942sibiu"
+      },
+      {
+       "name": "TAXI 924 Sibiu",
+       "cat": "taxi",
+       "pkg": "ro.ette.taxi924.client",
+       "note": "Taxizentrale 924 in Sibiu per App",
+       "src": "https://play.google.com/store/apps/details?id=ro.ette.taxi924.client"
       }
      ],
      "ll": [
@@ -168427,6 +170925,27 @@
        "pkg": "eu.innovaapps.tpark.ro",
        "ic": "mUQ1WGCN8N0JDGwUe8UiVPKn1I0MoozZr9fQSXZc9fwxPLgxu3KtwwK5yOLrETWRV3wjdv-Ndk345f_ApI-M8w",
        "ios": 852625352
+      },
+      {
+       "name": "InfoTrafic TPT",
+       "cat": "transit",
+       "pkg": "com.infotrafic.tpt",
+       "note": "Busse und Trams der STPT live auf der Karte",
+       "src": "https://www.stpt.ro"
+      },
+      {
+       "name": "Timișoara CityApp",
+       "cat": "tourism",
+       "pkg": "ro.primariatm.cityapp",
+       "note": "Offizielle Stadt-App: ÖPNV live, Parken, Events",
+       "src": "https://play.google.com/store/apps/details?id=ro.primariatm.cityapp&hl=en&gl=RO"
+      },
+      {
+       "name": "TUDO Taxi",
+       "cat": "taxi",
+       "pkg": "com.qualteh.mobtaxi.android.client",
+       "note": "Große Taxi-Zentrale, Bestellung per App",
+       "src": "https://play.google.com/store/apps/details?id=com.qualteh.mobtaxi.android.client&hl=en&gl=RO"
       }
      ],
      "ll": [
@@ -168520,6 +171039,27 @@
        "src": "https://www.modeshift.com/",
        "ic": "_eAI8EnYXXTtUQUL4q3MC8fJ2j9kVTDy1YPbVDqXikKaJt30AuH-_szdZ9mLF2CJLuHOPYcV4BYNa6s9Zg9Yvw",
        "ios": 1550959298
+      },
+      {
+       "name": "Tulcea Parking",
+       "cat": "parking",
+       "pkg": "com.fidasolutions.tulceaparking",
+       "note": "Parkgebühren der Stadt Tulcea per App zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.fidasolutions.tulceaparking&hl=en&gl=RO"
+      },
+      {
+       "name": "Taxi As Tulcea",
+       "cat": "taxi",
+       "pkg": "ro.indexdispatch.taxias",
+       "note": "Taxis der Zentralen As und Alfa in Tulcea",
+       "src": "https://play.google.com/store/apps/details?id=ro.indexdispatch.taxias&hl=en&gl=RO"
+      },
+      {
+       "name": "Tu și Tulcea",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.tusitulcea",
+       "note": "Stadtführer Tulcea und Donaudelta",
+       "src": "https://play.google.com/store/apps/details?id=net.eventya.android.tusitulcea&hl=en&gl=RO"
       }
      ],
      "kunde": [
@@ -169555,6 +172095,13 @@
        "pkg": "com.poligram.mmobilnost",
        "ic": "mdvFC6iqKhWYGmnpfLze4_l7SPIoxEnub7hxK7700hH_JENdKza1qXMQTgOFOG0Ss8kOYJvF-DeZ1Jz7UOIK",
        "ios": 1672017577
+      },
+      {
+       "name": "Taxi Plus Maribor",
+       "cat": "taxi",
+       "pkg": "com.netinformatika.plusmaribor",
+       "note": "Taxi in Maribor bestellen, Wagen auf der Karte verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.netinformatika.plusmaribor"
       }
      ],
      "ll": [
@@ -170456,6 +173003,13 @@
        "url": "https://experience.arcgis.com/experience/6f94be622bcc4fa4bb1b53c14ae37518",
        "nostore": true,
        "src": "https://www.tanap.sk/"
+      },
+      {
+       "name": "Zaži Tatry",
+       "cat": "tourism",
+       "pkg": "sk.nevadza.vysoketatry",
+       "note": "Regionsführer Hohe Tatra mit Bergbahnen und Tipps",
+       "src": "https://www.strbskepleso.sk/mobile-apps"
       }
      ],
      "ll": [
@@ -170630,6 +173184,20 @@
        "src": "https://play.google.com/store/apps/details?id=eu.telmax.mhdnitra.app",
        "ic": "FdXFxnUvchC-6ocLS0L2iFyHS-nqPJj0_1J_PdFYGW50vyjkL0hb8mMvs7-VpDs_R4zJc7ZLJw2MRZ1OReQFxQ",
        "ios": 1598792161
+      },
+      {
+       "name": "O Nitre",
+       "cat": "tourism",
+       "pkg": "com.eworks.onitre",
+       "note": "Infos für Besucher von Nitra mit Veranstaltungen und Tipps",
+       "src": "https://www.nitra.eu/"
+      },
+      {
+       "name": "VIA Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxximo.client.via",
+       "note": "Taxi in Nitra per App bestellen und verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxximo.client.via"
       }
      ],
      "kunde": [
@@ -170717,6 +173285,20 @@
        "src": "https://play.google.com/store/apps/details?id=eu.telmax.bustrencin.app",
        "ic": "MABcOMusj7TsPqMw5DmspgU-T9j74wGNLk461uJf5-qg-Ss4ifOR5J2VpgcG6G379_OfxtBoZTItae0J-r8vfg",
        "ios": 1641107642
+      },
+      {
+       "name": "Taxi Laugo Trenčín",
+       "cat": "taxi",
+       "pkg": "cz.esol.LaugoTaxi2",
+       "note": "Taxi in Trenčín online bestellen und verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=cz.esol.LaugoTaxi2"
+      },
+      {
+       "name": "Tony Taxi Trenčín",
+       "cat": "taxi",
+       "pkg": "com.taxximo.client.tony",
+       "note": "Taxi in Trenčín rund um die Uhr, Preis vorab",
+       "src": "https://play.google.com/store/apps/details?id=com.taxximo.client.tony"
       }
      ],
      "kunde": [
@@ -170804,6 +173386,13 @@
        "pkg": "sk.idzk",
        "ic": "Z-00pUJSdDxD9TFIjzgO0UjBn8bRmLJkTIWKT7ZbCvu53mm2fJR358Al5B4H3dj_4zwqcX-KYWlGZ65YqJMARA",
        "ios": 6740556748
+      },
+      {
+       "name": "Smart Žilina",
+       "cat": "transit",
+       "pkg": "sk.zilina.smart.twa",
+       "note": "Verkehrslage und Stadtbusse in Žilina live",
+       "src": "https://www.dpmz.sk/139/aplikacia-smart-zilina/"
       },
       {
        "name": "BikeKIA",
@@ -176856,6 +179445,13 @@
      "src": "https://www.air.bg",
      "ic": "vFl2TRvTnid8rYTkI5MIlX-2RZJ6gSMsYSeQYNYpCDAYy2PIQiw7_XFFUSBmPTtSXjdLm5FXwMnobQMwK8wu",
      "ios": 1439907151
+    },
+    {
+     "name": "iSKI Bulgaria",
+     "cat": "tourism",
+     "pkg": "com.intermaps.iskibulgaria",
+     "note": "Lifte, Pisten und Schnee in Bansko und Borovets",
+     "src": "https://play.google.com/store/apps/details?id=com.intermaps.iskibulgaria&hl=en&gl=BG"
     }
    ],
    "cities": [
@@ -177049,6 +179645,41 @@
        "src": "https://www.bento.travel/bulgaria/intercity-transport",
        "ic": "eIpIO0-eoDvf3Z4AnmFevovEkMr_v8ivR-v4v1HyO5Fxs7Z2OKdMZ6VGMDr3-mDmjWCTYi_bnUKmsO4ag18EwoY",
        "ios": 1527094752
+      },
+      {
+       "name": "Burgas Bikes",
+       "cat": "micro",
+       "pkg": "bg.burgas.bikes",
+       "note": "Städtisches Leihradsystem von Burgas",
+       "src": "https://play.google.com/store/apps/details?id=bg.burgas.bikes&hl=en&gl=BG"
+      },
+      {
+       "name": "Smart Burgas",
+       "cat": "parking",
+       "pkg": "bg.burgas.smart_burgas",
+       "note": "Städtische App: Parkzonen, freie Plätze, Verkehr",
+       "src": "https://smartburgas.eu/"
+      },
+      {
+       "name": "MPark",
+       "cat": "parking",
+       "pkg": "bg.mpark.app",
+       "note": "Blaue und grüne Zone in Burgas per App zahlen",
+       "src": "https://www.transportburgas.bg/en/parking-by-sms-charge"
+      },
+      {
+       "name": "PayPark",
+       "cat": "parking",
+       "pkg": "bg.teracomm.paypark",
+       "note": "Parkzonen in Burgas und anderen Städten zahlen",
+       "src": "https://www.transportburgas.bg/en/parking-by-sms-charge"
+      },
+      {
+       "name": "Green Taxi Burgas",
+       "cat": "taxi",
+       "pkg": "xyz.drmzn.greentaxi.passenger",
+       "note": "Taxi in Burgas und Umgebung bestellen",
+       "src": "https://play.google.com/store/apps/details?id=xyz.drmzn.greentaxi.passenger&hl=en&gl=BG"
       }
      ],
      "ll": [
@@ -177146,6 +179777,13 @@
        "src": "https://www.bento.travel/bulgaria/intercity-transport",
        "ic": "qFbNktO7A2YGC7tKXZPWZcaZ6gpUmj7J-Oq3e0zr4pSC48wOgLZaR5Wb08AUypFRDz_-iFwUNaBExXzpLZWl",
        "ios": 1210333229
+      },
+      {
+       "name": "Viailet Taxi Plovdiv",
+       "cat": "taxi",
+       "pkg": "com.viailetplovdiv",
+       "note": "Taxi in Plowdiw rund um die Uhr bestellen",
+       "src": "https://www.viailet.com"
       }
      ],
      "ll": [
@@ -179002,6 +181640,20 @@
        "note": "Taxizentrale in Niš, Bestellung per App",
        "src": "https://play.google.com/store/apps/details?id=com.androcab.pub.prvinis",
        "ic": "i2eKIUyovaplMwPZQ9FxJHyfUv98KiN5394geLS99Gqxz8izQdBwMJ5AUNHRO8cMrSz97J4ZZcS_Wd9O7RAb1w"
+      },
+      {
+       "name": "City Taxi Niš",
+       "cat": "taxi",
+       "pkg": "nicity.codecab.biz.app",
+       "note": "Taxi in Niš per App bestellen und verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=nicity.codecab.biz.app"
+      },
+      {
+       "name": "Niš Ekspres",
+       "cat": "rail",
+       "pkg": "rs.nisekspres.ticketsale",
+       "note": "Fernbustickets und Fahrpläne von Niš Ekspres",
+       "src": "https://play.google.com/store/apps/details?id=rs.nisekspres.ticketsale"
       }
      ],
      "ll": [
@@ -182063,6 +184715,13 @@
      "src": "https://play.google.com/store/apps/details?id=ua.fora.android",
      "ios": 1460809674,
      "ic": "Boqfv5Xz9Owy14YAMT3CiRHfF4820vM_bSVyffv_kiYFJxxnyfm57-62EzpMvnZJUZL3vXMZt6Xw-0Rroi50W7Q"
+    },
+    {
+     "name": "UNIP",
+     "cat": "parking",
+     "pkg": "biz.unip.unip",
+     "note": "Parken bezahlen in Kyjiw, Lwiw, Odesa, Dnipro und mehr",
+     "src": "https://play.google.com/store/apps/details?id=biz.unip.unip"
     }
    ],
    "cities": [
@@ -182169,6 +184828,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "єДніпро",
+       "cat": "parking",
+       "pkg": "com.ednipro.ednipro",
+       "note": "Stadt-App von Dnipro, unter anderem Parken bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.ednipro.ednipro"
       }
      ],
      "kunde": [
@@ -182255,6 +184921,13 @@
        "note": "Öffentlicher Verkehr in Charkiw live auf der Karte",
        "src": "https://play.google.com/store/apps/details?id=ua.in.citybus.kharkiv",
        "ic": "11WKIsZ9ymlkLoXwPkSqAJoMVVqvwX_K9PvzTBJoWxCdQDexGloCyD2bobJ7Ng2ZTSe12YaPXx5lGoLtlBI4Ug"
+      },
+      {
+       "name": "Open Kharkiv",
+       "cat": "safety",
+       "pkg": "com.openkharkiv",
+       "note": "Stadt-App Charkiw: Schutzräume, Verkehrskarte, Dienste",
+       "src": "https://play.google.com/store/apps/details?id=com.openkharkiv"
       }
      ],
      "kunde": [
@@ -182344,6 +185017,20 @@
        "src": "https://guide.kyivcity.gov.ua/en/public-transport",
        "ic": "4WSVKqL7LXzpkIQY_S5u91WomRwjpSkhf8IIiu9k6wI103xK8zDpQMVfivEVwHyfXbPW72Rc3MafM0P3_hdM",
        "ios": 1534007479
+      },
+      {
+       "name": "Elit Taxi",
+       "cat": "taxi",
+       "pkg": "com.webcab.elit_new",
+       "note": "Große Taxizentrale in Kyjiw, Bestellung per App",
+       "src": "https://play.google.com/store/apps/details?id=com.webcab.elit_new"
+      },
+      {
+       "name": "bikenow",
+       "cat": "micro",
+       "pkg": "ua.com.bikenow",
+       "note": "Leihräder in Kyjiw per App mieten",
+       "src": "https://bikenow.com.ua"
       },
       {
        "name": "Zelectra",
@@ -182553,6 +185240,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "MISTO",
+       "cat": "parking",
+       "pkg": "tech.misto.android.misto",
+       "note": "Offizielle Stadt-App: Parken zahlen, Schutzräume, ÖPNV",
+       "src": "https://play.google.com/store/apps/details?id=tech.misto.android.misto"
       }
      ],
      "kunde": [
@@ -194826,6 +197520,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.telecabs.passengerapp",
        "ios": 1607862224,
        "ic": "BVeSZaltRTV-Kn4tRzMUza7CidN1g8JqHnU6RGYc1NskHS82D4v92nmv6tm0TPc52bEEwEp9zxsM0W5nC8qUBNw"
+      },
+      {
+       "name": "Elegance Taxi Isle of Man",
+       "cat": "taxi",
+       "pkg": "com.cordic.elegence",
+       "note": "Taxiunternehmen aus Douglas, rund um die Uhr buchbar",
+       "src": "https://www.visitisleofman.com/information/product-catch-all/elegance-taxi-service-ltd-p1361491"
       }
      ],
      "ll": [
