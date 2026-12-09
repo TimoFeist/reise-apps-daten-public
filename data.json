@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-09 08:37",
+ "version": "2026-12-09 08:38",
  "categories": [
   {
    "id": "entry",
@@ -10562,6 +10562,38 @@
      "ic": "13-r1GKwHGl8FdP9-MVZvRUQcDCS37cM62Wr93LCa6676Qh3fWeSKbBHTnvRBGERFKKidFRnAe0H4q30H0Zhmc0"
     },
     {
+     "name": "RegioJet",
+     "cat": "rail",
+     "pkg": "cz.studio9.sa",
+     "note": "Günstige Züge und Busse ab Wien nach Prag und Osten",
+     "src": "https://regiojet.at/",
+     "ios": 706033015,
+     "ic": "gPm5CxAqwE5wFojpfZeyOO1RscdabZqpMvKcRFInTeVReWipghQMq3sIINElFaZ4M9JMUbRxnHQPKizGvX1BT-o"
+    },
+    {
+     "name": "Skiline",
+     "cat": "tourism",
+     "pkg": "cc.skiline.android",
+     "note": "Pistenkilometer und Fotos per Skipass abrufen",
+     "src": "https://play.google.com/store/apps/details?id=cc.skiline.android&hl=en&gl=AT"
+    },
+    {
+     "name": "ApoApp",
+     "cat": "safety",
+     "pkg": "at.apothekerkammer.apoapp",
+     "note": "Offene Apotheken und Notdienst in ganz Österreich",
+     "src": "https://play.google.com/store/apps/details?id=at.apothekerkammer.apoapp&hl=en&gl=AT"
+    },
+    {
+     "name": "park4night",
+     "cat": "hotels",
+     "pkg": "fr.tramb.park4night",
+     "note": "Stellplätze für Wohnmobile; Wildcampen oft verboten",
+     "src": "https://play.google.com/store/apps/details?id=fr.tramb.park4night&hl=en&gl=AT",
+     "ios": 430946556,
+     "ic": "BwBPqdRT0ibqDIF_38u-LZD55vx8IXJ19T8uJcoIzrGgsr1kJUKOJpfWX3dKKK6E4Q3QaTT2xG7TlCOvdOWC"
+    },
+    {
      "name": "nextbike",
      "cat": "micro",
      "pkg": "de.nextbike",
@@ -10673,6 +10705,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.ibiola.tim.oesterreich",
        "ios": 6443912926,
        "ic": "eHQMYq9T2YdiD7RzFDYWu6_2M6gUgiYWFbELiLMVcaNj3SEcbljlBdDcJSlt7Ab_tnoP5p69g0dksxi8dMlP7w"
+      },
+      {
+       "name": "PRESTO-PARKING",
+       "cat": "parking",
+       "pkg": "presto.park",
+       "note": "Handyparken in Graz ohne Servicegebühr",
+       "src": "https://graztourismus.at/de/anreise-verkehr/parken/handyparken"
+      },
+      {
+       "name": "Graz Uncovered",
+       "cat": "tourism",
+       "pkg": "com.stqry.proj26896",
+       "note": "Audio-Stadtrundgänge durch Graz",
+       "src": "https://www.graztourismus.at/de/sightseeing-kultur/gefuehrte-rundgaenge/graz-uncovered"
       }
      ],
      "ll": [
@@ -10777,20 +10823,16 @@
       {
        "name": "IVB Tickets",
        "cat": "transit",
-       "note": "Tickets für Busse und Trams der IVB in Innsbruck",
-       "src": "https://www.ivb.at/en/passenger/service/",
-       "pkg": "at.ivb.tickets",
-       "ic": "iic1JXgv7THwEz_-TK3bGZeekpnhijQSSI6YNHY5m5WRDw8XXrui8WYRnXucOCREw4xHljxnyUiJw02gAYfo4Q",
-       "ios": 1396488878
+       "note": "Neue IVB-App, alter Shop verkauft seit Ende Nov. 2026 nicht",
+       "src": "https://www.ivb.at/fahrgast/mobilitaet/news/der-neue-ticketshop-kann-mehr/",
+       "pkg": "at.ivb.shop"
       },
       {
        "name": "VVT Tickets",
        "cat": "transit",
-       "pkg": "at.vtg.tickets",
-       "note": "Tickets des Verkehrsverbunds Tirol",
-       "src": "https://www.vvt.at",
-       "ios": 6790945719,
-       "ic": "v8tFOhxZl85816kehdmEpvwYzZgcv5Fb4N25M1mgeGwYiMgFVlxzPc3FdJw0r9iHEOCodpCDds5tvkJtg4vhkQ"
+       "pkg": "at.vvt.shop",
+       "note": "Neue Ticket-App des Verkehrsverbunds Tirol",
+       "src": "https://www.vvt.at/"
       },
       {
        "name": "Taxi 5311",
@@ -10910,6 +10952,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.ischgl",
        "ios": 396306147,
        "ic": "o63-Np7f_g2ApR-GYrUGtOknYKsz3NtVBX2Da_fgxhE1VtLgHMGzVTMCB3Bkwrzh_LB0nA9LWTpiKSXVGWZZPOM"
+      },
+      {
+       "name": "Galtür-Paznaun",
+       "cat": "tourism",
+       "pkg": "com.intermaps.galtuerpaznaun",
+       "note": "Offizieller Paznaun-Guide für Galtür mit Live-Infos",
+       "src": "https://www.ischgl.com/de/apps"
       }
      ],
      "ll": [
@@ -10930,6 +10979,13 @@
        "note": "Bergbahn Kitzbühel, Lifte und Skipass",
        "src": "https://play.google.com/store/apps/details?id=com.kitzbuehel",
        "ic": "diIgT4Ovdo4d91dHJxMjgvRcwj_GMWl7h3XqICoxW4PGwlVKLwo9-J8qAh0y5wd3YLAjqKbAR4FRymdaaYP96uI"
+      },
+      {
+       "name": "meinKitz",
+       "cat": "tourism",
+       "pkg": "at.mykitz.app",
+       "note": "Stadt-App: Busabfahrten, freie Parkplätze, Lifte, Events",
+       "src": "https://play.google.com/store/apps/details?id=at.mykitz.app&hl=en&gl=AT"
       }
      ]
     },
@@ -10956,6 +11012,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.coyero.client.allinone",
        "ios": 1609942663,
        "ic": "CLugCts-AnMw5lWS--UHJVvs0bfjsCDu7d1-7Ra7nYM5GCvjLfRZ6zW8yfWXEijOxkQF1S5ALuwdMlCGi5WqfA"
+      },
+      {
+       "name": "Kärntner Linien",
+       "cat": "transit",
+       "pkg": "de.amcon.ticketingapp.vkg",
+       "note": "Öffi-Tickets und Routen für ganz Kärnten",
+       "src": "https://play.google.com/store/apps/details?id=de.amcon.ticketingapp.vkg&hl=en&gl=AT"
       }
      ],
      "ll": [
@@ -11196,6 +11259,21 @@
      ]
     },
     {
+     "name": "Neukirchen am Grossvenediger",
+     "match": [
+      "Neukirchen am Grossvenediger"
+     ],
+     "apps": [
+      {
+       "name": "Wildkogel tipps2go",
+       "cat": "tourism",
+       "pkg": "com.goingsoft.wildkogel",
+       "note": "Bergbahnen, Pisten, Rodelbahn und Notrufnummern am Wildkogel",
+       "src": "https://www.wildkogel-arena.at/"
+      }
+     ]
+    },
+    {
      "name": "Obergurgl",
      "match": [
       "Obergurgl"
@@ -11268,6 +11346,13 @@
        "src": "https://play.google.com/store/apps/details?id=at.upstream.salzburgmobil",
        "ios": 1511707310,
        "ic": "ubMoB-3fPYOkBVb292KC5U4DZnuz4uZkuFoqlfzV0E_QPerBJIDKc9tg7hG7gbEFAoh2TrTPOsxZ_RY2PPVcyQ"
+      },
+      {
+       "name": "Mozart Museums",
+       "cat": "tourism",
+       "pkg": "com.fluxguide.msmozartgeburtshaus",
+       "note": "Guide für Mozarts Geburtshaus und Wohnhaus",
+       "src": "https://play.google.com/store/apps/details?id=com.fluxguide.msmozartgeburtshaus&hl=en&gl=AT"
       }
      ],
      "ll": [
@@ -11364,6 +11449,21 @@
      ]
     },
     {
+     "name": "Schruns",
+     "match": [
+      "Schruns"
+     ],
+     "apps": [
+      {
+       "name": "Silvretta Montafon",
+       "cat": "tourism",
+       "pkg": "com.intermaps.silvrettamontafon",
+       "note": "Skigebiet-App mit Live-Infos, Tickets und Vorteilen",
+       "src": "https://www.silvretta-montafon.at/de/app"
+      }
+     ]
+    },
+    {
      "name": "Seefeld",
      "match": [
       "Seefeld"
@@ -11382,6 +11482,21 @@
      "ll": [
       47.3302,
       11.1879
+     ]
+    },
+    {
+     "name": "Serfaus",
+     "match": [
+      "Serfaus"
+     ],
+     "apps": [
+      {
+       "name": "Serfaus-Fiss-Ladis",
+       "cat": "tourism",
+       "pkg": "at.generalsolutions.contwise.maps.destinationapp.serfaus",
+       "note": "Offizielle Urlaubs-App der Skiregion mit Karte und Infos",
+       "src": "https://www.serfaus-fiss-ladis.at/de"
+      }
      ]
     },
     {
@@ -11417,6 +11532,13 @@
        "note": "Offizielle Ski und Urlaubs App Sölden",
        "src": "https://play.google.com/store/apps/details?id=intermaps.isoelden",
        "ic": "hkS1b30UOoM8h0QTbPAFpsKi6_ByF8nGhSku9I6w_CRJIPrGBIPKwKi0j2KcmvyzVleQJ2sTKfA4LGJCIrIA"
+      },
+      {
+       "name": "Ötztal",
+       "cat": "tourism",
+       "pkg": "intermaps.ioetztal",
+       "note": "Ötztal-Guide mit Liften, Pisten, Schnee und freien Zimmern",
+       "src": "https://play.google.com/store/apps/details?id=intermaps.ioetztal&hl=en&gl=AT"
       }
      ],
      "ll": [
@@ -11438,6 +11560,20 @@
        "src": "https://play.google.com/store/apps/details?id=at.apptec.kaerntner_linien",
        "ios": 6463633564,
        "ic": "nkywLsoAJful7quqbUQELyzUpSwOzjuQPIJzns8quZOL7LUtZssfh-riTbTdJxINKl_X2XwmdKdkAALUXFfzww"
+      },
+      {
+       "name": "Kärntner Linien",
+       "cat": "transit",
+       "pkg": "de.amcon.ticketingapp.vkg",
+       "note": "Neue Öffi-App für Kärnten mit Routen und Ticketkauf",
+       "src": "https://play.google.com/store/apps/details?id=de.amcon.ticketingapp.vkg&hl=en&gl=AT"
+      },
+      {
+       "name": "GoHappy Ticketing",
+       "cat": "transit",
+       "pkg": "com.imendo.gohappyticketing_app",
+       "note": "Einzeltickets per Check-in für Bus und Bahn in Kärnten",
+       "src": "https://www.kaerntner-linien.at/tickets-tarife/gohappy-ticketing-app/"
       }
      ],
      "ll": [
@@ -11614,6 +11750,20 @@
         "DK",
         "US"
        ]
+      },
+      {
+       "name": "Stadt Wien",
+       "cat": "tourism",
+       "pkg": "wien.at.live",
+       "note": "Offizielle Stadt-App mit Karte und Trinkbrunnen",
+       "src": "https://play.google.com/store/apps/details?id=wien.at.live&hl=en&gl=AT"
+      },
+      {
+       "name": "KHM App",
+       "cat": "tourism",
+       "pkg": "com.vienom.khm.kunstvermittlung",
+       "note": "Rundgänge durch das Kunsthistorische Museum",
+       "src": "https://play.google.com/store/apps/details?id=com.vienom.khm.kunstvermittlung&hl=en&gl=AT"
       }
      ],
      "ll": [
@@ -12759,6 +12909,73 @@
      "ic": "wqHh9GYGQIgFuagM56M8CI1cI6EMhX0xTCTCjQ14Odkti68-zgvZAPtNmrQYN6J1bc8aG9JEJcauUttbygaKKg"
     },
     {
+     "name": "Enterprise GO",
+     "cat": "carshare",
+     "pkg": "com.go.car.rental",
+     "note": "Mietwagen von Enterprise in der Schweiz",
+     "src": "https://www.enterprise.ch"
+    },
+    {
+     "name": "Budget",
+     "cat": "carshare",
+     "pkg": "com.budget.mobile",
+     "note": "Mietwagen buchen und Buchungen verwalten",
+     "src": "https://play.google.com/store/apps/details?id=com.budget.mobile"
+    },
+    {
+     "name": "Swiss Parks App",
+     "cat": "tourism",
+     "pkg": "com.outdooractive.schweizerpaerke",
+     "note": "Ausflüge und Touren in den Schweizer Pärken",
+     "src": "https://www.parks.swiss/de/paerke-besuchen/apps"
+    },
+    {
+     "name": "Ticketcorner.Peak",
+     "cat": "tourism",
+     "pkg": "ch.ticketcorner.ski",
+     "note": "Skitickets für über 60 Schweizer Skigebiete",
+     "src": "https://play.google.com/store/apps/details?id=ch.ticketcorner.ski"
+    },
+    {
+     "name": "iSKI Swiss",
+     "cat": "tourism",
+     "pkg": "intermaps.iskiswiss",
+     "note": "Schneebericht, Webcams und Pistenpläne",
+     "src": "https://play.google.com/store/apps/details?id=intermaps.iskiswiss"
+    },
+    {
+     "name": "search.ch",
+     "cat": "maps",
+     "pkg": "ch.search.android.search",
+     "note": "Karte, Fahrplan, Wetter und Telefonbuch",
+     "src": "https://play.google.com/store/apps/details?id=ch.search.android.search"
+    },
+    {
+     "name": "easyJet",
+     "cat": "flights",
+     "pkg": "com.mttnow.droid.easyjet",
+     "note": "Billigflüge ab Genf und Basel, Bordkarte",
+     "src": "https://play.google.com/store/apps/details?id=com.mttnow.droid.easyjet",
+     "ios": 483568103,
+     "ic": "8kzL7838Nzat1boL1i0ey0XdVGIME_pAiYZ1KieZwGurYcrrR_2kZ3_KzyLX0O-UUrKwzkphIebya3QtFgtKyQ"
+    },
+    {
+     "name": "Swiss Youth Hostels",
+     "cat": "hotels",
+     "pkg": "com.syh_mobile",
+     "note": "Schweizer Jugendherbergen suchen und buchen",
+     "src": "https://www.youthhostel.ch/de/app/"
+    },
+    {
+     "name": "HotelCard",
+     "cat": "hotels",
+     "pkg": "com.hotelcard.app",
+     "note": "Hotelrabatte bis 50 Prozent mit Jahresabo",
+     "use": "limited",
+     "req": "Kostenpflichtige Mitgliedschaft nötig",
+     "src": "https://www.hotelcard.com/de"
+    },
+    {
      "name": "Donkey Republic",
      "cat": "micro",
      "pkg": "com.donkeyrepublic.bike.android",
@@ -12826,6 +13043,21 @@
     }
    ],
    "cities": [
+    {
+     "name": "Andermatt",
+     "match": [
+      "Andermatt"
+     ],
+     "apps": [
+      {
+       "name": "MountainAccess",
+       "cat": "tourism",
+       "pkg": "app.alturos.andermatt",
+       "note": "Ferien-App für Andermatt, Sedrun und Disentis",
+       "src": "https://play.google.com/store/apps/details?id=app.alturos.andermatt&hl=en&gl=CH"
+      }
+     ]
+    },
     {
      "name": "Arosa",
      "match": [
@@ -12964,6 +13196,20 @@
        "src": "https://www.basel.com",
        "ios": 6744454396,
        "ic": "zLVZHoUYWNHjlOqIZjEcLLCVt96lsoOv_lSvqt7R-w9BbgD_W24N73U-jJvNwvvOdspyBGomUmn9eIbVnJKz8rA"
+      },
+      {
+       "name": "Taxi-Zentrale Basel",
+       "cat": "taxi",
+       "pkg": "at.austrosoft.t4me.MB_Basel22",
+       "note": "Taxi bei der Taxi-Zentrale Basel bestellen",
+       "src": "https://www.taxi-zentrale.ch/taxi-app"
+      },
+      {
+       "name": "ParkSmart Basel",
+       "cat": "parking",
+       "pkg": "ch.abraxas.parksmartbs",
+       "note": "Parkgebühren in Basel per App bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=ch.abraxas.parksmartbs"
       }
      ],
      "ll": [
@@ -13059,6 +13305,13 @@
        "cat": "tourism",
        "note": "Stadtführer mit digitalem Bern Ticket für Hotelgäste",
        "src": "https://bern.com/en/inform/tickets-offers/bern-ticket/bern-welcome-app-and-bern-ticket"
+      },
+      {
+       "name": "go! Taxi",
+       "cat": "taxi",
+       "pkg": "ch.yourmile.go",
+       "note": "Taxi von Nova Taxi in Bern mit Festpreis",
+       "src": "https://www.novataxi.ch"
       }
      ],
      "ll": [
@@ -13146,6 +13399,13 @@
        "src": "https://play.google.com/store/apps/details?id=ch.cransmontana.cmtcapp.prod&hl=en&gl=CH",
        "ios": 1449606321,
        "ic": "r3Ei6lb_O1xyjP0HAMXxTH6zXtHBKmYeIv_7uCiaOYzqvJ99HZAZ0XYQFCqLewG4OQcw9pgYG-5rXD_x93swzw"
+      },
+      {
+       "name": "MyCMA",
+       "cat": "tourism",
+       "pkg": "ch.idmobile.mycma",
+       "note": "Offizielle App der Bergbahnen Crans-Montana Aminona",
+       "src": "https://play.google.com/store/apps/details?id=ch.idmobile.mycma&hl=en&gl=CH"
       }
      ],
      "ll": [
@@ -13322,6 +13582,21 @@
      }
     },
     {
+     "name": "Glarus",
+     "match": [
+      "Glarus"
+     ],
+     "apps": [
+      {
+       "name": "GlarnerlandPass",
+       "cat": "tourism",
+       "pkg": "ch.glarnerlandpass.app",
+       "note": "Reiseführer und digitale Gästekarte fürs Glarnerland",
+       "src": "https://play.google.com/store/apps/details?id=ch.glarnerlandpass.app&hl=en&gl=CH"
+      }
+     ]
+    },
+    {
      "name": "Interlaken",
      "match": [
       "Interlaken"
@@ -13330,8 +13605,10 @@
       {
        "name": "Interlaken Guide",
        "cat": "tourism",
-       "note": "Offizielle App mit digitaler Gästekarte Interlaken Pass",
-       "src": "https://www.interlaken.swiss/en/interlakenguide-accommodation-providers"
+       "note": "Offizielle Web-App mit digitaler Gästekarte Interlaken Pass",
+       "src": "https://www.interlaken.swiss/en/interlakenguide-accommodation-providers",
+       "url": "https://www.interlakenguide.ch",
+       "nostore": true
       }
      ],
      "ll": [
@@ -13573,6 +13850,22 @@
      ]
     },
     {
+     "name": "Saas-Fee",
+     "match": [
+      "Saas-Fee"
+     ],
+     "apps": [
+      {
+       "name": "Saas-Fee/Saastal Guide",
+       "cat": "tourism",
+       "note": "Web-App mit Wetter, Anlagenstatus und Fahrplänen",
+       "url": "https://www.saas-fee.ch/guide",
+       "nostore": true,
+       "src": "https://saas-fee.ch/en/services-information/app"
+      }
+     ]
+    },
+    {
      "name": "Samnaun",
      "match": [
       "Samnaun"
@@ -13590,6 +13883,21 @@
      "ll": [
       46.9437,
       10.3606
+     ]
+    },
+    {
+     "name": "St. Gallen",
+     "match": [
+      "St. Gallen"
+     ],
+     "apps": [
+      {
+       "name": "Stadt St.Gallen",
+       "cat": "tourism",
+       "pkg": "ch.stadt.sg.moapp",
+       "note": "Stadt-App MobileSG mit News, Events und Infos",
+       "src": "https://www.st.gallen-bodensee.ch/en/planning/travel-tips/mobile-apps.html"
+      }
      ]
     },
     {
@@ -13614,6 +13922,36 @@
      ]
     },
     {
+     "name": "Verbier",
+     "match": [
+      "Verbier"
+     ],
+     "apps": [
+      {
+       "name": "Skiif",
+       "cat": "tourism",
+       "pkg": "com.skiif.app",
+       "note": "Pistenplan, Standort teilen und SOS im Skigebiet 4 Vallées",
+       "src": "https://verbier4vallees.ch/en/useful-information/news/the-skiif-app-your-buddy-for-a-day-on-the-slopes_news_1190987"
+      }
+     ]
+    },
+    {
+     "name": "Villars-sur-Ollon",
+     "match": [
+      "Villars-sur-Ollon"
+     ],
+     "apps": [
+      {
+       "name": "Villars Gryon Diablerets",
+       "cat": "tourism",
+       "pkg": "com.spotlio.televillarsgryondiablerets",
+       "note": "App der Bergbahnen mit Pisten, Liften und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.spotlio.televillarsgryondiablerets&hl=en&gl=CH"
+      }
+     ]
+    },
+    {
      "name": "Zermatt",
      "match": [
       "Zermatt"
@@ -13632,6 +13970,21 @@
      "ll": [
       46.02,
       7.7486
+     ]
+    },
+    {
+     "name": "Zernez",
+     "match": [
+      "Zernez"
+     ],
+     "apps": [
+      {
+       "name": "Swiss National Park",
+       "cat": "tourism",
+       "pkg": "com.camineo.webparkDLDE",
+       "note": "Offizieller Wanderführer durch den Nationalpark",
+       "src": "https://www.nationalpark.ch/en/visit/app/"
+      }
      ]
     },
     {
@@ -13763,6 +14116,20 @@
        "note": "Landesmuseum Zürich und weitere Häuser",
        "src": "https://www.landesmuseum.ch",
        "ic": "y_KLfKqC6wRDSOPf9QEdpCy9NFEv8vFoR-_ada-HiLdtd5X7ci3C1fppW1Wb6nuER7UAxhKg6i09OIoN5cbS5fM"
+      },
+      {
+       "name": "7x7 Taxi",
+       "cat": "taxi",
+       "pkg": "ch.yourmile.app7x7",
+       "note": "Taxi zum Festpreis in Zürich, rund um die Uhr",
+       "src": "https://www.7x7.ch"
+      },
+      {
+       "name": "go! Taxi",
+       "cat": "taxi",
+       "pkg": "ch.yourmile.go",
+       "note": "Taxi mit Festpreis in Zürich und St. Gallen",
+       "src": "https://play.google.com/store/apps/details?id=ch.yourmile.go"
       }
      ],
      "ll": [
@@ -36259,14 +36626,6 @@
      "ic": "DdmBS5uTdrmHEMBSrnjn1ZCpLLxTQiWzTKXJXWZK7qeSW1h-CXdYrPBSgNgQ1u8BUCJmS8fV0WPW9qsbCHN45Fs"
     },
     {
-     "name": "GO Sharing",
-     "cat": "micro",
-     "note": "Elektro-Mopeds in Städten wie Den Haag, Delft und Eindhoven",
-     "use": "limited",
-     "req": "Führerschein Klasse AM oder B nötig, Helmpflicht",
-     "src": "https://expatinfoholland.nl/help-guides/transport-mobility/scooter-regulations-in-the-netherlands"
-    },
-    {
      "name": "Donkey Republic",
      "cat": "micro",
      "note": "Leihräder per App in Amsterdam, Rotterdam und Den Haag",
@@ -37513,6 +37872,87 @@
      "src": "https://www.bol.com",
      "ios": 904894760,
      "ic": "aeUdIhkYmSZHqDgTc7BouQfLgX_3SScsxVDzkNGNcIvcL0mk5y6GLFrZlhQOHcPXozcxqBIRz8VdOrRfZJznJ7w"
+    },
+    {
+     "name": "NS International",
+     "cat": "rail",
+     "pkg": "nl.nshispeed",
+     "note": "Tickets für Züge ab NL nach Deutschland, Belgien, Paris",
+     "src": "https://play.google.com/store/apps/details?id=nl.nshispeed&hl=en&gl=NL"
+    },
+    {
+     "name": "Eurostar",
+     "cat": "rail",
+     "pkg": "com.eurostar.androidapp",
+     "note": "Schnellzug Amsterdam nach Brüssel, Paris, London",
+     "src": "https://play.google.com/store/apps/details?id=com.eurostar.androidapp&hl=en&gl=NL",
+     "ios": 453671246,
+     "ic": "FkrF7fq5EvlHzZa_wygX2R6kSxenRk-894v_C98CaNDPTB-Jl0bjH-NnUb3bJdGtjLTVlB8jkduyab2qcF3U"
+    },
+    {
+     "name": "DB Navigator",
+     "cat": "rail",
+     "pkg": "de.hafas.android.db",
+     "note": "ICE Verbindungen zwischen Deutschland und NL buchen",
+     "src": "https://play.google.com/store/apps/details?id=de.hafas.android.db&hl=en&gl=NL",
+     "ic": "Hydttdv79ikLRiECkE9SNcdvM8XZ_KsqBDlcZTDwRkAE5AgfD-4RGXJXcpODP41eeCaC14pcTntVW-BytkdXeg"
+    },
+    {
+     "name": "BlaBlaCar",
+     "cat": "rail",
+     "pkg": "com.comuto",
+     "note": "Fernbusse und Mitfahrgelegenheiten",
+     "src": "https://play.google.com/store/apps/details?id=com.comuto&hl=en&gl=NL",
+     "ic": "iQr8MrRTu31OK2hFsu15b-tgWBe7Ui8uHZsBOjPtGbzRyvVHF3eUWCFINW7qj9b2mj86lBlq9RXvW9w0cmEGHw"
+    },
+    {
+     "name": "Natuurmonumenten",
+     "cat": "tourism",
+     "pkg": "nl.natuurmonumenten.natuurmonumenten",
+     "note": "Wanderrouten und Naturgebiete im ganzen Land",
+     "src": "https://play.google.com/store/apps/details?id=nl.natuurmonumenten.natuurmonumenten&hl=en&gl=NL"
+    },
+    {
+     "name": "Walibi Holland",
+     "cat": "tourism",
+     "pkg": "nl.walibi.corporate",
+     "note": "Freizeitpark in Biddinghuizen: Tickets und Wartezeiten",
+     "src": "https://play.google.com/store/apps/details?id=nl.walibi.corporate&hl=en&gl=NL"
+    },
+    {
+     "name": "Corendon",
+     "cat": "flights",
+     "pkg": "nl.corendon",
+     "note": "Niederländische Ferienfluglinie und Reiseveranstalter",
+     "src": "https://play.google.com/store/apps/details?id=nl.corendon&hl=en&gl=NL"
+    },
+    {
+     "name": "TUI",
+     "cat": "flights",
+     "pkg": "com.tui.tda.nl",
+     "note": "TUI fly Flüge und Pauschalreisen ab NL",
+     "src": "https://play.google.com/store/apps/details?id=com.tui.tda.nl&hl=en&gl=NL"
+    },
+    {
+     "name": "ALDI Nederland",
+     "cat": "shopping",
+     "pkg": "nl.aldi.android",
+     "note": "Prospekte und Filialsuche von ALDI in NL",
+     "src": "https://play.google.com/store/apps/details?id=nl.aldi.android&hl=en&gl=NL"
+    },
+    {
+     "name": "Action",
+     "cat": "shopping",
+     "pkg": "com.action.consumerapp",
+     "note": "Discounter mit Angeboten und Filialsuche",
+     "src": "https://play.google.com/store/apps/details?id=com.action.consumerapp&hl=en&gl=NL"
+    },
+    {
+     "name": "Etos",
+     "cat": "shopping",
+     "pkg": "nl.etos.mijnetos",
+     "note": "Drogeriekette mit Angeboten und Filialen",
+     "src": "https://play.google.com/store/apps/details?id=nl.etos.mijnetos&hl=en&gl=NL"
     }
    ],
    "cities": [
@@ -37647,6 +38087,13 @@
        "src": "https://www.rijksmuseum.nl",
        "ios": 621307961,
        "ic": "ueyWYQ2az7RazjYPfDjDhAH00BdO5fLJtUGt5JNkcbYa7llIqQphS7pTQjK6KWhKXxzpjpQFSe52Y_a17HHT"
+      },
+      {
+       "name": "ARTIS",
+       "cat": "tourism",
+       "pkg": "nl.artis.amsterdam",
+       "note": "Zoo ARTIS: Plan, Tiere und Programm",
+       "src": "https://play.google.com/store/apps/details?id=nl.artis.amsterdam&hl=en&gl=NL"
       }
      ],
      "ll": [
@@ -37730,6 +38177,21 @@
       "q": "station",
       "st": "Schiphol"
      }
+    },
+    {
+     "name": "Arnhem",
+     "match": [
+      "Arnhem"
+     ],
+     "apps": [
+      {
+       "name": "Breng",
+       "cat": "transit",
+       "pkg": "com.equatior.breng",
+       "note": "Busse in Arnhem und Nijmegen, Fahrplan und Tickets",
+       "src": "https://www.breng.nl/"
+      }
+     ]
     },
     {
      "name": "Den Haag",
@@ -37829,6 +38291,36 @@
      }
     },
     {
+     "name": "Eindhoven",
+     "match": [
+      "Eindhoven"
+     ],
+     "apps": [
+      {
+       "name": "@Transdev",
+       "cat": "transit",
+       "pkg": "nl.infoplazamobility.transdev",
+       "note": "Abfahrten und Planer für Hermes Busse in Eindhoven",
+       "src": "https://www.hermes.nl/nl/reisinformatie/@transdev-app"
+      }
+     ]
+    },
+    {
+     "name": "Haarlem",
+     "match": [
+      "Haarlem"
+     ],
+     "apps": [
+      {
+       "name": "@Transdev",
+       "cat": "transit",
+       "pkg": "nl.infoplazamobility.transdev",
+       "note": "Connexxion Busse Haarlem und Zandvoort, Tickets",
+       "src": "https://www.connexxion.nl/en/our-routes/travel-areas/haarlem-ijmond"
+      }
+     ]
+    },
+    {
      "name": "Maastricht",
      "match": [
       "Maastricht"
@@ -37916,6 +38408,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Taxi Maastricht",
+       "cat": "taxi",
+       "pkg": "com.yta.passenger.taxiCentraleMaastricht",
+       "note": "Taxi Centrale Maastricht per App rufen",
+       "src": "https://play.google.com/store/apps/details?id=com.yta.passenger.taxiCentraleMaastricht&hl=en&gl=NL"
       }
      ],
      "kunde": [
@@ -37928,6 +38427,28 @@
      "ll": [
       50.8483,
       5.6889
+     ]
+    },
+    {
+     "name": "Nijmegen",
+     "match": [
+      "Nijmegen"
+     ],
+     "apps": [
+      {
+       "name": "Op pad Regio Arnhem Nijmegen",
+       "cat": "tourism",
+       "pkg": "nl.irias.arnhemnijmegen",
+       "note": "Rad und Wanderrouten nach Knotenpunkten der Region",
+       "src": "https://play.google.com/store/apps/details?id=nl.irias.arnhemnijmegen&hl=en&gl=NL"
+      },
+      {
+       "name": "4Daagse",
+       "cat": "tourism",
+       "pkg": "events.tracx.nijmeegse4daagse",
+       "note": "Offizielle App zum Viertagesmarsch im Juli, Live Tracking",
+       "src": "https://www.4daagse.nl/praktisch/app"
+      }
      ]
     },
     {
@@ -37962,6 +38483,20 @@
        "src": "https://rotterdam.info",
        "ios": 6739567053,
        "ic": "3Ui5eOFErEbs9KbKDLoTq91S-oY1qK7a3mpkEWvuoRBWI1yGzgrAc3ycrK12uu9ifcBuyN2LhpFZzzhUBzB9IQ"
+      },
+      {
+       "name": "RTC Taxi",
+       "cat": "taxi",
+       "pkg": "hr.intendanet.rtccustomerapp",
+       "note": "Taxi der Rotterdamse Taxi Centrale bestellen",
+       "src": "https://www.rtcnv.nl"
+      },
+      {
+       "name": "Blijdorp Rotterdam Zoo",
+       "cat": "tourism",
+       "pkg": "nl.diergaardeblijdorp.app",
+       "note": "Zooplan und Fütterungszeiten im Zoo Blijdorp",
+       "src": "https://play.google.com/store/apps/details?id=nl.diergaardeblijdorp.app&hl=en&gl=NL"
       }
      ],
      "ll": [
@@ -38137,6 +38672,13 @@
        "src": "https://www.texel.net",
        "ios": 6469769132,
        "ic": "O2QuYO6qvPPUKqDI6ebuDQUJ_gESVNI57KUcdMrHOZvufDU_blvajFnh6XdW0JSbw219M9quPQLGbxaEx09lqg"
+      },
+      {
+       "name": "Texelhopper",
+       "cat": "transit",
+       "pkg": "nl.transdev.texelhopper",
+       "note": "Inselbus und Rufbusse auf Texel buchen",
+       "src": "https://www.texelhopper.nl/"
       }
      ],
      "kunde": [
@@ -38458,6 +39000,43 @@
       "q": "station",
       "st": "Herwijnen"
      }
+    },
+    {
+     "name": "Volendam",
+     "match": [
+      "Volendam"
+     ],
+     "apps": [
+      {
+       "name": "MeerPlus",
+       "cat": "transit",
+       "pkg": "nl.negentwee.ebs.meerplus",
+       "note": "EBS Busplaner für Volendam, Edam und Zaanstad",
+       "src": "https://play.google.com/store/apps/details?id=nl.negentwee.ebs.meerplus&hl=en&gl=NL"
+      }
+     ]
+    },
+    {
+     "name": "Zeeland",
+     "match": [
+      "Zeeland"
+     ],
+     "apps": [
+      {
+       "name": "ReizendoorZeeland",
+       "cat": "transit",
+       "pkg": "io.padam.android_customer.RDZ",
+       "note": "Bus, Fähre und Rufbus Flex in Zeeland planen",
+       "src": "https://play.google.com/store/apps/details?id=io.padam.android_customer.RDZ&hl=en&gl=NL"
+      },
+      {
+       "name": "WST Verkeer",
+       "cat": "maps",
+       "pkg": "nl.westerscheldetunnel.wst",
+       "note": "Verkehrslage im mautpflichtigen Westerscheldetunnel",
+       "src": "https://www.westerscheldetunnel.nl/nl/blijf-op-de-hoogte/"
+      }
+     ]
     }
    ],
    "note": "Für normale Fahrten mit Bus, Bahn und Tram reicht kontaktloses Bezahlen mit Bankkarte oder Handy beim Ein- und Auschecken.",
