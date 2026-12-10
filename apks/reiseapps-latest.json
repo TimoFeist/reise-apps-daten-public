@@ -1,100 +1,255 @@
 {
- "vc": 105,
- "vn": "2.0.105",
+ "vc": 106,
+ "vn": "2.0.106",
  "changes": [
-  "🛠️ Reisen ohne Stadt zeigen wieder den Ländernamen statt „null“ (nach dem Abgleich mit der Web-App)"
+  "🚆 Als Flug gebuchte Züge (Austrian AIRail, Lufthansa Express Rail) werden erkannt und als Zug gespeichert, Zug live findet sie auch ohne Zugnummer",
+  "📷 Buchungs-Screenshots: Uhrzeiten, Flugnummern und mehrere Sitzplätze werden zuverlässiger erkannt",
+  "📅 Liegt ein neuer Eintrag außerhalb der Reisezeit, kannst du die Reise mit einem Tipp verlängern",
+  "🔎 Zug suchen im Zug-Formular findet den Zug über Bahnhöfe und Abfahrt und trägt die Zugnummer ein",
+  "🕒 Freigegebene Konten rufen Start- und Landezeiten eines Flugs direkt von Flightradar24 ab",
+  "🛠️ Eine Buchung geht nicht mehr verloren, wenn Android die App während der Dateiauswahl schließt"
  ],
  "changes_bg": [
-  "🛠️ Пътувания без град отново показват името на държавата вместо „null“ (след синхронизация с уеб приложението)"
+  "🚆 Влакове, резервирани като полет (Austrian AIRail, Lufthansa Express Rail), се разпознават и запазват като влак, Влак на живо ги намира и без номер на влака",
+  "📷 Екранни снимки на резервации: часове, номера на полети и няколко места се разпознават по-надеждно",
+  "📅 Ако нов запис е извън периода на пътуването, можеш да удължиш пътуването с едно докосване",
+  "🔎 Търси влак във формуляра за влак намира влака по гари и заминаване и попълва номера му",
+  "🕒 Одобрените акаунти получават часовете на излитане и кацане директно от Flightradar24",
+  "🛠️ Резервацията вече не се губи, ако Android затвори приложението по време на избора на файл"
  ],
  "changes_cs": [
-  "🛠️ Cesty bez města opět zobrazují název země místo „null“ (po synchronizaci s webovou aplikací)"
+  "🚆 Vlaky rezervované jako let (Austrian AIRail, Lufthansa Express Rail) se rozpoznají a uloží jako vlak, Vlak živě je najde i bez čísla vlaku",
+  "📷 Snímky obrazovky rezervací: časy, čísla letů a více sedadel se rozpoznávají spolehlivěji",
+  "📅 Pokud nový záznam leží mimo dobu cesty, můžeš cestu jedním klepnutím prodloužit",
+  "🔎 Najít vlak ve formuláři vlaku najde vlak podle stanic a odjezdu a doplní číslo vlaku",
+  "🕒 Schválené účty načtou časy vzletu a přistání letu přímo z Flightradar24",
+  "🛠️ Rezervace se už neztratí, když Android během výběru souboru zavře aplikaci"
  ],
  "changes_da": [
-  "🛠️ Rejser uden by viser igen landets navn i stedet for „null“ (efter synkronisering med webappen)"
+  "🚆 Tog booket som fly (Austrian AIRail, Lufthansa Express Rail) genkendes og gemmes som tog, Tog live finder dem også uden tognummer",
+  "📷 Skærmbilleder af bookinger: tider, flynumre og flere pladser genkendes mere pålideligt",
+  "📅 Ligger en ny post uden for rejseperioden, kan du forlænge rejsen med et tryk",
+  "🔎 Find tog i togformularen finder toget via stationer og afgang og udfylder tognummeret",
+  "🕒 Godkendte konti henter start- og landingstider for et fly direkte fra Flightradar24",
+  "🛠️ En booking går ikke længere tabt, hvis Android lukker appen under filvalget"
  ],
  "changes_el": [
-  "🛠️ Τα ταξίδια χωρίς πόλη δείχνουν ξανά το όνομα της χώρας αντί για «null» (μετά τον συγχρονισμό με την εφαρμογή ιστού)"
+  "🚆 Τα τρένα που κλείστηκαν ως πτήση (Austrian AIRail, Lufthansa Express Rail) αναγνωρίζονται και αποθηκεύονται ως τρένο, το Τρένο ζωντανά τα βρίσκει και χωρίς αριθμό τρένου",
+  "📷 Στιγμιότυπα κρατήσεων: ώρες, αριθμοί πτήσεων και πολλές θέσεις αναγνωρίζονται πιο αξιόπιστα",
+  "📅 Αν μια νέα καταχώριση είναι εκτός της περιόδου του ταξιδιού, μπορείς να επεκτείνεις το ταξίδι με ένα πάτημα",
+  "🔎 Η Αναζήτηση τρένου στη φόρμα τρένου βρίσκει το τρένο από σταθμούς και αναχώρηση και συμπληρώνει τον αριθμό του",
+  "🕒 Οι εγκεκριμένοι λογαριασμοί λαμβάνουν ώρες απογείωσης και προσγείωσης απευθείας από το Flightradar24",
+  "🛠️ Μια κράτηση δεν χάνεται πια αν το Android κλείσει την εφαρμογή κατά την επιλογή αρχείου"
  ],
  "changes_en": [
-  "🛠️ Trips without a city show the country name again instead of “null” (after syncing with the web app)"
+  "🚆 Trains booked as flights (Austrian AIRail, Lufthansa Express Rail) are recognised and saved as trains, Train live finds them even without a train number",
+  "📷 Booking screenshots: times, flight numbers and multiple seats are recognised more reliably",
+  "📅 If a new entry lies outside the trip dates, you can extend the trip with one tap",
+  "🔎 Find train in the train form finds the train by stations and departure and fills in the train number",
+  "🕒 Approved accounts get a flight's takeoff and landing times directly from Flightradar24",
+  "🛠️ A booking is no longer lost if Android closes the app while you pick the file"
  ],
  "changes_es": [
-  "🛠️ Los viajes sin ciudad vuelven a mostrar el nombre del país en lugar de «null» (tras sincronizar con la app web)"
+  "🚆 Los trenes reservados como vuelo (Austrian AIRail, Lufthansa Express Rail) se reconocen y se guardan como tren, Tren en directo los encuentra incluso sin número de tren",
+  "📷 Capturas de reservas: horas, números de vuelo y varios asientos se reconocen con más fiabilidad",
+  "📅 Si una entrada nueva queda fuera de las fechas del viaje, puedes ampliar el viaje con un toque",
+  "🔎 Buscar tren en el formulario de tren encuentra el tren por estaciones y salida e indica su número",
+  "🕒 Las cuentas autorizadas obtienen las horas de despegue y aterrizaje de un vuelo directamente de Flightradar24",
+  "🛠️ Una reserva ya no se pierde si Android cierra la app mientras eliges el archivo"
  ],
  "changes_et": [
-  "🛠️ Linnata reisidel kuvatakse taas riigi nimi, mitte „null“ (pärast veebirakendusega sünkroonimist)"
+  "🚆 Lennuna broneeritud rongid (Austrian AIRail, Lufthansa Express Rail) tuntakse ära ja salvestatakse rongina, Rong reaalajas leiab need ka ilma rongi numbrita",
+  "📷 Broneeringute ekraanipildid: kellaajad, lennunumbrid ja mitu istekohta tuntakse usaldusväärsemalt ära",
+  "📅 Kui uus kirje jääb väljapoole reisi aega, saad reisi ühe puudutusega pikendada",
+  "🔎 Otsi rongi rongivormis leiab rongi jaamade ja väljumise järgi ning lisab rongi numbri",
+  "🕒 Kinnitatud kontod saavad lennu õhkutõusu- ja maandumisajad otse Flightradar24-st",
+  "🛠️ Broneering ei lähe enam kaotsi, kui Android sulgeb rakenduse faili valimise ajal"
  ],
  "changes_fi": [
-  "🛠️ Matkat ilman kaupunkia näyttävät taas maan nimen eivätkä ”null” (verkkosovelluksen kanssa synkronoinnin jälkeen)"
+  "🚆 Lentona varatut junat (Austrian AIRail, Lufthansa Express Rail) tunnistetaan ja tallennetaan junana, Juna livenä löytää ne myös ilman junan numeroa",
+  "📷 Varausten kuvakaappaukset: kellonajat, lentonumerot ja useat paikat tunnistetaan luotettavammin",
+  "📅 Jos uusi merkintä on matkan ajankohdan ulkopuolella, voit pidentää matkaa yhdellä napautuksella",
+  "🔎 Etsi juna junalomakkeessa löytää junan asemien ja lähdön perusteella ja täyttää junan numeron",
+  "🕒 Hyväksytyt tilit hakevat lennon nousu- ja laskuajat suoraan Flightradar24:stä",
+  "🛠️ Varaus ei enää katoa, jos Android sulkee sovelluksen tiedoston valinnan aikana"
  ],
  "changes_fr": [
-  "🛠️ Les voyages sans ville affichent de nouveau le nom du pays au lieu de « null » (après synchronisation avec l’app web)"
+  "🚆 Les trains réservés comme vol (Austrian AIRail, Lufthansa Express Rail) sont reconnus et enregistrés comme train, Train en direct les trouve même sans numéro de train",
+  "📷 Captures de réservations : heures, numéros de vol et plusieurs sièges sont reconnus plus fiablement",
+  "📅 Si une nouvelle entrée se situe hors des dates du voyage, tu peux prolonger le voyage d’un geste",
+  "🔎 Chercher le train dans le formulaire de train trouve le train par gares et départ et remplit son numéro",
+  "🕒 Les comptes autorisés récupèrent les heures de décollage et d’atterrissage d’un vol directement depuis Flightradar24",
+  "🛠️ Une réservation n’est plus perdue si Android ferme l’app pendant le choix du fichier"
  ],
  "changes_ga": [
-  "🛠️ Taispeánann turais gan chathair ainm na tíre arís in ionad “null” (tar éis sioncronú leis an aip ghréasáin)"
+  "🚆 Aithnítear traenacha a cuireadh in áirithe mar eitilt (Austrian AIRail, Lufthansa Express Rail) agus sábháiltear iad mar thraein, aimsíonn Traein beo iad fiú gan uimhir traenach",
+  "📷 Gabhálacha scáileáin d’áirithintí: aithnítear amanna, uimhreacha eitilte agus suíocháin iolracha níos iontaofa",
+  "📅 Má tá iontráil nua lasmuigh de dhátaí an turais, is féidir leat an turas a leathnú le tapáil amháin",
+  "🔎 Aimsíonn Aimsigh traein san fhoirm traenach an traein de réir stáisiún agus imeachta agus líonann sé uimhir na traenach",
+  "🕒 Faigheann cuntais cheadaithe amanna éirí de thalamh agus tuirlingthe eitilte go díreach ó Flightradar24",
+  "🛠️ Ní chailltear áirithint a thuilleadh má dhúnann Android an aip agus an comhad á roghnú"
  ],
  "changes_hr": [
-  "🛠️ Putovanja bez grada ponovno prikazuju naziv države umjesto „null” (nakon usklađivanja s web aplikacijom)"
+  "🚆 Vlakovi rezervirani kao let (Austrian AIRail, Lufthansa Express Rail) prepoznaju se i spremaju kao vlak, Vlak uživo ih pronalazi i bez broja vlaka",
+  "📷 Snimke zaslona rezervacija: vremena, brojevi letova i više sjedala prepoznaju se pouzdanije",
+  "📅 Ako je novi unos izvan razdoblja putovanja, putovanje možeš produžiti jednim dodirom",
+  "🔎 Pronađi vlak u obrascu za vlak pronalazi vlak prema kolodvorima i polasku i upisuje broj vlaka",
+  "🕒 Odobreni računi dohvaćaju vremena polijetanja i slijetanja leta izravno s Flightradar24",
+  "🛠️ Rezervacija se više ne gubi ako Android zatvori aplikaciju tijekom odabira datoteke"
  ],
  "changes_hu": [
-  "🛠️ A város nélküli utak ismét az ország nevét mutatják „null” helyett (a webalkalmazással való szinkronizálás után)"
+  "🚆 A repülőjáratként foglalt vonatokat (Austrian AIRail, Lufthansa Express Rail) felismeri és vonatként menti, az Élő vonat vonatszám nélkül is megtalálja őket",
+  "📷 Foglalási képernyőképek: az időpontokat, járatszámokat és több ülőhelyet megbízhatóbban ismeri fel",
+  "📅 Ha egy új bejegyzés az utazás időszakán kívül esik, egy koppintással meghosszabbíthatod az utazást",
+  "🔎 A vonatűrlap Vonat keresése funkciója állomások és indulás alapján megtalálja a vonatot és beírja a számát",
+  "🕒 A jóváhagyott fiókok közvetlenül a Flightradar24-ről kérik le egy járat fel- és leszállási idejét",
+  "🛠️ A foglalás már nem vész el, ha az Android a fájl kiválasztása közben bezárja az alkalmazást"
  ],
  "changes_is": [
-  "🛠️ Ferðir án borgar sýna aftur heiti landsins í stað „null“ (eftir samstillingu við vefforritið)"
+  "🚆 Lestir bókaðar sem flug (Austrian AIRail, Lufthansa Express Rail) eru þekktar og vistaðar sem lest, Lest í beinni finnur þær líka án lestarnúmers",
+  "📷 Skjámyndir af bókunum: tímar, flugnúmer og mörg sæti þekkjast betur",
+  "📅 Ef ný færsla er utan ferðatímans geturðu lengt ferðina með einu ýti",
+  "🔎 Finna lest í lestarforminu finnur lestina eftir stöðvum og brottför og fyllir inn lestarnúmerið",
+  "🕒 Samþykktir aðgangar sækja flugtaks- og lendingartíma flugs beint frá Flightradar24",
+  "🛠️ Bókun glatast ekki lengur ef Android lokar appinu meðan skrá er valin"
  ],
  "changes_it": [
-  "🛠️ I viaggi senza città mostrano di nuovo il nome del paese invece di «null» (dopo la sincronizzazione con la web app)"
+  "🚆 I treni prenotati come volo (Austrian AIRail, Lufthansa Express Rail) vengono riconosciuti e salvati come treno, Treno in diretta li trova anche senza numero di treno",
+  "📷 Screenshot delle prenotazioni: orari, numeri di volo e più posti vengono riconosciuti in modo più affidabile",
+  "📅 Se una nuova voce è fuori dalle date del viaggio, puoi estendere il viaggio con un tocco",
+  "🔎 Cerca treno nel modulo del treno trova il treno per stazioni e partenza e ne inserisce il numero",
+  "🕒 Gli account autorizzati ottengono gli orari di decollo e atterraggio di un volo direttamente da Flightradar24",
+  "🛠️ Una prenotazione non va più persa se Android chiude l’app durante la scelta del file"
  ],
  "changes_lt": [
-  "🛠️ Kelionėse be miesto vėl rodomas šalies pavadinimas, o ne „null“ (po sinchronizavimo su žiniatinklio programa)"
+  "🚆 Traukiniai, užsakyti kaip skrydis (Austrian AIRail, Lufthansa Express Rail), atpažįstami ir išsaugomi kaip traukinys, Traukinys tiesiogiai juos randa ir be traukinio numerio",
+  "📷 Užsakymų ekrano nuotraukos: laikai, skrydžių numeriai ir kelios vietos atpažįstami patikimiau",
+  "📅 Jei naujas įrašas yra už kelionės laiko ribų, kelionę gali pratęsti vienu palietimu",
+  "🔎 Rasti traukinį traukinio formoje randa traukinį pagal stotis ir išvykimą ir įrašo jo numerį",
+  "🕒 Patvirtintos paskyros gauna skrydžio pakilimo ir nusileidimo laikus tiesiai iš Flightradar24",
+  "🛠️ Užsakymas nebedingsta, jei Android uždaro programėlę renkantis failą"
  ],
  "changes_lv": [
-  "🛠️ Ceļojumos bez pilsētas atkal redzams valsts nosaukums, nevis “null” (pēc sinhronizācijas ar tīmekļa lietotni)"
+  "🚆 Vilcieni, kas rezervēti kā lidojums (Austrian AIRail, Lufthansa Express Rail), tiek atpazīti un saglabāti kā vilciens, Vilciens tiešraidē tos atrod arī bez vilciena numura",
+  "📷 Rezervāciju ekrānuzņēmumi: laiki, lidojumu numuri un vairākas vietas tiek atpazīti uzticamāk",
+  "📅 Ja jauns ieraksts ir ārpus ceļojuma laika, ceļojumu vari pagarināt ar vienu pieskārienu",
+  "🔎 Meklēt vilcienu vilciena veidlapā atrod vilcienu pēc stacijām un atiešanas un ieraksta tā numuru",
+  "🕒 Apstiprināti konti iegūst lidojuma pacelšanās un nolaišanās laikus tieši no Flightradar24",
+  "🛠️ Rezervācija vairs nepazūd, ja Android aizver lietotni faila izvēles laikā"
  ],
  "changes_mt": [
-  "🛠️ Vjaġġi mingħajr belt jerġgħu juru l-isem tal-pajjiż minflok “null” (wara s-sinkronizzazzjoni mal-app tal-web)"
+  "🚆 Ferroviji bbukkjati bħala titjira (Austrian AIRail, Lufthansa Express Rail) jintgħarfu u jiġu ssejvjati bħala ferrovija, Ferrovija live issibhom anki mingħajr numru tal-ferrovija",
+  "📷 Screenshots ta’ prenotazzjonijiet: ħinijiet, numri tat-titjiriet u diversi sedili jintgħarfu b’mod aktar affidabbli",
+  "📅 Jekk daħla ġdida tkun barra mid-dati tal-vjaġġ, tista’ ttawwal il-vjaġġ b’tapp wieħed",
+  "🔎 Sib il-ferrovija fil-formola tal-ferrovija ssib il-ferrovija skont l-istazzjonijiet u t-tluq u timla n-numru tagħha",
+  "🕒 Kontijiet approvati jġibu l-ħinijiet tat-tlugħ u l-inżul ta’ titjira direttament minn Flightradar24",
+  "🛠️ Prenotazzjoni ma tintilifx aktar jekk Android jagħlaq l-app waqt l-għażla tal-fajl"
  ],
  "changes_nb": [
-  "🛠️ Reiser uten by viser igjen landets navn i stedet for «null» (etter synkronisering med nettappen)"
+  "🚆 Tog bestilt som fly (Austrian AIRail, Lufthansa Express Rail) gjenkjennes og lagres som tog, Tog live finner dem også uten tognummer",
+  "📷 Skjermbilder av bestillinger: tider, flynumre og flere seter gjenkjennes mer pålitelig",
+  "📅 Ligger en ny oppføring utenfor reiseperioden, kan du forlenge reisen med ett trykk",
+  "🔎 Finn tog i togskjemaet finner toget via stasjoner og avgang og fyller inn tognummeret",
+  "🕒 Godkjente kontoer henter avgangs- og landingstider for et fly direkte fra Flightradar24",
+  "🛠️ En bestilling går ikke lenger tapt hvis Android lukker appen mens du velger filen"
  ],
  "changes_nl": [
-  "🛠️ Reizen zonder stad tonen weer de landnaam in plaats van „null” (na synchronisatie met de web-app)"
+  "🚆 Treinen die als vlucht zijn geboekt (Austrian AIRail, Lufthansa Express Rail) worden herkend en als trein opgeslagen, Trein live vindt ze ook zonder treinnummer",
+  "📷 Screenshots van boekingen: tijden, vluchtnummers en meerdere stoelen worden betrouwbaarder herkend",
+  "📅 Valt een nieuw item buiten de reisperiode, dan kun je de reis met één tik verlengen",
+  "🔎 Trein zoeken in het treinformulier vindt de trein via stations en vertrek en vult het treinnummer in",
+  "🕒 Goedgekeurde accounts halen start- en landingstijden van een vlucht direct op bij Flightradar24",
+  "🛠️ Een boeking gaat niet meer verloren als Android de app sluit terwijl je het bestand kiest"
  ],
  "changes_pl": [
-  "🛠️ Podróże bez miasta znów pokazują nazwę kraju zamiast „null” (po synchronizacji z aplikacją webową)"
+  "🚆 Pociągi zarezerwowane jako lot (Austrian AIRail, Lufthansa Express Rail) są rozpoznawane i zapisywane jako pociąg, Pociąg na żywo znajduje je także bez numeru pociągu",
+  "📷 Zrzuty ekranu rezerwacji: godziny, numery lotów i kilka miejsc są rozpoznawane niezawodniej",
+  "📅 Jeśli nowy wpis wypada poza terminem podróży, możesz przedłużyć podróż jednym dotknięciem",
+  "🔎 Znajdź pociąg w formularzu pociągu znajduje pociąg po stacjach i odjeździe i wpisuje jego numer",
+  "🕒 Zatwierdzone konta pobierają godziny startu i lądowania lotu bezpośrednio z Flightradar24",
+  "🛠️ Rezerwacja nie ginie już, gdy Android zamknie aplikację podczas wybierania pliku"
  ],
  "changes_pt": [
-  "🛠️ As viagens sem cidade voltam a mostrar o nome do país em vez de «null» (após sincronizar com a app web)"
+  "🚆 Comboios reservados como voo (Austrian AIRail, Lufthansa Express Rail) são reconhecidos e guardados como comboio, Comboio em direto encontra-os mesmo sem número de comboio",
+  "📷 Capturas de reservas: horas, números de voo e vários lugares são reconhecidos com mais fiabilidade",
+  "📅 Se uma nova entrada ficar fora das datas da viagem, podes prolongar a viagem com um toque",
+  "🔎 Procurar comboio no formulário de comboio encontra o comboio por estações e partida e preenche o número",
+  "🕒 As contas autorizadas obtêm as horas de descolagem e aterragem de um voo diretamente do Flightradar24",
+  "🛠️ Uma reserva já não se perde se o Android fechar a app enquanto escolhes o ficheiro"
  ],
  "changes_ro": [
-  "🛠️ Călătoriile fără oraș afișează din nou numele țării în loc de „null” (după sincronizarea cu aplicația web)"
+  "🚆 Trenurile rezervate ca zbor (Austrian AIRail, Lufthansa Express Rail) sunt recunoscute și salvate ca tren, Tren live le găsește și fără numărul trenului",
+  "📷 Capturi de ecran ale rezervărilor: orele, numerele de zbor și mai multe locuri sunt recunoscute mai sigur",
+  "📅 Dacă o intrare nouă este în afara perioadei călătoriei, poți prelungi călătoria cu o atingere",
+  "🔎 Caută trenul în formularul de tren găsește trenul după gări și plecare și completează numărul lui",
+  "🕒 Conturile aprobate obțin orele de decolare și aterizare ale unui zbor direct de la Flightradar24",
+  "🛠️ O rezervare nu se mai pierde dacă Android închide aplicația în timp ce alegi fișierul"
  ],
  "changes_ru": [
-  "🛠️ Поездки без города снова показывают название страны вместо «null» (после синхронизации с веб-приложением)"
+  "🚆 Поезда, забронированные как рейс (Austrian AIRail, Lufthansa Express Rail), распознаются и сохраняются как поезд, Поезд онлайн находит их и без номера поезда",
+  "📷 Скриншоты бронирований: время, номера рейсов и несколько мест распознаются надёжнее",
+  "📅 Если новая запись выходит за сроки поездки, поездку можно продлить одним касанием",
+  "🔎 Найти поезд в форме поезда находит поезд по станциям и отправлению и вписывает его номер",
+  "🕒 Одобренные аккаунты получают время взлёта и посадки рейса напрямую из Flightradar24",
+  "🛠️ Бронирование больше не теряется, если Android закрывает приложение во время выбора файла"
  ],
  "changes_sk": [
-  "🛠️ Cesty bez mesta opäť zobrazujú názov krajiny namiesto „null“ (po synchronizácii s webovou aplikáciou)"
+  "🚆 Vlaky rezervované ako let (Austrian AIRail, Lufthansa Express Rail) sa rozpoznajú a uložia ako vlak, Vlak naživo ich nájde aj bez čísla vlaku",
+  "📷 Snímky obrazovky rezervácií: časy, čísla letov a viac sedadiel sa rozpoznávajú spoľahlivejšie",
+  "📅 Ak je nový záznam mimo obdobia cesty, môžeš cestu predĺžiť jedným ťuknutím",
+  "🔎 Nájsť vlak vo formulári vlaku nájde vlak podľa staníc a odchodu a doplní číslo vlaku",
+  "🕒 Schválené účty načítajú časy vzletu a pristátia letu priamo z Flightradar24",
+  "🛠️ Rezervácia sa už nestratí, keď Android počas výberu súboru zatvorí aplikáciu"
  ],
  "changes_sl": [
-  "🛠️ Potovanja brez mesta spet prikazujejo ime države namesto »null« (po usklajevanju s spletno aplikacijo)"
+  "🚆 Vlaki, rezervirani kot let (Austrian AIRail, Lufthansa Express Rail), se prepoznajo in shranijo kot vlak, Vlak v živo jih najde tudi brez številke vlaka",
+  "📷 Posnetki zaslona rezervacij: časi, številke letov in več sedežev se prepoznajo zanesljiveje",
+  "📅 Če je nov vnos izven časa potovanja, lahko potovanje podaljšaš z enim dotikom",
+  "🔎 Poišči vlak v obrazcu za vlak najde vlak po postajah in odhodu ter vpiše njegovo številko",
+  "🕒 Odobreni računi pridobijo čase vzleta in pristanka leta neposredno iz Flightradar24",
+  "🛠️ Rezervacija se ne izgubi več, če Android zapre aplikacijo med izbiro datoteke"
  ],
  "changes_sq": [
-  "🛠️ Udhëtimet pa qytet shfaqin sërish emrin e vendit në vend të “null” (pas sinkronizimit me aplikacionin web)"
+  "🚆 Trenat e rezervuar si fluturim (Austrian AIRail, Lufthansa Express Rail) njihen dhe ruhen si tren, Treni live i gjen edhe pa numër treni",
+  "📷 Pamjet e ekranit të rezervimeve: oraret, numrat e fluturimeve dhe disa vende njihen më saktë",
+  "📅 Nëse një hyrje e re është jashtë datave të udhëtimit, mund ta zgjasësh udhëtimin me një prekje",
+  "🔎 Gjej trenin në formularin e trenit e gjen trenin sipas stacioneve dhe nisjes dhe plotëson numrin e tij",
+  "🕒 Llogaritë e miratuara marrin oraret e ngritjes dhe uljes së një fluturimi drejtpërdrejt nga Flightradar24",
+  "🛠️ Një rezervim nuk humbet më nëse Android e mbyll aplikacionin gjatë zgjedhjes së skedarit"
  ],
  "changes_sr": [
-  "🛠️ Putovanja bez grada ponovo prikazuju naziv zemlje umesto „null” (nakon usklađivanja sa veb aplikacijom)"
+  "🚆 Vozovi rezervisani kao let (Austrian AIRail, Lufthansa Express Rail) prepoznaju se i čuvaju kao voz, Voz uživo ih pronalazi i bez broja voza",
+  "📷 Snimci ekrana rezervacija: vremena, brojevi letova i više sedišta prepoznaju se pouzdanije",
+  "📅 Ako je novi unos van perioda putovanja, putovanje možeš produžiti jednim dodirom",
+  "🔎 Pronađi voz u obrascu za voz pronalazi voz prema stanicama i polasku i upisuje broj voza",
+  "🕒 Odobreni nalozi preuzimaju vremena poletanja i sletanja leta direktno sa Flightradar24",
+  "🛠️ Rezervacija se više ne gubi ako Android zatvori aplikaciju tokom izbora datoteke"
  ],
  "changes_sv": [
-  "🛠️ Resor utan stad visar åter landets namn i stället för ”null” (efter synkronisering med webbappen)"
+  "🚆 Tåg bokade som flyg (Austrian AIRail, Lufthansa Express Rail) känns igen och sparas som tåg, Tåg live hittar dem även utan tågnummer",
+  "📷 Skärmbilder av bokningar: tider, flightnummer och flera platser känns igen mer pålitligt",
+  "📅 Ligger en ny post utanför resans datum kan du förlänga resan med ett tryck",
+  "🔎 Hitta tåg i tågformuläret hittar tåget via stationer och avgång och fyller i tågnumret",
+  "🕒 Godkända konton hämtar start- och landningstider för ett flyg direkt från Flightradar24",
+  "🛠️ En bokning försvinner inte längre om Android stänger appen medan du väljer filen"
  ],
  "changes_tr": [
-  "🛠️ Şehri olmayan seyahatler yeniden “null” yerine ülke adını gösteriyor (web uygulamasıyla eşitlemeden sonra)"
+  "🚆 Uçuş olarak rezerve edilen trenler (Austrian AIRail, Lufthansa Express Rail) tanınır ve tren olarak kaydedilir, Canlı tren onları tren numarası olmadan da bulur",
+  "📷 Rezervasyon ekran görüntüleri: saatler, uçuş numaraları ve birden fazla koltuk daha güvenilir tanınır",
+  "📅 Yeni bir kayıt seyahat tarihlerinin dışındaysa seyahati tek dokunuşla uzatabilirsin",
+  "🔎 Tren formundaki Treni bul, treni istasyonlara ve kalkışa göre bulur ve tren numarasını yazar",
+  "🕒 Onaylı hesaplar bir uçuşun kalkış ve iniş saatlerini doğrudan Flightradar24'ten alır",
+  "🛠️ Android dosya seçimi sırasında uygulamayı kapatırsa rezervasyon artık kaybolmaz"
  ],
  "changes_uk": [
-  "🛠️ Подорожі без міста знову показують назву країни замість «null» (після синхронізації з вебзастосунком)"
+  "🚆 Потяги, заброньовані як рейс (Austrian AIRail, Lufthansa Express Rail), розпізнаються й зберігаються як потяг, Потяг наживо знаходить їх і без номера потяга",
+  "📷 Знімки екрана бронювань: час, номери рейсів і кілька місць розпізнаються надійніше",
+  "📅 Якщо новий запис поза датами подорожі, подорож можна продовжити одним дотиком",
+  "🔎 Знайти потяг у формі потяга знаходить потяг за станціями й відправленням і вписує його номер",
+  "🕒 Схвалені акаунти отримують час зльоту й посадки рейсу безпосередньо з Flightradar24",
+  "🛠️ Бронювання більше не губиться, якщо Android закриває застосунок під час вибору файлу"
  ],
- "url": "https://raw.githubusercontent.com/TimoFeist/reise-apps-daten-public/main/apks/ReiseApps.apk?v=6acee79a56c75f6a",
- "size": 51987853,
- "sha256": "6acee79a56c75f6a0e9d6bfd2e3d2453f64ee404a136033c5cf9de9eb592f3a5"
+ "url": "https://raw.githubusercontent.com/TimoFeist/reise-apps-daten-public/main/apks/ReiseApps.apk?v=30c1cabce2c9026c",
+ "size": 52019501,
+ "sha256": "30c1cabce2c9026c67f7a771e2c4e6e5fd5bc68cc0801d08278173517b094685"
 }
