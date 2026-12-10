@@ -1,6 +1,6 @@
 {
  "src": "https://www.bento.travel/bahamas",
- "fetched": "2026-11-17",
+ "fetched": "2026-12-10",
  "updated": "",
  "note": "Zwei Karten verschiedener Banken und kleine US-Dollar-Scheine mitnehmen, auf kleinen Inseln und in Jitneys klappt Karte oft nicht.",
  "lgbtq_note": "Gleichgeschlechtliche Handlungen sind seit 1991 legal, es gibt aber keinen Diskriminierungsschutz und keine Anerkennung von Partnerschaften, gesellschaftlich bestehen deutliche Vorbehalte.",
@@ -21,13 +21,13 @@
   {
    "name": "Aqua Rides Passenger",
    "cat": "taxi",
-   "pkg": "",
+   "pkg": "product.customer.aqua",
    "ess": false,
    "note": "Lokale Fahrdienst-App mit Taxis und Flughafentransfers",
    "city": "",
-   "use": "limited",
-   "req": "Nur für iPhone gelistet",
-   "src": "https://apps.apple.com/us/app/id6745246094"
+   "use": "ok",
+   "req": "",
+   "src": "https://play.google.com/store/apps/details?id=product.customer.aqua&hl=en"
   },
   {
    "name": "KRAVEN",
@@ -43,13 +43,13 @@
   {
    "name": "Bahama Eats",
    "cat": "delivery",
-   "pkg": "",
+   "pkg": "com.bahameats",
    "ess": false,
    "note": "Lieferdienst für Restaurants, Lebensmittel und Läden",
    "city": "",
    "use": "ok",
    "req": "",
-   "src": "https://apps.apple.com/au/app/bahama-eats/id1470039780"
+   "src": "https://bahamaeats.com/"
   },
   {
    "name": "Caribo Bahamas",
@@ -203,6 +203,25 @@
    "use": "limited",
    "req": "Verifizierung nötig, Nutzung für Besucher nicht belegt",
    "src": "https://www.mysuncash.com/"
+  },
+  {
+   "name": "Avis",
+   "cat": "carshare",
+   "pkg": "com.avis.androidapp",
+   "note": "Mietwagen in Nassau, Paradise Island und Freeport",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.avis.com/en/locations/bs"
+  },
+  {
+   "name": "Budget",
+   "cat": "carshare",
+   "pkg": "com.budget.androidapp",
+   "note": "Mietwagen in Nassau",
+   "use": "ok",
+   "req": "",
+   "src": "https://www.budget.com/en/locations/bs",
+   "city": "Nassau"
   }
  ]
 }
