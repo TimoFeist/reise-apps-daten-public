@@ -8,7 +8,8 @@
   python3 tools/kunde.py uebersetzung <datei.json> <sprache>   {"deutscher Text": "Übersetzung"} einspielen
   python3 tools/kunde.py pruefen                         alles prüfen (Format, Quellen, Übersetzungen)
 
-Übersetzungen liegen in info/landeskunde_i18n/<sprache>.json (Schlüssel = deutscher Text).
+Übersetzungen liegen in info/landeskunde_i18n/<sprache>.json (Schlüssel = deutscher Text), auch die der
+Lounge-Texte aus info/lounges.json (Ort, Zeiten, Hinweise, Bedingungen).
 Ein geänderter deutscher Text braucht eine neue Übersetzung; verwaiste Schlüssel räumt "pruefen --aufraeumen" weg.
 """
 import json, os, re, sys
@@ -91,8 +92,12 @@ def einspielen(dateien):
 
 
 def texte():
+    """Alle deutschen Texte mit Übersetzung: Landeskunde und die Lounge-Texte (tools/lounges.py)."""
     k = lade(KUNDE, {"countries": {}})
-    return sorted({e["de"] for l in k["countries"].values() for e in l})
+    s = {e["de"] for l in k["countries"].values() for e in l}
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import lounges
+    return sorted(s | lounges.texte())
 
 
 def fehlend(ziel=None):

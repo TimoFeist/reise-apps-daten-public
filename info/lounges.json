@@ -1,0 +1,4581 @@
+{
+ "_quelle": "Eigene Zusammenstellung. Je Lounge die Quellen im Feld quelle (Flughafen, Fluggesellschaft, Betreiber).",
+ "airports": {
+  "AMS": {
+   "cc": "NL",
+   "name": "Amsterdam",
+   "quelle": "",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "oneworld Lounge",
+     "ort": "Lounge 40, Non-Schengen-Abflugbereich zwischen den Gates D und E, 3. Etage",
+     "hinweis": "Emerald, Sapphire und First dürfen einen Gast mitbringen, der ebenfalls mit oneworld fliegt. Gültig am Reisetag oder vor 6:00 am Folgetag. Betrieben mit Aspire.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline (vermarktet und durchgeführt)"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline (vermarktet und durchgeführt)"
+      },
+      {
+       "z": "first",
+       "b": "oneworld-Airlines"
+      },
+      {
+       "z": "business",
+       "b": "oneworld-Airlines, ohne Tarife wie Qatar Business Lite und Finnair Business Light"
+      }
+     ],
+     "url": "https://www.oneworld.com/airport-lounges/oneworld-lounges/ams",
+     "quelle": [
+      "https://www.oneworld.com/airport-lounges/oneworld-lounges/ams",
+      "https://www.oneworld.com/airport-maps/ams"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Hauptterminal, 2. Etage (Lounge 50), zwischen den Piers E und F, überwiegend Non-Schengen",
+     "hinweis": "Neu eröffnet. Ab 18 Jahren, jüngere nur in Begleitung eines Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/AMS/The-Centurion-Lounge-Main-Terminal-JIw6B8onvm/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/AMS/The-Centurion-Lounge-Main-Terminal-JIw6B8onvm/",
+      "https://www.americanexpress.com/en-xb/travel/lounges/the-platinum-card/AMS"
+     ]
+    }
+   ]
+  },
+  "BCN": {
+   "cc": "ES",
+   "name": "Barcelona",
+   "quelle": "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Sala VIP Pau Casals",
+     "ort": "Terminal 1, Ebene 2, Gates A, B und C, Schengen",
+     "zeiten": "6:00 bis zum letzten Flug",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "hinweis": "Nur für Schengen-Flüge. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/pau-casals",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/pau-casals",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Joan Miró",
+     "ort": "Terminal 1, Ebene 2, Gates D und E, Nicht-Schengen",
+     "zeiten": "5:00 bis zum letzten Flug",
+     "eintritt": "Eintritt kaufbar, 51,26 € (Kinder 6 bis 10 Jahre 24,55 €)",
+     "hinweis": "Nur für Flüge außerhalb des Schengen-Raums. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/joan-miro",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/joan-miro",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Colomer",
+     "ort": "Terminal 1, Ebene 1, Korridor Barcelona-Madrid (Puente Aéreo)",
+     "zeiten": "6:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "hinweis": "Nur für Fluggäste des Puente Aéreo (Shuttle Barcelona-Madrid). Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/colomer",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/colomer",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Canudas",
+     "ort": "Terminal 2, Ebene 1, Abflugbereich, Gates U",
+     "zeiten": "6:00 bis 23:00",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/canudas",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/canudas",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip"
+     ]
+    }
+   ]
+  },
+  "BER": {
+   "cc": "DE",
+   "name": "Berlin",
+   "quelle": "https://ber.berlin-airport.de/de/komfort-extras/BER-lounges.html",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "BER Lounge Tempelhof",
+     "ort": "Terminal 1, Abflugbereich, bei Gate A20, Zutritt nur über Ebene E1 (Schengen); Passkontrolle direkt vor dem Ausgang der Lounge, alle Gates erreichbar",
+     "eintritt": "Eintritt kaufbar, 48 €, Kinder bis zum 3. Geburtstag frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt, Zutritt frühestens 3,5 Stunden vor Abflug. Auch für Gäste aus Terminal 2. Weitere Partner laut Flughafen (Zugang nach deren Bedingungen): Aer Lingus, Air Baltic, Air France, Air Serbia, Azerbaijan Airlines, British Airways, Condor, Delta, El Al, Finnair, Georgian Airways, Hainan Airlines, Iberia, Iberia Express, Icelandair, KLM, KM Malta, Qatar Airways, Royal Jordanian, SAS, Sky Express, Turkish Airlines, United sowie Dreamfolks, Lounge Me und TAV Passport.",
+     "zugang": [
+      {
+       "z": "dp"
+      }
+     ],
+     "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/901-lounge-tempelhof.html",
+     "quelle": [
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/901-lounge-tempelhof.html",
+      "https://ber.berlin-airport.de/de/komfort-extras/BER-lounges.html"
+     ]
+    },
+    {
+     "name": "BER Lounge Tegel",
+     "ort": "Terminal 1, Schengen-Bereich, Eingang auf Ebene E1 gegenüber Gate B17, Lounge auf Ebene E2",
+     "eintritt": "Eintritt kaufbar, 36 €, Kinder bis zum 3. Geburtstag frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt, Zutritt frühestens 3,5 Stunden vor Abflug. Bei Abflug von Nicht-Schengen-Gates Zeit für die Passkontrolle einplanen. Weitere Partner laut Flughafen: Air Uniqon, Bulgaria Air, Dreamfolks, Lounge.me, On Pass (MileOnAir), TAV Passport.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card (Deutschland)"
+      }
+     ],
+     "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/902-lounge-tegel-t1.html",
+     "quelle": [
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/902-lounge-tegel-t1.html",
+      "https://ber.berlin-airport.de/de/komfort-extras/BER-lounges.html",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/BER/Lounge-Tegel-1--Kd7DDZtI8K/"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge",
+     "ort": "Terminal 1, Abflugbereich, Zugang bei Gate B20 auf Ebene E1, Lounge auf Ebene E2",
+     "hinweis": "Öffnungszeiten und Zugangsregeln nennt der Flughafen nicht, er verweist auf Lufthansa.",
+     "zugang": [],
+     "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
+     "quelle": [
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge",
+     "ort": "Terminal 1, Abflugbereich, Zugang bei Gate B20 auf Ebene E1, Lounge auf Ebene E2",
+     "hinweis": "Öffnungszeiten und Zugangsregeln nennt der Flughafen nicht, er verweist auf Lufthansa.",
+     "zugang": [],
+     "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
+     "quelle": [
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html"
+     ]
+    }
+   ]
+  },
+  "BKK": {
+   "cc": "TH",
+   "name": "Bangkok",
+   "quelle": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Miracle Lounge (First Class und Business Class)",
+     "ort": "Concourse A, Block 2, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar: First Class 1.800 THB, Business Class 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Lounge (First Class und Business Class)",
+     "ort": "Concourse A1, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar: First Class 1.800 THB, Business Class 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Lounge (First Class und Business Class)",
+     "ort": "Concourse C, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar: First Class 1.800 THB, Business Class 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Business Class Lounge",
+     "ort": "Concourse D, Ebene 3, gegenüber Gate D5, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle First Class Lounge",
+     "ort": "Concourse D, Ebene 3, gegenüber Gate D6, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.800 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Business Class Lounge",
+     "ort": "Concourse F, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle First Class Lounge",
+     "ort": "Concourse G, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.800 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Business Class Lounge",
+     "ort": "Concourse G, Ebene 3, gegenüber Gate G2, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.500 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle First Class Lounge",
+     "ort": "Concourse G, Ebene 4, gegenüber Gate G2, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.800 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle First Class Lounge",
+     "ort": "Satellitenterminal SAT-1, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, 1.800 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Miracle Lounge (Inland)",
+     "ort": "Concourse D, Ebene 2, Inlandsabflug",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, 1.000 THB (günstiger bei Buchung in der App SAWASDEE by AOT)",
+     "hinweis": "Aufenthalt 2 Stunden vor dem Abflug.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1220",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "The Coral Cosmo Lounge",
+     "ort": "Abflug international, bei Gate C1",
+     "zeiten": "täglich 24 Stunden",
+     "zugang": [],
+     "url": "https://www.coralthailand.com/",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1050"
+     ]
+    },
+    {
+     "name": "The Coral Finest Business Class Lounge (Cocoon)",
+     "ort": "Abflug international, bei Gate C1",
+     "zeiten": "täglich 24 Stunden",
+     "zugang": [],
+     "url": "https://www.coralthailand.com/",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1050"
+     ]
+    },
+    {
+     "name": "The Coral Finest Business Class Lounge",
+     "ort": "Abflug international, Bereich D",
+     "zeiten": "täglich 24 Stunden",
+     "zugang": [],
+     "url": "https://www.coralthailand.com/",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1050"
+     ]
+    },
+    {
+     "name": "The Coral First Class Lounge",
+     "ort": "Abflug international, bei Gate D1",
+     "zeiten": "täglich 24 Stunden",
+     "zugang": [],
+     "url": "https://www.coralthailand.com/",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1050"
+     ]
+    },
+    {
+     "name": "The Coral Domestic Departure Lounge",
+     "ort": "Concourse A, Inlandsabflug",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [],
+     "url": "https://www.coralthailand.com/",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1050"
+     ]
+    },
+    {
+     "name": "SilverKris Lounge",
+     "ort": "Concourse D, Ebene 3, gegenüber Gate D7, international",
+     "zeiten": "6:30 bis 23:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first"
+      },
+      {
+       "z": "business"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1051",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1051",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Royal First Lounge (Thai Airways)",
+     "ort": "Concourse D, Ebene 3, international",
+     "zeiten": "5:00 bis 2:00",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Thai Airways oder Star Alliance"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1055",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1055",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Royal Orchid Lounge (Thai Airways)",
+     "ort": "Concourse D, Ebene 3, international",
+     "zeiten": "5:00 bis 2:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Thai Airways oder Star Alliance"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1056",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1056",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Royal Silk Lounge (Thai Airways)",
+     "ort": "Concourse E, Ostseite, Ebene 3, international",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Thai Airways oder Star Alliance"
+      }
+     ],
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "EVA Air Lounge",
+     "ort": "Concourse F, Ebene 3, international",
+     "zeiten": "6:00 bis 2:30",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "EVA Air oder Star Alliance"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1053",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1053",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge",
+     "ort": "Concourse D, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "bei Abflug mit jeder Airline"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Turkish Airlines oder einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Turkish Airlines oder Star Alliance"
+      },
+      {
+       "z": "business",
+       "b": "Turkish Airlines oder Star Alliance"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1060",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1060",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "JAL Sakura Lounge",
+     "ort": "Concourse D, Ebene 3, bei Gate D8A, international",
+     "zeiten": "morgens ab 2,5 Stunden vor JL708 bis zum Abflug von JL32; abends ab 3 Stunden vor JL34 bis zum letzten JAL-Abflug",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Japan Airlines oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Japan Airlines oder oneworld"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1052",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1052",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific First and Business Class Lounge",
+     "ort": "Concourse G, Ebene 3, international",
+     "zeiten": "5:20 bis 18:30 (je nach Flugplan)",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1062",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1062",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Qatar Airways Premium Lounge",
+     "ort": "Concourse D, Ebene 3, international",
+     "zeiten": "5:30 bis 1:40",
+     "hinweis": "Laut oneworld nur für Gäste der First und Business Class.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Qatar Airways oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Qatar Airways oder oneworld, nicht mit Business-Lite-Tarif"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1061",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1061",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "China Airlines Dynasty Lounge",
+     "ort": "Concourse D, Ebene 3, international",
+     "zeiten": "5:30 bis 19:00",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "first",
+       "b": "China Airlines oder SkyTeam"
+      },
+      {
+       "z": "business",
+       "b": "China Airlines oder SkyTeam"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1054",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1054",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Air France-KLM Sky Lounge",
+     "ort": "Concourse F, Ebene 3, bei Gate F3, international",
+     "zeiten": "6:00 bis 2:00",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Air France, KLM oder SkyTeam"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1063",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1063",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Concourse G, Ebene 3, international",
+     "hinweis": "Die Detailseite des Flughafens nennt zusätzlich einen Standort im Satellitenterminal SAT-1, Ebene 4 (5:30 bis 2:50). Zugangsregeln legt Emirates fest.",
+     "zugang": [],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1057",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1057"
+     ]
+    },
+    {
+     "name": "Oman Air First and Business Class Lounge",
+     "ort": "Concourse E, Ebene 3, international",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Auch für Sindbad Gold und Silver.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Oman Air"
+      },
+      {
+       "z": "business",
+       "b": "Oman Air"
+      }
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1058",
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/1058",
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Bangkok Airways Boutique Lounge",
+     "ort": "Concourse A, Ebene 2",
+     "hinweis": "Zugangsregeln legt Bangkok Airways fest.",
+     "zugang": [],
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    },
+    {
+     "name": "Bangkok Airways Blue Ribbon Lounge",
+     "ort": "Concourse A, Ebene 2",
+     "hinweis": "Zugangsregeln legt Bangkok Airways fest.",
+     "zugang": [],
+     "quelle": [
+      "https://suvarnabhumi.airportthai.co.th/service/facility/detail/230"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/airport-guides/bangkok-suvarnabhumi-international"
+   }
+  },
+  "CDG": {
+   "cc": "FR",
+   "name": "Paris",
+   "quelle": "https://www.extime.com/en/paris/services/extime-lounge",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Extime Lounge Terminal 1",
+     "ort": "Terminal 1",
+     "zeiten": "täglich 5:30 bis 21:00",
+     "eintritt": "Eintritt kaufbar, online ab 95 € (mit Dusche ab 115 €), Kinder ab 47,50 €",
+     "hinweis": "Nur für ausgewählte Flüge ab Terminal 1. Zeiten können je nach Flugplan und Saison abweichen.",
+     "zugang": [],
+     "url": "https://www.extime.com/en/paris/services/extime-lounge/terminal-1-paris-cdg",
+     "quelle": [
+      "https://www.extime.com/en/paris/services/extime-lounge/terminal-1-paris-cdg",
+      "https://www.extime.com/en/paris/services/extime-lounge"
+     ]
+    },
+    {
+     "name": "Extime Lounge Terminal 2B/2D",
+     "ort": "Terminal 2B und 2D",
+     "zeiten": "täglich 5:30 bis 21:00",
+     "eintritt": "Eintritt kaufbar, online ab 95 € (mit Dusche ab 115 €), Kinder ab 47,50 €",
+     "hinweis": "Nur für Abflüge ab Terminal 2B und 2D buchbar. Zeiten können je nach Flugplan und Saison abweichen.",
+     "zugang": [],
+     "url": "https://www.extime.com/en/paris/services/extime-lounge/terminal-2b-2d-paris-cdg",
+     "quelle": [
+      "https://www.extime.com/en/paris/services/extime-lounge/terminal-2b-2d-paris-cdg",
+      "https://www.extime.com/en/paris/services/extime-lounge"
+     ]
+    }
+   ]
+  },
+  "CGN": {
+   "cc": "DE",
+   "name": "Köln/Bonn",
+   "quelle": "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-1-m6ruwH63NN",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "The Lounge Köln-Bonn (Terminal 1)",
+     "ort": "Terminal 1, Concourse C, an den C-Gates, nur für Passagiere mit internationalen Zielen",
+     "hinweis": "Laut American Express hat ein Kind unter 12 Jahren in Begleitung jedes Karteninhabers freien Zutritt.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card (Deutschland), höchstens 4 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-1-m6ruwH63NN"
+     ]
+    },
+    {
+     "name": "The Lounge Köln-Bonn (Terminal 2)",
+     "ort": "Terminal 2, nach der Passkontrolle, Concourse D, obere Ebene, gegenüber Gate D50, nur für internationale Flüge ab Terminal 2",
+     "hinweis": "Laut American Express hat ein Kind unter 12 Jahren in Begleitung jedes Karteninhabers freien Zutritt.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card (Deutschland), höchstens 4 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-2-HlzUJUuNEw"
+     ]
+    }
+   ]
+  },
+  "DOH": {
+   "cc": "QA",
+   "name": "Doha",
+   "quelle": "https://dohahamadairport.com/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Al Safwa First Lounge",
+     "ort": "Abflug, Concourse B, Ebene 3, beim Lamp Bear (Aufzug oder Rolltreppe hinter der Hermès-Boutique)",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege Club Platinum mit voll bezahltem First- oder Business-Ticket auf Qatar Airways, für Prämientickets in First und für gekaufte Upgrades in First. Bei Anschlussflügen beim Lounge-Personal nachfragen.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Qatar Airways, von oneworld-Airlines durchgeführte Flüge und Codeshare-Partner von Qatar Airways"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/al-safwa-first-lounge",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/al-safwa-first-lounge"
+     ]
+    },
+    {
+     "name": "Al Mourjan Business Lounge, The Garden",
+     "ort": "Abflug, Orchard (Concourse C), Ebene 2, Aufzüge hinter dem Louis-Vuitton-Laden",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege-Club-Prämientickets in Business. Spa, Fitnessraum, Familienräume.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Qatar Airways, von oneworld-Airlines durchgeführte Flüge und Codeshare-Partner von Qatar Airways"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/al-mourjan-business-lounge-garden",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/al-mourjan-business-lounge-garden"
+     ]
+    },
+    {
+     "name": "Al Mourjan Business Lounge, South",
+     "ort": "Abflug, Concourse A, Ebene 1, beim Lamp Bear (hinter dem Harrods Tea Room)",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege-Club-Prämientickets in Business.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Qatar Airways, von oneworld-Airlines durchgeführte Flüge und Codeshare-Partner von Qatar Airways"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/al-mourjan-business-lounge-south",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/al-mourjan-business-lounge-south"
+     ]
+    },
+    {
+     "name": "Platinum and Gold Lounge, North",
+     "ort": "Abflug, Concourse C, Ebene 2, vor dem Orchard, Richtung Oryx Garden Hotel und Gate C14",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege Club Platinum und Gold in Economy sowie für gekaufte Upgrades in Business.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug in Economy mit Qatar Airways oder einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug in Economy mit Qatar Airways oder einer oneworld-Airline"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/platinum-and-gold-lounge-north",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/platinum-and-gold-lounge-north"
+     ]
+    },
+    {
+     "name": "Platinum Lounge, South",
+     "ort": "Abflug, Concourse A, Ebene 2, beim Lamp Bear, Eingang bei Gate A1",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege Club Platinum in Economy sowie für gekaufte Upgrades in Business.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug in Economy mit Qatar Airways oder einer oneworld-Airline"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/platinum-lounge-south",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/platinum-lounge-south"
+     ]
+    },
+    {
+     "name": "Gold Lounge, South",
+     "ort": "Abflug, Concourse A, Ebene 1, beim Lamp Bear, Eingang bei Gate A1",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Auch für Privilege Club Gold in Economy. Familienbereich, Duschen.",
+     "zugang": [
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug in Economy mit Qatar Airways oder einer oneworld-Airline"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/gold-lounge-south",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/gold-lounge-south"
+     ]
+    },
+    {
+     "name": "Silver Lounge",
+     "ort": "Abflug, Concourse B, Ebene 1, bei Gate B1",
+     "eintritt": "Zugang als Zusatzleistung buchbar, Preis nicht genannt",
+     "hinweis": "Für Privilege Club Silver in Economy auf Flügen von Qatar Airways.",
+     "zugang": [],
+     "url": "https://dohahamadairport.com/lounge/silver-lounge-north",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/silver-lounge-north"
+     ]
+    },
+    {
+     "name": "Al Maha Lounge, North",
+     "ort": "Abflug, Orchard (Concourse C), Ebene 2, Rolltreppen zwischen Duty Free und Al Mourjan Business Lounge The Garden",
+     "eintritt": "Eintritt an der Rezeption kaufbar, Preis nicht genannt",
+     "hinweis": "Auch über Mastercard Travel Pass und Visa Airport Companion möglich.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "lk",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "dp",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "first",
+       "b": "bei anderen Airlines als Qatar Airways"
+      },
+      {
+       "z": "business",
+       "b": "bei anderen Airlines als Qatar Airways"
+      }
+     ],
+     "url": "https://dohahamadairport.com/lounge/al-maha-lounge-north",
+     "quelle": [
+      "https://dohahamadairport.com/lounge/al-maha-lounge-north"
+     ]
+    },
+    {
+     "name": "Al Maha Lounge, South",
+     "ort": "Abflug, beim Lamp Bear: Eingang beim Harrods-Laden (Rolltreppe zu Ebene 1) oder nach der Hermès-Boutique (Aufzug zu Ebene 2)",
+     "eintritt": "Eintritt an der Rezeption kaufbar, Preis nicht genannt",
+     "hinweis": "Auch über Mastercard Travel Pass und Visa Airport Companion möglich. Online buchbar über Al Maha.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "lk",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "dp",
+       "b": "je nach Karte, kostenloser Zugang kann möglich sein"
+      },
+      {
+       "z": "first",
+       "b": "bei anderen Airlines als Qatar Airways"
+      },
+      {
+       "z": "business",
+       "b": "bei anderen Airlines als Qatar Airways"
+      }
+     ],
+     "url": "https://www.dohahamadairport.com/lounge/al-maha-lounge-south",
+     "quelle": [
+      "https://www.dohahamadairport.com/lounge/al-maha-lounge-south"
+     ]
+    }
+   ]
+  },
+  "DUS": {
+   "cc": "DE",
+   "name": "Düsseldorf",
+   "quelle": "https://www.dus.com/de-de/informieren/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "DUS Rhein Lounge",
+     "ort": "Flugsteig B",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, ab 49 €",
+     "hinweis": "Lounge des Flughafens. Laut Flughafen in Priority-Pass-Partnerprogramme und Tarife einzelner Airlines eingebunden (unter anderem Iberia, Air France, Finnair, KLM, SAS, Condor, Aegean).",
+     "zugang": [
+      {
+       "z": "pp"
+      }
+     ],
+     "url": "https://www.dus.com/de-de/informieren/lounges/dus-rhein-lounge",
+     "quelle": [
+      "https://www.dus.com/de-de/informieren/lounges",
+      "https://www.dus.com/en/inform/lounges",
+      "https://www.dus.com/de-de/konzern/presse/medieninformationen/dus-rhein-lounge-vollst%C3%A4ndig-er%C3%B6ffnet"
+     ]
+    },
+    {
+     "name": "DUS Sky Lounge",
+     "ort": "Flugsteig C, Nicht-Schengen, über Gate C31",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, ab 49 €",
+     "hinweis": "Lounge des Flughafens mit Kinderbereich. Bei Star Alliance als Open Sky Lounge geführt, Vertragslounge einzelner Star-Alliance-Airlines.",
+     "zugang": [],
+     "url": "https://www.dus.com/de-de/informieren/lounges/dus-sky-lounge",
+     "quelle": [
+      "https://www.dus.com/de-de/informieren/lounges",
+      "https://www.dus.com/en/inform/lounges",
+      "https://www.staralliance.com/en/lounge-finder"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge",
+     "ort": "Flugsteig A, Galerieebene, gegenüber dem Lufthansa Transfer Center",
+     "zeiten": "Mo bis Fr und So 5:15 bis 20:45, Sa 5:15 bis 20:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.dus.com/de-de/informieren/lounges/lufthansa-lounges",
+     "quelle": [
+      "https://www.dus.com/de-de/informieren/lounges/lufthansa-lounges",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge",
+     "ort": "Flugsteig A, Galerieebene, gegenüber dem Lufthansa Transfer Center",
+     "zeiten": "Mo bis Fr und So 5:15 bis 20:45, Sa 5:15 bis 20:00",
+     "hinweis": "Mit Duschen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.dus.com/de-de/informieren/lounges/lufthansa-lounges",
+     "quelle": [
+      "https://www.dus.com/de-de/informieren/lounges/lufthansa-lounges",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Flugsteig C, Nicht-Schengen",
+     "zeiten": "täglich 12:25 bis 15:25 und 18:15 bis 21:15",
+     "hinweis": "Zugangsregeln nennt der Flughafen nicht; maßgeblich ist Emirates.",
+     "zugang": [],
+     "url": "https://www.dus.com/de-de/informieren/lounges/emirates-lounge",
+     "quelle": [
+      "https://www.dus.com/de-de/informieren/lounges/emirates-lounge"
+     ]
+    }
+   ]
+  },
+  "DXB": {
+   "cc": "AE",
+   "name": "Dubai",
+   "quelle": "https://dubaiairports.ae/experiences/relax-refresh",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Emirates Lounges",
+     "ort": "Terminal 3",
+     "hinweis": "Laut Flughafen direktes Boarding aus den Lounges in Concourse A. Zugangsregeln nennt die Flughafenseite nicht; die Emirates-Seite war nicht erreichbar.",
+     "zugang": [],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/emirates-lounge",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/emirates-lounge"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "Terminal 1, D-Gates",
+     "hinweis": "Auch für British Airways Executive Club Silver und Gold. Concorde Dining Room für First-Class-Gäste.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "British Airways First"
+      },
+      {
+       "z": "business",
+       "b": "British Airways Club World"
+      }
+     ],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/british-airways-lounge",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/british-airways-lounge"
+     ]
+    },
+    {
+     "name": "Ahlan First Class Lounge",
+     "ort": "Terminal 1, D-Gates",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "bei Airlines ohne eigene Lounge"
+      }
+     ],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-first-class-lounge",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-first-class-lounge"
+     ]
+    },
+    {
+     "name": "Ahlan Business Class Lounge",
+     "ort": "Terminal 1, D-Gates",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Airlines ohne eigene Lounge"
+      }
+     ],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-business-class-lounge",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-business-class-lounge"
+     ]
+    },
+    {
+     "name": "Ahlan Lounges",
+     "ort": "Terminal 3",
+     "hinweis": "Internationales Buffet und Getränke. Zugangsregeln nennt die Flughafenseite nicht.",
+     "zugang": [],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-lounges",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/ahlan-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge",
+     "ort": "Terminal 3, A-Gates",
+     "eintritt": "Eintritt kaufbar, Buchung über Plaza Premium",
+     "hinweis": "Laut Flughafen auch für Economy-Reisende. Familiensuite, Duschen, Spielbereich.",
+     "zugang": [],
+     "url": "https://dubaiairports.ae/experiences/relax-refresh/details/plaza-premium-lounge",
+     "quelle": [
+      "https://dubaiairports.ae/experiences/relax-refresh/details/plaza-premium-lounge"
+     ]
+    },
+    {
+     "name": "marhaba Lounge Terminal 1",
+     "ort": "Terminal 1",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 195 AED (2 Stunden)",
+     "hinweis": "Höchstens 8 Stunden Aufenthalt je nach gebuchtem Paket. Duschen und Schlafräume gegen Aufpreis, Kinderraum.",
+     "zugang": [],
+     "url": "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html",
+     "quelle": [
+      "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html"
+     ]
+    },
+    {
+     "name": "marhaba Lounge Terminal 2",
+     "ort": "Terminal 2",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 195 AED (2 Stunden)",
+     "hinweis": "Höchstens 8 Stunden Aufenthalt je nach gebuchtem Paket.",
+     "zugang": [],
+     "url": "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html",
+     "quelle": [
+      "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html"
+     ]
+    },
+    {
+     "name": "marhaba Lounge Terminal 3, Concourse A",
+     "ort": "Terminal 3, Concourse A",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 195 AED (2 Stunden)",
+     "hinweis": "Höchstens 8 Stunden Aufenthalt je nach gebuchtem Paket. Duschen gegen Aufpreis, Kinderraum.",
+     "zugang": [],
+     "url": "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html",
+     "quelle": [
+      "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html"
+     ]
+    },
+    {
+     "name": "marhaba Lounge Terminal 3, Concourse B",
+     "ort": "Terminal 3, Concourse B",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 195 AED (2 Stunden)",
+     "hinweis": "Höchstens 8 Stunden Aufenthalt je nach gebuchtem Paket. Die marhaba Lounge in Concourse C ist seit 3. Juni 2026 geschlossen.",
+     "zugang": [],
+     "url": "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html",
+     "quelle": [
+      "https://www.marhabaservices.com/ae/english/airport-lounges/dubai-international-airport-lounges.html"
+     ]
+    }
+   ]
+  },
+  "FRA": {
+   "cc": "DE",
+   "name": "Frankfurt",
+   "quelle": "https://www.frankfurt-airport.com/de/am-flughafen/lounges.html",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Lufthansa Business Lounge A13",
+     "ort": "Terminal 1, Bereich A, Schengen, Ebene 2, bei Gate A13",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-5.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-5.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge A26",
+     "ort": "Terminal 1, Bereich A, Schengen, Ebene 3, bei Gate A26",
+     "zeiten": "täglich 6:00 bis 21:30",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-4.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-4.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Panorama Lounge A26",
+     "ort": "Terminal 1, Bereich A, Schengen, Ebene 2, gegenüber Gate A26",
+     "zeiten": "täglich 6:00 bis 21:30",
+     "hinweis": "Vom Flughafen unter den Lufthansa Business Lounges geführt.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-2.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-2.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge B24",
+     "ort": "Terminal 1, Bereich B, Nicht-Schengen, Zugang von Ebene 2, über Gates B24 bis B28",
+     "zeiten": "täglich 6:00 bis 21:30",
+     "hinweis": "Beim Flughafen als Business Lounge West B24 geführt.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-1.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-1.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge B44",
+     "ort": "Terminal 1, Bereich B, Nicht-Schengen, Zugang von Ebene 2, über Gates B44 bis B48",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "hinweis": "Beim Flughafen als Business Lounge Ost B44 geführt.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge Z50",
+     "ort": "Terminal 1, Bereich Z, Nicht-Schengen, Ebene 3, beim Duty-free-Bereich",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-3.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lh-business-lounge-3.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Bistro Lounge C14",
+     "ort": "Terminal 1, Bereich C, Nicht-Schengen, über Gate C14 und C15",
+     "zeiten": "täglich 7:30 bis 22:00",
+     "hinweis": "Ebene laut Flughafen 2, laut Star Alliance 3.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lufthansa-bistro-lounge-non-schengen.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-business-lounge/lufthansa-bistro-lounge-non-schengen.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge A50",
+     "ort": "Terminal 1, Bereich A, Schengen, Ebene 2, bei Gate A50",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator-4.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator-4.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge B43",
+     "ort": "Terminal 1, Bereich B, Nicht-Schengen, Ebene 3, Zugang von Ebene 2, gegenüber Gate B42",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge Z50",
+     "ort": "Terminal 1, Bereich Z, Nicht-Schengen, Ebene 3, beim Duty-free-Bereich und Gate Z50",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator-3.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-senator-lounge/lh-senator-3.html",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge C",
+     "ort": "Terminal 1, Bereich C, Nicht-Schengen, Ebene 3, über Gate C14 und C15",
+     "hinweis": "Vorübergehend geschlossen (laut Star Alliance Lounge Finder, Stand 10.12.2026).",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "quelle": [
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa First Class Lounge A13",
+     "ort": "Terminal 1, Bereich A, Ebene 2",
+     "zeiten": "täglich 5:30 bis 21:30",
+     "hinweis": "Exklusive Lounge für HON Circle und First Class von Lufthansa; Star Alliance Gold reicht nicht.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "nur Lufthansa First Class, nicht First Class anderer Star-Alliance-Airlines"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-lounge/lh-firstclass-lounge-1.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-lounge/lh-firstclass-lounge-1.html",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa First Class Lounge B22",
+     "ort": "Terminal 1, Bereich B, Ebene 2",
+     "zeiten": "täglich 6:00 bis 21:30",
+     "hinweis": "Exklusive Lounge für HON Circle und First Class von Lufthansa; Star Alliance Gold reicht nicht.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "nur Lufthansa First Class, nicht First Class anderer Star-Alliance-Airlines"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-lounge/lh-firstclass-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-lounge/lh-firstclass-lounge.html",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa First Class Terminal",
+     "ort": "Terminal 1, Bereich A, Ebene 0",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Eigenes Terminal mit Lounge für First Class und HON Circle von Lufthansa; Zugangsregeln im Einzelnen bei Lufthansa.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "nur Lufthansa First Class"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-terminal/lufthansa-first-class-terminal.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-first-class-terminal/lufthansa-first-class-terminal.html",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Welcome Lounge",
+     "ort": "Terminal 1, Bereich B, Ebene 1, Ankunftsbereich",
+     "zeiten": "täglich 5:15 bis 12:30",
+     "hinweis": "Ankunftslounge mit Duschen und Frühstück. Auch für HON Circle, Senatoren und Frequent Traveller bei Ankunft mit einem Lufthansa-Interkontinentalflug.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "bei Ankunft mit einem von Lufthansa durchgeführten Interkontinentalflug"
+      },
+      {
+       "z": "business",
+       "b": "bei Ankunft mit einem von Lufthansa durchgeführten Interkontinentalflug"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-welcome-lounge/lh-welcome-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/lufthansa-welcome-lounge/lh-welcome-lounge.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge",
+     "ort": "Terminal 1, Bereich B, Ebene 3",
+     "zeiten": "Mo, Mi, Fr 6:00 bis 16:30; Di, Do, Sa, So 6:00 bis 17:00",
+     "hinweis": "Öffnungszeiten richten sich laut Star Alliance nach dem Flugplan.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "gültiges Ticket am Abflugtag"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/a/air-canada-lounge/air-canada-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/a/air-canada-lounge/air-canada-lounge.html",
+      "https://www.staralliance.com/en/lounge-finder"
+     ]
+    },
+    {
+     "name": "Luxx Lounge",
+     "ort": "Terminal 1, Bereich C, Ebene 3, öffentlicher Bereich",
+     "zeiten": "täglich 6:30 bis 21:30",
+     "eintritt": "Eintritt kaufbar, 39 € für bis zu 3 Stunden, Tagespass 90 €",
+     "hinweis": "Auch mit Lounge Pass, Diners oder Einladungskarten einzelner Airlines und Reiseveranstalter (unter anderem El Al, Air India, Condor). Liegt laut Flughafen im öffentlichen Bereich.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/l/luxx-lounge/luxx-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/l/luxx-lounge/luxx-lounge.html"
+     ]
+    },
+    {
+     "name": "Priority Lounge",
+     "ort": "Terminal 3, Bereich J, Ebene 5",
+     "zeiten": "täglich 6:15 bis 21:15",
+     "eintritt": "Eintritt kaufbar, 69 € pro Person für 3 Stunden",
+     "hinweis": "Laut Flughafen auch mit Vielfliegerstatus (je nach Airline). Duschen vorhanden.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "first",
+       "b": "je nach Airline"
+      },
+      {
+       "z": "business",
+       "b": "je nach Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/p/priority-lounge/priority-lounge-1.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/p/priority-lounge/priority-lounge-1.html"
+     ]
+    },
+    {
+     "name": "SkyTeam Lounge",
+     "ort": "Terminal 3, Bereich J, Ebene 4",
+     "zeiten": "täglich 7:00 bis 20:00",
+     "hinweis": "Laut Flughafen auch für ausgewählte Partner, zum Beispiel Virgin Atlantic. Elite Plus darf einen Gast auf demselben Flug mitnehmen.",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler Flug einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "internationaler Flug einer SkyTeam-Airline am selben Tag"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/s/skyteam-gln/skyteam-gln-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/s/skyteam-gln/skyteam-gln-lounge.html",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Air France KLM Lounge",
+     "ort": "Terminal 3, Bereich H, Schengen, Ebene 5",
+     "zeiten": "täglich 5:30 bis 20:30",
+     "hinweis": "Eigener Bereich für Flying Blue Ultimate.",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit Air France, KLM oder einer SkyTeam-Airline"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/a/air-france-lounge/air-france-lounge.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/a/air-france-lounge/air-france-lounge.html",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Terminal 3, Bereich J, Ebene 5",
+     "zeiten": "Winterflugplan: täglich 6:30 bis 9:00, 10:30 bis 13:45 und 17:10 bis 20:30",
+     "hinweis": "Auch für berechtigte Emirates-Skywards-Mitglieder und Gäste ausgewählter Partnerairlines.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Emirates"
+      },
+      {
+       "z": "business",
+       "b": "Emirates"
+      }
+     ],
+     "url": "https://www.frankfurt-airport.com/de/lokationen/e/emirates-lounge/emirates-lounge-1.html",
+     "quelle": [
+      "https://www.frankfurt-airport.com/de/lokationen/e/emirates-lounge/emirates-lounge-1.html"
+     ]
+    }
+   ]
+  },
+  "GVA": {
+   "cc": "CH",
+   "name": "Genf",
+   "quelle": "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Swissport Horizon Lounge",
+     "ort": "Hauptterminal, Mezzanine (Treppe rechts im Transitbereich), Schengen, beim Raucherraum",
+     "zeiten": "täglich 6:00 bis 20:30",
+     "eintritt": "Eintritt über das VIP Pack von Genève Aéroport kaufbar, bis 2 Stunden vor Abflug",
+     "hinweis": "Für Flüge im Schengen-Raum. VIP Pack nicht für Flüge nach Frankreich und nicht für Abflüge ab Terminal 2. Sonst Zugang je nach Bedingungen der Airline und des Vielfliegerprogramms. Laut American Express auch für Platinum-Karteninhaber nach Verfügbarkeit, ab 18 Jahren (Kinder unter 6 frei in Begleitung).",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+      "https://www.gva.ch/en/passengers/travel-preparation/faq",
+      "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip",
+      "https://www.americanexpress.com/fr-fr/travel/lounges/the-platinum-card/GVA/---1-gmco3e3tVS"
+     ]
+    },
+    {
+     "name": "Marhaba Lounge Jura",
+     "ort": "Schengen, beim Raucherraum",
+     "zeiten": "täglich 6:00 bis 20:30",
+     "eintritt": "Eintritt über das VIP Pack von Genève Aéroport kaufbar, bis 2 Stunden vor Abflug",
+     "hinweis": "Für Flüge im Schengen-Raum. VIP Pack nicht für Flüge nach Frankreich und nicht für Abflüge ab Terminal 2. Sonst Zugang je nach Bedingungen der Airline und des Vielfliegerprogramms.",
+     "zugang": [],
+     "url": "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+      "https://www.gva.ch/en/passengers/travel-preparation/faq"
+     ]
+    },
+    {
+     "name": "Crystal Aspire Lounge",
+     "ort": "East Wing, Gates C, Interkontinental- und UK-Flüge",
+     "zeiten": "Di, Do, Sa 7:00 bis 21:00; Mo, Mi, Fr, So 7:00 bis 22:00",
+     "eintritt": "Eintritt über das VIP Pack von Genève Aéroport kaufbar, bis 2 Stunden vor Abflug",
+     "hinweis": "Für Interkontinentalflüge und Flüge nach Großbritannien. Sonst Zugang je nach Bedingungen der Airline und des Vielfliegerprogramms.",
+     "zugang": [],
+     "url": "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+      "https://www.gva.ch/en/passengers/travel-preparation/faq",
+      "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip"
+     ]
+    },
+    {
+     "name": "Marhaba Lounge East Wing",
+     "ort": "East Wing, Gates C, Interkontinental- und UK-Flüge",
+     "zeiten": "Fr, So 5:45 bis 20:30; Mo bis Do, Sa 6:45 bis 20:30",
+     "eintritt": "Eintritt über das VIP Pack von Genève Aéroport kaufbar, bis 2 Stunden vor Abflug",
+     "hinweis": "Für Interkontinentalflüge und Flüge nach Großbritannien. Die VIP-Pack-Seite nennt teils abweichende Zeiten (Mo, Mi, Fr 5:30 bis 20:30; Di, Do, Sa, So 7:00 bis 20:30). Sonst Zugang je nach Bedingungen der Airline und des Vielfliegerprogramms.",
+     "zugang": [],
+     "url": "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons",
+      "https://www.gva.ch/en/passengers/travel-preparation/faq",
+      "https://www.gva.ch/en/passengers/travel-preparation/services/pack-vip"
+     ]
+    },
+    {
+     "name": "SWISS Lounge",
+     "hinweis": "Laut Genève Aéroport eine Airline-Lounge, nicht über das VIP Pack; Zugang nach den Bedingungen von SWISS.",
+     "zugang": [],
+     "url": "https://www.swiss.com/ch/en/fly/airport/lounges/lounges-geneva",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
+     ]
+    },
+    {
+     "name": "Air France Lounge",
+     "hinweis": "Laut Genève Aéroport eine Airline-Lounge, nicht über das VIP Pack; Zugang nach den Bedingungen von Air France.",
+     "zugang": [],
+     "url": "https://wwws.airfrance.ch/en/information/prepare/salons/gva",
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "hinweis": "Laut Genève Aéroport eine Airline-Lounge, nicht über das VIP Pack; Zugang nach den Bedingungen von British Airways.",
+     "zugang": [],
+     "quelle": [
+      "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
+     ]
+    }
+   ]
+  },
+  "HAM": {
+   "cc": "DE",
+   "name": "Hamburg",
+   "quelle": "https://www.hamburg-airport.de/de/einkaufen-geniessen/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Hamburg Airport Lounge",
+     "ort": "Airport Plaza, Ebene 3, Sicherheitsbereich",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 47 €, Kinder 3 bis 12 Jahre 16 €",
+     "hinweis": "Lounge des Flughafens, für jeden Fluggast mit Bordkarte, höchstens 3 Stunden vor Abflug. Zugang mit Vielfliegerkarten oder Buchungsklassen beim Flughafen erfragen. Laut Star Alliance auch Vertragslounge einzelner Star-Alliance-Airlines.",
+     "zugang": [],
+     "url": "https://www.hamburg-airport.de/en/shop-dine/lounges/airport-lounge",
+     "quelle": [
+      "https://www.hamburg-airport.de/en/shop-dine/lounges/airport-lounge",
+      "https://www.staralliance.com/en/lounge-finder"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge",
+     "ort": "Terminal 2, Pier, Ebene 2, Zugang über Aufzug und Treppe bei Gate A19 und A20",
+     "zeiten": "täglich 5:00 bis 20:45",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.hamburg-airport.de/en/shop-dine/lounges/lufthansa-lounge",
+     "quelle": [
+      "https://www.hamburg-airport.de/en/shop-dine/lounges/lufthansa-lounge",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge",
+     "ort": "Terminal 2, Pier, Ebene 2, Zugang über Aufzug und Treppe bei Gate A19 und A20",
+     "zeiten": "täglich 5:00 bis 20:45",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.hamburg-airport.de/en/shop-dine/lounges/lufthansa-lounge",
+     "quelle": [
+      "https://www.hamburg-airport.de/en/shop-dine/lounges/lufthansa-lounge",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Airport Plaza, Ebene 3",
+     "zeiten": "täglich 11:40 bis 14:10 und 18:00 bis 20:30",
+     "hinweis": "Auch für Emirates Skywards Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Emirates"
+      },
+      {
+       "z": "business",
+       "b": "Emirates"
+      }
+     ],
+     "url": "https://www.hamburg-airport.de/en/shop-dine/lounges/emirates-lounge",
+     "quelle": [
+      "https://www.hamburg-airport.de/en/shop-dine/lounges/emirates-lounge"
+     ]
+    }
+   ]
+  },
+  "HKG": {
+   "cc": "HK",
+   "name": "Hongkong",
+   "quelle": "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Cathay Pacific Lounge The Deck",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 6",
+     "zeiten": "5:30 bis 0:30",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge The Pier (First Class)",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 63",
+     "zeiten": "5:30 bis 0:30",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge The Pier (Business Class)",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 65",
+     "zeiten": "5:30 bis 0:30",
+     "hinweis": "Laut Flughafen auch für Fiji Airways.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge The Wing (First Class)",
+     "ort": "Terminal 1, Abflugebene L7, nach Abflug Süd",
+     "zeiten": "5:30 bis zum letzten Flug",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge The Wing (Business Class)",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 2",
+     "hinweis": "Laut Flughafen vorübergehend geschlossen, bis auf Weiteres.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge The Bridge",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 35",
+     "zeiten": "5:30 bis zum letzten Flug",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "The Qantas Hong Kong Lounge",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 5 (nach Abflug Nord rechts)",
+     "zeiten": "7:30 bis 23:00",
+     "hinweis": "Laut Flughafen auch für STARLUX Airlines.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Qantas oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Qantas oder oneworld"
+      }
+     ],
+     "url": "https://www.qantas.com/au/en/qantas-experience/at-the-airport/airport-lounges/all-qantas-airport-lounges/the-qantas-hong-kong-lounge.html",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "SilverKris Lounge",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 5",
+     "zeiten": "6:00 bis 0:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "United Club",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 60",
+     "zeiten": "5:15 bis 23:30",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Club Autus (Hong Kong Airlines)",
+     "ort": "Terminal 1, Midfield Concourse, Abflugebene L7, bei Gate 201 bis 230",
+     "zeiten": "6:30 bis 2:30",
+     "hinweis": "Zugangsregeln legt Hong Kong Airlines fest.",
+     "zugang": [],
+     "url": "https://www.hongkongairlines.com/zh_HK/airport-information/hong-kong/lounge",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges"
+     ]
+    },
+    {
+     "name": "The Emirates Lounge",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 40",
+     "zeiten": "14:35 bis 0:05",
+     "hinweis": "Zugangsregeln legt Emirates fest.",
+     "zugang": [],
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/airline-lounges"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 60",
+     "zeiten": "6:00 bis 0:00",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "berechtigte American-Express-Karteninhaber, vor dem Abflug"
+      }
+     ],
+     "url": "https://www.thecenturionlounge.com/",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 35",
+     "zeiten": "6:00 bis 1:00",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://www.plazapremiumlounge.com",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge (East Hall)",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 1",
+     "zeiten": "24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://www.plazapremiumlounge.com",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge (West Hall)",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 60",
+     "zeiten": "24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://www.plazapremiumlounge.com",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium First",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 35",
+     "zeiten": "6:00 bis 1:00",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://www.plazapremiumfirst.com",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium First (East Hall)",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 1",
+     "zeiten": "6:30 bis 1:00",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://www.plazapremiumfirst.com",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Kyra Lounge",
+     "ort": "Terminal 1, Abflugebene L6, bei Gate 23",
+     "zeiten": "5:30 bis 23:30",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://theclubairportlounges.com/products/kyra-lounge-hkg",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    },
+    {
+     "name": "Kyra, Taste by Priceless",
+     "ort": "Terminal 1, Abflugebene L7, bei Gate 40",
+     "zeiten": "6:00 bis 23:59",
+     "eintritt": "Eintritt kaufbar",
+     "zugang": [],
+     "url": "https://theclubairportlounges.com/lounges/hkg-kyra-lounge-terminal-1-level-7",
+     "quelle": [
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/pay-in-corporate-lounges"
+     ]
+    }
+   ]
+  },
+  "ICN": {
+   "cc": "KR",
+   "name": "Seoul",
+   "quelle": "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "oneworld Lounge",
+     "ort": "Terminal 1, Ebene 4, bei Gate 28",
+     "zeiten": "5:30 bis 1:30",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "oneworld-Airline"
+      },
+      {
+       "z": "business",
+       "b": "oneworld-Airline"
+      }
+     ],
+     "url": "https://www.oneworld.com/airport-lounges/oneworld-lounges/icn",
+     "quelle": [
+      "https://www.oneworld.com/airport-lounges/oneworld-lounges/icn",
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SilverKris Lounge",
+     "ort": "Terminal 1, Ebene 4, bei Gate 29",
+     "zeiten": "bis 27.03.2027: 6:05 bis 12:15, 13:30 bis 16:35, 19:15 bis 23:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Asiana Business Suite Lounge",
+     "ort": "Terminal 1, Ebene 4, bei Gate 11",
+     "zeiten": "Mi, Fr, So 14:00 bis 1:00; Mo, Di, Do, Sa 14:00 bis 18:00",
+     "hinweis": "Zeiten laut Asiana; der Flughafen nennt 6:00 bis 18:00. Auch für Asiana Club Platinum, Diamond Plus und Diamond.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "url": "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+     "quelle": [
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Asiana Business Lounge (Central)",
+     "ort": "Terminal 1, Ebene 4, bei Gate 26",
+     "zeiten": "6:00 bis 23:30",
+     "hinweis": "Zeiten laut Asiana; der Flughafen nennt 6:00 bis 22:00. Auch für Asiana Club Platinum, Diamond Plus und Diamond.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "url": "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+     "quelle": [
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Asiana Business Lounge (West)",
+     "ort": "Terminal 1, Ebene 4, bei Gate 42",
+     "zeiten": "6:00 bis 23:30",
+     "hinweis": "Zeiten laut Asiana; der Flughafen nennt 6:00 bis 0:30. Auch für Asiana Club Platinum, Diamond Plus und Diamond.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "url": "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+     "quelle": [
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge",
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Korean Air Lounge (ausländische Airlines)",
+     "ort": "Terminal 1, Ebene 4, bei Gate 28",
+     "zeiten": "Mo bis Sa 6:30 bis 21:30, So 6:00 bis 21:30",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "SkyTeam"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Matina Lounge (East)",
+     "ort": "Terminal 1, Ebene 4, bei Gate 11",
+     "zeiten": "6:00 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Matina Lounge (West)",
+     "ort": "Terminal 1, Ebene 4, bei Gate 43",
+     "zeiten": "6:00 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SKY HUB Lounge (East)",
+     "ort": "Terminal 1, Transitbereich Ost, Ebene 4, bei Gate 11",
+     "zeiten": "24 Stunden, Pause 21:30 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SKY HUB Lounge (West)",
+     "ort": "Terminal 1, Transitbereich West, Ebene 4, bei Gate 42",
+     "zeiten": "24 Stunden, Pause 21:30 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P01&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SKY HUB Lounge (Concourse)",
+     "ort": "Concourse (Terminal 1), Ebene 4, Mitte",
+     "zeiten": "6:00 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P02&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "China Eastern Airlines Lounge",
+     "ort": "Concourse (Terminal 1), Ebene 4, Mitte",
+     "zeiten": "10:30 bis 16:00; Do 13:00 bis 16:00, Fr 10:30 bis 13:55",
+     "zugang": [
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "first",
+       "b": "China Eastern oder SkyTeam"
+      },
+      {
+       "z": "business",
+       "b": "China Eastern oder SkyTeam"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P02&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Korean Air First Class Lounge",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 249",
+     "zeiten": "6:00 bis 23:00",
+     "hinweis": "Genaue Zugangsregeln legt Korean Air fest.",
+     "zugang": [
+      {
+       "z": "first"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges"
+     ]
+    },
+    {
+     "name": "Korean Air Prestige Lounge (West)",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 248",
+     "zeiten": "4:00 bis 23:30",
+     "hinweis": "Laut Asiana auch für Fluggäste von Asiana-Linienflügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur bei Abflug mit Asiana Airlines"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Korean Air, SkyTeam oder Asiana"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges",
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge"
+     ]
+    },
+    {
+     "name": "Korean Air Prestige Lounge (East Left)",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 253",
+     "zeiten": "6:00 bis 22:00",
+     "hinweis": "Laut Asiana auch für Fluggäste von Asiana-Linienflügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur bei Abflug mit Asiana Airlines"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Korean Air, SkyTeam oder Asiana"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges",
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge"
+     ]
+    },
+    {
+     "name": "Korean Air Prestige Lounge (East Right)",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 253",
+     "zeiten": "6:00 bis 22:00",
+     "hinweis": "Laut Asiana auch für Fluggäste von Asiana-Linienflügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur bei Abflug mit Asiana Airlines"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Korean Air, SkyTeam oder Asiana"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges",
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge"
+     ]
+    },
+    {
+     "name": "Korean Air Prestige Lounge (Garden East)",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 281",
+     "zeiten": "6:00 bis 22:00",
+     "hinweis": "Laut Asiana auch für Fluggäste von Asiana-Linienflügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur bei Abflug mit Asiana Airlines"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Korean Air, SkyTeam oder Asiana"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges",
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge"
+     ]
+    },
+    {
+     "name": "Korean Air Prestige Lounge (Garden West)",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 218",
+     "zeiten": "4:00 bis 22:00",
+     "hinweis": "Laut Asiana auch für Fluggäste von Asiana-Linienflügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur bei Abflug mit Asiana Airlines"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Abflug mit einer SkyTeam-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Korean Air, SkyTeam oder Asiana"
+      }
+     ],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd=",
+      "https://www.skyteam.com/en/lounges",
+      "https://flyasiana.com/C/US/EN/travel/airport/lounge"
+     ]
+    },
+    {
+     "name": "Korean Air Miler Club",
+     "ort": "Terminal 2, Ebene 4 (obere Etage), gegenüber Gate 248",
+     "zeiten": "6:00 bis 23:00",
+     "hinweis": "Zugangsregeln legt Korean Air fest.",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Matina Lounge",
+     "ort": "Terminal 2, Ebene 4, gegenüber Gate 252",
+     "zeiten": "6:00 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "Matina Gold Lounge",
+     "ort": "Terminal 2, Ebene 4, gegenüber Gate 249",
+     "zeiten": "6:00 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SKY HUB Lounge (West)",
+     "ort": "Terminal 2, Transitbereich West, Ebene 4, bei Gate 231",
+     "zeiten": "24 Stunden, Pause 21:30 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    },
+    {
+     "name": "SKY HUB Lounge (East)",
+     "ort": "Terminal 2, Transitbereich Ost, Ebene 4, bei Gate 268",
+     "zeiten": "24 Stunden, Pause 21:30 bis 22:00",
+     "zugang": [],
+     "quelle": [
+      "https://www.airport.kr/facilityInfo/ap_en/42/list.do?srchTerminalId=P03&srchColumn=user&srchLclas=1&srchMlsfc=14&srchSclas=142&srchWrd="
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/airport-guides/seoul-incheon-international"
+   }
+  },
+  "IST": {
+   "cc": "TR",
+   "name": "Istanbul",
+   "quelle": "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "İGA Lounge (international)",
+     "ort": "Internationale Abflugebene, nach der Passkontrolle links, über den Rolltreppen neben dem Geschäft LCW",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 104,17 € zuzüglich MwSt. (Kinder 7 bis 12 Jahre 52,09 €)",
+     "hinweis": "Einzige gemeinsame Lounge des Flughafens. Auch über İGA PASS und Vertragsairlines; Zugangsberechtigung bei Airline oder Programm erfragen. Gekaufter Eintritt gilt 6 Stunden, Programme 3 Stunden, Airlines 4 Stunden.",
+     "zugang": [],
+     "url": "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+     "quelle": [
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+     ]
+    },
+    {
+     "name": "İGA Pop-up Lounge",
+     "ort": "Internationale Abflugebene, nach der Passkontrolle, gegenüber Gate A6",
+     "hinweis": "Kleinere Lounge mit Snacks. Laut ANA für Premium-Economy-Fluggäste auf ANA-Flügen.",
+     "zugang": [],
+     "url": "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+     "quelle": [
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+      "https://www.ana.co.jp/en/gb/travel-information/lounges/istanbul/"
+     ]
+    },
+    {
+     "name": "İGA Domestic Lounge",
+     "ort": "Inlandsabflugebene, nach der Kontrolle, gegenüber Gate G6",
+     "eintritt": "Eintritt kaufbar, 2.500 TRY zuzüglich MwSt. (Kinder 7 bis 12 Jahre 1.250 TRY)",
+     "hinweis": "Nur für Inlandsflüge.",
+     "zugang": [],
+     "url": "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+     "quelle": [
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge Business",
+     "ort": "Internationaler Bereich",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Flug mit einer Star-Alliance-Airline"
+      }
+     ],
+     "quelle": [
+      "https://www.ana.co.jp/en/gb/travel-information/lounges/istanbul/",
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge Miles&Smiles",
+     "ort": "Internationaler Bereich",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "ein Gast auf demselben Flug erlaubt"
+      }
+     ],
+     "quelle": [
+      "https://www.ana.co.jp/en/gb/travel-information/lounges/istanbul/"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Domestic CIP Lounge",
+     "ort": "Inlandsbereich",
+     "hinweis": "Laut Flughafen auch für Vielflieger-Karteninhaber.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Turkish Airlines, Inlandsflüge"
+      }
+     ],
+     "quelle": [
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+     ]
+    }
+   ]
+  },
+  "JFK": {
+   "cc": "US",
+   "name": "New York",
+   "quelle": "https://www.americanexpress.com/en-US/travel/lounges/the-platinum-card/JFK",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Delta One Lounge",
+     "ort": "Terminal 4, zwischen Concourse A und B, neben der Hauptsicherheitskontrolle",
+     "zeiten": "täglich 4:30 bis 23:00",
+     "hinweis": "Kein Zugang mit Sky-Club-Mitgliedschaft, Kreditkarten oder American Express. Delta 360° mit Delta First am selben Tag (nicht First Basic). Basic Business ab 19.01.2027 ohne Lounge-Zugang.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Air France La Première, Korean Air First"
+      },
+      {
+       "z": "business",
+       "b": "Delta One am selben Tag; auch Air France Business (Langstrecke), KLM Business, Korean Air Prestige, LATAM Premium Business, Virgin Atlantic Upper Class"
+      }
+     ],
+     "url": "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge",
+     "quelle": [
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse A",
+     "ort": "Terminal 4, Concourse A",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Delta Medallion und Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Centurion mit qualifizierendem Ticket"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder First und Business auf internationalen SkyTeam-Flügen"
+      }
+     ],
+     "url": "https://www.delta.com/us/en/airports/united-states/new-york-city-sky-club-jfk-airport-map",
+     "quelle": [
+      "https://www.delta.com/us/en/airports/united-states/new-york-city-sky-club-jfk-airport-map",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse B",
+     "ort": "Terminal 4, Concourse B, bei Gate 31",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Delta Medallion und Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Centurion mit qualifizierendem Ticket"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder First und Business auf internationalen SkyTeam-Flügen"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Delta-Sky-Club-Concourse-B-Terminal-4-KHGcb4O8GD/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Delta-Sky-Club-Concourse-B-Terminal-4-KHGcb4O8GD/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal 4, Ebene 4, nach der Sicherheitskontrolle links",
+     "hinweis": "Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/The-Centurion-Lounge-Terminal-4-ErTeaB28Ky/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/The-Centurion-Lounge-Terminal-4-ErTeaB28Ky/"
+     ]
+    },
+    {
+     "name": "Chase Sapphire Lounge by The Club with Etihad Airways",
+     "ort": "Terminal 4, Zwischengeschoss (Ebene 4), über Gate A2",
+     "zeiten": "täglich ab 5:00, Ende 22:00 oder 23:00 (Chase-Angaben weichen ab)",
+     "eintritt": "Tagespass kaufbar, nach Verfügbarkeit, Preis nicht genannt",
+     "hinweis": "Für Chase Sapphire Reserve, Sapphire Reserve for Business und J.P. Morgan Reserve. Zutritt frühestens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://www.chase.com/sapphire-cards/lounges/jfk",
+     "quelle": [
+      "https://www.chase.com/sapphire-cards/lounges/jfk",
+      "https://www.chase.com/personal/credit-cards/education/basics/sapphire-lounge-by-the-club-with-etihad-airways-jfk"
+     ]
+    },
+    {
+     "name": "Capital One Lounge",
+     "ort": "Terminal 4",
+     "eintritt": "Eintritt kaufbar, 90 US$ (mit bestimmten Capital-One-Karten 45 US$, Kinder bis 17 Jahre 25 US$, unter 2 Jahren frei)",
+     "hinweis": "Kostenlos für Venture X und Venture X Business. Zutritt frühestens 3 Stunden vor Abflug, nach Verfügbarkeit.",
+     "zugang": [],
+     "url": "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=JFK&loungeId=C1%3A4A47AF16-AB38-45BB-AD5B-1A9CBF7FD6F0",
+     "quelle": [
+      "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=JFK&loungeId=C1%3A4A47AF16-AB38-45BB-AD5B-1A9CBF7FD6F0",
+      "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+     ]
+    },
+    {
+     "name": "Air India Lounge",
+     "ort": "Terminal 4, Ebene 4 nach der Sicherheitskontrolle, neben Gate A5",
+     "hinweis": "Nur für Abflüge ab Terminal 4. Zutritt frühestens 3,5 Stunden vor Abflug, höchstens 3 Stunden Aufenthalt. Nur ab 18 Jahren.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 2 Stunden Aufenthalt, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/air-india-maharajah-lounge-terminal-4-ETOehxhjy3/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/air-india-maharajah-lounge-terminal-4-ETOehxhjy3/"
+     ]
+    },
+    {
+     "name": "Virgin Atlantic Clubhouse",
+     "ort": "Terminal 4, Concourse A, über Gate A4 und A5",
+     "hinweis": "Duschen 15 US$. Gepäckaufbewahrung kostenlos.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nur zu festgelegten Zeiten, nach Verfügbarkeit, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Virgin-Atlantic-Clubhouse-Terminal-4-DMHP3tl5GB/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Virgin-Atlantic-Clubhouse-Terminal-4-DMHP3tl5GB/"
+     ]
+    },
+    {
+     "name": "HelloSky Lounge",
+     "ort": "Terminal 4",
+     "zugang": [],
+     "quelle": [
+      "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge",
+     "ort": "Terminal 1, direkt nach der TSA-Kontrolle links",
+     "hinweis": "Nur für Abflüge ab Terminal 1.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nur dienstags und mittwochs 17:30 bis 22:30, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Lufthansa-Business-Lounge-Terminal-1-dudBG0tLk6/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Lufthansa-Business-Lounge-Terminal-1-dudBG0tLk6/"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge New York",
+     "ort": "Terminal 1, zwischen Gate 2 und 3",
+     "hinweis": "Nur für Abflüge ab Terminal 1. Gepflegte Freizeitkleidung erwünscht.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 3 Stunden vor Abflug, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Turkish-Airlines-Lounge-New-York-Terminal-1-OIvTJszM5H/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Turkish-Airlines-Lounge-New-York-Terminal-1-OIvTJszM5H/"
+     ]
+    },
+    {
+     "name": "Air France Lounge",
+     "ort": "Terminal 1, nach der Sicherheitskontrolle, beim Air-France-Abflugbereich an Gate 1",
+     "hinweis": "Laut American Express für Karteninhaber täglich 13:00 bis 17:00 kein Zutritt, höchstens 3 Stunden Aufenthalt, nur ab 21 Jahren.",
+     "zugang": [],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Air-France-Lounge-Terminal-1-rlGZuFbCWA/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Air-France-Lounge-Terminal-1-rlGZuFbCWA/"
+     ]
+    },
+    {
+     "name": "Primeclass Lounge",
+     "ort": "Terminal 1, neben Gate 8 und 9",
+     "hinweis": "Nur für Abflüge ab Terminal 1, nur ab 18 Jahren, Zutritt frühestens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Primeclass-Lounge-Terminal-1-hNI6gKWdfl/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Primeclass-Lounge-Terminal-1-hNI6gKWdfl/"
+     ]
+    },
+    {
+     "name": "Admirals Club",
+     "ort": "Terminal 8, Concourse C",
+     "eintritt": "Tagespass kaufbar, 79 US$ oder 7.900 AAdvantage-Meilen",
+     "hinweis": "Für Admirals-Club-Mitglieder und Inhaber der Citi/AAdvantage Executive World Elite Mastercard; Citi/AAdvantage Globe und Citi Strata Elite mit vier Pässen pro Jahr.",
+     "zugang": [],
+     "quelle": [
+      "https://news.aa.com/news/news-details/2026/Provisions-by-Admirals-Club-lounge-lands-at-JFK-offering-travelers-a-fresh-take-on-lounge-convenience-MKG-LNGE-06/",
+      "https://news.aa.com/news/news-details/2022/American-Airlines-and-British-Airways-Unveil-Exciting-Plans-for-Enhancements-to-the-World-Class-Customer-Experience-at-JFKs-Terminal-8-OPS-INF-01/default.aspx"
+     ]
+    },
+    {
+     "name": "Provisions by Admirals Club",
+     "ort": "Terminal 8, Concourse B, zwischen Gate 12 und 14",
+     "hinweis": "Kleine Grab-and-go-Lounge mit Barista-Bar. Zugangsregeln nennt American Airlines nicht.",
+     "zugang": [],
+     "url": "https://news.aa.com/news/news-details/2026/Provisions-by-Admirals-Club-lounge-lands-at-JFK-offering-travelers-a-fresh-take-on-lounge-convenience-MKG-LNGE-06/",
+     "quelle": [
+      "https://news.aa.com/news/news-details/2026/Provisions-by-Admirals-Club-lounge-lands-at-JFK-offering-travelers-a-fresh-take-on-lounge-convenience-MKG-LNGE-06/"
+     ]
+    }
+   ]
+  },
+  "LHR": {
+   "cc": "GB",
+   "name": "London Heathrow",
+   "quelle": "https://www.heathrow.com/at-the-airport/lounges-hotels-spas",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "No1 Lounge Terminal 2",
+     "ort": "Terminal 2, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, ab 42 £",
+     "hinweis": "Für alle abfliegenden Fluggäste jeder Airline und Klasse. Aufenthalt ab 3 Stunden vor Abflug. Karteninhaber ohne Reservierung nur nach Verfügbarkeit.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      }
+     ],
+     "url": "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t2/",
+     "quelle": [
+      "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t2/",
+      "https://www.no1lounges.com/locations/london-heathrow/",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-2/no1-lounges"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge Terminal 2",
+     "ort": "Terminal 2, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, ab 40 £",
+     "hinweis": "Heathrow listet in Terminal 2 einen weiteren Plaza-Premium-Eintrag mit 5:00 bis 22:00.",
+     "zugang": [],
+     "url": "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-2/plaza-premium",
+     "quelle": [
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-2/plaza-premium"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge / Business Lounge",
+     "ort": "Terminal 2, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Lufthansa prüfen.",
+     "zugang": [],
+     "url": "https://www.lufthansa.com/gb/en/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Singapore Airlines SilverKris Lounge",
+     "ort": "Terminal 2B, Abflugebene, über die Aufzugslobby neben World Duty Free",
+     "zeiten": "5:30 bis 22:00",
+     "hinweis": "Heathrow nennt 6:00 bis 21:00. Zugangsregeln bei Singapore Airlines prüfen.",
+     "zugang": [],
+     "url": "https://www.singaporeair.com/en_UK/travel-information/lounge-silverkris/lounge-silverkrisoverseas/",
+     "quelle": [
+      "https://www.singaporeair.com/en_UK/travel-information/lounge-silverkris/lounge-silverkrisoverseas/",
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge",
+     "ort": "Terminal 2, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Air Canada prüfen.",
+     "zugang": [],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "United Club",
+     "ort": "Terminal 2, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei United prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "United Airlines Arrivals Lounge",
+     "ort": "Terminal 2, Ankunftsbereich",
+     "zeiten": "6:00 bis 14:00",
+     "hinweis": "Ankunfts-Lounge. Zugangsregeln bei United prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "No1 Lounge Terminal 3",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, ab 40 £",
+     "hinweis": "Auch für DreamFolks und Premium-Fluggäste von Virgin Atlantic, Air Peace, Beijing Capital, Tianjin und IndiGo. Aufenthalt ab 3 Stunden vor Abflug.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "st_plus",
+       "b": "laut Virgin Atlantic für SkyTeam-Mitglieder, Zugang je nach Airline"
+      }
+     ],
+     "url": "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t3/",
+     "quelle": [
+      "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t3/",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-3/no1-lounges",
+      "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse"
+     ]
+    },
+    {
+     "name": "My Lounge",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, ab 38 £",
+     "hinweis": "Früher Club Aspire. Betrieben von No1 Lounges. Heathrow nennt einen Preis ab 42 £.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp",
+       "b": "nur mit Vorab-Buchung"
+      }
+     ],
+     "url": "https://www.no1lounges.com/lounges-by-location/my-lounge-at-heathrow-t3/",
+     "quelle": [
+      "https://www.no1lounges.com/lounges-by-location/my-lounge-at-heathrow-t3/",
+      "https://www.no1lounges.com/locations/london-heathrow/",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-3/my-lounge"
+     ]
+    },
+    {
+     "name": "Clubrooms",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, ab 48 £",
+     "hinweis": "Betrieben von No1 Lounges, Speisen à la carte.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "gegen Aufpreis"
+      },
+      {
+       "z": "lk",
+       "b": "gegen Aufpreis"
+      },
+      {
+       "z": "dp",
+       "b": "gegen Aufpreis"
+      }
+     ],
+     "url": "https://www.no1lounges.com/lounges-by-location/clubrooms-at-heathrow-t3/",
+     "quelle": [
+      "https://www.no1lounges.com/lounges-by-location/clubrooms-at-heathrow-t3/",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-3/clubrooms"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal 3, Ebene 2, Bereich A, nach der Sicherheitskontrolle",
+     "zeiten": "5:30 bis 21:00",
+     "hinweis": "Unter 18 Jahren nur in Begleitung eines Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LHR/the-centurion-lounge-terminal-3-OhxqTRVf9E/",
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LHR/the-centurion-lounge-terminal-3-OhxqTRVf9E/",
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Virgin Atlantic Clubhouse",
+     "ort": "Terminal 3, Upper Class Wing, nach der Sicherheitskontrolle, Zone H",
+     "zeiten": "5:30 bis 22:30 (oder letzter Abflug)",
+     "hinweis": "Auch für Flying Club Gold (Virgin Atlantic oder Delta). Zugang ab 3 Stunden vor Abflug.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Virgin Atlantic Upper Class oder Delta One ab Terminal 3"
+      }
+     ],
+     "url": "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse",
+     "quelle": [
+      "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse",
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Virgin Atlantic Revivals Lounge",
+     "ort": "Terminal 3, Ankunftsbereich",
+     "zeiten": "5:00 bis 12:00",
+     "hinweis": "Ankunfts-Lounge für Upper-Class-Fluggäste nach Nachtflügen.",
+     "zugang": [],
+     "url": "https://flywith.virginatlantic.com/gb/en/upper-class-cabin-and-seats/clubhouse-airport-lounge/london-heathrow-clubhouse/revivals-lounge.html",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
+      "https://www.virginatlantic.com/experience/upper-class/clubhouse-airport-lounges/london-heathrow-clubhouse"
+     ]
+    },
+    {
+     "name": "American Airlines Admirals Club",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 18:30",
+     "hinweis": "Zugangsregeln bei American Airlines prüfen.",
+     "zugang": [],
+     "url": "https://www.aa.com/i18n/travelInformation/airportAmenities/lhr-club.jsp",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "American Airlines Arrivals Lounge",
+     "ort": "Terminal 3, Ankunftsbereich",
+     "zeiten": "6:30 bis 14:00",
+     "hinweis": "Ankunfts-Lounge. Zugangsregeln bei American Airlines prüfen.",
+     "zugang": [],
+     "url": "https://www.aa.com/i18n/travel-info/clubs/arrivals-lounge.jsp",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "British Airways Galleries Club Lounge Terminal 3",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "5:30 bis 21:00",
+     "hinweis": "Zugangsregeln bei Cathay Pacific prüfen.",
+     "zugang": [],
+     "url": "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/london-lhr/cathay-pacific-lounge.html",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Terminal 3, nach der Sicherheitskontrolle",
+     "zeiten": "5:30 bis 22:30",
+     "hinweis": "Zugangsregeln bei Emirates prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Qantas London International Lounge",
+     "ort": "Terminal 3, Lounge B",
+     "zeiten": "Montag bis Samstag 6:00 bis 20:00, Sonntag 8:00 bis 20:00",
+     "hinweis": "Heathrow nennt 8:00 bis 21:00. Zugangsregeln bei Qantas prüfen.",
+     "zugang": [],
+     "url": "https://www.qantas.com/gb/en/qantas-experience/at-the-airport/airport-lounges/all-qantas-airport-lounges/the-qantas-london-lounge.html",
+     "quelle": [
+      "https://www.qantas.com/gb/en/qantas-experience/at-the-airport/airport-lounges/all-qantas-airport-lounges/the-qantas-london-lounge.html",
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t3/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge Terminal 4",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, ab 41,85 £",
+     "zugang": [],
+     "url": "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-4/plaza-premium",
+     "quelle": [
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-4/plaza-premium"
+     ]
+    },
+    {
+     "name": "Air France Lounge",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Air France prüfen.",
+     "zugang": [],
+     "url": "https://wwws.airfrance.co.uk/information/prepare/salons/lhr",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Etihad Lounge",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "6:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Etihad prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Gulf Air Falcon Gold Lounge",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "6:00 bis 22:00",
+     "eintritt": "Für Economy-Fluggäste kaufbar",
+     "hinweis": "Auch für Falconflyer Black, Gold und Silver auf Gulf-Air-Flügen. Nicht bei Codeshare-Flügen anderer Airlines.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Falcon Gold (Business) auf von Gulf Air durchgeführten Flügen"
+      }
+     ],
+     "url": "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
+     "quelle": [
+      "https://www.gulfair.com/flying-with-us/at-the-airport/falcon-gold-lounge",
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Qatar Airways Premium Lounge",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Qatar Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.qatarairways.com/en-gb/lounges/london-heathrow.html",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Saudia Lounge",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "7:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei Saudia prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t4/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge Terminal 5",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 4:45 bis 21:30",
+     "eintritt": "Eintritt kaufbar, ab 35 £",
+     "hinweis": "Heathrow listet in Terminal 5 einen weiteren Plaza-Premium-Eintrag mit 6:00 bis 21:30.",
+     "zugang": [],
+     "url": "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-5/plaza-premium",
+     "quelle": [
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-5/plaza-premium"
+     ]
+    },
+    {
+     "name": "No1 Lounge Terminal 5 (ehemals Club Aspire)",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "hinweis": "Vorübergehend geschlossen: laut Betreiber No1 Lounges wird die Lounge zur neuen No1 Lounge umgebaut. Heathrow listet noch Club Aspire mit 5:00 bis 21:00.",
+     "zugang": [],
+     "url": "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t5/",
+     "quelle": [
+      "https://www.no1lounges.com/lounges-by-location/no1-lounge-at-heathrow-t5/",
+      "https://www.no1lounges.com/locations/london-heathrow/",
+      "https://www.heathrow.com/at-the-airport/lounges-hotels-spas/terminal-5/plaza-premium"
+     ]
+    },
+    {
+     "name": "British Airways The Concorde Room",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.britishairways.com/content/information/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "British Airways First Class Lounge",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.britishairways.com/content/information/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "British Airways Galleries Club Lounge",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "zeiten": "5:30 bis 22:00",
+     "hinweis": "Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.britishairways.com/content/information/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "British Airways Galleries Club Lounge North",
+     "ort": "Terminal 5, nach der Sicherheitskontrolle",
+     "zeiten": "5:00 bis 22:00",
+     "hinweis": "Heathrow führt diesen Namen zweimal, einmal mit 5:30 bis 22:00. Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.britishairways.com/content/information/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    },
+    {
+     "name": "British Airways Galleries Arrivals Lounge",
+     "ort": "Terminal 5, Ankunftsbereich",
+     "zeiten": "5:00 bis 14:00",
+     "hinweis": "Ankunfts-Lounge. Zugangsregeln bei British Airways prüfen.",
+     "zugang": [],
+     "url": "https://www.britishairways.com/content/information/lounges",
+     "quelle": [
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t5/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+     ]
+    }
+   ]
+  },
+  "MAD": {
+   "cc": "ES",
+   "name": "Madrid",
+   "quelle": "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Sala VIP Cibeles",
+     "ort": "Terminal 1, Ebene 2, Abflugbereich, Nicht-Schengen",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 51,26 € (Kinder 6 bis 10 Jahre 24,55 €)",
+     "hinweis": "Nur für Flüge außerhalb des Schengen-Raums mit Bordkarte für Terminal 1. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/cibeles",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/cibeles",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala Altitude",
+     "ort": "Terminal 1, Ebene 2, Abflugbereich, Nicht-Schengen, neben der Sala VIP Cibeles",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 81,50 € (Kinder 6 bis 10 Jahre 54,80 €)",
+     "hinweis": "Gehobene Aena-Lounge mit Speisen à la carte. Nur für Flüge außerhalb des Schengen-Raums. Höchstens 4 Stunden vor Abflug, bei Umsteigern 5 Stunden.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/sala/altitude",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/sala/altitude",
+      "https://www.aena.es/doc/detalleprensa/260706-mad-nueva-sala-vip-t4s-gran-y-altitude-v2.pdf"
+     ]
+    },
+    {
+     "name": "Sala VIP Puerta de Alcalá",
+     "ort": "Terminal 2, Ebene 1, Abflugbereich, Schengen",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "hinweis": "Nur für Inlands- und Schengen-Flüge. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-de-alcala",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-de-alcala",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Puerta del Sol",
+     "ort": "Terminal 3, Ebene 2, Abflugbereich",
+     "zeiten": "4:30 bis 21:30",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "hinweis": "Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-del-sol",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/puerta-del-sol",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Retiro",
+     "ort": "Terminal 4, Ebene 2, Abflugbereich",
+     "zeiten": "5:00 bis 0:00",
+     "eintritt": "Eintritt kaufbar, 48,00 € (Kinder 6 bis 10 Jahre 22,20 €)",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/retiro",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/retiro",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip"
+     ]
+    },
+    {
+     "name": "Sala VIP Plaza Mayor",
+     "ort": "Terminal 4",
+     "hinweis": "Von Aena im Juli 2026 als Lounge in Terminal 4 genannt, derzeit aber nicht im Online-Verkauf von Aena Servicios VIP; aktuellen Status vor Ort prüfen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.aena.es/doc/detalleprensa/260706-mad-nueva-sala-vip-t4s-gran-y-altitude-v2.pdf",
+      "https://www.aena.es/es/pasajeros/servicios-vip/salas-vip.html"
+     ]
+    },
+    {
+     "name": "Sala VIP Neptuno",
+     "ort": "Terminal 4S (Satellit), Ebene 2, Abflugbereich, Nicht-Schengen",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 51,26 € (Kinder 6 bis 10 Jahre 24,55 €)",
+     "hinweis": "Nur mit Bordkarte für Terminal 4S. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/neptuno",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/neptuno",
+      "https://www.aena.es/doc/detalleprensa/260706-mad-nueva-sala-vip-t4s-gran-y-altitude-v2.pdf"
+     ]
+    },
+    {
+     "name": "Sala VIP Gran Vía",
+     "ort": "Terminal 4S (Satellit), Ebene 0, Nicht-Schengen, bei Gate S127 bis S128",
+     "zeiten": "täglich 5:00 bis 0:00",
+     "eintritt": "Eintritt kaufbar, 51,26 € (Kinder 6 bis 10 Jahre 24,55 €)",
+     "hinweis": "Eröffnet 2026. Nur mit Bordkarte für Terminal 4S. Höchstens 3 Stunden vor Abflug.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/gran-via",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/adolfo-suarez-madrid-barajas/salas-vip/gran-via",
+      "https://www.aena.es/doc/detalleprensa/260706-mad-nueva-sala-vip-t4s-gran-y-altitude-v2.pdf"
+     ]
+    },
+    {
+     "name": "Iberia Emerald Lounge Sorolla",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle, für Kurz- und Mittelstreckenflüge ab Bereich H, J, K und M",
+     "zeiten": "5:30 bis 23:00",
+     "hinweis": "Zugang laut Iberia je nach Ticketklasse oder Vielfliegerstatus.",
+     "zugang": [],
+     "url": "https://www.iberia.com/es/salas-vip/",
+     "quelle": [
+      "https://www.iberia.com/es/salas-vip/",
+      "https://www.iberia.com/gb/vip-lounges/"
+     ]
+    },
+    {
+     "name": "Iberia Premium Lounge Dalí",
+     "ort": "Terminal 4, nach der Sicherheitskontrolle",
+     "zeiten": "5:30 bis 23:00",
+     "hinweis": "Zugang laut Iberia je nach Ticketklasse oder Vielfliegerstatus.",
+     "zugang": [],
+     "url": "https://www.iberia.com/es/salas-vip/",
+     "quelle": [
+      "https://www.iberia.com/es/salas-vip/",
+      "https://www.iberia.com/gb/vip-lounges/"
+     ]
+    },
+    {
+     "name": "Iberia Premium Lounge Velázquez",
+     "ort": "Terminal 4S, erster Stock (Bereich S)",
+     "zeiten": "6:00 bis 1:00",
+     "hinweis": "Zugang laut Iberia je nach Ticketklasse oder Vielfliegerstatus.",
+     "zugang": [],
+     "url": "https://www.iberia.com/es/salas-vip/",
+     "quelle": [
+      "https://www.iberia.com/es/salas-vip/",
+      "https://www.iberia.com/gb/vip-lounges/"
+     ]
+    }
+   ]
+  },
+  "MUC": {
+   "cc": "DE",
+   "name": "München",
+   "quelle": "https://www.munich-airport.de/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Airport Lounge World",
+     "ort": "Terminal 1, Flugsteig, Gates A, Ebene 04, Nicht-Schengen",
+     "zeiten": "täglich 5:00 bis 21:45",
+     "eintritt": "Eintritt kaufbar, ab 72 €",
+     "hinweis": "Lounge des Flughafens für Abflüge außerhalb des Schengen-Raums. Weitere Partner laut Flughafen unter anderem American Express, Diners Club, Lounge Pass. Teilnehmende Airlines unter anderem British Airways, Cathay Pacific, Qatar Airways, Turkish Airlines, Delta.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "lk",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "dp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.munich-airport.de/airport-lounge-world-35487710",
+     "quelle": [
+      "https://www.munich-airport.de/airport-lounge-world-35487710"
+     ]
+    },
+    {
+     "name": "Airport Lounge Europe",
+     "ort": "Terminal 1 D, Ebene 05, Schengen",
+     "zeiten": "täglich 5:30 bis 20:00",
+     "eintritt": "Eintritt kaufbar, 52 €",
+     "hinweis": "Lounge des Flughafens für Abflüge innerhalb des Schengen-Raums; kann wegen Kapazitätsengpässen zeitweise geschlossen sein. Teilnehmende Airlines: Condor, Eurowings, Finnair, Icelandair, Widerøe.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "lk",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "dp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.munich-airport.de/airport-lounge-europe-725619",
+     "quelle": [
+      "https://www.munich-airport.de/airport-lounge-europe-725619"
+     ]
+    },
+    {
+     "name": "Air France KLM Lounge",
+     "ort": "Terminal 1 D, Ebene 05",
+     "zeiten": "täglich 5:15 bis 20:30",
+     "hinweis": "Auch für Flying Blue Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "st_plus"
+      },
+      {
+       "z": "business",
+       "b": "Air France, KLM und SkyTeam-Partner"
+      }
+     ],
+     "url": "https://www.munich-airport.de/air-france-klm-lounge-728194",
+     "quelle": [
+      "https://www.munich-airport.de/air-france-klm-lounge-728194"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Terminal 1, Gates A, Ebene 04",
+     "zeiten": "täglich 11:40 bis 15:20 und 18:30 bis 22:15",
+     "hinweis": "Auch für Emirates Skywards Gold und Platinum sowie Qantas Gold und Platinum.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Emirates"
+      },
+      {
+       "z": "business",
+       "b": "Emirates"
+      }
+     ],
+     "url": "https://www.munich-airport.de/emirates-lounge-606884",
+     "quelle": [
+      "https://www.munich-airport.de/emirates-lounge-606884"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge G28",
+     "ort": "Terminal 2, Bereich G, Schengen, gegenüber Gate G28",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "hinweis": "Bei Star Alliance als Lufthansa Lounge G28 geführt.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge G28",
+     "ort": "Terminal 2, Bereich G, Schengen, gegenüber Gate G28",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge G24",
+     "ort": "Terminal 2, Bereich G, Schengen, bei Gate G24",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Café",
+     "ort": "Terminal 2, Bereich G, Schengen, Ebene 04, neben Gate G28",
+     "zeiten": "Mo bis Fr 5:00 bis 19:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge H24",
+     "ort": "Terminal 2, Bereich H, Nicht-Schengen, gegenüber Gate H24",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge H24",
+     "ort": "Terminal 2, Bereich H, Nicht-Schengen, gegenüber Gate H24",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge K11",
+     "ort": "Terminal 2, Satellit, Bereich K, Schengen, gegenüber Gate K11",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge K11",
+     "ort": "Terminal 2, Satellit, Bereich K, Schengen, gegenüber Gate K11",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge L11",
+     "ort": "Terminal 2, Satellit, Bereich L, Nicht-Schengen, gegenüber Gate L11",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    },
+    {
+     "name": "Lufthansa Senator Lounge L11",
+     "ort": "Terminal 2, Satellit, Bereich L, Nicht-Schengen, gegenüber Gate L11",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.munich-airport.de/lh-lounge-484994",
+     "quelle": [
+      "https://www.munich-airport.de/lh-lounge-484994",
+      "https://www.staralliance.com/en/lounge-finder",
+      "https://www.staralliance.com/en/lounge-access-policy"
+     ]
+    }
+   ]
+  },
+  "PMI": {
+   "cc": "ES",
+   "name": "Palma de Mallorca",
+   "quelle": "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounges.html",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Sala VIP Valldemossa",
+     "ort": "Terminal, Ebene 4, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene 48 €, Kinder 22,20 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/valldemossa",
+     "quelle": [
+      "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounge/sala-vip-valldemossa.html",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/valldemossa",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca"
+     ]
+    },
+    {
+     "name": "Sala VIP Mestral",
+     "ort": "Modul B, Ebene 0, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene 48 €, Kinder 22,20 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/mestral",
+     "quelle": [
+      "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounge/mestral-vip-lounge.html",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/mestral",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca"
+     ]
+    },
+    {
+     "name": "Sala VIP Mediterráneo",
+     "ort": "Modul C, Ebene 0, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene 48 €, Kinder 22,20 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig. Duschen, Kinderbereich, Arbeitsplätze.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/mediterraneo",
+     "quelle": [
+      "https://www.aena.es/en/palma-de-mallorca/airport-services/vip-services/vip-lounge/mediterranean-vip-lounge.html",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca/salas-vip/mediterraneo",
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/palma-de-mallorca"
+     ]
+    },
+    {
+     "name": "Sala VIP Llevant",
+     "ort": "Modul A, Ebene 1, Abflugbereich, gegenüber Gate A20 und A21, nur Nicht-Schengen",
+     "eintritt": "Eintritt kaufbar, Preis nicht genannt",
+     "hinweis": "Derzeit saisonbedingt geschlossen. Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug.",
+     "zugang": [],
+     "url": "https://www.aena.es/en/palma-de-mallorca/airport-services/vip-services/vip-lounge/llevant-vip-lounge.html",
+     "quelle": [
+      "https://www.aena.es/en/palma-de-mallorca/airport-services/vip-services/vip-lounge/llevant-vip-lounge.html",
+      "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounges.html"
+     ]
+    },
+    {
+     "name": "Sala VIP Formentor",
+     "ort": "Modul D, Ebene 0, Abflugbereich, Schengen und Nicht-Schengen",
+     "eintritt": "Eintritt kaufbar, Preis nicht genannt",
+     "hinweis": "Derzeit wegen Renovierung geschlossen. Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug.",
+     "zugang": [],
+     "url": "https://www.aena.es/en/palma-de-mallorca/airport-services/vip-services/vip-lounge/formentor-vip-lounge.html",
+     "quelle": [
+      "https://www.aena.es/en/palma-de-mallorca/airport-services/vip-services/vip-lounge/formentor-vip-lounge.html",
+      "https://www.aena.es/en/palma-de-mallorca/vip-services/vip-lounges.html"
+     ]
+    }
+   ]
+  },
+  "SIN": {
+   "cc": "SG",
+   "name": "Singapur",
+   "quelle": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory.html?category=airline-lounges%2Cpay-per-use-lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "SilverKris Lounge (First Class und Business Class)",
+     "ort": "Terminal 2, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Auch für PPS Club (Business-Bereich) und Solitaire PPS Club (First-Bereich). Star-Alliance-Gold-Mitglieder in Economy oder Premium Economy nutzen die KrisFlyer Gold Lounge.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Singapore Airlines Suites oder First Class, First Class auf Star-Alliance-Flügen"
+      },
+      {
+       "z": "business",
+       "b": "Business Class mit Singapore Airlines oder einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+      "https://silverkris.singaporeair.com/exclusives/airline/lounge/new-silverkris-krisflyer-gold-lounges/"
+     ]
+    },
+    {
+     "name": "SilverKris Lounge (First Class und Business Class)",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Auch für PPS Club (Business-Bereich) und Solitaire PPS Club (First-Bereich). Star-Alliance-Gold-Mitglieder in Economy oder Premium Economy nutzen die KrisFlyer Gold Lounge.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Singapore Airlines Suites oder First Class, First Class auf Star-Alliance-Flügen"
+      },
+      {
+       "z": "business",
+       "b": "Business Class mit Singapore Airlines oder einer Star-Alliance-Airline"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+      "https://silverkris.singaporeair.com/exclusives/airline/lounge/new-silverkris-krisflyer-gold-lounges/"
+     ]
+    },
+    {
+     "name": "KrisFlyer Gold Lounge",
+     "ort": "Terminal 2, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Auch für KrisFlyer Elite Gold.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Singapore Airlines oder einer Star-Alliance-Airline in Economy oder Premium Economy"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+      "https://silverkris.singaporeair.com/exclusives/airline/lounge/new-silverkris-krisflyer-gold-lounges/"
+     ]
+    },
+    {
+     "name": "KrisFlyer Gold Lounge",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Auch für KrisFlyer Elite Gold.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Singapore Airlines oder einer Star-Alliance-Airline in Economy oder Premium Economy"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/singapore-airlines-lounges.html",
+      "https://silverkris.singaporeair.com/exclusives/airline/lounge/new-silverkris-krisflyer-gold-lounges/"
+     ]
+    },
+    {
+     "name": "Qantas First Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 15:45 bis 23:00",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Qantas oder oneworld"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qantas-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qantas-lounge.html",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Qantas Business Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "Mo und Do 10:40 bis 1:00; Di, Fr, So 8:00 bis 10:00 und 14:30 bis 1:00; Mi und Sa 14:30 bis 1:00",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Qantas oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Qantas oder oneworld"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qantas-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qantas-lounge.html",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 15:00 bis 23:00",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "British Airways oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "British Airways oder oneworld"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/british-airways-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/british-airways-lounge.html",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Qatar Airways Premium Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 7:15 bis 10:15 und 17:15 bis 3:15",
+     "hinweis": "Laut oneworld nur für Gäste der First und Business Class.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Qatar Airways oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Qatar Airways oder oneworld, nicht mit Business-Lite-Tarif"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qatar-airways-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/qatar-airways-lounge.html",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "7:35 bis 9:35, 12:40 bis 14:40, 17:00 bis 0:40",
+     "hinweis": "Zugangsregeln legt die Airline fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/emirates-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/emirates-lounge.html"
+     ]
+    },
+    {
+     "name": "Cathay Pacific Lounge",
+     "ort": "Terminal 4, Transitbereich, Ebene 2M",
+     "zeiten": "täglich ab 3 Stunden vor dem ersten Cathay-Pacific-Abflug bis zum letzten Abflug",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Cathay Pacific oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Cathay Pacific oder oneworld"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/cathay-pacific-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/cathay-pacific-lounge.html",
+      "https://www.oneworld.com/airport-lounges"
+     ]
+    },
+    {
+     "name": "SATS Premier Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zugangsregeln legen die Airlines fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html"
+     ]
+    },
+    {
+     "name": "SATS Premier Lounge",
+     "ort": "Terminal 2, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zugangsregeln legen die Airlines fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html"
+     ]
+    },
+    {
+     "name": "SATS Premier Lounge",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zugangsregeln legen die Airlines fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/sats-premier-lounge.html"
+     ]
+    },
+    {
+     "name": "Marhaba Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zugangsregeln legen die Airlines fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/marhaba-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/marhaba-lounge.html"
+     ]
+    },
+    {
+     "name": "Marhaba Lounge",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zugangsregeln legen die Airlines fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/marhaba-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/marhaba-lounge.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge",
+     "ort": "Terminal 1, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 55 S$ für 3 Stunden (zzgl. Steuern und Servicegebühr)",
+     "hinweis": "Für alle abfliegenden Fluggäste nach der Passkontrolle, Einlass je nach Auslastung.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/plaza-premium-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/plaza-premium-lounge.html"
+     ]
+    },
+    {
+     "name": "Blossom Lounge (SATS & Plaza Premium)",
+     "ort": "Terminal 4, Transitbereich, Ebene 2M",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 55 S$ für 3 Stunden (zzgl. Steuern und Servicegebühr)",
+     "hinweis": "Für alle Fluggäste unabhängig von der Reiseklasse, nach der Passkontrolle, Einlass je nach Auslastung.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/blossom-sats-and-plaza-premium-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/blossom-sats-and-plaza-premium-lounge.html"
+     ]
+    },
+    {
+     "name": "Ambassador Transit Lounge",
+     "ort": "Terminal 2, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 55 S$ für 3 Stunden",
+     "hinweis": "Für alle abfliegenden Fluggäste nach der Passkontrolle. Vorab online buchbar.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/ambassador-transit-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/ambassador-transit-lounge.html"
+     ]
+    },
+    {
+     "name": "Ambassador Transit Lounge",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, ab 55 S$ für 3 Stunden",
+     "hinweis": "Für alle abfliegenden Fluggäste nach der Passkontrolle. Vorab online buchbar.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/ambassador-transit-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/ambassador-transit-lounge.html"
+     ]
+    },
+    {
+     "name": "Changi Lounge",
+     "ort": "Jewel, Ebene 1, öffentlicher Bereich vor Sicherheits- und Passkontrolle",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, ab 32 S$ zzgl. Steuern für 3 Stunden",
+     "hinweis": "Liegt vor der Kontrolle: danach noch Sicherheits- und Passkontrolle einplanen. Auch DreamFolks wird angenommen. Duschen laut Flughafen bis Ende Dezember 2026 nicht verfügbar.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit gültiger Bordkarte, nach Verfügbarkeit"
+      },
+      {
+       "z": "lk",
+       "b": "mit gültiger Bordkarte, nach Verfügbarkeit"
+      },
+      {
+       "z": "dp",
+       "b": "mit gültiger Bordkarte, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-lounge.html"
+     ]
+    },
+    {
+     "name": "DBS Private Access Lounge",
+     "ort": "Terminal 2, Transitbereich, Ebene 3",
+     "zeiten": "täglich 6:00 bis 0:00",
+     "hinweis": "Nur für berechtigte Kunden der Bank DBS, Regeln legt DBS fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/dbs-private-access-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/dbs-private-access-lounge.html"
+     ]
+    },
+    {
+     "name": "DBS Private Access Lounge",
+     "ort": "Terminal 3, Transitbereich, Ebene 3",
+     "zeiten": "täglich 7:00 bis 1:00",
+     "hinweis": "Nur für berechtigte Kunden der Bank DBS, Regeln legt DBS fest.",
+     "zugang": [],
+     "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/dbs-private-access-lounge.html",
+     "quelle": [
+      "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/dbs-private-access-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/airport-guides/singapore-changi"
+   }
+  },
+  "STR": {
+   "cc": "DE",
+   "name": "Stuttgart",
+   "quelle": "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "Lufthansa Senator Lounge",
+     "hinweis": "Nach Umbau am 16.12.2025 wiedereröffnet, Zutritt über ein automatisiertes digitales Zugangssystem. Lage, Öffnungszeiten und Zugangsregeln waren aus keiner erreichbaren offiziellen Quelle bestätigt.",
+     "zugang": [],
+     "quelle": [
+      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/"
+     ]
+    },
+    {
+     "name": "Lufthansa Business Lounge",
+     "hinweis": "Nach Umbau am 16.12.2025 wiedereröffnet, Zutritt über ein automatisiertes digitales Zugangssystem. Lage, Öffnungszeiten und Zugangsregeln waren aus keiner erreichbaren offiziellen Quelle bestätigt.",
+     "zugang": [],
+     "quelle": [
+      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/"
+     ]
+    }
+   ]
+  },
+  "VIE": {
+   "cc": "AT",
+   "name": "Wien",
+   "quelle": "https://www.viennaairport.com/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "VIENNA Lounge",
+     "ort": "Terminal 1, Ebene 2, nach der Sicherheitskontrolle und vor der Passkontrolle, für Abflüge von den Gates C und D",
+     "zeiten": "täglich 4:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar, 59 €, Kinder 4 bis 14 Jahre 31 €",
+     "hinweis": "Zutritt ab 3,5 Stunden vor Abflug, höchstens 3 Stunden. Vertragsairlines (First, Business oder Vielfliegerkarte je nach Airline): Aegean, ANA, Eva Air, Luxair, Turkish Airlines, British Airways, Finnair, Iberia, Qatar Airways, Royal Jordanian, Air France, China Airlines, China Eastern, KLM, Saudia, SAS, Tarom, Aer Lingus, Air Baltic, Air Serbia, Azerbaijan Airlines, Belavia, Condor, El Al, Emirates, Eurowings, Hainan Airlines, Iran Air, Kuwait Airways, KM Malta Airlines, Sky Express, Tunisair. Weitere Karten laut Flughafen: Diners Club, Mastercard, Visa und verschiedene österreichische Bankkarten. Shuttle zu den Gates F und G.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "lk",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "dp",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "amex",
+       "b": "physische Karte und gültige Bordkarte nötig"
+      },
+      {
+       "z": "first",
+       "b": "nur bei Vertragsairlines des Flughafens, siehe Hinweis"
+      },
+      {
+       "z": "business",
+       "b": "nur bei Vertragsairlines des Flughafens, siehe Hinweis"
+      }
+     ],
+     "url": "https://www.viennaairport.com/vienna-lounge",
+     "quelle": [
+      "https://www.viennaairport.com/vienna-lounge",
+      "https://www.viennaairport.com/lounges"
+     ]
+    },
+    {
+     "name": "SKY Lounge",
+     "ort": "Terminal 3, Ebene 2, nach der Sicherheitskontrolle und vor der Passkontrolle, für Abflüge von den Gates F und G",
+     "zeiten": "täglich 4:30 bis 23:00",
+     "eintritt": "Eintritt kaufbar, 49 €, ermäßigt 42 €, Kinder 4 bis 14 Jahre 27 €",
+     "hinweis": "Zutritt ab 3,5 Stunden vor Abflug, höchstens 3 Stunden. Vertragsairlines (First, Business oder Vielfliegerkarte je nach Airline): ANA, Ethiopian Airlines, Brussels Airlines, Qatar Airways, China Eastern, Emirates, Korean Air. Weitere Karten laut Flughafen: Diners Club, Mastercard Premium, Visa und verschiedene österreichische Bankkarten. Shuttle zu den Gates C und D.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "lk",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "dp",
+       "b": "kostenlos oder ermäßigt, je nach Vertrag"
+      },
+      {
+       "z": "amex",
+       "b": "physische Karte und gültige Bordkarte nötig"
+      },
+      {
+       "z": "first",
+       "b": "nur bei Vertragsairlines des Flughafens, siehe Hinweis"
+      },
+      {
+       "z": "business",
+       "b": "nur bei Vertragsairlines des Flughafens, siehe Hinweis"
+      }
+     ],
+     "url": "https://www.viennaairport.com/passagiere/flughafen/lounges/sky_lounge_schengen",
+     "quelle": [
+      "https://www.viennaairport.com/passagiere/flughafen/lounges/sky_lounge_schengen",
+      "https://www.viennaairport.com/lounges"
+     ]
+    },
+    {
+     "name": "Austrian HON Circle Lounge (Schengen)",
+     "ort": "Terminal 3, Ebene 2, direkt nach der zentralen Sicherheitskontrolle, Schengen",
+     "zeiten": "täglich 5:00 bis 22:30",
+     "hinweis": "Für Miles & More HON Circle. Genaue Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    },
+    {
+     "name": "Austrian Senator/Star Gold Lounge (Schengen)",
+     "ort": "Terminal 3, Ebene 2, direkt nach der zentralen Sicherheitskontrolle, Schengen",
+     "zeiten": "täglich 5:00 bis 22:30",
+     "hinweis": "Auch für Miles & More Senator. Genaue Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    },
+    {
+     "name": "Austrian Business Lounge (Schengen)",
+     "ort": "Terminal 3, Ebene 2, direkt nach der zentralen Sicherheitskontrolle, Schengen",
+     "zeiten": "täglich 5:00 bis 22:30",
+     "hinweis": "Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    },
+    {
+     "name": "Austrian HON Circle Lounge (Non-Schengen)",
+     "ort": "Terminal 3, Ebene 2, nicht Schengen",
+     "zeiten": "täglich 5:30 bis 23:00",
+     "hinweis": "Für Miles & More HON Circle. Genaue Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    },
+    {
+     "name": "Austrian Senator/Star Gold Lounge (Non-Schengen)",
+     "ort": "Terminal 3, Ebene 2, nicht Schengen",
+     "zeiten": "täglich 5:30 bis 23:00",
+     "hinweis": "Auch für Miles & More Senator. Genaue Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    },
+    {
+     "name": "Austrian Business Lounge (Non-Schengen)",
+     "ort": "Terminal 3, Ebene 2, nicht Schengen",
+     "zeiten": "täglich 5:30 bis 23:00",
+     "hinweis": "Zugangsregeln nennt der Flughafen nicht, er verweist auf Austrian.",
+     "zugang": [],
+     "quelle": [
+      "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    }
+   ]
+  },
+  "ZRH": {
+   "cc": "CH",
+   "name": "Zürich",
+   "quelle": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges",
+   "stand": "2026-12-10",
+   "lounges": [
+    {
+     "name": "SWISS First Lounge A",
+     "ort": "Airside Center, Passagierbereich",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Zugang nach den Regeln von SWISS; die Zugangsregeln konnten auf swiss.com nicht geöffnet werden.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-airside-center",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-airside-center"
+     ]
+    },
+    {
+     "name": "SWISS First Lounge E",
+     "ort": "Gates E, Passagierbereich",
+     "hinweis": "Zugang nach den Regeln von SWISS; die Zugangsregeln konnten auf swiss.com nicht geöffnet werden.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-e",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-e"
+     ]
+    },
+    {
+     "name": "SWISS Business und Senator Lounge A",
+     "ort": "Airside Center, Passagierbereich",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Business und Senator Lounge mit getrennten Eingängen und teilweise gemeinsamen Zonen. Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-and-senator-lounge-airside-center",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-and-senator-lounge-airside-center"
+     ]
+    },
+    {
+     "name": "SWISS Alpine Lounge",
+     "ort": "Airside Center, Passagierbereich",
+     "zeiten": "täglich 5:30 bis 18:00",
+     "hinweis": "Vom Flughafen als Business- und Senator-Lounge von SWISS geführt. Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-alpine-lounge-airside-center",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-alpine-lounge-airside-center",
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-lounges-brand"
+     ]
+    },
+    {
+     "name": "SWISS Business Lounge D",
+     "ort": "Gates D, Passagierbereich, für Transferpassagiere ohne Einreise in den Schengen-Raum",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Laut Flughafen für berechtigte Transferpassagiere, die nicht in den Schengen-Raum einreisen. Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-d",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-d"
+     ]
+    },
+    {
+     "name": "SWISS Senator Lounge D",
+     "ort": "Gates D, Passagierbereich, für Transferpassagiere ohne Einreise in den Schengen-Raum",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Laut Flughafen für Transferpassagiere, die nicht in den Schengen-Raum einreisen. Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-d",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-d"
+     ]
+    },
+    {
+     "name": "SWISS Business Lounge E",
+     "ort": "Gates E, Passagierbereich",
+     "hinweis": "Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-e",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-e"
+     ]
+    },
+    {
+     "name": "SWISS Senator Lounge E",
+     "ort": "Gates E, Passagierbereich",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "hinweis": "Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-e",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-e"
+     ]
+    },
+    {
+     "name": "SWISS Arrival Lounge",
+     "ort": "Ankunft, direkt nach der Zollkontrolle",
+     "hinweis": "Ankunftslounge zur Erfrischung nach der Landung. Zugang nach den Regeln von SWISS.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-arrival-lounge",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-arrival-lounge"
+     ]
+    },
+    {
+     "name": "Aspire Lounge Airside Center",
+     "ort": "Airside Center, Passagierbereich",
+     "zeiten": "täglich 5:15 bis 21:00",
+     "hinweis": "Laut Flughafen haben alle Passagiere unabhängig von der Flugklasse Zutritt. Preise und Karten nennt die Flughafenseite nicht.",
+     "zugang": [],
+     "url": "https://www.executivelounges.com/de/airport-lounges/zurich-airport-aspire-lounge",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/aspire-lounge-airsidecenter",
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/aspire-lounge-brand"
+     ]
+    },
+    {
+     "name": "Aspire Business Lounge E",
+     "ort": "Gates E, Passagierbereich",
+     "zeiten": "täglich 6:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 48 CHF (Erwachsene ab 10 Jahren), 24 CHF (Kinder 7 bis 9 Jahre), Kinder bis 6 Jahre frei",
+     "zugang": [],
+     "url": "https://www.executivelounges.com/de/airport-lounges/zurich-international-airport-aspire-lounge-midfield-terminal-gates-e",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/aspire-lounge-e"
+     ]
+    },
+    {
+     "name": "Suite by Aspire",
+     "ort": "Gates E, Passagierbereich",
+     "zeiten": "täglich 6:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 80 CHF; 30 CHF für Gäste mit bestehendem Zugang zu einer Business-Class-Lounge",
+     "hinweis": "Ehemalige Aspire First Class Lounge.",
+     "zugang": [],
+     "url": "https://www.executivelounges.com/de/airport-lounges/zurich-international-airport-aspire-lounge-midfield-terminal-gates-e",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/aspire-lounge-e"
+     ]
+    },
+    {
+     "name": "marhaba Lounge",
+     "ort": "Airside Center, Passagierbereich",
+     "zeiten": "täglich 5:15 bis 20:00",
+     "hinweis": "Laut Flughafen haben First- und Business-Class-Passagiere sowie Mitglieder jederzeit Zugang; auch alle anderen Passagiere sind willkommen. Welche Airlines und Programme gelten, nennt die Seite nicht.",
+     "zugang": [],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/marhaba-lounge",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/marhaba-lounge"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Gates E, Passagierbereich",
+     "hinweis": "Laut Flughafen für First- und Business-Class-Passagiere sowie Emirates Skywards Gold.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "bei Flug mit Emirates"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit Emirates"
+      }
+     ],
+     "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/emirates-lounge",
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/emirates-lounge"
+     ]
+    },
+    {
+     "name": "Primeclass Lounge",
+     "ort": "Gates E, Passagierbereich",
+     "hinweis": "Vorübergehend geschlossen (laut Flughafen Zürich, ohne Datum). Laut Flughafen für Passagiere jeder Flugklasse.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/prime-class-lounge"
+     ]
+    }
+   ]
+  }
+ }
+}

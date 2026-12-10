@@ -489,6 +489,18 @@ def add_prides(data, src="prides.json", ziel="prides"):
     data[ziel + "_src"] = "Webseiten der Veranstalter"
 
 
+def add_lounges(data):
+    """Flughafen-Lounges aus info/lounges.json (eigene Liste, gepflegt mit tools/lounges.py) als data["lounges"]:
+    IATA-Code → Flughafen mit Lounges und Zugängen. Texte Deutsch, Übersetzung über /kunde/<sprache>.json."""
+    p = os.path.join(HERE, "info", "lounges.json")
+    if not os.path.exists(p):
+        data.pop("lounges", None)
+        return 0
+    ap = json.load(open(p, encoding="utf-8")).get("airports", {})
+    data["lounges"] = ap
+    return sum(len(a.get("lounges", [])) for a in ap.values())
+
+
 def add_region(data):
     """Store-Regionen (info/region.json, erzeugt von tools/region.py): "pn" = Länder aus data["region_ref"], in denen
     die App nicht bei Google Play steht, "an" = dasselbe für den Apple App Store. ["*"] = in keinem davon.
@@ -557,6 +569,7 @@ def main():
     add_continents_and_info(data)
     add_prides(data)
     add_prides(data, "events.json", "events")
+    print("Lounges: %s" % add_lounges(data))
     print("Store-Regionen: %s Hinweise" % add_region(data))
     # Version nur hochsetzen, wenn sich der Inhalt geändert hat (sonst bleibt data.json unverändert)
     geaendert = inhalt_hash(data) != alt_hash
