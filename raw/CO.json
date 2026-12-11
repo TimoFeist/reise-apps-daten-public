@@ -80,7 +80,7 @@
    "cat": "carshare",
    "pkg": "",
    "ess": false,
-   "note": "Mietwagen per App buchen, inklusive digitaler Fahrzeugabnahme",
+   "note": "Mietwagen per App, mit digitaler Fahrzeugabnahme",
    "city": "",
    "use": "ok",
    "req": "Ab 21 Jahren, Reisepass, Führerschein und Kreditkarte nötig",
@@ -135,7 +135,7 @@
    "cat": "transit",
    "pkg": "com.nexura.transmilenio",
    "ess": true,
-   "note": "Offizielle App für TransMilenio: Routen, Ankunftszeiten, Saldo",
+   "note": "Offizielle TransMilenio-App: Routen, Ankunft, Saldo",
    "city": "Bogota",
    "use": "limited",
    "req": "Aufladen der TuLlave-Karte per PSE nur mit kolumbianischem Bankkonto",
@@ -496,11 +496,21 @@
    "city": "Cali",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=com.cali.app&hl=en"
+  },
+  {
+   "name": "Taxia",
+   "cat": "taxi",
+   "pkg": "com.mobility.citytaxi",
+   "note": "Taxis in Bogotá, Santa Marta, Pereira und mehr",
+   "city": "",
+   "use": "ok",
+   "req": "",
+   "src": "https://play.google.com/store/apps/details?id=com.mobility.citytaxi"
   }
  ],
  "lgbtq_note": "Homosexuelle Handlungen sind nicht strafbar, die Akzeptanz ist vor allem auf dem Land gering; das Auswärtige Amt warnt vor Raubüberfällen nach Treffen über Dating-Apps.",
  "lgbtq_src": "https://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/KolumbienSicherheit.html",
- "fetched": "2026-11-17",
+ "fetched": "2026-12-11",
  "replace": [
   {
    "old": "co.gov.metrodemedellin",

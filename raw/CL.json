@@ -1,7 +1,7 @@
 {
  "src": "https://www.bento.travel/chile",
  "updated": "August 2026",
- "note": "Karten gehen in Städten meist, für Märkte, Regionalbusse und kleine Läden aber Pesos bereithalten.",
+ "note": "In Santiago geht kontaktloses Zahlen in den Red-Bussen nicht, deshalb eine physische Bip-Karte kaufen.",
  "apps": [
   {
    "name": "Uber",
@@ -50,8 +50,8 @@
    "ess": false,
    "note": "Lokaler Lieferdienst für Essen, Apotheke und Einkauf",
    "city": "",
-   "use": "ok",
-   "req": ""
+   "use": "limited",
+   "req": "Ausländische Karte wird teils abgelehnt"
   },
   {
    "name": "Red Movilidad",
@@ -61,7 +61,7 @@
    "note": "Offizielle App für Bus, Metro und Tren Nos",
    "city": "Santiago",
    "use": "limited",
-   "req": "bip!QR nur mit ClaveÚnica, für Busse bip!-Karte nötig"
+   "req": "Bip-QR nur mit ClaveÚnica, Busse nur mit Bip"
   },
   {
    "name": "Red Regional",
@@ -70,8 +70,8 @@
    "ess": false,
    "note": "Offizielle Busauskunft für über 20 Regionalstädte",
    "city": "",
-   "use": "limited",
-   "req": "Nur teilnehmende Städte, Livedaten teils lückenhaft"
+   "use": "ok",
+   "req": ""
   },
   {
    "name": "Busbud",
@@ -118,7 +118,7 @@
   {
    "name": "Whoosh",
    "cat": "micro",
-   "pkg": "",
+   "pkg": "com.punicapp.whoosh",
    "ess": false,
    "note": "Größter Scooter-Anbieter, viele Regionalstädte",
    "city": "",
@@ -173,13 +173,13 @@
   {
    "name": "VLPO Guía de Valparaíso",
    "cat": "tourism",
-   "pkg": "",
+   "pkg": "com.valparaiso.vlpo",
    "ess": false,
-   "note": "Offizieller Stadtführer mit Events und Gastro",
+   "note": "Offizieller Stadtführer der Stadt Valparaíso",
    "city": "Valparaiso",
    "use": "ok",
    "req": "",
-   "src": "https://apps.apple.com/us/app/gu%C3%ADa-de-valpara%C3%ADso/id1604627459"
+   "src": "https://play.google.com/store/apps/details?id=com.valparaiso.vlpo"
   },
   {
    "name": "SimplePark",
@@ -405,7 +405,29 @@
    "city": "Punta Arenas",
    "use": "ok",
    "src": "https://www.semanariolocal.cl/?p=26361"
+  },
+  {
+   "name": "MetroMUV",
+   "cat": "payment",
+   "pkg": "cl.metromuv.app",
+   "note": "Wallet von Metro Santiago, QR-Tickets und Bip-Aufladung",
+   "city": "Santiago",
+   "use": "no",
+   "req": "ClaveÚnica (chilenische RUT) nötig",
+   "src": "https://www.t13.cl/noticia/te-puede-servir/nacional/metromuv-como-se-usa-nueva-billetera-digital-del-metro-santiago-23-9-2025"
+  },
+  {
+   "name": "Ski Portillo",
+   "cat": "tourism",
+   "pkg": "com.spotlio.skiportillo",
+   "note": "Offizielle App des Skigebiets Portillo",
+   "city": "Portillo",
+   "use": "ok",
+   "req": "",
+   "src": "https://play.google.com/store/apps/details?id=com.spotlio.skiportillo"
   }
  ],
- "fetched": "2026-11-17"
+ "fetched": "2026-12-11",
+ "lgbtq_note": "Das Auswärtige Amt nennt keine besonderen Strafbestimmungen für LGBTIQ, es gelten nur die allgemeinen Hinweise.",
+ "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/chile-node/chilesicherheit-201230"
 }
