@@ -1,0 +1,42 @@
+# © 2026 Timo Feist. Alle Rechte vorbehalten.
+# Holt am 1. jedes Monats die Wikidata-Kandidaten neu (queue/wikidata.json) und im Januar, April, Juli und Oktober die
+# Flughafenliste von OurAirports (info/flughaefen.json). Abgearbeitet werden beide von der Cloud-Aufgabe „Länder und Apps“.
+name: App-Kandidaten
+
+on:
+  schedule:
+    - cron: "11 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Nur gegen einen zweiten Lauf dieser Action sperren, keine gemeinsame Gruppe mit den anderen Actions.
+concurrency:
+  group: app-kandidaten
+  cancel-in-progress: false
+
+jobs:
+  kandidaten:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Holen und hochladen
+        run: |
+          git config user.name "reise-apps-bot"
+          git config user.email "reise-apps-bot@users.noreply.github.com"
+          # Jeder Versuch beginnt auf dem frischen Stand von main, damit inzwischen abgehakte Einträge erhalten bleiben.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main || { sleep $((i*10)); continue; }
+            timeout 30m python3 tools/wikidata_kandidaten.py || true
+            case "$(date +%m)" in 01|04|07|10) timeout 5m python3 tools/flughaefen.py --aktualisieren || true ;; esac
+            git add queue/wikidata.json info/flughaefen.json
+            if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+            git commit -qm "App-Kandidaten $(date +%F)"
+            if git push -q origin main; then echo "Hochgeladen"; exit 0; fi
+            sleep $((i*10))
+          done
+          exit 1
