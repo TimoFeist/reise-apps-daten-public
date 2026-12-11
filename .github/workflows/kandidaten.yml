@@ -1,6 +1,9 @@
 # © 2026 Timo Feist. Alle Rechte vorbehalten.
 # Holt am 1. jedes Monats die Wikidata-Kandidaten neu (queue/wikidata.json) und im Januar, April, Juli und Oktober die
 # Flughafenliste von OurAirports (info/flughaefen.json). Abgearbeitet werden beide von der Cloud-Aufgabe „Länder und Apps“.
+# Dazu die Sehenswürdigkeiten der 900 am längsten nicht geprüften Städte (info/sehenswuerdigkeiten.json, Wikidata, jede
+# Stadt etwa alle drei Monate) und im Januar, April, Juli und Oktober die Liste beliebter Reiseziele (info/reiseziele.json).
+# data.json baut die tägliche Action „iPhone-Apps zuordnen“ damit neu.
 name: App-Kandidaten
 
 on:
@@ -19,11 +22,18 @@ concurrency:
 jobs:
   kandidaten:
     runs-on: ubuntu-latest
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Sehenswürdigkeiten und Reiseziele
+        run: |
+          case "$(date +%m)" in 01|04|07|10) timeout 20m python3 tools/reiseziele.py || git checkout -- info/reiseziele.json ;; esac
+          timeout 240m python3 tools/sehenswuerdigkeiten.py 900 || true
+          # Für die Versuche unten beiseitelegen (jeder Versuch setzt auf den frischen Stand von main zurück)
+          mkdir -p "$RUNNER_TEMP/neu" && cp info/reiseziele.json info/sehenswuerdigkeiten.json "$RUNNER_TEMP/neu/"
       - name: Holen und hochladen
         run: |
           git config user.name "reise-apps-bot"
@@ -32,8 +42,9 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main || { sleep $((i*10)); continue; }
             timeout 30m python3 tools/wikidata_kandidaten.py || true
+            cp "$RUNNER_TEMP/neu/"*.json info/
             case "$(date +%m)" in 01|04|07|10) timeout 5m python3 tools/flughaefen.py --aktualisieren || true ;; esac
-            git add queue/wikidata.json info/flughaefen.json
+            git add queue/wikidata.json info/flughaefen.json info/sehenswuerdigkeiten.json info/reiseziele.json
             if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
             git commit -qm "App-Kandidaten $(date +%F)"
             if git push -q origin main; then echo "Hochgeladen"; exit 0; fi

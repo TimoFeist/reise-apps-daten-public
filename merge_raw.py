@@ -501,6 +501,50 @@ def add_lounges(data):
     return sum(len(a.get("lounges", [])) for a in ap.values())
 
 
+def add_sights(data):
+    """Sehenswürdigkeiten aus info/sehenswuerdigkeiten.json (tools/sehenswuerdigkeiten.py, Wikidata CC0 und
+    OpenStreetMap ODbL) als "sights" an den Städten, dazu data["sights_src"]/["sights_lizenz"] für die Quellenangabe."""
+    p = os.path.join(HERE, "info", "sehenswuerdigkeiten.json")
+    st = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    orte = st.get("cities", {})
+    # Beliebte Reiseziele ohne eigene Apps (info/reiseziele.json, tools/reiseziele.py) als Städte ohne Apps anlegen,
+    # aber nur mit Sehenswürdigkeiten. "ziel": 1 markiert sie (App und Web zeigen dann die Orte statt „+0 Apps“).
+    rp = os.path.join(HERE, "info", "reiseziele.json")
+    ziele = json.load(open(rp, encoding="utf-8")).get("cities", {}) if os.path.exists(rp) else {}
+    neu = 0
+    for c in data["countries"]:
+        # data.json wird fortgeschrieben: Reiseziele jedes Mal neu anlegen; hat eines inzwischen Apps, ist es eine normale Stadt
+        c["cities"] = [ci for ci in c.get("cities", []) if not (ci.get("ziel") and not ci["apps"])]
+        for ci in c["cities"]:
+            ci.pop("ziel", None)
+        da = {ci["name"].lower() for ci in c.get("cities", [])}
+        for k, z in ziele.items():
+            cc, name = k.split("|", 1)
+            if cc != c["code"] or name.lower() in da or not orte.get(k):
+                continue
+            c.setdefault("cities", []).append({"name": name, "match": sorted({name, *z.get("match", [])}), "apps": [], "ll": z["ll"], "ziel": 1})
+            neu += 1
+        c.get("cities", []).sort(key=lambda ci: ci["name"])
+    if neu:
+        print(f"  {neu} Reiseziele ohne eigene Apps als Städte")
+    n = 0
+    for c in data["countries"]:
+        for ci in c.get("cities", []):
+            liste = orte.get(c["code"] + "|" + ci["name"])
+            if liste:
+                ci["sights"] = liste
+                n += len(liste)
+            else:
+                ci.pop("sights", None)
+    if n:
+        data["sights_src"] = st.get("_quelle", "")
+        data["sights_lizenz"] = st.get("_lizenz", "")
+    else:
+        data.pop("sights_src", None)
+        data.pop("sights_lizenz", None)
+    return n
+
+
 def add_region(data):
     """Store-Regionen (info/region.json, erzeugt von tools/region.py): "pn" = Länder aus data["region_ref"], in denen
     die App nicht bei Google Play steht, "an" = dasselbe für den Apple App Store. ["*"] = in keinem davon.
@@ -570,6 +614,7 @@ def main():
     add_prides(data)
     add_prides(data, "events.json", "events")
     print("Lounges: %s" % add_lounges(data))
+    print("Sehenswürdigkeiten: %s" % add_sights(data))
     print("Store-Regionen: %s Hinweise" % add_region(data))
     # Version nur hochsetzen, wenn sich der Inhalt geändert hat (sonst bleibt data.json unverändert)
     geaendert = inhalt_hash(data) != alt_hash
