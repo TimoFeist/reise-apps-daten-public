@@ -3,7 +3,7 @@
 Zählt Landes- und Stadteinträge sowie weltweite Apps mit Länderliste ("countries"). Apps mit "use": "no" zählen mit (sie beantworten die Frage, nur mit Bedingung). Weltweite Apps mit "where": "all"
 zählen nicht, sie sagen nichts über lokale Angebote.
 Versuche stehen in info/luecken-versuche.json: {"versuche": {"<ISO>|<cat>": {"am": "JJJJ-MM-TT", "gefunden": 0, "notiz": ""}}}.
-Eine Lücke, die ohne Ergebnis gesucht wurde, kommt erst nach 120 Tagen wieder auf die Liste.
+Eine Lücke, die ohne Ergebnis gesucht wurde, kommt erst nach 60 Tagen wieder auf die Liste.
 
 Aufruf: python3 tools/luecken.py                (Liste neu schreiben, Übersicht ausgeben)
         python3 tools/luecken.py --versuch DE parking 2 "Notiz"   (Versuch eintragen, gefunden = Anzahl neuer Apps)
@@ -41,11 +41,11 @@ for c in data["countries"]:
         if k in have or (k == "entry" and cc in OHNE_EINREISE):
             continue
         v = vers["versuche"].get(cc + "|" + k)
-        if v and not v.get("gefunden") and (today - datetime.date.fromisoformat(v["am"])).days < 120:
+        if v and not v.get("gefunden") and (today - datetime.date.fromisoformat(v["am"])).days < 60:
             ruhend += 1
             continue
         offen.append({"cc": cc, "name": c["name"], "cat": k, "gewicht": len(apps), "zuletzt": (v or {}).get("am", "")})
 # Länder mit vielen Einträgen (meist größere Reiseziele) zuerst
 offen.sort(key=lambda x: (-x["gewicht"], x["cc"], KAT.index(x["cat"])))
 json.dump({"stand": today.isoformat(), "offen": offen, "ruhend": ruhend}, open(OUT, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
-print("offene Lücken:", len(offen), "· ruhend (ohne Ergebnis gesucht, < 120 Tage):", ruhend)
+print("offene Lücken:", len(offen), "· ruhend (ohne Ergebnis gesucht, < 60 Tage):", ruhend)

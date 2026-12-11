@@ -1,7 +1,7 @@
 """Vollständigkeit: wählt Länder aus, deren Kategorien komplett durchsucht werden sollen (alle Apps, die Touristen
 dort nutzen können, nicht nur eine je Kategorie), und schreibt sie mit den schon vorhandenen Apps nach queue/tiefe.json.
 
-Reihenfolge: Länder mit vielen Einträgen und Städten (große Reiseziele) zuerst; ein Land kommt erst 90 Tage nach
+Reihenfolge: Länder mit vielen Einträgen und Städten (große Reiseziele) zuerst; ein Land kommt erst 45 Tage nach
 seiner letzten Vollständigkeitsprüfung wieder dran (info/tiefe-versuche.json: {"laender": {"<ISO>": {"am": "JJJJ-MM-TT", "regionen": true}}}).
 Länder, die vor Einführung der Urlaubsregionen geprüft wurden (nur Datum), kommen noch einmal dran.
 
@@ -41,7 +41,7 @@ for c in data["countries"]:
         continue
     last = vers["laender"].get(cc)
     # alte Einträge (nur Datum) wurden noch ohne Urlaubsregionen geprüft und kommen wieder dran
-    if isinstance(last, dict) and last.get("regionen") and (today - datetime.date.fromisoformat(last["am"])).days < 90:
+    if isinstance(last, dict) and last.get("regionen") and (today - datetime.date.fromisoformat(last["am"])).days < 45:
         continue
     weight = len(c["apps"]) + sum(len(ci["apps"]) for ci in c.get("cities", [])) + 5 * len(c.get("cities", []))
     cand.append((1 if last else 0, weight, cc, c))

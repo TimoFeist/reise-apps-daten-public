@@ -70,7 +70,7 @@ Dieselbe tägliche Action liest die offene Liste aller GBFS-Systeme von Mobility
 
 ## Lücken füllen (wöchentlich, Aufgabe „laf-luecken-fuellen“)
 
-`python3 tools/luecken.py` schreibt alle Länder mit einer leeren Kernkategorie nach `queue/luecken.json` (transit, rail, taxi, carshare, micro, parking, delivery, payment, tourism, safety, entry; `entry` nicht für EU/EWR/Schweiz). Weltweite Apps zählen nur mit Länderliste. Länder mit vielen Einträgen kommen zuerst. Wer eine Lücke ohne Ergebnis gesucht hat, trägt sie als leer ein; sie ruht dann 120 Tage (`info/luecken-versuche.json`).
+`python3 tools/luecken.py` schreibt alle Länder mit einer leeren Kernkategorie nach `queue/luecken.json` (transit, rail, taxi, carshare, micro, parking, delivery, payment, tourism, safety, entry; `entry` nicht für EU/EWR/Schweiz). Weltweite Apps zählen nur mit Länderliste. Länder mit vielen Einträgen kommen zuerst. Wer eine Lücke ohne Ergebnis gesucht hat, trägt sie als leer ein; sie ruht dann 60 Tage (`info/luecken-versuche.json`).
 
 Ablauf je Lauf: Liste erzeugen, die ersten etwa 120 Lücken recherchieren (Regeln wie oben: offizielle Quellen, Paketname bei Google Play geprüft, `use`/`req` ehrlich, `note` max. 60 Zeichen ohne Gedankenstriche, nur iPhone = weglassen), Ergebnis als
 `{"apps": [{"cc","name","cat","pkg","note","city","use","req","url","nostore","src"}], "leer": [{"cc","cat","notiz"}]}`
@@ -78,7 +78,19 @@ speichern und mit `python3 tools/luecken_einspielen.py <datei>` einspielen. Das 
 
 ## Vollständigkeit (wöchentlich, gleiche Aufgabe)
 
-Ziel ist nicht eine App je Kategorie, sondern alle, die Touristen im Land nutzen können. `python3 tools/tiefe.py 12` wählt die nächsten 12 Länder (große Reiseziele zuerst) und schreibt sie mit den schon vorhandenen Apps je Kategorie nach `queue/tiefe.json`. Den Auftrag für die Recherche enthält `tools/tiefe-auftrag.md` (Hauptwerkzeug Google-Play-Suche je Land, Entwickler und Aktualität prüfen). Ergebnisse wie bei den Lücken mit `tools/luecken_einspielen.py` einspielen (es überspringt Apps, die im Land schon stehen), dann `python3 tools/tiefe.py --erledigt <ISO ...>`. Jedes Land kommt nach 90 Tagen wieder dran (`info/tiefe-versuche.json`).
+Ziel ist nicht eine App je Kategorie, sondern alle, die Touristen im Land nutzen können. `python3 tools/tiefe.py 12` wählt die nächsten 12 Länder (große Reiseziele zuerst) und schreibt sie mit den schon vorhandenen Apps je Kategorie nach `queue/tiefe.json`. Den Auftrag für die Recherche enthält `tools/tiefe-auftrag.md` (Hauptwerkzeug Google-Play-Suche je Land, Entwickler und Aktualität prüfen). Ergebnisse wie bei den Lücken mit `tools/luecken_einspielen.py` einspielen (es überspringt Apps, die im Land schon stehen), dann `python3 tools/tiefe.py --erledigt <ISO ...>`. Jedes Land kommt nach 45 Tagen wieder dran (`info/tiefe-versuche.json`).
+
+## Stadt-Tiefe (täglich, Cloud-Aufgabe „Länder und Apps“)
+
+Viele Städte haben nur eine oder zwei Apps. `python3 tools/staedte_tiefe.py 30` wählt die nächsten 30 Städte (nie geprüfte zuerst, darin die mit den wenigsten Apps, große Reiseländer zuerst) und schreibt sie mit den schon vorhandenen Stadt- und Landes-Apps nach `queue/staedte-tiefe.json`. Den Auftrag enthält `tools/staedte-auftrag.md`: je Stadt offizielle Apps für ÖPNV, Taxi-Zentrale, Parken, Leihräder, Tourismus, Flughafen, Fähren und Bergbahnen, zuerst auf den Seiten der Stadt und des Betreibers, dann per Google-Play-Suche. Ergebnisse mit `tools/luecken_einspielen.py` einspielen, danach `python3 tools/staedte_tiefe.py --erledigt <ISO:Stadt> <Anzahl neuer Apps> ...`. Jede Stadt kommt nach 90 Tagen wieder dran (`queue/staedte-versuche.json`).
+
+## Flughafen-Apps (täglich, Cloud-Aufgabe „Länder und Apps“)
+
+`info/flughaefen.json` enthält die großen Linienflughäfen aus OurAirports (ourairports.com/data, gemeinfrei), neu laden am PC mit `python3 tools/flughaefen.py --aktualisieren` (etwa einmal im Quartal, dann `info/flughaefen.json` committen). `python3 tools/flughaefen.py 20` schreibt die nächsten 20 Flughäfen, zu denen noch keine App passt, nach `queue/flughaefen.json` (Flughäfen in Städten der App zuerst, mit den Flug-Apps, die im Land schon stehen). Je Flughafen auf der Seite des Betreibers nachsehen, ob er eine offizielle App verlinkt, und den Paketnamen bei Google Play prüfen. Gibt es keine, nichts eintragen. Neue Apps mit `cat: "flights"` und `city` = Stadt der App (sonst leer) über `tools/luecken_einspielen.py` einspielen, danach `python3 tools/flughaefen.py --erledigt <IATA> <Anzahl neuer Apps> ...`. Ein Flughafen kommt nach 180 Tagen wieder dran (`queue/flughafen-versuche.json`).
+
+## Wikidata-Kandidaten (täglich, Cloud-Aufgabe „Länder und Apps“)
+
+`python3 tools/wikidata_kandidaten.py` holt alle Wikidata-Objekte (CC0) mit Google-Play-Paket (P3418) und Land, deren Paket noch nicht in `data.json` steht, und schreibt sie nach `queue/wikidata.json` (Medien, Banken, Streaming, Spiele u. ä. fallen schon heraus, bearbeitete bleiben unter `erledigt`). Etwa einmal im Monat am PC neu holen und `queue/wikidata.json` committen (der Wikidata-Dienst bremst bei vielen Abfragen, das Werkzeug wartet dann selbst). Der Lauf nimmt mit `--zeigen 30` die nächsten 30 und entscheidet je Eintrag: Ist es eine App, die Touristen im Land nutzen (Verkehr, Taxi, Parken, Tourismus, Lieferdienst, Einkauf, Flughafen, Airline, Wetter, Notruf)? Dann wie jede andere App prüfen (Google-Play-Seite, Entwickler, Aktualität, `use`/`req`) und einspielen; `src` ist die Seite des Anbieters oder die Play-Seite, nie Wikidata allein. Danach alle 30 mit `--erledigt <Q-IDs>` abhaken, auch die unpassenden.
 
 ## Länder und Apps aktuell halten (Cloud-Aufgabe „LocalAppFinder: Länder und Apps“, täglich)
 
@@ -88,9 +100,14 @@ Ablauf je Lauf, der Reihe nach, bis etwa 3 Stunden Arbeit erreicht sind:
 1. `pip install -q pycountry`.
 2. **Store-Prüfung:** die ersten etwa 25 Einträge aus `queue/store-pruefung.json` (`offen`) wie unter „Automatische Store-Prüfung“ abarbeiten: Nachfolger oder Web-Angebot per `replace`, sonst `discontinued` in `raw/<ISO>.json`; erledigte aus der Liste entfernen.
 3. **Vollständigkeit:** `python3 tools/tiefe.py 3` und die Länder aus `queue/tiefe.json` nach `tools/tiefe-auftrag.md` bearbeiten (`<ARBEITSORDNER>` = `/tmp/laf`, ohne Unteragenten selbst arbeiten), mit `python3 tools/luecken_einspielen.py /tmp/laf/erg_1.json` einspielen, dann `python3 tools/tiefe.py --erledigt <ISO ...>`.
-4. **Lücken:** `python3 tools/luecken.py`, die ersten etwa 20 offenen Lücken recherchieren und wie unter „Lücken füllen“ einspielen.
-5. **Pflege:** die 2 Länder mit dem ältesten `checked` in `data.json` (in geraden ISO-Wochen aus Europa, Nord- und Südamerika, sonst aus Asien, Afrika, Ozeanien) nach „Ablauf pro Land“ neu abrufen; dabei Städte mit nur einer App gezielt ergänzen (ÖPNV, Taxi, Parken, Tourismus).
-6. `python3 merge_raw.py --check` ohne Fehler, danach `git checkout -- data.json`. Committen nur `raw/`, `queue/`, `info/luecken-versuche.json`, `info/tiefe-versuche.json`, mit Wiederholung pushen wie unter „Parallel arbeiten“. Commit-Nachricht: „Länder: <ISO-Codes>, <n> neue Apps, <n> ersetzt/entfernt“.
+4. **Stadt-Tiefe:** `python3 tools/staedte_tiefe.py 30` und die Städte aus `queue/staedte-tiefe.json` nach `tools/staedte-auftrag.md` bearbeiten (siehe „Stadt-Tiefe“), einspielen, dann `python3 tools/staedte_tiefe.py --erledigt <ISO:Stadt> <n> ...`.
+5. **Flughäfen:** `python3 tools/flughaefen.py 20` und je Flughafen aus `queue/flughaefen.json` die offizielle App suchen (siehe „Flughafen-Apps“), einspielen, dann `python3 tools/flughaefen.py --erledigt <IATA> <n> ...`.
+6. **Wikidata:** `python3 tools/wikidata_kandidaten.py --zeigen 30` und die Einträge prüfen (siehe „Wikidata-Kandidaten“), passende einspielen, dann alle 30 mit `python3 tools/wikidata_kandidaten.py --erledigt <Q-IDs>` abhaken.
+7. **Lücken:** `python3 tools/luecken.py`, die ersten etwa 20 offenen Lücken recherchieren und wie unter „Lücken füllen“ einspielen.
+8. **Pflege:** die 2 Länder mit dem ältesten `checked` in `data.json` (in geraden ISO-Wochen aus Europa, Nord- und Südamerika, sonst aus Asien, Afrika, Ozeanien) nach „Ablauf pro Land“ neu abrufen; dabei Städte mit nur einer App gezielt ergänzen (ÖPNV, Taxi, Parken, Tourismus).
+9. `python3 merge_raw.py --check` ohne Fehler, danach `git checkout -- data.json`. Committen nur `raw/`, `queue/`, `info/luecken-versuche.json`, `info/tiefe-versuche.json`, mit Wiederholung pushen wie unter „Parallel arbeiten“. Commit-Nachricht: „Länder: <ISO-Codes>, <n> neue Apps, <n> ersetzt/entfernt“.
+
+Reicht die Zeit nicht für alles, gehen die Schritte 4 bis 6 vor den Lücken und der Pflege: Sie bringen die meisten neuen Apps.
 
 Alle Regeln aus diesem Dokument gelten: nichts erfinden, Paketnamen bei Google Play prüfen, `use`/`req` ehrlich, `note` höchstens 60 Zeichen ohne Gedankenstriche, Timos eigene Apps nie löschen.
 
