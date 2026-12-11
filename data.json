@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-10 21:19",
+ "version": "2026-12-11 01:12",
  "categories": [
   {
    "id": "entry",
@@ -12495,11 +12495,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Mariä Empfängnis",
-      "e": "Immaculate Conception"
-     },
-     {
       "d": "2026-12-25",
       "n": "Weihnachten",
       "e": "Christmas Day"
@@ -15124,12 +15119,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Mariä Empfängnis",
-      "e": "Immaculate Conception",
-      "r": 1
-     },
      {
       "d": "2026-12-25",
       "n": "Weihnachten",
@@ -18810,11 +18799,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Inmaculada Concepción",
-      "e": "Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Navidad",
@@ -22717,11 +22701,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Immacolata Concezione",
-      "e": "Immaculate Conception"
-     },
-     {
       "d": "2026-12-25",
       "n": "Natale",
       "e": "Christmas Day"
@@ -24566,11 +24545,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Imaculada Conceição",
-      "e": "Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Natal",
@@ -50524,11 +50498,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "L-Immakulata Kunċizzjoni",
-      "e": "Feast of the Immaculate Conception"
-     },
      {
       "d": "2026-12-13",
       "n": "Jum ir-Repubblika",
@@ -85297,11 +85266,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Día de la Inmaculada Concepción de María",
-      "e": "Immaculate Conception Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "Navidad",
       "e": "Christmas Day"
@@ -88623,15 +88587,15 @@
      "note": "Lokaler Lieferdienst für Essen, Apotheke und Einkauf",
      "src": "https://www.bento.travel/chile",
      "ios": 490099807,
-     "ic": "Oggb68IFAY8GzfzxjimTm1c3U9Vid75tUsvHyKDLhiopuObh9TuQ9V0uyjgx3cjBr9APDCwR982tpUET-b7kQQ"
+     "ic": "Oggb68IFAY8GzfzxjimTm1c3U9Vid75tUsvHyKDLhiopuObh9TuQ9V0uyjgx3cjBr9APDCwR982tpUET-b7kQQ",
+     "use": "limited",
+     "req": "Ausländische Karte wird teils abgelehnt"
     },
     {
      "name": "Red Regional",
      "cat": "transit",
      "pkg": "cl.gob.mtt.dtpr.redregional",
      "note": "Offizielle Busauskunft für über 20 Regionalstädte",
-     "use": "limited",
-     "req": "Nur teilnehmende Städte, Livedaten teils lückenhaft",
      "src": "https://www.bento.travel/chile",
      "ios": 1545574601,
      "ic": "cp7Zkuk9l6Sj16Rqz1zWeITzGUwyO_q5HuYOg2TpxCbDr8gfY7zPim4Pksl6i1A2vbgcyeDZgLfb3l4L4Y0rzg",
@@ -89261,6 +89225,21 @@
      }
     },
     {
+     "name": "Portillo",
+     "match": [
+      "Portillo"
+     ],
+     "apps": [
+      {
+       "name": "Ski Portillo",
+       "cat": "tourism",
+       "pkg": "com.spotlio.skiportillo",
+       "note": "Offizielle App des Skigebiets Portillo",
+       "src": "https://play.google.com/store/apps/details?id=com.spotlio.skiportillo"
+      }
+     ]
+    },
+    {
      "name": "Punta Arenas",
      "match": [
       "Punta Arenas"
@@ -89368,7 +89347,7 @@
        "note": "Offizielle App für Bus, Metro und Tren Nos",
        "ess": true,
        "use": "limited",
-       "req": "bip!QR nur mit ClaveÚnica, für Busse bip!-Karte nötig",
+       "req": "Bip-QR nur mit ClaveÚnica, Busse nur mit Bip",
        "src": "https://www.bento.travel/chile",
        "ios": 1467398521,
        "ic": "wCME4XipFHO-2rbgR4NJxB7vtNnBA4J1-geF6Ld468FjGhPdt52EVpzerKDJsX2osxjm19v82xtoY36Ky7fpNw"
@@ -89430,6 +89409,15 @@
        "src": "https://turistik.com",
        "ios": 6450220908,
        "ic": "69TCjNgDXLXv3CHHEqkEHGNnz97ceziUJ9ihpYPMjWBaPPfUA63bkts0Pifr7aSoTak6zd0L1NWrSNqRxEfL5w"
+      },
+      {
+       "name": "MetroMUV",
+       "cat": "payment",
+       "pkg": "cl.metromuv.app",
+       "note": "Wallet von Metro Santiago, QR-Tickets und Bip-Aufladung",
+       "use": "no",
+       "req": "ClaveÚnica (chilenische RUT) nötig",
+       "src": "https://www.t13.cl/noticia/te-puede-servir/nacional/metromuv-como-se-usa-nueva-billetera-digital-del-metro-santiago-23-9-2025"
       }
      ],
      "ll": [
@@ -89517,8 +89505,8 @@
       {
        "name": "VLPO Guía de Valparaíso",
        "cat": "tourism",
-       "note": "Offizieller Stadtführer mit Events und Gastro",
-       "src": "https://apps.apple.com/us/app/gu%C3%ADa-de-valpara%C3%ADso/id1604627459",
+       "note": "Offizieller Stadtführer der Stadt Valparaíso",
+       "src": "https://play.google.com/store/apps/details?id=com.valparaiso.vlpo",
        "pkg": "com.valparaiso.vlpo",
        "ic": "8ZQSFACcOd4Jmk7Qy9PZZ6NfFJaGfG3Hzg3RXGVSSNWSdfEvHIuJSsE44HjdGocZSF_YgDKFQGrVGXCtZePTWQ",
        "ios": 1604627459
@@ -89601,9 +89589,9 @@
      }
     }
    ],
-   "note": "Karten gehen in Städten meist, für Märkte, Regionalbusse und kleine Läden aber Pesos bereithalten.",
+   "note": "In Santiago geht kontaktloses Zahlen in den Red-Bussen nicht, deshalb eine physische Bip-Karte kaufen.",
    "src": "https://www.bento.travel/chile",
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "cont": "SA",
    "info": {
     "emergency": [
@@ -89747,11 +89735,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Inmaculada Concepción",
-      "e": "Immaculate Conception"
-     },
-     {
       "d": "2026-12-25",
       "n": "Navidad / Natividad del Señor",
       "e": "Christmas Day"
@@ -89855,7 +89838,9 @@
      }
     ],
     "holidays_src": "https://date.nager.at"
-   }
+   },
+   "lgbtq_note": "Das Auswärtige Amt nennt keine besonderen Strafbestimmungen für LGBTIQ, es gelten nur die allgemeinen Hinweise.",
+   "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/chile-node/chilesicherheit-201230"
   },
   {
    "code": "PE",
@@ -91094,11 +91079,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Inmaculada Concepción",
-      "e": "Immaculate Conception"
-     },
      {
       "d": "2026-12-09",
       "n": "Batalla de Ayacucho",
@@ -94665,10 +94645,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "The Feast of the Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -99365,7 +99341,7 @@
     {
      "name": "Localiza",
      "cat": "carshare",
-     "note": "Mietwagen per App buchen, inklusive digitaler Fahrzeugabnahme",
+     "note": "Mietwagen per App, mit digitaler Fahrzeugabnahme",
      "req": "Ab 21 Jahren, Reisepass, Führerschein und Kreditkarte nötig",
      "src": "https://colombiamove.com/blog/es/how-to-rent-car-colombia-localiza-guide/",
      "pkg": "com.localiza.mobile",
@@ -100004,6 +99980,13 @@
      "pn": [
       "*"
      ]
+    },
+    {
+     "name": "Taxia",
+     "cat": "taxi",
+     "pkg": "com.mobility.citytaxi",
+     "note": "Taxis in Bogotá, Santa Marta, Pereira und mehr",
+     "src": "https://play.google.com/store/apps/details?id=com.mobility.citytaxi"
     }
    ],
    "cities": [
@@ -100028,7 +100011,7 @@
        "name": "TransMiApp",
        "cat": "transit",
        "pkg": "com.nexura.transmilenio",
-       "note": "Offizielle App für TransMilenio: Routen, Ankunftszeiten, Saldo",
+       "note": "Offizielle TransMilenio-App: Routen, Ankunft, Saldo",
        "ess": true,
        "use": "limited",
        "req": "Aufladen der TuLlave-Karte per PSE nur mit kolumbianischem Bankkonto",
@@ -100649,7 +100632,7 @@
    "src": "https://www.bento.travel/colombia",
    "lgbtq_note": "Homosexuelle Handlungen sind nicht strafbar, die Akzeptanz ist vor allem auf dem Land gering; das Auswärtige Amt warnt vor Raubüberfällen nach Treffen über Dating-Apps.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/DE/Laenderinformationen/00-SiHi/KolumbienSicherheit.html",
-   "checked": "2026-11-17",
+   "checked": "2026-12-11",
    "cont": "SA",
    "info": {
     "emergency": [
@@ -100789,11 +100772,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "La Inmaculada Concepción",
-      "e": "Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Navidad",
@@ -102317,10 +102295,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Battle Day"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -117221,11 +117195,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Virgen de Caacupé",
-      "e": "Virgin of Caacupe"
-     },
-     {
       "d": "2026-12-25",
       "n": "Día de Navidad",
       "e": "Christmas Day"
@@ -130032,11 +130001,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "La Inmaculada Concepción",
-      "e": "Immaculate Conception Day"
-     },
-     {
       "d": "2026-12-24",
       "n": "Nochebuena",
       "e": "Christmas Eve"
@@ -140702,11 +140666,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Kapistahan ng Immaculada Concepcion",
-      "e": "Feast of the Immaculate Conception of Mary"
-     },
-     {
       "d": "2026-12-24",
       "n": "Christmas Eve"
      },
@@ -141897,10 +141856,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -147236,10 +147191,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Constitution Day"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -158774,11 +158725,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Día de la Purísima Concepción",
-      "e": "Immaculate Conception"
-     },
-     {
       "d": "2026-12-25",
       "n": "Navidad",
       "e": "Christmas Day"
@@ -162672,11 +162618,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Día de las Madres",
-      "e": "Mother's Day"
-     },
      {
       "d": "2026-12-21",
       "n": "Día de Duelo Nacional",
@@ -187569,11 +187510,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Dita Kombëtare e Rinisë",
-      "e": "Youth Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "Krishtlindjet",
       "e": "Christmas Day"
@@ -192746,11 +192682,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Св. Климент Охридски, Sv. Kliment Ohridski",
-      "e": "Saint Clement of Ohrid Day"
-     },
      {
       "d": "2027-01-01",
       "n": "Нова Година, Nova Godina",
@@ -199603,11 +199534,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Immaculada Concepció",
-      "e": "Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Nadal",
@@ -207427,11 +207353,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-08",
-      "n": "Mariä Empfängnis",
-      "e": "Immaculate Conception"
-     },
-     {
       "d": "2026-12-24",
       "n": "Heiliger Abend",
       "e": "Christmas Eve"
@@ -208939,11 +208860,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "L’Immaculée Conception",
-      "e": "The Immaculate Conception"
-     },
      {
       "d": "2026-12-25",
       "n": "Noël",
@@ -211379,10 +211295,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "Immaculate Conception"
-     },
      {
       "d": "2026-12-24",
       "n": "Christmas Eve"
@@ -219017,11 +218929,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-08",
-      "n": "يوم التحرير",
-      "e": "Liberation Day"
-     },
      {
       "d": "2026-12-25",
       "n": "عيد الميلاد المجيد",
@@ -269301,22 +269208,6 @@
    "place": "Schloss Moyland"
   },
   {
-   "name": "Weihnachtsmarkt in der Grundschule Ebeleben",
-   "city": "Ebeleben",
-   "cc": "DE",
-   "lat": 51.283,
-   "lon": 10.73,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "month": 12,
-   "url": "https://www.ebeleben.de/veranstaltungen/3020110/2026/12/09/weihnachtsmarkt-in-der-grundschule-ebeleben",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Grundschule",
-   "lc": "Harz"
-  },
-  {
    "name": "Greizer Weihnachtsmarkt im Schlossgarten",
    "city": "Greiz",
    "cc": "DE",
@@ -269330,21 +269221,6 @@
    "type": "fest",
    "cat": "xmas",
    "place": "Schlossgarten"
-  },
-  {
-   "name": "Weihnachtsmarkt der Burgschule Lebus",
-   "city": "Lebus",
-   "cc": "DE",
-   "lat": 52.427,
-   "lon": 14.532,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "month": 12,
-   "url": "https://www.amt-golzow.de/veranstaltungen/3006850/2026/12/09/weihnachtsmarkt-der-burgschule-lebus",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Burgschule Lebus"
   },
   {
    "name": "28. Kunsthandwerker-Weihnachtsmarkt Schloss Moyland",
@@ -269440,21 +269316,6 @@
    "type": "fest",
    "cat": "xmas",
    "place": "Markt"
-  },
-  {
-   "name": "Wiehnacht up'n Theeshof",
-   "city": "Schneverdingen",
-   "cc": "DE",
-   "lat": 53.117,
-   "lon": 9.792,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "month": 12,
-   "url": "https://www.schneverdingen.de/desktopdefault.aspx/tabid-7607/",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Theeshof"
   },
   {
    "name": "Weihnachtsmarkt Wittenberge",
