@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-10",
+"checked": "2026-12-11",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -202,6 +202,18 @@
 "ff": [
 "bicycle",
 "scooter"
+]
+},
+{
+"id": "flamingo_sydney",
+"cc": "AU",
+"loc": "Sydney",
+"name": "Flamingo",
+"url": "https://rideflamingo.com",
+"pkg": "com.flamingoscooters.android",
+"ff": [
+"bicycle",
+"scooter_standing"
 ]
 },
 {
@@ -3559,9 +3571,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/castelldefels",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "getaround_coslada",
@@ -8212,6 +8222,15 @@
 ]
 },
 {
+"id": "hyrenorge",
+"cc": "NO",
+"loc": "Norway",
+"name": "Hyre",
+"url": "https://www.hyre.no/",
+"pkg": "no.hyre.demand",
+"ff": []
+},
+{
 "id": "getaround_oslo",
 "cc": "NO",
 "loc": "Oslo",
@@ -10973,6 +10992,10 @@
 "net.nextbike.velhop2": {
 "t": "Vélhop libre-service",
 "checked": "2026-11-26"
+},
+"no.hyre.demand": {
+"t": "Hyre",
+"checked": "2026-12-11"
 },
 "no.urbaninfrastructure.bysykkel": {
 "t": "Oslo City Bike",
