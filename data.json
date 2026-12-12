@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-12 17:57",
+ "version": "2026-12-12 20:23",
  "categories": [
   {
    "id": "entry",
@@ -389185,6 +389185,36 @@
      "src": "https://esta.cbp.dhs.gov/",
      "ios": 1529604353,
      "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+    },
+    {
+     "name": "MyASTCA",
+     "cat": "misc",
+     "pkg": "net.astca.mobileselfcare",
+     "note": "Mobilfunk ASTCA, Guthaben und Datenpakete",
+     "src": "https://play.google.com/store/apps/details?id=net.astca.mobileselfcare"
+    },
+    {
+     "name": "MyBluesky",
+     "cat": "misc",
+     "pkg": "com.bluesky.scm",
+     "note": "Mobilfunk Bluesky, Tarif und Rechnung verwalten",
+     "src": "https://play.google.com/store/apps/details?id=com.bluesky.scm"
+    },
+    {
+     "name": "AS Visitor Permit (Web)",
+     "cat": "entry",
+     "note": "Einreisegenehmigung für 30 Tage online beantragen",
+     "url": "https://legalaffairs.as.gov/visitor-visa-home",
+     "nostore": true,
+     "src": "https://www.visitamericansamoa.org/entry-requirements"
+    },
+    {
+     "name": "AS Health Declaration (Web)",
+     "cat": "entry",
+     "note": "Gesundheitserklärung vor der Ankunft online ausfüllen",
+     "url": "https://travel.doh.as/",
+     "nostore": true,
+     "src": "https://www.visitamericansamoa.org/entry-requirements"
     }
    ],
    "cities": [],
@@ -393618,6 +393648,15 @@
      "src": "https://play.google.com/store/apps/details?id=com.airtel.africa.selfcare",
      "ios": 1462268018,
      "ic": "6oh2-7M8x7cGe411dzTjvtQInFg-oANWiNmaS3949nVyhcQJTMsfgf6JbGxmk_lHzum3jGayVvrVBgkgybNG8w"
+    },
+    {
+     "name": "Absa Seychelles",
+     "cat": "payment",
+     "pkg": "com.absa.sc.mobile.android.ui",
+     "note": "Banking der Absa Seychellen",
+     "use": "no",
+     "req": "Konto bei Absa Seychellen",
+     "src": "https://play.google.com/store/apps/details?id=com.absa.sc.mobile.android.ui"
     }
    ],
    "cities": [
@@ -405772,6 +405811,15 @@
      "src": "https://play.google.com/store/apps/details?id=com.aa_app.ui",
      "ios": 582341229,
      "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
+    },
+    {
+     "name": "SC Mobile Falkland Islands",
+     "cat": "payment",
+     "pkg": "com.scb.mobilebanking.fk",
+     "note": "Banking der Standard Chartered auf den Falklands",
+     "use": "no",
+     "req": "Nur für Kunden mit Konto bei SCB Falklands",
+     "src": "https://www.sc.com/fk/"
     }
    ],
    "cities": [],
@@ -405797,6 +405845,9 @@
     "drive": "links",
     "calling": [
      "+500"
+    ],
+    "emergency": [
+     "999"
     ],
     "kunde": [
      {
@@ -406164,6 +406215,54 @@
      "src": "https://play.google.com/store/apps/details?id=com.cookislandsdictionary",
      "ios": 6754361002,
      "ic": "6iA3B-YSPBf_Y5fm1T9EaYA3tzJoYaNRZXlZux8mvkXggvm2pYFDFQEzT1DVoB2p_Lnv1nbdWAhbQwD9rdrUh6k"
+    },
+    {
+     "name": "ANZ Pacific",
+     "cat": "payment",
+     "pkg": "com.anz.anzpacific",
+     "note": "Mobile Banking der ANZ auf den Cookinseln",
+     "use": "limited",
+     "req": "Nur mit Konto bei ANZ Cookinseln",
+     "src": "https://www.anz.com/cookislands/en/personal/",
+     "ic": "p4YGkKINfsE8QnTgz9ckjNYBC8AERR_jNcmytOUU-_g8X2oXGyr8PKElzJsQmr7p5kYORm6icC3_wPrOjQX3vw",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA",
+      "US"
+     ]
     }
    ],
    "cities": [
@@ -407449,6 +407548,38 @@
      "src": "https://play.google.com/store/apps/details?id=rove.ride.hail.tamuning.guam.passenger&hl=en",
      "ios": 6448162546,
      "ic": "4EVdyNxKd0i169ECBEPAeX7PY-deRQXO2A8uzK4Q2icIGdqF9jq9uuP1es-q1OPsN-AzBQiB333GhlmI7pZOaQ"
+    },
+    {
+     "name": "Bank of Guam Mobile",
+     "cat": "payment",
+     "pkg": "com.q2e.bankofguam327401.ifitmobile.uwnmobile",
+     "note": "Mobile Banking der Bank of Guam mit Filialen vor Ort",
+     "use": "limited",
+     "req": "Konto bei Bank of Guam nötig",
+     "src": "https://bankofguam.com/find-a-branch"
+    },
+    {
+     "name": "My DOCOMO PACIFIC",
+     "cat": "misc",
+     "pkg": "com.docomopacific.mobileselfcare",
+     "note": "Mobilfunk Docomo Pacific, Guthaben und Datenpakete",
+     "src": "https://www.docomopacific.com/"
+    },
+    {
+     "name": "GTA Prepaid",
+     "cat": "misc",
+     "pkg": "net.gta.gtaprepaid",
+     "note": "Prepaid von GTA aufladen und verwalten",
+     "src": "https://play.google.com/store/apps/details?id=net.gta.gtaprepaid"
+    },
+    {
+     "name": "BankPacific Mobile Banking",
+     "cat": "payment",
+     "pkg": "com.bankpacific",
+     "note": "Mobile Banking der BankPacific",
+     "use": "limited",
+     "req": "Konto bei BankPacific nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.bankpacific"
     }
    ],
    "cities": [
@@ -407926,6 +408057,32 @@
      "req": "Nutzbarkeit für Touristen nicht bestätigt",
      "src": "https://play.google.com/store/apps/details?id=pf.piti.fenuapay",
      "ic": "FFOcrCJVjzxqfvMxZWsfsfQoFbc0z1WqZ3Bc3esHxxodQ9XcIZbjOCXDPLLIIrfFSeDe85gF-WUa2oXFgdKa"
+    },
+    {
+     "name": "Vini & Moi",
+     "cat": "misc",
+     "pkg": "pf.vini.espaceclient",
+     "note": "Kundenapp des Mobilfunkanbieters Vini, Guthaben",
+     "url": "https://play.google.com/store/apps/details?id=pf.vini.espaceclient",
+     "src": "https://play.google.com/store/apps/details?id=pf.vini.espaceclient"
+    },
+    {
+     "name": "Mon Vodafone",
+     "cat": "misc",
+     "pkg": "pf.vodafone.monvoda",
+     "note": "Kundenapp von Vodafone Polynésie, Verbrauch und Konto",
+     "url": "https://play.google.com/store/apps/details?id=pf.vodafone.monvoda",
+     "src": "https://play.google.com/store/apps/details?id=pf.vodafone.monvoda"
+    },
+    {
+     "name": "NiuPay",
+     "cat": "payment",
+     "pkg": "com.tagpay.mwallet.niupay",
+     "note": "Mobiles Zahlungskonto aus Polynesien",
+     "url": "https://play.google.com/store/apps/details?id=com.tagpay.mwallet.niupay",
+     "use": "no",
+     "req": "Nur für Einwohner Frankreichs und der Überseegebiete",
+     "src": "https://play.google.com/store/apps/details?id=com.tagpay.mwallet.niupay"
     }
    ],
    "cities": [
@@ -450161,6 +450318,31 @@
      "src": "https://play.google.com/store/apps/details?id=pt.bizfirst.cv.bizmobile.prod",
      "ios": 1521701453,
      "ic": "ckgv-j6FjXpt2ajiCu75bE1Vlkl5cJGjL0OXXbuw_EpVNDtsrB7KC9Mw666bPJI6we7MrT8BgXaZlgTT2xVbdw"
+    },
+    {
+     "name": "Alou App",
+     "cat": "misc",
+     "pkg": "app.zingdevelopers.cv.nhacvmovel",
+     "note": "Guthaben und Dienste bei CVTelecom aufladen",
+     "src": "https://play.google.com/store/apps/details?id=app.zingdevelopers.cv.nhacvmovel"
+    },
+    {
+     "name": "Caixanet Mobile",
+     "cat": "payment",
+     "pkg": "com.caixanet.mobile",
+     "note": "Banking der Caixa Económica de Cabo Verde",
+     "use": "no",
+     "req": "Konto bei der Caixa",
+     "src": "https://play.google.com/store/apps/details?id=com.caixanet.mobile"
+    },
+    {
+     "name": "BCADirecto Mobile",
+     "cat": "payment",
+     "pkg": "bca.app",
+     "note": "Banking des Banco Comercial do Atlântico",
+     "use": "no",
+     "req": "Konto beim BCA",
+     "src": "https://play.google.com/store/apps/details?id=bca.app"
     }
    ],
    "cities": [
@@ -455968,6 +456150,15 @@
      "url": "https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro",
      "src": "https://www.milehacker.com/travel/micronesia/pohnpei/pohnpei-travel-resources-apps-maps-emergency-conta/",
      "ic": "5hxv4Qjfr3i_vZW3Ex9Slvv56U7IgksXjnMFnprTMAJ_BFu_zCUKzUUPlsMuRqRsVItqXlye9Kt1K1QG1Rhmvw"
+    },
+    {
+     "name": "Bank of Guam Mobile",
+     "cat": "payment",
+     "pkg": "com.q2e.bankofguam327401.ifitmobile.uwnmobile",
+     "note": "Mobile Banking der Bank of Guam mit Filialen vor Ort",
+     "use": "limited",
+     "req": "Konto bei Bank of Guam nötig",
+     "src": "https://bankofguam.com/find-a-branch"
     }
    ],
    "cities": [
@@ -456786,6 +456977,15 @@
      "src": "https://play.google.com/store/apps/details?id=disasterAlert.PDC",
      "ios": 381289235,
      "ic": "Ttja9imzKEYclWEVx66zkF6agMUTOI9oaSmGoWoCz7MhjHKZS4SBtP8RNoUkUgxCpa_cXofCNvmvUEaqIWx2sw"
+    },
+    {
+     "name": "Bank of Guam Mobile",
+     "cat": "payment",
+     "pkg": "com.q2e.bankofguam327401.ifitmobile.uwnmobile",
+     "note": "Mobile Banking der Bank of Guam mit Filialen vor Ort",
+     "use": "limited",
+     "req": "Konto bei Bank of Guam nötig",
+     "src": "https://bankofguam.com/find-a-branch"
     }
    ],
    "cities": [
@@ -456920,6 +457120,13 @@
     "drive": "rechts",
     "calling": [
      "+692"
+    ],
+    "plugs": [
+     "A",
+     "B"
+    ],
+    "voltage": [
+     120
     ],
     "kunde": [
      {
@@ -471570,6 +471777,15 @@
      "src": "https://play.google.com/store/apps/details?id=com.airaustral.uuapp",
      "ios": 1369158515,
      "ic": "Zf7tUuSdHJzv38--Sc9OCgvmloJhn8fjUBflfQFodmfBrFeTfS1XBzrY__oLNZi6wCCpJW4qyJkPlo_DwUcplQ"
+    },
+    {
+     "name": "MyExim",
+     "cat": "payment",
+     "pkg": "com.eximcomoros",
+     "note": "Banking der Exim Bank Comoros",
+     "use": "no",
+     "req": "Konto bei Exim Bank Comoros",
+     "src": "https://play.google.com/store/apps/details?id=com.eximcomoros"
     }
    ],
    "cities": [
@@ -472888,6 +473104,16 @@
      "src": "http://www.digicelgroup.com",
      "ios": 1039460951,
      "ic": "kcj7WvRoSgJMKApOnro4gY6x0rruFpWhQX-9bAyBpvPAbqFkDVge3tTl-pfLLdGxc0YRFsAyhzjae5jSxJRd"
+    },
+    {
+     "name": "MCB Mobile Banking Bonaire",
+     "cat": "payment",
+     "pkg": "com.maduroandcurielsbankbonaire.banking.app",
+     "note": "Onlinebanking von Maduro und Curiel's Bank Bonaire",
+     "url": "https://play.google.com/store/apps/details?id=com.maduroandcurielsbankbonaire.banking.app",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://www.mcbbonaire.com"
     }
    ],
    "cities": [
@@ -473019,6 +473245,21 @@
     "drive": "rechts",
     "calling": [
      "+599"
+    ],
+    "emergency": [
+     "911",
+     "112"
+    ],
+    "plugs": [
+     "A",
+     "B",
+     "C",
+     "F"
+    ],
+    "voltage": [
+     110,
+     127,
+     220
     ],
     "eu": {
      "notes": [
@@ -479777,6 +480018,24 @@
      "url": "https://play.google.com/store/apps/details?id=com.kfc.dominica",
      "src": "https://play.google.com/store/apps/details?id=com.kfc.dominica",
      "ic": "o_E7lo1yfJGkj6N0NmsKhpehoGXUblp3GDJNHRce3JyAwXoSGsc5Q-Jn-nvXDZdGZrSKGHumWDHLYkQY_6gbsw"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "NBD MoBanking",
+     "cat": "payment",
+     "pkg": "com.nbd.mobile.android.ui",
+     "note": "Onlinebanking der National Bank of Dominica",
+     "url": "https://play.google.com/store/apps/details?id=com.nbd.mobile.android.ui",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://nbdominica.com"
     }
    ],
    "cities": [
@@ -480125,6 +480384,16 @@
      "src": "https://www.caribbean-airlines.com",
      "ios": 1469028823,
      "ic": "QVaBgYXDhPVcOpC1WDJuRtQ_h2lAbZkUq6v7pHMkjumsFiabjWMxZSijqbE43CJ9F3efSXK1CUXKEw4QhDKRzw"
+    },
+    {
+     "name": "Grenada Co-operative Bank",
+     "cat": "payment",
+     "pkg": "com.grenada.mobile.android.ui",
+     "note": "Onlinebanking der Grenada Co-operative Bank",
+     "url": "https://play.google.com/store/apps/details?id=com.grenada.mobile.android.ui",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://www.grenadaco-opbank.com"
     }
    ],
    "cities": [
@@ -480500,6 +480769,15 @@
      "src": "https://play.google.com/store/apps/details?id=dk.dmi.byvejret",
      "ios": 533069944,
      "ic": "xP1S0zAsZ9-ntNyBTDa-M4dJbT1lZpv2SJdyGPLDo2gLXw86VR8Oz18WVP3fqB31ZvObru1guFtj6PZY0-lk"
+    },
+    {
+     "name": "GrønlandsBANKEN",
+     "cat": "payment",
+     "pkg": "dk.bec.android.mb1.b00004.prod",
+     "note": "Mobilbank der größten Bank Grönlands",
+     "use": "no",
+     "req": "Nur für Kunden mit Konto bei GrønlandsBANKEN",
+     "src": "https://play.google.com/store/apps/details?id=dk.bec.android.mb1.b00004.prod"
     }
    ],
    "cities": [
@@ -480750,6 +481028,21 @@
        "p": 15,
        "web": "http://www.katuaq.gl/",
        "wd": "Q2745935"
+      }
+     ]
+    },
+    {
+     "name": "Qaqortoq",
+     "match": [
+      "Qaqortoq"
+     ],
+     "apps": [
+      {
+       "name": "Taxa 641111",
+       "cat": "taxi",
+       "pkg": "com.taxa641111.qaqortoq",
+       "note": "Taxi-App der Zentrale 641111 (1923 Taxi) in Qaqortoq",
+       "src": "https://1923taxi.netlify.app"
       }
      ]
     },
@@ -481946,6 +482239,14 @@
       "TR",
       "UA"
      ]
+    },
+    {
+     "name": "Helia NC",
+     "cat": "misc",
+     "pkg": "nc.opt.mymobilis",
+     "note": "App des Mobilfunkanbieters OPT, Guthaben und Verbrauch",
+     "url": "https://play.google.com/store/apps/details?id=nc.opt.mymobilis",
+     "src": "https://play.google.com/store/apps/details?id=nc.opt.mymobilis"
     }
    ],
    "cities": [
@@ -482066,6 +482367,14 @@
        "note": "Taxi und Shuttle Nouméa und Flughafen Tontouta",
        "src": "https://play.google.com/store/apps/details?id=callme.nc.transport",
        "ic": "0-SQOwYpUty4hxeentWDksOcgPiqEY8GmTEnzvNmeUpo8N931OsyXnxMnUnJ3pkAIW6k5mfj22Ew0FM5nNV8"
+      },
+      {
+       "name": "Papaye",
+       "cat": "carshare",
+       "pkg": "com.vulog.carshare.oa.slk.prod",
+       "note": "Elektro Carsharing rund um die Uhr, auch am Flughafen",
+       "url": "https://play.google.com/store/apps/details?id=com.vulog.carshare.oa.slk.prod",
+       "src": "https://papaye.nc/"
       }
      ],
      "ll": [
@@ -482481,6 +482790,12 @@
     "drive": "links",
     "calling": [
      "+6723"
+    ],
+    "emergency": [
+     "000"
+    ],
+    "voltage": [
+     240
     ],
     "kunde": [
      {
@@ -509562,6 +509877,31 @@
      "note": "Früher T'way Air, Flüge Seoul nach Saipan",
      "src": "https://play.google.com/store/apps/details?id=com.twayair.m.app",
      "ic": "RYKTwzA5-Wr8ZaFvaNVWVPawOdGgd3qHEEEG_qZEOC8tB69s3M_tAsI4lXX-CVOik9FIlQEjtGI2O8GsmDB9Lw"
+    },
+    {
+     "name": "Bank of Guam Mobile",
+     "cat": "payment",
+     "pkg": "com.q2e.bankofguam327401.ifitmobile.uwnmobile",
+     "note": "Mobile Banking der Bank of Guam mit Filialen vor Ort",
+     "use": "limited",
+     "req": "Konto bei Bank of Guam nötig",
+     "src": "https://bankofguam.com/find-a-branch"
+    },
+    {
+     "name": "Bank of Saipan Mobile",
+     "cat": "payment",
+     "pkg": "com.fdc.bssmpdroid",
+     "note": "Mobile Banking der Bank of Saipan",
+     "use": "limited",
+     "req": "Konto bei Bank of Saipan nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.fdc.bssmpdroid"
+    },
+    {
+     "name": "My DOCOMO PACIFIC",
+     "cat": "misc",
+     "pkg": "com.docomopacific.mobileselfcare",
+     "note": "Mobilfunk Docomo Pacific, Guthaben und Datenpakete",
+     "src": "https://www.docomopacific.com/"
     }
    ],
    "cities": [
@@ -509885,6 +510225,9 @@
     "drive": "rechts",
     "calling": [
      "+1670"
+    ],
+    "emergency": [
+     "911"
     ],
     "kunde": [
      {
@@ -510592,6 +510935,15 @@
      "src": "https://play.google.com/store/apps/details?id=disasterAlert.PDC",
      "ios": 381289235,
      "ic": "Ttja9imzKEYclWEVx66zkF6agMUTOI9oaSmGoWoCz7MhjHKZS4SBtP8RNoUkUgxCpa_cXofCNvmvUEaqIWx2sw"
+    },
+    {
+     "name": "Bank of Guam Mobile",
+     "cat": "payment",
+     "pkg": "com.q2e.bankofguam327401.ifitmobile.uwnmobile",
+     "note": "Mobile Banking der Bank of Guam mit Filialen vor Ort",
+     "use": "limited",
+     "req": "Konto bei Bank of Guam nötig",
+     "src": "https://bankofguam.com/find-a-branch"
     }
    ],
    "cities": [
@@ -531312,6 +531664,24 @@
      "url": "https://flymontserrat.com/",
      "nostore": true,
      "src": "https://flymontserrat.com/"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "Bank of Montserrat",
+     "cat": "payment",
+     "pkg": "com.mobilearth.bom.mobibanking",
+     "note": "Onlinebanking der Bank of Montserrat",
+     "url": "https://play.google.com/store/apps/details?id=com.mobilearth.bom.mobibanking",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://bankofmontserrat.ms"
     }
    ],
    "cities": [],
@@ -531338,6 +531708,10 @@
     "drive": "links",
     "calling": [
      "+1664"
+    ],
+    "emergency": [
+     "911",
+     "999"
     ],
     "kunde": [
      {
@@ -535023,6 +535397,14 @@
       "TR",
       "UA"
      ]
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
     }
    ],
    "cities": [],
@@ -535042,6 +535424,12 @@
     "drive": "rechts",
     "calling": [
      "+590"
+    ],
+    "emergency": [
+     "15",
+     "17",
+     "18",
+     "112"
     ],
     "tip": "Auf St. Barths werden 10 bis 15 % Trinkgeld erwartet, falls keine Servicegebühr enthalten ist.",
     "tip_src": "https://en.wikipedia.org/wiki/List_of_tipping_customs_by_country#Caribbean",
@@ -535380,6 +535768,24 @@
      "src": "https://play.google.com/store/apps/details?id=com.travpromobile.stkitts",
      "ios": 6657979222,
      "ic": "J62n2QTPtN1hR83ybLKCs7tw1Dv4XlpOl1Lf5XHJyAybKFwbcQZYPSQePGWT4c3vqmAksh9qInV4r5n6JOAK"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "Bank of Nevis",
+     "cat": "payment",
+     "pkg": "com.mobilearth.nevis.mobibanking",
+     "note": "Onlinebanking der Bank of Nevis",
+     "url": "https://play.google.com/store/apps/details?id=com.mobilearth.nevis.mobibanking",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://www.thebankofnevis.com"
     }
    ],
    "cities": [
@@ -538706,6 +539112,61 @@
      "note": "Guthaben fuer Digicel Nummern in Tonga aufladen",
      "src": "https://play.google.com/store/apps/details?id=com.digicelgroup.topup",
      "ic": "WnuqoME3yOxWzrL_95hqt21DSi7iy7AXqc2KEa2jOrNiJQzkH3HaFuOVi5PiZq8tEckBr9Wich6Ckx0ZRgZppg"
+    },
+    {
+     "name": "TCC Mobile",
+     "cat": "misc",
+     "pkg": "tech.blau.apps.tcc",
+     "note": "Guthaben, Pakete und Verbrauch bei Tonga Communications",
+     "src": "https://play.google.com/store/apps/details?id=tech.blau.apps.tcc&hl=en"
+    },
+    {
+     "name": "ANZ Pacific",
+     "cat": "payment",
+     "pkg": "com.anz.anzpacific",
+     "note": "Mobile Banking der ANZ in Tonga",
+     "use": "limited",
+     "req": "Nur mit Konto bei ANZ Tonga",
+     "src": "https://www.anz.com/tonga/en/personal/",
+     "ic": "p4YGkKINfsE8QnTgz9ckjNYBC8AERR_jNcmytOUU-_g8X2oXGyr8PKElzJsQmr7p5kYORm6icC3_wPrOjQX3vw",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA",
+      "US"
+     ]
     }
    ],
    "cities": [
@@ -552637,6 +553098,13 @@
      "src": "https://meteofrance.com",
      "ios": 376197239,
      "ic": "Re6Wdbe1MxCFvLbSmtr-J202tk969QcSFkdO3hGiQMmda1bUYpZFiAo5qLBirs3eLpVPWMKa6uBNL0mxq-gNiA"
+    },
+    {
+     "name": "Orange et Moi Réunion Mayotte",
+     "cat": "misc",
+     "pkg": "com.ionicframework.orangeetmoiorm564631",
+     "note": "Mobilfunkvertrag und Guthaben bei Orange",
+     "src": "https://play.google.com/store/apps/details?id=com.ionicframework.orangeetmoiorm564631"
     }
    ],
    "cities": [
@@ -552810,6 +553278,13 @@
     "drive": "rechts",
     "calling": [
      "+262"
+    ],
+    "plugs": [
+     "C",
+     "E"
+    ],
+    "voltage": [
+     230
     ],
     "eu": {
      "eu": "part",
@@ -553578,6 +554053,12 @@
     "calling": [
      "+590"
     ],
+    "emergency": [
+     "15",
+     "17",
+     "18",
+     "112"
+    ],
     "eu": {
      "eu": "part",
      "euro": "part",
@@ -554163,6 +554644,24 @@
      "src": "https://play.google.com/store/apps/details?id=com.digicel.selfcare.mobile",
      "ios": 1039460951,
      "ic": "kcj7WvRoSgJMKApOnro4gY6x0rruFpWhQX-9bAyBpvPAbqFkDVge3tTl-pfLLdGxc0YRFsAyhzjae5jSxJRd"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "St. Vincent Co-operative Bank",
+     "cat": "payment",
+     "pkg": "com.mobilearth.svcb.mobibanking",
+     "note": "Onlinebanking der Genossenschaftsbank",
+     "url": "https://play.google.com/store/apps/details?id=com.mobilearth.svcb.mobibanking",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://svcbl.com"
     }
    ],
    "cities": [
@@ -554197,6 +554696,22 @@
        ],
        "p": 5,
        "wd": "Q5003913"
+      }
+     ]
+    },
+    {
+     "name": "Mustique",
+     "match": [
+      "Mustique"
+     ],
+     "apps": [
+      {
+       "name": "Mustique",
+       "cat": "tourism",
+       "pkg": "org.FameplayLtd.MustiqueApp",
+       "note": "Inselführer mit Karte und Terminen für Mustique",
+       "url": "https://play.google.com/store/apps/details?id=org.FameplayLtd.MustiqueApp",
+       "src": "https://play.google.com/store/apps/details?id=org.FameplayLtd.MustiqueApp"
       }
      ]
     }
@@ -557891,6 +558406,24 @@
      "url": "https://www.greatbayexpress.com/",
      "nostore": true,
      "src": "https://www.greatbayexpress.com/"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "WIB Mobile Banking",
+     "cat": "payment",
+     "pkg": "com.thewindwardislandbank.banking.app",
+     "note": "Onlinebanking der Windward Islands Bank",
+     "url": "https://play.google.com/store/apps/details?id=com.thewindwardislandbank.banking.app",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://www.wib-bank.net"
     }
    ],
    "cities": [
@@ -557986,6 +558519,18 @@
     "drive": "rechts",
     "calling": [
      "+1721"
+    ],
+    "emergency": [
+     "911",
+     "912",
+     "919"
+    ],
+    "plugs": [
+     "A",
+     "B"
+    ],
+    "voltage": [
+     110
     ],
     "eu": {
      "notes": [
@@ -558343,6 +558888,14 @@
       "TR",
       "UA"
      ]
+    },
+    {
+     "name": "Journey TCI",
+     "cat": "taxi",
+     "pkg": "com.journey.userapp",
+     "note": "Fahrdienst-App für die Turks- und Caicosinseln",
+     "url": "https://play.google.com/store/apps/details?id=com.journey.userapp",
+     "src": "https://play.google.com/store/apps/details?id=com.journey.userapp"
     }
    ],
    "cities": [
@@ -559763,6 +560316,42 @@
      "note": "Kunden-App des Mobilfunkanbieters CCT",
      "src": "https://play.google.com/store/apps/details?id=com.iwhalecloud.clp.bvi",
      "ic": "dnq3op6l9fWPhuJ_WCcrRnA0IVsDXv3__hDMc-rpwQ1I64uK6wD006ypA5vjXNKqMJ8pEGdwVFy43R_Qk3YLTxQ"
+    },
+    {
+     "name": "Fly-Winair",
+     "cat": "flights",
+     "pkg": "com.hititcs.winair",
+     "note": "Inselfluglinie mit Drehkreuz St. Maarten",
+     "url": "https://play.google.com/store/apps/details?id=com.hititcs.winair",
+     "src": "https://www.winair.sx"
+    },
+    {
+     "name": "Native Son Ferry",
+     "cat": "rail",
+     "pkg": "com.hornblower.nativesonferry",
+     "note": "Fähre Tortola nach St. Thomas, Tickets per App",
+     "url": "https://play.google.com/store/apps/details?id=com.hornblower.nativesonferry",
+     "src": "https://play.google.com/store/apps/details?id=com.hornblower.nativesonferry",
+     "ios": 6447445229,
+     "ic": "l8j1HAtvy8zkWDFgoEjZxlsl433F--Y34TAzGnifkP9N1doeRhGryHzqNlkbPx5obfrKVZlN6h_RmhPlDP9uEA"
+    },
+    {
+     "name": "BVIDDM Emergency App",
+     "cat": "safety",
+     "pkg": "com.bviddmapp",
+     "note": "Katastrophenschutz der BVI, Warnungen, Notunterkünfte",
+     "url": "https://play.google.com/store/apps/details?id=com.bviddmapp",
+     "src": "https://play.google.com/store/apps/details?id=com.bviddmapp"
+    },
+    {
+     "name": "RepublicMobile VG",
+     "cat": "payment",
+     "pkg": "vgicprod.com.republicapp",
+     "note": "Onlinebanking der Republic Bank BVI",
+     "url": "https://play.google.com/store/apps/details?id=vgicprod.com.republicapp",
+     "use": "no",
+     "req": "Konto bei der Bank nötig",
+     "src": "https://www.republicbankbvi.com"
     }
    ],
    "cities": [],
@@ -560372,6 +560961,61 @@
      "pn": [
       "US"
      ]
+    },
+    {
+     "name": "MyDigicel Pacific",
+     "cat": "misc",
+     "pkg": "com.digicelpacific.selfcare.mobile",
+     "note": "Kundenapp von Digicel, Guthaben aufladen und Datenpakete",
+     "url": "https://play.google.com/store/apps/details?id=com.digicelpacific.selfcare.mobile",
+     "src": "https://www.digicelpacific.com/",
+     "ios": 6745426520,
+     "ic": "k8o_Lky5cKzO-RzgviIBKDE02ymdU3CBYhjnFDrvdmGaLJlFkqADTKiIl1zR5LstSsMwhGR1rH3hmDPaONr9",
+     "pn": [
+      "AL",
+      "AT",
+      "BE",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RS",
+      "SE",
+      "SI",
+      "SK",
+      "TR",
+      "UA"
+     ]
+    },
+    {
+     "name": "My Vodafone Vanuatu",
+     "cat": "misc",
+     "pkg": "com.vodafone.vodafone_vanuatu",
+     "note": "Kundenapp von Vodafone Vanuatu, Verbrauch und Angebote",
+     "url": "https://play.google.com/store/apps/details?id=com.vodafone.vodafone_vanuatu",
+     "src": "https://play.google.com/store/apps/details?id=com.vodafone.vodafone_vanuatu"
     }
    ],
    "cities": [
@@ -560796,6 +561440,11 @@
     "drive": "rechts",
     "calling": [
      "+681"
+    ],
+    "emergency": [
+     "15",
+     "17",
+     "18"
     ],
     "eu": {
      "notes": [
@@ -577566,6 +578215,14 @@
      "url": "https://www.sainthelena.gov.sh/public-services/immigration/short-term-entry-permit/",
      "nostore": true,
      "src": "https://www.sainthelena.gov.sh/st-helena/entry-requirements/"
+    },
+    {
+     "name": "TransportHub St Helena",
+     "cat": "taxi",
+     "note": "Web-App: Busfahrplan, Taxi, Mietwagen und Transfers",
+     "url": "https://app.transporthub.sh/",
+     "nostore": true,
+     "src": "https://www.sthelenatourism.com/plan-your-trip/getting-around/"
     }
    ],
    "cities": [],
@@ -579124,6 +579781,15 @@
      "src": "https://play.google.com/store/apps/details?id=com.aa_app.ui",
      "ios": 582341229,
      "ic": "nYce2uG-doYBO6b7-BlpVOHikR36EnWT-MowRokWs_e6vI927UsZJnSASuzIMA0FAI0KSnCjDT7pUm0-zubwyA"
+    },
+    {
+     "name": "BISTP Mobile",
+     "cat": "payment",
+     "pkg": "com.bistpstp.mbankaearth",
+     "note": "Banking der größten Bank des Landes",
+     "use": "no",
+     "req": "Konto bei BISTP",
+     "src": "https://play.google.com/store/apps/details?id=com.bistpstp.mbankaearth"
     }
    ],
    "cities": [
@@ -617107,6 +617773,21 @@
      "src": "https://play.google.com/store/apps/details?id=live.foroyar.app",
      "ios": 1665659576,
      "ic": "VLUQPRGOzB6Y4H5A9OGPB0dsc5Hv5KF5ZxlV5M_h7FPR8OH_FzdTFJKU1450sXTvFOXXq5tcMmWYcF7Xffq7DQ"
+    },
+    {
+     "name": "Sona",
+     "cat": "misc",
+     "pkg": "com.gebs.nummar",
+     "note": "Telefonbuch von Føroya Tele mit Live-Bussen in Havn",
+     "src": "https://play.google.com/store/apps/details?id=com.gebs.nummar"
+    },
+    {
+     "name": "Tunnil.fo",
+     "cat": "parking",
+     "note": "Web: Tunnelmaut online zahlen, Automatik für Touristen",
+     "url": "https://www.tunnil.fo/",
+     "nostore": true,
+     "src": "https://www.tunnil.fo/"
     }
    ],
    "cities": [
@@ -617686,6 +618367,15 @@
      "src": "https://play.google.com/store/apps/details?id=com.gibtele.mygibtelecom",
      "ios": 1359089821,
      "ic": "pkEJ_12gA7qvzO7ADMplMx0-9-4TeH3LBJq352Xg9O9UFPDAnM9XpGI5F_lAgDy_oxxfgFr2ha6UFhFaNCXnwA"
+    },
+    {
+     "name": "Gibraltar Int. Bank",
+     "cat": "payment",
+     "pkg": "mobile.gibinternationalbank.com",
+     "note": "Banking der Gibraltar International Bank",
+     "use": "no",
+     "req": "Konto bei der Bank in Gibraltar",
+     "src": "https://play.google.com/store/apps/details?id=mobile.gibinternationalbank.com"
     }
    ],
    "cities": [
@@ -625352,9 +626042,48 @@
       "UA",
       "US"
      ]
+    },
+    {
+     "name": "MySure",
+     "cat": "misc",
+     "pkg": "com.sure.selfservice",
+     "note": "Mobilfunk Sure, Prepaid aufladen",
+     "src": "https://play.google.com/store/apps/details?id=com.sure.selfservice"
+    },
+    {
+     "name": "My JT",
+     "cat": "misc",
+     "pkg": "com.jtglobal.my.app",
+     "note": "Mobilfunk JT, Prepaid und Roaming verwalten",
+     "src": "https://www.jtglobal.com/jersey/personal/"
+    },
+    {
+     "name": "HSBC CI & IoM",
+     "cat": "payment",
+     "pkg": "com.hsbc.ciiom.hsbcchannelislandsandisleofman",
+     "note": "Banking HSBC Kanalinseln und Isle of Man",
+     "use": "no",
+     "req": "Konto bei HSBC Kanalinseln",
+     "src": "https://play.google.com/store/apps/details?id=com.hsbc.ciiom.hsbcchannelislandsandisleofman"
     }
    ],
-   "cities": [],
+   "cities": [
+    {
+     "name": "Sark",
+     "match": [
+      "Sark"
+     ],
+     "apps": [
+      {
+       "name": "Sark Shipping",
+       "cat": "rail",
+       "pkg": "org.jimcode.sark_shipping",
+       "note": "Fahrplan und Störungen der Fähre Guernsey Sark",
+       "src": "https://play.google.com/store/apps/details?id=org.jimcode.sark_shipping"
+      }
+     ]
+    }
+   ],
    "note": "Busse nehmen nur kontaktlose Kartenzahlung, kein Bargeld. Parken ist meist gratis, in Disc-Zonen braucht man aber eine Parkscheibe.",
    "src": "https://www.visitguernsey.com/planning/getting-around/buses-and-coaches/",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind legal, die Ehe für alle gilt seit 2017, Diskriminierung bei Arbeit und Wohnen ist verboten.",
@@ -625682,6 +626411,22 @@
      "src": "https://play.google.com/store/apps/details?id=uk.co.loganair.booking",
      "ios": 1457545908,
      "ic": "sgYMjVnCXaC-FAbVZ9MKLmeNzsRWm79AT1GdbSqmbjzcWCxMghwGPsBmJSAmqQkFC-kYCLM3dQHl7vIHYQQhLjY"
+    },
+    {
+     "name": "MyMT",
+     "cat": "misc",
+     "pkg": "com.manxtelecom.mymt",
+     "note": "Konto und Guthaben bei Manx Telecom",
+     "src": "https://play.google.com/store/apps/details?id=com.manxtelecom.mymt"
+    },
+    {
+     "name": "Isle of Man Bank",
+     "cat": "payment",
+     "pkg": "com.rbs.mobile.android.iom",
+     "note": "Banking der Isle of Man Bank",
+     "use": "no",
+     "req": "Konto bei Isle of Man Bank",
+     "src": "https://play.google.com/store/apps/details?id=com.rbs.mobile.android.iom"
     }
    ],
    "cities": [
@@ -626354,6 +627099,20 @@
       "UA",
       "US"
      ]
+    },
+    {
+     "name": "My JT",
+     "cat": "misc",
+     "pkg": "com.jtglobal.my.app",
+     "note": "Mobilfunk JT, Prepaid und Roaming verwalten",
+     "src": "https://www.jtglobal.com/jersey/personal/"
+    },
+    {
+     "name": "MySure",
+     "cat": "misc",
+     "pkg": "com.sure.selfservice",
+     "note": "Mobilfunk Sure, Prepaid aufladen",
+     "src": "https://www.sure.com/jersey/"
     }
    ],
    "cities": [
@@ -626566,6 +627325,9 @@
     "drive": "links",
     "calling": [
      "+44"
+    ],
+    "voltage": [
+     230
     ],
     "eu": {
      "notes": [
@@ -628904,6 +629666,14 @@
      "src": "https://play.google.com/store/apps/details?id=au.com.perthairport.app",
      "ios": 6744099323,
      "ic": "8PJa7_g7aHiBdc0h0oQwWhckxhlK80YhgCVN_L3w4-C4xFXUW-dxrR363_Ud8ZGzYe_1PuGEdRPxUuKlRcz0j2w"
+    },
+    {
+     "name": "My Telstra",
+     "cat": "misc",
+     "pkg": "com.telstra.mobile.android.mytelstra",
+     "note": "Telstra 4G ist das Mobilnetz der Insel, Prepaid verwalten",
+     "url": "https://play.google.com/store/apps/details?id=com.telstra.mobile.android.mytelstra",
+     "src": "https://christmasislandnationalpark.gov.au/plan/plan-your-trip/phone-internet-access/"
     }
    ],
    "cities": [],
@@ -628921,6 +629691,15 @@
      }
     ],
     "drive": "links",
+    "plugs": [
+     "I"
+    ],
+    "voltage": [
+     240
+    ],
+    "calling": [
+     "+61"
+    ],
     "kunde": [
      {
       "art": "fakt",
@@ -645365,6 +646144,12 @@
      }
     ],
     "drive": "rechts",
+    "emergency": [
+     "112"
+    ],
+    "calling": [
+     "+47"
+    ],
     "eu": {
      "notes": [
       "sj"
@@ -645581,6 +646366,29 @@
      "note": "Audio Reisefuehrer durch San Marino",
      "src": "https://play.google.com/store/apps/details?id=org.smart_guide.smartguide.sanmarino&hl=en&gl=SM",
      "ic": "ppdca_xW0hTNw-ExClV6ZS3dNWhAU9pyC2JHZu4ogpu5qTOo4fjrNJBc6l4WNsOeA9U2B8X-rKtxTOSVUoErtQ"
+    },
+    {
+     "name": "MyTIM.SM",
+     "cat": "misc",
+     "pkg": "com.kreosoft.mytism",
+     "note": "Konto und Guthaben bei TIM San Marino",
+     "src": "https://play.google.com/store/apps/details?id=com.kreosoft.mytism"
+    },
+    {
+     "name": "San Marino Outlet App",
+     "cat": "shopping",
+     "pkg": "com.sanmarinooutlet.app",
+     "note": "Infos und Angebote im San Marino Outlet",
+     "src": "https://play.google.com/store/apps/details?id=com.sanmarinooutlet.app"
+    },
+    {
+     "name": "MyBSI",
+     "cat": "payment",
+     "pkg": "sm.bsi.mybsi",
+     "note": "Banking der Banca di San Marino BSI",
+     "use": "no",
+     "req": "Konto bei BSI San Marino",
+     "src": "https://play.google.com/store/apps/details?id=sm.bsi.mybsi"
     }
    ],
    "cities": [],
@@ -645907,6 +646715,12 @@
     "drive": "links",
     "calling": [
      "+61891"
+    ],
+    "plugs": [
+     "I"
+    ],
+    "voltage": [
+     240
     ],
     "kunde": [
      {
@@ -653178,6 +653992,22 @@
      "src": "https://play.google.com/store/apps/details?id=com.foreca.android.weather",
      "ios": 525994479,
      "ic": "Cyez9z0bCFLnieletPLoNXaJ3HItmM1KZnaOdpTU8xhVkslheQhmCRF0sg0LIphhUI0SCZ4vStE-IstE_NyUsLI"
+    },
+    {
+     "name": "Mitt Ålcom",
+     "cat": "misc",
+     "pkg": "ax.alcom.mobile",
+     "note": "Konto beim Åländer Netzbetreiber Ålcom",
+     "src": "https://play.google.com/store/apps/details?id=ax.alcom.mobile"
+    },
+    {
+     "name": "Ålandsbanken",
+     "cat": "payment",
+     "pkg": "com.alandsbanken.mobilbank.fi",
+     "note": "Banking der Ålandsbanken",
+     "use": "no",
+     "req": "Konto bei Ålandsbanken",
+     "src": "https://play.google.com/store/apps/details?id=com.alandsbanken.mobilbank.fi"
     }
    ],
    "cities": [
@@ -653450,6 +654280,16 @@
      }
     ],
     "drive": "rechts",
+    "plugs": [
+     "C",
+     "F"
+    ],
+    "voltage": [
+     230
+    ],
+    "calling": [
+     "+358"
+    ],
     "eu": {
      "notes": [
       "ax"
@@ -674719,6 +675559,14 @@
     "calling": [
      "+379"
     ],
+    "plugs": [
+     "C",
+     "F",
+     "L"
+    ],
+    "voltage": [
+     230
+    ],
     "kunde": [
      {
       "art": "do",
@@ -675626,6 +676474,81 @@
       21.1667
      ]
     }
+   }
+  },
+  {
+   "code": "PN",
+   "name": "Pitcairn",
+   "flag": "🇵🇳",
+   "apps": [
+    {
+     "name": "Pitcairn Wildlife",
+     "cat": "tourism",
+     "pkg": "com.cefas.wildlifereportingapp",
+     "note": "Tierbeobachtungen und Umweltfunde der Insel melden",
+     "src": "https://www.government.pn/"
+    },
+    {
+     "name": "Air Tahiti",
+     "cat": "flights",
+     "pkg": "com.airtahiti.mobile",
+     "note": "Zubringerflug Tahiti nach Mangareva zum Pitcairn Schiff",
+     "src": "https://www.visitpitcairn.pn/booking-a-berth",
+     "ios": 6758527357,
+     "ic": "8KfoAV-E6ULiDU9nWkaMiDKJp0FZoQI1WUvrWyvarSfqcnS7GL2MpX6ahWrMAEZsKo3XTAT11nFdLBsQCwHWiQ"
+    }
+   ],
+   "cities": [],
+   "note": "Anreise nur mit dem Versorgungsschiff MV Silver Supporter ab Mangareva, vorher Flug mit Air Tahiti, Überfahrt rund 32 Stunden.",
+   "src": "https://www.visitpitcairn.pn/booking-a-berth",
+   "checked": "2026-12-12",
+   "cont": "OC",
+   "info": {
+    "currency": [
+     {
+      "code": "NZD",
+      "name": "Neuseeland-Dollar"
+     }
+    ],
+    "drive": "links",
+    "calling": [
+     "+64"
+    ],
+    "plugs": [
+     "I"
+    ],
+    "voltage": [
+     230,
+     240
+    ]
+   }
+  },
+  {
+   "code": "TF",
+   "name": "Französische Süd- und Antarktisgebiete",
+   "flag": "🇹🇫",
+   "apps": [
+    {
+     "name": "Biosécurité TAAF",
+     "cat": "entry",
+     "pkg": "fr.taaf.biosecurite_android",
+     "note": "Biosicherheits-Check des Gepäcks vor Fahrt in die TAAF",
+     "src": "https://play.google.com/store/apps/details?id=fr.taaf.biosecurite_android"
+    }
+   ],
+   "cities": [],
+   "note": "Die TAAF bieten keine touristischen Reisen an Bord der Marion Dufresne mehr an.",
+   "src": "https://taaf.fr/acceder-aux-territoires/tourisme-a-bord-du-marion-dufresne/",
+   "checked": "2026-12-12",
+   "cont": "AF",
+   "info": {
+    "currency": [
+     {
+      "code": "EUR",
+      "name": "Euro"
+     }
+    ],
+    "drive": "rechts"
    }
   }
  ],
