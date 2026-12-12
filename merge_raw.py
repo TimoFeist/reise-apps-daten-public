@@ -240,7 +240,7 @@ def merge(data, code, raw):
 
 
 def add_continents_and_info(data):
-    """Setzt "cont" (Kontinent aus queue/*.json), "info" (info/wikidata.json + info/trinkgeld.json + info/eu.json + info/landeskunde.json + info/klima.json) "ios" je App (info/ios.json), Feiertage (info/feiertage.json) und Stadt-Koordinaten "ll" (info/stadt-koordinaten.json)."""
+    """Setzt "cont" (Kontinent aus queue/*.json), "info" (info/wikidata.json + info/info-ergaenzt.json + info/trinkgeld.json + info/eu.json + info/landeskunde.json + info/klima.json) "ios" je App (info/ios.json), Feiertage (info/feiertage.json) und Stadt-Koordinaten "ll" (info/stadt-koordinaten.json)."""
     cont = {}
     for f in glob.glob(os.path.join(HERE, "queue", "*.json")):
         q = json.load(open(f, encoding="utf-8"))
@@ -253,6 +253,9 @@ def add_continents_and_info(data):
         return json.load(open(p, encoding="utf-8")).get("countries", {}) if os.path.exists(p) else {}
 
     wd = load("wikidata.json")
+    # Von Hand belegte Werte für Gebiete, zu denen Wikidata nichts hat (Notruf, Stecker, Spannung, Vorwahl; je Feld "<feld>_src").
+    # Gelten nur, wo Wikidata das Feld nicht liefert.
+    ergaenzt = load("info-ergaenzt.json")
     tips = load("trinkgeld.json")
     eu = load("eu.json")  # EU/Schengen/Euro, Quelle offizielle EU-Seiten
     kunde = load("landeskunde.json")  # Dos, Don'ts, Gesetze, Fakten (je Eintrag "src")
@@ -272,6 +275,9 @@ def add_continents_and_info(data):
         if code in cont:
             c["cont"] = cont[code]
         info = dict(wd.get(code, {}))
+        for k, v in ergaenzt.get(code, {}).items():
+            if k in ("emergency", "plugs", "voltage", "calling") and v and not info.get(k) and ergaenzt[code].get(k + "_src"):
+                info[k] = v
         t = tips.get(code)
         if t and t.get("tip"):
             info["tip"] = t["tip"]

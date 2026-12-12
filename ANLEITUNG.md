@@ -50,6 +50,10 @@ Die GitHub Action „Store-Prüfung“ ruft jeden Montag alle Paketnamen bei Goo
 
 Die GitHub Action „iPhone-Apps zuordnen“ sucht zu jeder App die iPhone-Version über die Apple-Suche (`tools/ios_ids.py`, bis zu 1200 Apps pro Tag) und schreibt sie nach `info/ios.json`. Zugeordnet wird nur, wenn Bundle-ID gleich Paketname ist oder Name und Anbieter (laut Google Play) zusammenpassen. `merge_raw.py` setzt daraus `"ios": <App-Store-ID>` an jeder App. Apps ohne Treffer stehen mit `"id": 0` drin und werden nach 30 Tagen neu gesucht. Eine falsche Zuordnung von Hand in `info/ios.json` auf `"id": 0, "fix": true` setzen (oder die richtige ID mit `"fix": true`). `ios` nie in `raw/` eintragen.
 
+## Länder-Infos von Hand (info/info-ergaenzt.json)
+
+Notruf, Stecker, Spannung und Vorwahl kommen aus Wikidata (`info/wikidata.py`). Fehlt dort ein Wert (oft bei kleinen Inseln und Überseegebieten), kann er belegt in `info/info-ergaenzt.json` stehen: je Land das Feld (`emergency`, `plugs`, `voltage`, `calling`, gleiches Format wie in Wikidata) und `<feld>_src` mit der Quelle (Behörde, Netzbetreiber, Tourismusbehörde, sonst eine verlässliche Übersicht). `merge_raw.py` nimmt einen Wert nur, wenn Wikidata das Feld nicht liefert und eine Quelle dabeisteht.
+
 ## Feiertage und Stadt-Koordinaten (automatisch)
 
 Dieselbe tägliche Action lädt einmal pro Woche die gesetzlichen Feiertage aller Länder für dieses und nächstes Jahr (`tools/feiertage.py`, Quelle date.nager.at, nach `info/feiertage.json`) und sucht Koordinaten für neue Städte (`tools/city_geo.py`, Open-Meteo/GeoNames CC BY 4.0, nach `info/stadt-koordinaten.json`). `merge_raw.py` setzt daraus `info.holidays` (ab gestern etwa 400 Tage) und `ll` an jeder Stadt. Falsche Koordinaten von Hand in `info/stadt-koordinaten.json` korrigieren. Nichts davon in `raw/` eintragen.
