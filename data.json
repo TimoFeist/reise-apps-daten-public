@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-11 19:12",
+ "version": "2026-12-12 01:14",
  "categories": [
   {
    "id": "entry",
@@ -154995,6 +154995,13 @@
      ]
     },
     {
+     "name": "HexaTrek",
+     "cat": "tourism",
+     "pkg": "com.hexatrek",
+     "note": "Offizieller Führer für den Fernwanderweg HexaTrek",
+     "src": "https://www.hexatrek.com/"
+    },
+    {
      "name": "Bird",
      "cat": "micro",
      "pkg": "co.bird.android",
@@ -271009,12 +271016,15 @@
      "match": [
       "Abilene"
      ],
-     "apps": [],
-     "ll": [
-      32.4464,
-      -99.7456
+     "apps": [
+      {
+       "name": "Citylink Transit",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.zipzone",
+       "note": "Busse und Rufbus Zip Zone in Abilene",
+       "src": "https://www.abilenetx.gov/468/CityLink-Transit"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Abilene Zoological Gardens",
@@ -271034,12 +271044,29 @@
      "match": [
       "Albany"
      ],
-     "apps": [],
-     "ll": [
-      42.65,
-      -73.7667
+     "apps": [
+      {
+       "name": "CDTA Navigator",
+       "cat": "transit",
+       "pkg": "org.cdta.iride",
+       "note": "Bustickets und Fahrplan der Region Albany",
+       "src": "https://play.google.com/store/apps/details?id=org.cdta.iride"
+      },
+      {
+       "name": "ParkAlbany",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkalbany",
+       "note": "Parkgebühren in Albany per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.parkalbany"
+      },
+      {
+       "name": "Discover Albany",
+       "cat": "tourism",
+       "pkg": "com.albany.visitapps",
+       "note": "Offizieller Reiseführer für Albany County",
+       "src": "https://play.google.com/store/apps/details?id=com.albany.visitapps"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Huck Finn's Playland",
@@ -271153,12 +271180,22 @@
      "match": [
       "Albuquerque"
      ],
-     "apps": [],
-     "ll": [
-      35.0844,
-      -106.6503
+     "apps": [
+      {
+       "name": "Visit ABQ",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.albuquerque",
+       "note": "Ausflugsziele und Events in Albuquerque",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.albuquerque"
+      },
+      {
+       "name": "ABQ Balloon Fiesta",
+       "cat": "tourism",
+       "pkg": "com.aibf.balloonfiesta",
+       "note": "Offizielle App zur Ballon-Fiesta im Oktober",
+       "src": "https://play.google.com/store/apps/details?id=com.aibf.balloonfiesta"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cliff's Amusement Park",
@@ -271276,12 +271313,15 @@
      "match": [
       "Amarillo"
      ],
-     "apps": [],
-     "ll": [
-      35.1992,
-      -101.8453
+     "apps": [
+      {
+       "name": "Visit Amarillo",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.amarillotx",
+       "note": "Reiseplaner mit Zielen und Events in Amarillo",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.amarillotx"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wonderland Park",
@@ -271834,12 +271874,22 @@
      "match": [
       "Anchorage"
      ],
-     "apps": [],
-     "ll": [
-      61.2167,
-      -149.8936
+     "apps": [
+      {
+       "name": "People Mover mTicket",
+       "cat": "transit",
+       "pkg": "com.justride.anchpm",
+       "note": "Handytickets für die Busse in Anchorage",
+       "src": "https://play.google.com/store/apps/details?id=com.justride.anchpm"
+      },
+      {
+       "name": "Alaska Yellow Dispatch",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.AlaskaYellowDispatch",
+       "note": "Taxi in Anchorage per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=digital.dispatch.mobilebooker.AlaskaYellowDispatch"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "H2Oasis Indoor Waterpark",
@@ -271924,12 +271974,15 @@
      "match": [
       "Annapolis"
      ],
-     "apps": [],
-     "ll": [
-      38.9786,
-      -76.4919
+     "apps": [
+      {
+       "name": "Go Time",
+       "cat": "transit",
+       "pkg": "gov.annapolis.gotime",
+       "note": "Rufbus der Stadt Annapolis buchen",
+       "src": "https://www.annapolis.gov/2177/Go-Time-Annapolis-On-Demand-Transit"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Maryland Renaissance Festival",
@@ -272508,12 +272561,15 @@
      "match": [
       "Atlantic City"
      ],
-     "apps": [],
-     "ll": [
-      39.3625,
-      -74.425
+     "apps": [
+      {
+       "name": "Jitney Surfer",
+       "cat": "transit",
+       "pkg": "com.jitneymobile",
+       "note": "Jitney Kleinbusse in Atlantic City verfolgen",
+       "src": "https://www.jitneyac.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Steel Pier",
@@ -273023,12 +273079,15 @@
      "match": [
       "Baltimore"
      ],
-     "apps": [],
-     "ll": [
-      39.2864,
-      -76.615
+     "apps": [
+      {
+       "name": "CharmPass",
+       "cat": "transit",
+       "pkg": "org.baltimore.mta.mobiletickets",
+       "note": "Handytickets für Bus, Metro und Bahn der MTA",
+       "src": "https://www.mta.maryland.gov/charmpass"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Maryland Renaissance Festival",
@@ -273328,12 +273387,15 @@
      "match": [
       "Baton Rouge"
      ],
-     "apps": [],
-     "ll": [
-      30.4475,
-      -91.1786
+     "apps": [
+      {
+       "name": "Geaux Pass Mobile",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.brcats",
+       "note": "Bustickets für CATS in Baton Rouge",
+       "src": "https://play.google.com/store/apps/details?id=com.genfare.mobile2.brcats"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Baton Rouge Zoo",
@@ -273395,12 +273457,15 @@
      "match": [
       "Bellevue"
      ],
-     "apps": [],
-     "ll": [
-      47.6144,
-      -122.1925
+     "apps": [
+      {
+       "name": "Vuefinder",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.bellevuewa",
+       "note": "Reiseführer für Bellevue und Umgebung",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.bellevuewa"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wild Waves Theme Park",
@@ -273681,12 +273746,15 @@
      "match": [
       "Birmingham"
      ],
-     "apps": [],
-     "ll": [
-      33.5175,
-      -86.8094
+     "apps": [
+      {
+       "name": "BJCTA MAX Connect",
+       "cat": "transit",
+       "pkg": "com.bjcta.maxtransit",
+       "note": "Offizielle App der Busse in Birmingham",
+       "src": "https://play.google.com/store/apps/details?id=com.bjcta.maxtransit"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alabama Adventure & Splash Adventure",
@@ -273881,12 +273949,15 @@
      "match": [
       "Boise"
      ],
-     "apps": [],
-     "ll": [
-      43.6136,
-      -116.2378
+     "apps": [
+      {
+       "name": "VRT Booking",
+       "cat": "transit",
+       "pkg": "vrt.ondemand",
+       "note": "Rufbus von Valley Regional Transit buchen",
+       "src": "https://play.google.com/store/apps/details?id=vrt.ondemand"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zoo Boise",
@@ -275278,12 +275349,22 @@
      "match": [
       "Bozeman"
      ],
-     "apps": [],
-     "ll": [
-      45.6794,
-      -111.0372
+     "apps": [
+      {
+       "name": "ParkBZN",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkbzn",
+       "note": "Parken in Bozeman per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.parkbzn"
+      },
+      {
+       "name": "Streamline Bus",
+       "cat": "transit",
+       "pkg": "com.syncromatics.rtpi.bozeman",
+       "note": "Echtzeit der kostenlosen Busse in Bozeman",
+       "src": "https://streamlinebus.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of the Rockies",
@@ -277909,12 +277990,15 @@
      "match": [
       "Buffalo"
      ],
-     "apps": [],
-     "ll": [
-      42.8864,
-      -78.8781
+     "apps": [
+      {
+       "name": "Buffalo Roam",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.buffaloroam",
+       "note": "Offizielle Park-App der Stadt Buffalo",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.buffaloroam"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Niagara Amusement Park and Splash World",
@@ -278547,12 +278631,15 @@
      "match": [
       "Cape Canaveral"
      ],
-     "apps": [],
-     "ll": [
-      28.3883,
-      -80.6036
+     "apps": [
+      {
+       "name": "Kennedy Space Center",
+       "cat": "tourism",
+       "pkg": "com.kennedyspacecenter.aioapp",
+       "note": "Plan, Zeiten und Tickets fürs Besucherzentrum",
+       "src": "https://www.kennedyspacecenter.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Brevard Zoo",
@@ -278837,12 +278924,22 @@
      "match": [
       "Charlotte"
      ],
-     "apps": [],
-     "ll": [
-      35.2269,
-      -80.8433
+     "apps": [
+      {
+       "name": "CATS-Pass",
+       "cat": "transit",
+       "pkg": "gov.charlottenc.cats.catspass",
+       "note": "Handytickets für Bus und Stadtbahn in Charlotte",
+       "src": "https://play.google.com/store/apps/details?id=gov.charlottenc.cats.catspass"
+      },
+      {
+       "name": "CLT Airport",
+       "cat": "flights",
+       "pkg": "com.cltairport",
+       "note": "Offizielle App des Flughafens Charlotte",
+       "src": "https://www.cltairport.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Carowinds",
@@ -278958,12 +279055,22 @@
      "match": [
       "Cheyenne"
      ],
-     "apps": [],
-     "ll": [
-      41.1456,
-      -104.8019
+     "apps": [
+      {
+       "name": "Cheyenne Transit",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.ctp",
+       "note": "Busse und Rufbus der Stadt Cheyenne",
+       "src": "https://play.google.com/store/apps/details?id=com.sparelabs.platform.rider.ctp"
+      },
+      {
+       "name": "ParkCheyenne",
+       "cat": "parking",
+       "pkg": "park.cheyenne",
+       "note": "Parken in Cheyenne per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=park.cheyenne"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Mary's Catholic Cathedral",
@@ -280156,12 +280263,22 @@
      "match": [
       "Cincinnati"
      ],
-     "apps": [],
-     "ll": [
-      39.1,
-      -84.5125
+     "apps": [
+      {
+       "name": "Cincy EZPark",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.cincyezpark",
+       "note": "Offizielle Park-App von Cincinnati",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.cincyezpark"
+      },
+      {
+       "name": "Cincinnati Zoo",
+       "cat": "tourism",
+       "pkg": "org.cincinnatizoo",
+       "note": "Plan, Tickets und Infos zum Zoo",
+       "src": "https://play.google.com/store/apps/details?id=org.cincinnatizoo"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kings Island",
@@ -280467,12 +280584,22 @@
      "match": [
       "Cleveland"
      ],
-     "apps": [],
-     "ll": [
-      41.4992,
-      -81.6947
+     "apps": [
+      {
+       "name": "EZfare",
+       "cat": "transit",
+       "pkg": "com.justride.ohioride",
+       "note": "Handytickets für RTA, auch Metro Cincinnati",
+       "src": "https://www.riderta.com/ezfare"
+      },
+      {
+       "name": "Destination Cleveland",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.destinationcleveland",
+       "note": "Offizieller Reiseplaner für Cleveland",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.destinationcleveland"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Geauga Lake",
@@ -280781,12 +280908,22 @@
      "match": [
       "Colorado Springs"
      ],
-     "apps": [],
-     "ll": [
-      38.8633,
-      -104.7919
+     "apps": [
+      {
+       "name": "RideMMT",
+       "cat": "transit",
+       "pkg": "com.justride.mmtco",
+       "note": "Handytickets für Mountain Metro Transit",
+       "src": "https://coloradosprings.gov/mountain-metro"
+      },
+      {
+       "name": "Explore Pikes Peak",
+       "cat": "tourism",
+       "pkg": "gov.coloradosprings.pikespeak",
+       "note": "Infos zur Fahrt auf den Pikes Peak",
+       "src": "https://coloradosprings.gov/pikes-peak-americas-mountain"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cheyenne Mountain Zoo",
@@ -281892,6 +282029,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.alterramtnco.ikonpass",
        "ios": 1482191120,
        "ic": "hISm_gGDJfIPYaCPOUpTBg2M4f1mRllOS3l2weT6A-Zes-2EIMRsyDAZ2703VM3icpkTZd0uOIOOSGGxU_40FXY"
+      },
+      {
+       "name": "RTD MyRide",
+       "cat": "transit",
+       "pkg": "com.justride.rtddenver",
+       "note": "Handytickets für RTD Bus und Bahn, auch Boulder",
+       "src": "https://play.google.com/store/apps/details?id=com.justride.rtddenver"
       }
      ],
      "ll": [
@@ -325270,6 +325414,13 @@
      "src": "https://www.oneclickdrive.com/",
      "ios": 1550092796,
      "ic": "qUH00ct8AZEBGwkPL1NqiHelOYm2DBj8t0soK8zWvayY8-Gni_eYZSYVWUfrIyam0fwlz6oizDB2Yf1gXYU2ndc"
+    },
+    {
+     "name": "CityDrinks",
+     "cat": "delivery",
+     "pkg": "com.citydrinks.app",
+     "note": "Lieferung von Alkohol und Getränken, ab 21 Jahren",
+     "src": "https://play.google.com/store/apps/details?id=com.citydrinks.app"
     }
    ],
    "cities": [
@@ -326091,6 +326242,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.mireo.rtasmartdrive",
        "ios": 926094022,
        "ic": "HGIAxkesuUbnHVahcoDU3h19AV7qscswfz-GkNUmzV5UaaOtF1nRCY85-HEvZu2KEIVHQ1hGypnYtZAPSxQa"
+      },
+      {
+       "name": "Mall of the Emirates",
+       "cat": "shopping",
+       "pkg": "com.belongi.moe",
+       "note": "Läden, Lageplan und Parken in der Mall",
+       "src": "https://play.google.com/store/apps/details?id=com.belongi.moe"
+      },
+      {
+       "name": "Dubai Hills Mall",
+       "cat": "shopping",
+       "pkg": "com.emaartechnologies.dubaihillsmall",
+       "note": "Läden, Angebote und Lageplan der Mall",
+       "src": "https://play.google.com/store/apps/details?id=com.emaartechnologies.dubaihillsmall"
       }
      ],
      "ll": [
@@ -388090,11 +388255,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-09",
-      "n": "Batalla de Ayacucho",
-      "e": "Battle of Ayacucho"
-     },
-     {
       "d": "2026-12-25",
       "n": "Navidad",
       "e": "Christmas Day"
@@ -396339,11 +396499,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-09",
-      "n": "Siku ya Uhuru",
-      "e": "Independence Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "Krismasi",
       "e": "Christmas Day"
@@ -396807,10 +396962,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-09",
-      "n": "National Heroes' Day"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -618163,6 +618314,13 @@
        "url": "https://play.google.com/store/apps/details?id=com.officialkm.app",
        "src": "https://play.google.com/store/apps/details?id=com.officialkm.app",
        "ic": "WTjwAORrQcLqOSe8HEX_KtdnHbAm7rrbkR8fEHAjA48PUxsRarkk03vHGYO0D0mLFwuLjc6R6jJk0o7gYJmp"
+      },
+      {
+       "name": "KBL Airport",
+       "cat": "flights",
+       "pkg": "com.kbl.airport",
+       "note": "Fluginfos und Fundbüro des Flughafens Kabul",
+       "src": "https://kia.gov.af"
       }
      ],
      "ll": [
@@ -674963,20 +675121,6 @@
    "lc": "Stuttgart"
   },
   {
-   "name": "MAD.BEAR Madrid",
-   "city": "Madrid",
-   "cc": "ES",
-   "lat": 40.417,
-   "lon": -3.704,
-   "start": "2026-12-03",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://madbear.org/",
-   "type": "fest",
-   "cat": "bear",
-   "lc": "Madrid"
-  },
-  {
    "name": "LGBT Film Festival Ljubljana",
    "city": "Ljubljana",
    "cc": "SI",
@@ -722262,21 +722406,6 @@
    "lc": "Freiburg"
   },
   {
-   "name": "Kinder-Weihnachtsmarkt",
-   "city": "Bad Lobenstein",
-   "cc": "DE",
-   "lat": 50.452,
-   "lon": 11.639,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.moorbad-lobenstein.de/veranstaltungen/3019193/2026/12/10/kinder-weihnachtsmarkt",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "lc": "Rügen"
-  },
-  {
    "name": "Weihnachtsmarkt Bad Nenndorf",
    "city": "Bad Nenndorf",
    "cc": "DE",
@@ -722354,21 +722483,6 @@
    "place": "Kurpark"
   },
   {
-   "name": "Hüttenzauber der Dammer Vereine",
-   "city": "Damme",
-   "cc": "DE",
-   "lat": 52.521,
-   "lon": 8.198,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.oldenburger-muensterland.de/service/veranstaltungen/hüttenzauber-der-dammer-vereine-306579",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Kirchplatz vor dem Dammer Dom"
-  },
-  {
    "name": "Christkindlmarkt in Dietfurt",
    "city": "Dietfurt an der Altmühl",
    "cc": "DE",
@@ -722412,20 +722526,6 @@
    "type": "fest",
    "cat": "xmas",
    "place": "Wilhelm-Kern-Platz 1"
-  },
-  {
-   "name": "Weihnachtsmarkt in Neustadt",
-   "city": "Ettlingen",
-   "cc": "DE",
-   "lat": 48.941,
-   "lon": 8.408,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.ettlingen.de/site/Ettlingen-2021/node/2997220/zmdetail_670570662/WeihnachtsmarktinNeustadt.html?nodeID=670570662",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas"
   },
   {
    "name": "Forster Weihnachtsmarkt",
@@ -722474,21 +722574,6 @@
    "lc": "Frankfurt"
   },
   {
-   "name": "Kleine Weihnachtszauber Welt (Kita-Weihnachtsmarkt)",
-   "city": "Gescher",
-   "cc": "DE",
-   "lat": 51.954,
-   "lon": 7.005,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.gescher.de/regional/veranstaltungen/kleine-weihnachtszauber-welt-900004306-28140.html",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "DRK Familienzentrum Kleine Welt"
-  },
-  {
    "name": "Weihnachtsmarkt in Goch",
    "city": "Goch",
    "cc": "DE",
@@ -722532,22 +722617,6 @@
    "type": "fest",
    "cat": "xmas",
    "place": "Ehemaliger markgräflicher Hofgarten"
-  },
-  {
-   "name": "Weihnachtsmarkt Heide-Nord",
-   "city": "Halle (Saale)",
-   "cc": "DE",
-   "lat": 51.482,
-   "lon": 11.979,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.halle.de/kultur-tourismus/veranstaltungen/maerkte/sondermaerkte/weihnachtsmarkt",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Heideringpassage/Fischerstecherstraße",
-   "lc": "Leipzig"
   },
   {
    "name": "Heidenheimer Weihnachtsmarkt",
@@ -722596,22 +722665,6 @@
    "place": "Lindenstraße"
   },
   {
-   "name": "Kanderner Weihnachtsstraße",
-   "city": "Kandern",
-   "cc": "DE",
-   "lat": 47.714,
-   "lon": 7.662,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.kandern.de/veranstaltungen/2810979/2026/12/10/kanderner-weihnachtsstrasse",
-   "last": "2026-12-08",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Innenstadt Kandern",
-   "lc": "Freiburg"
-  },
-  {
    "name": "Lenneper Weihnachtstreff",
    "city": "Lennep",
    "cc": "DE",
@@ -722657,21 +722710,6 @@
    "cat": "xmas",
    "place": "rund um die Pfarrkirche St. Peter und Paul",
    "lc": "Garmisch-Partenkirchen"
-  },
-  {
-   "name": "Adventsmarkt in der Grundschule",
-   "city": "Plaue",
-   "cc": "DE",
-   "lat": 50.778,
-   "lon": 10.9,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.stadt-plaue.de/veranstaltungen/2891296/2026/12/10/adventsmarkt-in-der-grundschule",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Grundschule"
   },
   {
    "name": "Radeberger Weihnachtsmarkt",
@@ -722752,21 +722790,6 @@
    "place": "Marktplatz"
   },
   {
-   "name": "Weihnachtsmarkt Schönhausen",
-   "city": "Schönhausen (Elbe)",
-   "cc": "DE",
-   "lat": 52.581,
-   "lon": 12.039,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.elbe-havel-land.de/veranstaltungen/3001769/2026/12/10/weihnachtsmark-schoenhausen",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Gewerbegebiet Süd 10 (Gelände der Wäscherei)"
-  },
-  {
    "name": "Sonneberger Weihnachtsmarkt",
    "city": "Sonneberg",
    "cc": "DE",
@@ -722828,21 +722851,6 @@
    "place": "Ortsmitte rund um Kirchplatz und Ibelo-Platz"
   },
   {
-   "name": "Trossinger Weihnachtsmarkt",
-   "city": "Trossingen",
-   "cc": "DE",
-   "lat": 48.077,
-   "lon": 8.644,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.trossingen.de/kultur-musik/veranstaltungen/seite-1/suche-none",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "lc": "Black Forest"
-  },
-  {
    "name": "Werdauer Weihnachtsmarkt",
    "city": "Werdau",
    "cc": "DE",
@@ -722856,22 +722864,6 @@
    "type": "fest",
    "cat": "xmas",
    "place": "Marktplatz"
-  },
-  {
-   "name": "Weihnachtsmarkt der Grundschule Wustermark",
-   "city": "Wustermark",
-   "cc": "DE",
-   "lat": 52.545,
-   "lon": 12.945,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "month": 12,
-   "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Grundschule Wustermark",
-   "lc": "Potsdam"
   },
   {
    "name": "Überlinger Weihnachtsmarkt",
