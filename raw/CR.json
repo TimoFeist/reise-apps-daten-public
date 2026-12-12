@@ -1,8 +1,8 @@
 {
  "src": "https://www.bento.travel/costa-rica",
- "fetched": "2026-11-17",
+ "fetched": "2026-12-12",
  "updated": "August 2026",
- "note": "Uber und DiDi sind nicht reguliert, lizenzierte rote Taxis oder genehmigte Shuttles sind die offizielle Alternative.",
+ "note": "Uber und DiDi sind nicht reguliert; lizenzierte rote Taxis, Flughafentaxis oder Shuttles sind die offizielle Wahl.",
  "discontinued": [],
  "apps": [
   {
@@ -12,8 +12,8 @@
    "ess": true,
    "note": "Verbreitete Fahrdienst-App, Kennzeichen prüfen",
    "city": "",
-   "use": "ok",
-   "req": ""
+   "use": "limited",
+   "req": "Rechtlich nicht reguliert, Taxi als Ersatz"
   },
   {
    "name": "DiDi",
@@ -22,8 +22,8 @@
    "ess": false,
    "note": "Zweiter Fahrdienst als Alternative zu Uber",
    "city": "",
-   "use": "ok",
-   "req": ""
+   "use": "limited",
+   "req": "Rechtlich nicht reguliert, nicht am Flughafen"
   },
   {
    "name": "PedidosYa",
@@ -82,8 +82,8 @@
    "ess": false,
    "note": "Tickets für Überlandbusse, etwa Tracopa",
    "city": "",
-   "use": "ok",
-   "req": ""
+   "use": "limited",
+   "req": "Nur bei teilnehmenden Busfirmen"
   },
   {
    "name": "Emergencias 9-1-1 CR",
@@ -92,8 +92,8 @@
    "ess": true,
    "note": "Offizielle Notruf-App mit Standort und Chat",
    "city": "",
-   "use": "ok",
-   "req": ""
+   "use": "limited",
+   "req": "Vor der Reise registrieren und testen"
   },
   {
    "name": "Naturaleza Mágica",
