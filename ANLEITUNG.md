@@ -52,7 +52,7 @@ Die GitHub Action „iPhone-Apps zuordnen“ sucht zu jeder App die iPhone-Versi
 
 ## Länder-Infos von Hand (info/info-ergaenzt.json)
 
-Notruf, Stecker, Spannung und Vorwahl kommen aus Wikidata (`info/wikidata.py`). Fehlt dort ein Wert (oft bei kleinen Inseln und Überseegebieten), kann er belegt in `info/info-ergaenzt.json` stehen: je Land das Feld (`emergency`, `plugs`, `voltage`, `calling`, gleiches Format wie in Wikidata) und `<feld>_src` mit der Quelle (Behörde, Netzbetreiber, Tourismusbehörde, sonst eine verlässliche Übersicht). `merge_raw.py` nimmt einen Wert nur, wenn Wikidata das Feld nicht liefert und eine Quelle dabeisteht.
+Notruf, Stecker, Spannung und Vorwahl kommen aus Wikidata (`info/wikidata.py`). Fehlt dort ein Wert (oft bei kleinen Inseln und Überseegebieten), kann er belegt in `info/info-ergaenzt.json` stehen: je Land das Feld (`emergency`, `plugs`, `voltage`, `calling`, gleiches Format wie in Wikidata) und `<feld>_src` mit der Quelle (Behörde, Netzbetreiber, Tourismusbehörde, sonst eine verlässliche Übersicht). `merge_raw.py` nimmt einen Wert nur, wenn Wikidata das Feld nicht liefert und eine Quelle dabeisteht. Die genutzten Quellen landen als `src_more` (Feld -> Adresse) in den Länder-Infos, App und Web nennen sie unter „Weitere Angaben“ neben Wikidata.
 
 ## Feiertage und Stadt-Koordinaten (automatisch)
 

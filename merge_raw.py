@@ -275,9 +275,13 @@ def add_continents_and_info(data):
         if code in cont:
             c["cont"] = cont[code]
         info = dict(wd.get(code, {}))
+        mehr = {}
         for k, v in ergaenzt.get(code, {}).items():
             if k in ("emergency", "plugs", "voltage", "calling") and v and not info.get(k) and ergaenzt[code].get(k + "_src"):
                 info[k] = v
+                mehr[k] = ergaenzt[code][k + "_src"]
+        if mehr:
+            info["src_more"] = mehr  # App und Web nennen diese Quellen neben Wikidata
         t = tips.get(code)
         if t and t.get("tip"):
             info["tip"] = t["tip"]
