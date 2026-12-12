@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-12 01:17",
+ "version": "2026-12-12 01:20",
  "categories": [
   {
    "id": "entry",
@@ -280604,7 +280604,7 @@
        "cat": "transit",
        "pkg": "com.justride.ohioride",
        "note": "Handytickets für RTA, auch Metro Cincinnati",
-       "src": "https://www.riderta.com/ezfare"
+       "src": "https://play.google.com/store/apps/details?id=com.justride.ohioride"
       },
       {
        "name": "Destination Cleveland",
@@ -283119,21 +283119,21 @@
        "cat": "transit",
        "pkg": "com.genfare.mobile2.broward",
        "note": "Handytickets für Broward County Transit",
-       "src": "https://www.broward.org/BCT/Pages/default.aspx"
+       "src": "https://play.google.com/store/apps/details?id=com.genfare.mobile2.broward"
       },
       {
        "name": "FLL Airport",
        "cat": "flights",
        "pkg": "org.broward.fllandroid",
        "note": "Offizielle App des Flughafens Fort Lauderdale",
-       "src": "https://www.broward.org/Airport/Pages/default.aspx"
+       "src": "https://play.google.com/store/apps/details?id=org.broward.fllandroid"
       },
       {
        "name": "Water Taxi Tracker",
        "cat": "rail",
        "pkg": "com.watertaxi.tracker",
        "note": "Wassertaxi auf den Kanälen live verfolgen",
-       "src": "https://watertaxi.com/"
+       "src": "https://play.google.com/store/apps/details?id=com.watertaxi.tracker"
       }
      ],
      "sights": [
@@ -288795,7 +288795,7 @@
        "cat": "transit",
        "pkg": "com.justride.madisonwi",
        "note": "Handytickets für Metro Transit Madison",
-       "src": "https://www.mymetrobus.com/"
+       "src": "https://play.google.com/store/apps/details?id=com.justride.madisonwi"
       }
      ],
      "sights": [
@@ -299029,12 +299029,15 @@
      "match": [
       "Reno"
      ],
-     "apps": [],
-     "ll": [
-      39.5261,
-      -119.8125
+     "apps": [
+      {
+       "name": "RTC Washoe Connect",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.rtc",
+       "note": "Busse und Rufbus der RTC in Reno",
+       "src": "https://play.google.com/store/apps/details?id=com.sparelabs.platform.rider.rtc"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Automobile Museum",
@@ -299076,12 +299079,15 @@
      "match": [
       "Richmond"
      ],
-     "apps": [],
-     "ll": [
-      37.5408,
-      -77.4367
+     "apps": [
+      {
+       "name": "GRTC On the Go",
+       "cat": "transit",
+       "pkg": "ridewithvia.greaterrichmond",
+       "note": "Rufbus LINK der GRTC in Richmond buchen",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.greaterrichmond"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kings Dominion",
@@ -299350,12 +299356,15 @@
      "match": [
       "Rochester"
      ],
-     "apps": [],
-     "ll": [
-      43.1656,
-      -77.6114
+     "apps": [
+      {
+       "name": "RTS On Demand",
+       "cat": "transit",
+       "pkg": "ridewithvia.rgrtarochester",
+       "note": "Rufbus von RTS in den Zonen um Rochester",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.rgrtarochester"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Seabreeze Amusement Park",
@@ -299473,12 +299482,22 @@
      "match": [
       "Sacramento"
      ],
-     "apps": [],
-     "ll": [
-      38.5811,
-      -121.4939
+     "apps": [
+      {
+       "name": "SacRT BusTracker",
+       "cat": "transit",
+       "pkg": "com.SacRT.BusTracker",
+       "note": "Echtzeit der Busse und Bahnen von SacRT",
+       "src": "http://www.sacrt.com/"
+      },
+      {
+       "name": "Transit Connect",
+       "cat": "transit",
+       "pkg": "com.justride.sacrt",
+       "note": "Handytickets für SacRT Bus und Stadtbahn",
+       "src": "https://play.google.com/store/apps/details?id=com.justride.sacrt"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sacramento Zoo",
@@ -303075,12 +303094,15 @@
      "match": [
       "Santa Barbara"
      ],
-     "apps": [],
-     "ll": [
-      34.4258,
-      -119.7142
+     "apps": [
+      {
+       "name": "SBMTD BusTracker",
+       "cat": "transit",
+       "pkg": "gov.sbmtd.bustime.app.SANTABARBARAMTD",
+       "note": "Echtzeit der MTD Busse in Santa Barbara",
+       "src": "https://play.google.com/store/apps/details?id=gov.sbmtd.bustime.app.SANTABARBARAMTD"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Santa Barbara Zoo",
@@ -303215,12 +303237,15 @@
      "match": [
       "Santa Fe"
      ],
-     "apps": [],
-     "ll": [
-      35.6667,
-      -105.9667
+     "apps": [
+      {
+       "name": "Visit Santa Fe",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.santafe",
+       "note": "Reiseplaner der Stadt Santa Fe",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.santafe"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Georgia O'Keeffe Museum",
@@ -303666,12 +303691,22 @@
      "match": [
       "Savannah"
      ],
-     "apps": [],
-     "ll": [
-      32.0508,
-      -81.1039
+     "apps": [
+      {
+       "name": "CAT Tracker",
+       "cat": "transit",
+       "pkg": "com.ChathamAreaTransitAuthority.CATTracker",
+       "note": "Echtzeit der CAT Busse in Savannah",
+       "src": "https://play.google.com/store/apps/details?id=com.ChathamAreaTransitAuthority.CATTracker"
+      },
+      {
+       "name": "ParkSavannah",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.ParkSavannah",
+       "note": "Offizielle Park-App von Savannah",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.ParkSavannah"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Congregation Mickve Israel",
@@ -304776,12 +304811,15 @@
      "match": [
       "Springfield"
      ],
-     "apps": [],
-     "ll": [
-      39.7975,
-      -89.645
+     "apps": [
+      {
+       "name": "Go!SMTD",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.springfield",
+       "note": "Handytickets für SMTD Busse in Springfield",
+       "src": "https://www.smtd.org/gosmtd"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Knight's Action Park",
@@ -304888,12 +304926,15 @@
      "match": [
       "St. Augustine"
      ],
-     "apps": [],
-     "ll": [
-      29.8947,
-      -81.3144
+     "apps": [
+      {
+       "name": "ParkStAug",
+       "cat": "parking",
+       "pkg": "park.st.augustine",
+       "note": "Park-App der Stadt St. Augustine",
+       "src": "https://play.google.com/store/apps/details?id=park.st.augustine"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Marineland of Florida",
@@ -304996,6 +305037,13 @@
        "pkg": "net.sharewire.parklouie",
        "note": "Parkgebühren in St. Louis per Handy zahlen",
        "src": "https://play.google.com/store/apps/details?id=net.sharewire.parklouie"
+      },
+      {
+       "name": "RideOn!",
+       "cat": "transit",
+       "pkg": "com.justride.stl",
+       "note": "Handytickets für MetroLink und Busse",
+       "src": "https://www.metrostlouis.org"
       }
      ],
      "sights": [
@@ -305204,12 +305252,15 @@
      "match": [
       "Syracuse"
      ],
-     "apps": [],
-     "ll": [
-      43.0469,
-      -76.1444
+     "apps": [
+      {
+       "name": "GoCentroBus",
+       "cat": "transit",
+       "pkg": "com.alesig.centro",
+       "note": "Echtzeit und Fahrplan der Centro Busse",
+       "src": "http://www.centro.org"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Rosamond Gifford Zoo",
@@ -305314,12 +305365,15 @@
      "match": [
       "Tacoma"
      ],
-     "apps": [],
-     "ll": [
-      47.2525,
-      -122.4475
+     "apps": [
+      {
+       "name": "Pierce Transit On-Demand",
+       "cat": "transit",
+       "pkg": "ridewithvia.par.piercetransit",
+       "note": "Rufbus Runner von Pierce Transit buchen",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.par.piercetransit"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wild Waves Theme Park",
@@ -305404,12 +305458,15 @@
      "match": [
       "Tallahassee"
      ],
-     "apps": [],
-     "ll": [
-      30.4383,
-      -84.2806
+     "apps": [
+      {
+       "name": "Visit Tallahassee",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.tallahasseefl",
+       "note": "Ausflugsziele und Events in Tallahassee",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.tallahasseefl"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alfred B. Maclay Gardens State Park",
@@ -305482,12 +305539,15 @@
      "match": [
       "Tampa"
      ],
-     "apps": [],
-     "ll": [
-      27.9475,
-      -82.4586
+     "apps": [
+      {
+       "name": "ZooTampa",
+       "cat": "tourism",
+       "pkg": "com.zootampa",
+       "note": "Plan und Infos zum ZooTampa at Lowry Park",
+       "src": "https://play.google.com/store/apps/details?id=com.zootampa"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Busch Gardens Tampa",
@@ -305617,12 +305677,15 @@
      "match": [
       "Toledo"
      ],
-     "apps": [],
-     "ll": [
-      41.6528,
-      -83.5378
+     "apps": [
+      {
+       "name": "TARTA Flex",
+       "cat": "transit",
+       "pkg": "ridewithvia.neoridetarta",
+       "note": "Rufbus von TARTA in Toledo buchen",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.neoridetarta"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Toledo Zoo",
@@ -305675,12 +305738,22 @@
      "match": [
       "Tucson"
      ],
-     "apps": [],
-     "ll": [
-      32.2217,
-      -110.9264
+     "apps": [
+      {
+       "name": "GoTucson Parking",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.gotucson",
+       "note": "Park-App der Stadt Tucson",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.gotucson"
+      },
+      {
+       "name": "Sun On Demand",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.suntran",
+       "note": "Rufbus von Sun Tran in Tucson",
+       "src": "https://suntran.com/ondemand.php"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Arizona-Sonora Desert Museum",
@@ -307784,12 +307857,22 @@
      "match": [
       "Virginia Beach"
      ],
-     "apps": [],
-     "ll": [
-      36.8506,
-      -75.9779
+     "apps": [
+      {
+       "name": "VB ParkFinder",
+       "cat": "parking",
+       "pkg": "com.vbgov.vbparkfinder",
+       "note": "Parkplätze der Stadt Virginia Beach finden",
+       "src": "https://play.google.com/store/apps/details?id=com.vbgov.vbparkfinder"
+      },
+      {
+       "name": "VB Go",
+       "cat": "tourism",
+       "pkg": "com.vbgov.vbevents",
+       "note": "Events und Ausflugsziele der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=com.vbgov.vbevents"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Virginia Zoological Park",
@@ -309458,12 +309541,15 @@
      "match": [
       "West Palm Beach"
      ],
-     "apps": [],
-     "ll": [
-      26.7097,
-      -80.0642
+     "apps": [
+      {
+       "name": "Palm Tran",
+       "cat": "transit",
+       "pkg": "com.AvailTec.PalmTran",
+       "note": "Echtzeit der Palm Tran Busse",
+       "src": "http://discover.pbcgov.org/palmtran"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "South Florida Fair",
@@ -309549,12 +309635,15 @@
      "match": [
       "Wichita"
      ],
-     "apps": [],
-     "ll": [
-      37.6889,
-      -97.3361
+     "apps": [
+      {
+       "name": "Ride Wichita",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.wichita",
+       "note": "Handytickets für Wichita Transit",
+       "src": "https://play.google.com/store/apps/details?id=com.genfare.mobile2.wichita"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tanganyika Wildlife Park",
@@ -309596,12 +309685,15 @@
      "match": [
       "Wichita Falls"
      ],
-     "apps": [],
-     "ll": [
-      33.8969,
-      -98.515
+     "apps": [
+      {
+       "name": "Visit Wichita Falls",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.wichitafallstx",
+       "note": "Reiseplaner für Wichita Falls",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.wichitafallstx"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Professional Wrestling Hall of Fame and Museum",
@@ -309734,12 +309826,15 @@
      "match": [
       "Worcester"
      ],
-     "apps": [],
-     "ll": [
-      42.2714,
-      -71.7989
+     "apps": [
+      {
+       "name": "WRTA Rider",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.vys.wrtarider",
+       "note": "Rufbus der WRTA in Worcester County",
+       "src": "https://play.google.com/store/apps/details?id=com.ridewithvia.vys.wrtarider"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Southwick's Zoo",
@@ -335979,7 +336074,7 @@
    ],
    "note": "PID-Tickets vor dem Einsteigen aktivieren und warten, bis sie gültig sind; der Airport Express ist nicht enthalten.",
    "src": "https://www.bento.travel/de/czech-republic",
-   "checked": "2026-11-17",
+   "checked": "2026-12-12",
    "cont": "EU",
    "info": {
     "emergency": [
@@ -369442,7 +369537,9 @@
      "ess": true,
      "src": "https://www.bento.travel/costa-rica",
      "ios": 368677368,
-     "ic": "OXQnDlRtPa5ha6KCnKPqVmxHYBP7tjrAa7PXGNRqcwDC_J03HVeuEKcKrkcIqnfOqsF5uy3uwWxIXR067QHsNQ"
+     "ic": "OXQnDlRtPa5ha6KCnKPqVmxHYBP7tjrAa7PXGNRqcwDC_J03HVeuEKcKrkcIqnfOqsF5uy3uwWxIXR067QHsNQ",
+     "use": "limited",
+     "req": "Rechtlich nicht reguliert, Taxi als Ersatz"
     },
     {
      "name": "DiDi",
@@ -369452,6 +369549,8 @@
      "src": "https://www.bento.travel/costa-rica",
      "ios": 1362398401,
      "ic": "w08P6Py2wtGkmuBbwQ6KDV6t9hqwy3nNI6SKrQg4wxT6j6vCY2evsDGzXk6q0KGeeTmX8ij9uoOxuH1YOIFtC7A",
+     "use": "limited",
+     "req": "Rechtlich nicht reguliert, nicht am Flughafen",
      "an": [
       "AT",
       "BE",
@@ -369602,6 +369701,8 @@
      "src": "https://www.bento.travel/costa-rica",
      "ios": 1494258458,
      "ic": "niSOsYOohpunIrCFknAeSC_ge0MaEBjIj1-0VGi4kxbvAP1DlDTQ4J9e6MOkV_tfofZ_y9l78biqe5d0-LcEFw",
+     "use": "limited",
+     "req": "Nur bei teilnehmenden Busfirmen",
      "an": [
       "AL",
       "LV",
@@ -369616,7 +369717,9 @@
      "ess": true,
      "src": "https://www.bento.travel/costa-rica",
      "ios": 6472350400,
-     "ic": "WbgicWAPklukaHit9AIZyYgXWALYRN5tisnwk1OkFqnU7RJeFDOKUBGo_-qVxLn9FnSbWGUDkodxdmKC5I-TnA"
+     "ic": "WbgicWAPklukaHit9AIZyYgXWALYRN5tisnwk1OkFqnU7RJeFDOKUBGo_-qVxLn9FnSbWGUDkodxdmKC5I-TnA",
+     "use": "limited",
+     "req": "Vor der Reise registrieren und testen"
     },
     {
      "name": "Naturaleza Mágica",
@@ -370993,9 +371096,9 @@
      ]
     }
    ],
-   "note": "Uber und DiDi sind nicht reguliert, lizenzierte rote Taxis oder genehmigte Shuttles sind die offizielle Alternative.",
+   "note": "Uber und DiDi sind nicht reguliert; lizenzierte rote Taxis, Flughafentaxis oder Shuttles sind die offizielle Wahl.",
    "src": "https://www.bento.travel/costa-rica",
-   "checked": "2026-11-17",
+   "checked": "2026-12-12",
    "cont": "NA",
    "info": {
     "emergency": [
