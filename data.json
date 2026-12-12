@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-12 01:14",
+ "version": "2026-12-12 01:17",
  "categories": [
   {
    "id": "entry",
@@ -227676,6 +227676,13 @@
      "ic": "wqHh9GYGQIgFuagM56M8CI1cI6EMhX0xTCTCjQ14Odkti68-zgvZAPtNmrQYN6J1bc8aG9JEJcauUttbygaKKg"
     },
     {
+     "name": "Maasmechelen Village",
+     "cat": "shopping",
+     "pkg": "com.valueretail.mmv",
+     "note": "Outlet Dorf mit Läden, Angeboten und Anfahrt",
+     "src": "https://play.google.com/store/apps/details?id=com.valueretail.mmv"
+    },
+    {
      "name": "nextbike",
      "cat": "micro",
      "pkg": "de.nextbike",
@@ -270970,6 +270977,13 @@
      "ic": "T7azFIBM5DAcpThqnKjWVcd6c2umCOIY_Tz-NkUo2vG2NYrVy54lbBlfiFH77E6GzrSoeUpPiVsRQlGH7oRU"
     },
     {
+     "name": "NY State Parks Explorer",
+     "cat": "tourism",
+     "pkg": "gov.ny.its.nysparks",
+     "note": "Parks im Staat New York, auch Niagara Falls",
+     "src": "https://play.google.com/store/apps/details?id=gov.ny.its.nysparks"
+    },
+    {
      "name": "Bird",
      "cat": "micro",
      "pkg": "co.bird.android",
@@ -281074,12 +281088,29 @@
      "match": [
       "Columbus"
      ],
-     "apps": [],
-     "ll": [
-      39.9622,
-      -83.0006
+     "apps": [
+      {
+       "name": "COTA Connector",
+       "cat": "transit",
+       "pkg": "org.cota.connector",
+       "note": "Bustickets und Infos für COTA in Columbus",
+       "src": "https://www.cota.com"
+      },
+      {
+       "name": "ParkColumbus",
+       "cat": "parking",
+       "pkg": "com.parkmobile.parkcolumbus",
+       "note": "Parkgebühren in Columbus per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.parkmobile.parkcolumbus"
+      },
+      {
+       "name": "Columbus Zoo and Aquarium",
+       "cat": "tourism",
+       "pkg": "org.columbuszoo",
+       "note": "Plan und Tickets für Zoo und Aquarium",
+       "src": "https://www.columbuszoo.org/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Indianola Park",
@@ -281851,12 +281882,15 @@
      "match": [
       "Daytona Beach"
      ],
-     "apps": [],
-     "ll": [
-      29.2108,
-      -81.0228
+     "apps": [
+      {
+       "name": "Volusia Beaches",
+       "cat": "safety",
+       "pkg": "org.volusia.Beaches_App",
+       "note": "Strandzustand, Badewarnungen und Strandzufahrten",
+       "src": "https://play.google.com/store/apps/details?id=org.volusia.Beaches_App"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Daytona Lagoon",
@@ -282305,12 +282339,22 @@
      "match": [
       "Des Moines"
      ],
-     "apps": [],
-     "ll": [
-      41.5908,
-      -93.6208
+     "apps": [
+      {
+       "name": "MyDART",
+       "cat": "transit",
+       "pkg": "co.bytemark.mydart",
+       "note": "Handytickets für DART Busse in Des Moines",
+       "src": "https://www.ridedart.com/mydart-app"
+      },
+      {
+       "name": "ParkDSM",
+       "cat": "parking",
+       "pkg": "io.parkmobile.parkdsm",
+       "note": "Parkgebühren in Des Moines per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=io.parkmobile.parkdsm"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Adventureland",
@@ -282395,12 +282439,22 @@
      "match": [
       "Detroit"
      ],
-     "apps": [],
-     "ll": [
-      42.3317,
-      -83.0475
+     "apps": [
+      {
+       "name": "DDOT Bus Tracker",
+       "cat": "transit",
+       "pkg": "gov.detroitmi.ddotbustracker",
+       "note": "Echtzeit der städtischen Busse in Detroit",
+       "src": "https://play.google.com/store/apps/details?id=gov.detroitmi.ddotbustracker"
+      },
+      {
+       "name": "ParkDetroit",
+       "cat": "parking",
+       "pkg": "group.flowbird.parkdetroit",
+       "note": "Offizielle Park-App der Stadt Detroit",
+       "src": "https://www.parkdetroit.us"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Detroit Zoo",
@@ -282807,12 +282861,22 @@
      "match": [
       "Dover"
      ],
-     "apps": [],
-     "ll": [
-      39.1617,
-      -75.5257
+     "apps": [
+      {
+       "name": "DART Transit",
+       "cat": "transit",
+       "pkg": "dtc.deldot.gov.dotdtc",
+       "note": "Fahrplan und Echtzeit der Busse in Delaware",
+       "src": "https://play.google.com/store/apps/details?id=dtc.deldot.gov.dotdtc"
+      },
+      {
+       "name": "DART Pass",
+       "cat": "transit",
+       "pkg": "co.bytemark.deldot",
+       "note": "Handytickets für DART Busse in Delaware",
+       "src": "https://play.google.com/store/apps/details?id=co.bytemark.deldot"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cohanzick Zoo",
@@ -282832,12 +282896,22 @@
      "match": [
       "El Paso"
      ],
-     "apps": [],
-     "ll": [
-      31.7592,
-      -106.4886
+     "apps": [
+      {
+       "name": "Ride Sun Metro",
+       "cat": "transit",
+       "pkg": "com.citygovapp.elpasosunmetro",
+       "note": "Busse und Brio Linien von Sun Metro",
+       "src": "https://play.google.com/store/apps/details?id=com.citygovapp.elpasosunmetro"
+      },
+      {
+       "name": "Park 915",
+       "cat": "parking",
+       "pkg": "com.parkmobile.park915",
+       "note": "Parkgebühren in El Paso per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.parkmobile.park915"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "El Paso Zoo",
@@ -282969,12 +283043,15 @@
      "match": [
       "Flagstaff"
      ],
-     "apps": [],
-     "ll": [
-      35.1992,
-      -111.6311
+     "apps": [
+      {
+       "name": "Mountain Line On-Demand",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.mountainline",
+       "note": "Rufbus von Mountain Line in Flagstaff",
+       "src": "https://mountainline.az.gov/go/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Buffalo Park",
@@ -283036,12 +283113,29 @@
      "match": [
       "Fort Lauderdale"
      ],
-     "apps": [],
-     "ll": [
-      26.1358,
-      -80.1419
+     "apps": [
+      {
+       "name": "RideBCT",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.broward",
+       "note": "Handytickets für Broward County Transit",
+       "src": "https://www.broward.org/BCT/Pages/default.aspx"
+      },
+      {
+       "name": "FLL Airport",
+       "cat": "flights",
+       "pkg": "org.broward.fllandroid",
+       "note": "Offizielle App des Flughafens Fort Lauderdale",
+       "src": "https://www.broward.org/Airport/Pages/default.aspx"
+      },
+      {
+       "name": "Water Taxi Tracker",
+       "cat": "rail",
+       "pkg": "com.watertaxi.tracker",
+       "note": "Wassertaxi auf den Kanälen live verfolgen",
+       "src": "https://watertaxi.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Butterfly World",
@@ -283128,12 +283222,29 @@
      "match": [
       "Fort Worth"
      ],
-     "apps": [],
-     "ll": [
-      32.7564,
-      -97.3325
+     "apps": [
+      {
+       "name": "Trinity Metro On-Demand",
+       "cat": "transit",
+       "pkg": "zipzone.trinity",
+       "note": "Rufbus von Trinity Metro in Fort Worth",
+       "src": "https://play.google.com/store/apps/details?id=zipzone.trinity"
+      },
+      {
+       "name": "Fort Worth Stockyards",
+       "cat": "tourism",
+       "pkg": "com.quickcustomintelligence.stockyards",
+       "note": "Rodeos, Musik und Lokale in den Stockyards",
+       "src": "https://play.google.com/store/apps/details?id=com.quickcustomintelligence.stockyards"
+      },
+      {
+       "name": "DFW Connected",
+       "cat": "flights",
+       "pkg": "com.dfw.dfwconnected.android",
+       "note": "Offizielle App des Flughafens Dallas Fort Worth",
+       "src": "https://play.google.com/store/apps/details?id=com.dfw.dfwconnected.android"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Six Flags Over Texas",
@@ -283365,12 +283476,15 @@
      "match": [
       "Gallup"
      ],
-     "apps": [],
-     "ll": [
-      35.5236,
-      -108.7342
+     "apps": [
+      {
+       "name": "Visit Gallup",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.gallupnm",
+       "note": "Reiseplaner für Gallup an der Route 66",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.gallupnm"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Navajo Nation Zoological and Botanical Park",
@@ -283400,12 +283514,15 @@
      "match": [
       "Galveston"
      ],
-     "apps": [],
-     "ll": [
-      29.3014,
-      -94.795
+     "apps": [
+      {
+       "name": "Visit Galveston",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.galvestontx",
+       "note": "Ausflugsziele und Events in Galveston",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.galvestontx"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kemah Boardwalk",
@@ -283533,12 +283650,15 @@
      "match": [
       "Harrisburg"
      ],
-     "apps": [],
-     "ll": [
-      40.2646,
-      -76.8834
+     "apps": [
+      {
+       "name": "rabbittransit PAY",
+       "cat": "transit",
+       "pkg": "com.modeshift.srta",
+       "note": "Tickets und Routen für rabbittransit Busse",
+       "src": "https://play.google.com/store/apps/details?id=com.modeshift.srta"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Hersheypark",
@@ -283623,12 +283743,15 @@
      "match": [
       "Hartford"
      ],
-     "apps": [],
-     "ll": [
-      41.7633,
-      -72.685
+     "apps": [
+      {
+       "name": "Woonerf",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.woonerf",
+       "note": "Park-App der Hartford Parking Authority",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.woonerf"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Six Flags New England",
@@ -283854,12 +283977,15 @@
      "match": [
       "Helena"
      ],
-     "apps": [],
-     "ll": [
-      46.5928,
-      -112.035
+     "apps": [
+      {
+       "name": "Capital Transit",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.capitaltransit",
+       "note": "Busse und Rufbus in Helena buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.sparelabs.platform.rider.capitaltransit"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cathedral of Saint Helena",
@@ -283889,12 +284015,15 @@
      "match": [
       "Hollywood"
      ],
-     "apps": [],
-     "ll": [
-      34.0983,
-      -118.3267
+     "apps": [
+      {
+       "name": "Universal Studios Hollywood",
+       "cat": "tourism",
+       "pkg": "com.universalstudios.hollywoodresort",
+       "note": "Wartezeiten, Plan und Tickets im Park",
+       "src": "https://play.google.com/store/apps/details?id=com.universalstudios.hollywoodresort"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Universal Studios Hollywood",
@@ -285990,12 +286119,15 @@
      "match": [
       "Indianapolis"
      ],
-     "apps": [],
-     "ll": [
-      39.7686,
-      -86.1581
+     "apps": [
+      {
+       "name": "MyKey+",
+       "cat": "transit",
+       "pkg": "com.justride.indygo",
+       "note": "Handytickets für IndyGo Busse",
+       "src": "https://www.indygo.net/contact-us/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Indianapolis Zoo",
@@ -286345,12 +286477,22 @@
      "match": [
       "Jacksonville"
      ],
-     "apps": [],
-     "ll": [
-      30.3167,
-      -81.65
+     "apps": [
+      {
+       "name": "MyJTA",
+       "cat": "transit",
+       "pkg": "com.passportparking.mobile.transit.jta",
+       "note": "Tickets für Busse, Skyway und Fähre der JTA",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.transit.jta"
+      },
+      {
+       "name": "Jacksonville Zoo",
+       "cat": "tourism",
+       "pkg": "org.jacksonvillezoo.aio",
+       "note": "Plan und Infos zum Zoo und Botanischen Garten",
+       "src": "https://play.google.com/store/apps/details?id=org.jacksonvillezoo.aio"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Adventure Landing",
@@ -286518,12 +286660,29 @@
      "match": [
       "Kansas City"
      ],
-     "apps": [],
-     "ll": [
-      39.05,
-      -94.5833
+     "apps": [
+      {
+       "name": "RideKC GO",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.ridekc",
+       "note": "Handytickets für Busse in Kansas City",
+       "src": "https://ridekc.org/"
+      },
+      {
+       "name": "Park KC",
+       "cat": "parking",
+       "pkg": "park.smart.kc.missouri",
+       "note": "Parken in Kansas City per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=park.smart.kc.missouri"
+      },
+      {
+       "name": "Kansas City Zoo",
+       "cat": "tourism",
+       "pkg": "com.kansascityzoo.mobileapp",
+       "note": "Plan und Infos zum Zoo und Aquarium",
+       "src": "https://kansascityzoo.org/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Worlds of Fun",
@@ -286698,12 +286857,15 @@
      "match": [
       "Key West"
      ],
-     "apps": [],
-     "ll": [
-      24.5597,
-      -81.7836
+     "apps": [
+      {
+       "name": "Key West Rides",
+       "cat": "transit",
+       "pkg": "ridewithvia.keywest.florida",
+       "note": "Sammelfahrten auf Abruf in Key West",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.keywest.florida"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Key West Butterfly and Nature Conservatory",
@@ -286799,12 +286961,15 @@
      "match": [
       "Lansing"
      ],
-     "apps": [],
-     "ll": [
-      42.7335,
-      -84.5467
+     "apps": [
+      {
+       "name": "CATA Mobile Pay",
+       "cat": "transit",
+       "pkg": "com.justride.catami",
+       "note": "Handytickets für CATA Busse in Lansing",
+       "src": "https://play.google.com/store/apps/details?id=com.justride.catami"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Potter Park Zoo",
@@ -287269,12 +287434,15 @@
      "match": [
       "Lincoln"
      ],
-     "apps": [],
-     "ll": [
-      40.8092,
-      -96.6781
+     "apps": [
+      {
+       "name": "RideLNK",
+       "cat": "transit",
+       "pkg": "com.startran.ridelnk",
+       "note": "Echtzeit und Fahrplan der StarTran Busse",
+       "src": "https://play.google.com/store/apps/details?id=com.startran.ridelnk"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lee G. Simmons Wildlife Safari Park",
@@ -287329,12 +287497,15 @@
      "match": [
       "Little Rock"
      ],
-     "apps": [],
-     "ll": [
-      34.7444,
-      -92.2881
+     "apps": [
+      {
+       "name": "METRO Connect",
+       "cat": "transit",
+       "pkg": "ridewithvia.neoridelittlerock",
+       "note": "Rufbus von Rock Region METRO buchen",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.neoridelittlerock"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Little Rock Zoo",
@@ -288618,12 +288789,15 @@
      "match": [
       "Madison"
      ],
-     "apps": [],
-     "ll": [
-      43.0747,
-      -89.3842
+     "apps": [
+      {
+       "name": "Metro Transit Fast Fares",
+       "cat": "transit",
+       "pkg": "com.justride.madisonwi",
+       "note": "Handytickets für Metro Transit Madison",
+       "src": "https://www.mymetrobus.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Little Amerricka",
@@ -288829,12 +289003,22 @@
      "match": [
       "Memphis"
      ],
-     "apps": [],
-     "ll": [
-      35.1461,
-      -90.0519
+     "apps": [
+      {
+       "name": "GO901 Mobile",
+       "cat": "transit",
+       "pkg": "com.ttpapps.mata",
+       "note": "Offizielle Ticket App der MATA in Memphis",
+       "src": "https://play.google.com/store/apps/details?id=com.ttpapps.mata"
+      },
+      {
+       "name": "Graceland",
+       "cat": "tourism",
+       "pkg": "com.graceland.app",
+       "note": "Offizielle App zum Besuch von Elvis Haus",
+       "src": "https://play.google.com/store/apps/details?id=com.graceland.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Memphis Zoo",
@@ -289537,12 +289721,15 @@
      "match": [
       "Milwaukee"
      ],
-     "apps": [],
-     "ll": [
-      43.05,
-      -87.95
+     "apps": [
+      {
+       "name": "MKE Park",
+       "cat": "parking",
+       "pkg": "net.sharewire.milwaukeev2",
+       "note": "Park-App der Stadt Milwaukee",
+       "src": "https://play.google.com/store/apps/details?id=net.sharewire.milwaukeev2"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Milwaukee County Zoo",
@@ -290309,12 +290496,15 @@
      "match": [
       "Monterey"
      ],
-     "apps": [],
-     "ll": [
-      36.6002,
-      -121.8947
+     "apps": [
+      {
+       "name": "See Monterey",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.seemonterey",
+       "note": "Reiseplaner für Monterey County",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.seemonterey"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Monterey Bay Aquarium",
@@ -290431,12 +290621,22 @@
      "match": [
       "Montgomery"
      ],
-     "apps": [],
-     "ll": [
-      32.3675,
-      -86.3
+     "apps": [
+      {
+       "name": "The M",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.montgomerypublictransit",
+       "note": "Rufbus von The M in Montgomery buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.ridewithvia.montgomerypublictransit"
+      },
+      {
+       "name": "Experience Montgomery",
+       "cat": "tourism",
+       "pkg": "com.visitwidget.montgomeryal",
+       "note": "Ausflugsziele und Events in Montgomery",
+       "src": "https://play.google.com/store/apps/details?id=com.visitwidget.montgomeryal"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Montgomery Zoo",
@@ -294018,12 +294218,15 @@
      "match": [
       "Oakland"
      ],
-     "apps": [],
-     "ll": [
-      37.8,
-      -122.25
+     "apps": [
+      {
+       "name": "AC Transit Mobile",
+       "cat": "transit",
+       "pkg": "org.actransit.actransitapp2",
+       "note": "Echtzeit und Fahrplan der AC Transit Busse",
+       "src": "http://www.actransit.org"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Six Flags Discovery Kingdom",
@@ -294578,12 +294781,22 @@
      "match": [
       "Omaha"
      ],
-     "apps": [],
-     "ll": [
-      41.2586,
-      -95.9375
+     "apps": [
+      {
+       "name": "ParkOmaha",
+       "cat": "parking",
+       "pkg": "com.passportparking.mobile.parkomaha",
+       "note": "Offizielle Park-App der Stadt Omaha",
+       "src": "https://play.google.com/store/apps/details?id=com.passportparking.mobile.parkomaha"
+      },
+      {
+       "name": "MyRide OMA",
+       "cat": "transit",
+       "pkg": "com.tripspark.myride.omaha",
+       "note": "Echtzeit und Routen der Metro Busse Omaha",
+       "src": "https://play.google.com/store/apps/details?id=com.tripspark.myride.omaha"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Fun-Plex",
@@ -295218,12 +295431,22 @@
      "match": [
       "Palm Springs"
      ],
-     "apps": [],
-     "ll": [
-      33.8239,
-      -116.5303
+     "apps": [
+      {
+       "name": "Visit Greater Palm Springs",
+       "cat": "tourism",
+       "pkg": "com.greaterpalmsprings.app",
+       "note": "Offizieller Reiseplaner für Palm Springs",
+       "src": "https://play.google.com/store/apps/details?id=com.greaterpalmsprings.app"
+      },
+      {
+       "name": "Palm Springs Aerial Tram",
+       "cat": "tourism",
+       "pkg": "co.theguru.pst",
+       "note": "Begleit App zur Seilbahn auf den Mount San Jacinto",
+       "src": "https://play.google.com/store/apps/details?id=co.theguru.pst"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Palm Springs Surf Club",
@@ -297696,12 +297919,15 @@
      "match": [
       "Providence"
      ],
-     "apps": [],
-     "ll": [
-      41.824,
-      -71.4128
+     "apps": [
+      {
+       "name": "RIPTA Wave",
+       "cat": "transit",
+       "pkg": "co.bytemark.riptawave",
+       "note": "Handytickets für RIPTA Busse in Rhode Island",
+       "src": "https://play.google.com/store/apps/details?id=co.bytemark.riptawave"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Roger Williams Park Zoo",
@@ -304763,12 +304989,15 @@
      "match": [
       "St. Louis"
      ],
-     "apps": [],
-     "ll": [
-      38.6264,
-      -90.1994
+     "apps": [
+      {
+       "name": "ParkLouie",
+       "cat": "parking",
+       "pkg": "net.sharewire.parklouie",
+       "note": "Parkgebühren in St. Louis per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=net.sharewire.parklouie"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Saint Louis Zoo",
@@ -318842,6 +319071,13 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Darwin Audio Tours",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app1443",
+       "note": "Audio Stadtrundgänge des Museums MAGNT in Darwin",
+       "src": "https://play.google.com/store/apps/details?id=com.mytoursapp.android.app1443"
       }
      ],
      "ll": [
@@ -319158,6 +319394,13 @@
        "an": [
         "NL"
        ]
+      },
+      {
+       "name": "Experience Gold Coast",
+       "cat": "tourism",
+       "pkg": "com.egc.mobileapp",
+       "note": "Offizieller Reiseführer mit Festivals an der Gold Coast",
+       "src": "https://play.google.com/store/apps/details?id=com.egc.mobileapp"
       }
      ],
      "ll": [
@@ -399921,6 +400164,15 @@
      "src": "https://www.europcar.com/en/car-rental/locations/bolivia",
      "ios": 6476929609,
      "ic": "5gNOaknvDagmN5fNKTQrpob0oaZ7dbml-qNctpn8AqpngAvWPkx1tLBFBn_ksKvOnbrN4Ki4KI7UBN3l8Prq"
+    },
+    {
+     "name": "Yasta",
+     "cat": "payment",
+     "pkg": "com.busa.wallet",
+     "note": "Handy Geldbörse für Zahlungen in Bolivien",
+     "use": "no",
+     "req": "Bolivianischer Personalausweis nötig",
+     "src": "https://play.google.com/store/apps/details?id=com.busa.wallet"
     }
    ],
    "cities": [
@@ -583166,6 +583418,13 @@
        "src": "https://apps.apple.com/bg/app/urbo/id1043568992",
        "ic": "CO_bWcGlzChTg5NfkmkaouZ5lJYS3-4eqQy_459JgAwVGHMjIUicHSrKLlOBTtv3P_plFfsP2PeHP3Gd_Sft",
        "ios": 1043568992
+      },
+      {
+       "name": "Sofia Plus",
+       "cat": "parking",
+       "pkg": "com.cgm.sofia.plus",
+       "note": "Parken in Sofia und Parkkralle per Karte bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.cgm.sofia.plus"
       }
      ],
      "ll": [
@@ -619171,6 +619430,13 @@
      "pn": [
       "US"
      ]
+    },
+    {
+     "name": "Amy",
+     "cat": "flights",
+     "pkg": "com.amybd.amy",
+     "note": "Flugtickets und Reisen in Bangladesch buchen",
+     "src": "https://www.amybd.com/"
     }
    ],
    "cities": [
