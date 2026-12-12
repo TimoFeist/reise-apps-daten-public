@@ -1,6 +1,21 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "flughaefen": [
+  {
+   "iata": "AAN",
+   "name": "Al Ain International Airport",
+   "ort": "Al Ain",
+   "cc": "AE",
+   "stadt_in_app": "Al-Ain",
+   "web": "",
+   "flights_im_land": [
+    "AUH Guest",
+    "Air Arabia",
+    "Emirates",
+    "Etihad",
+    "flydubai"
+   ]
+  },
   {
    "iata": "FJR",
    "name": "Fujairah International Airport",
@@ -44,6 +59,42 @@
    ]
   },
   {
+   "iata": "KDH",
+   "name": "Ahmad Shah Baba International Airport",
+   "ort": "Kandahar",
+   "cc": "AF",
+   "stadt_in_app": "Kandahar",
+   "web": "",
+   "flights_im_land": [
+    "Ariana Afghan Airlines",
+    "Kam Air"
+   ]
+  },
+  {
+   "iata": "MZR",
+   "name": "Mazar-i-Sharif International Airport",
+   "ort": "Mazar-i-Sharif",
+   "cc": "AF",
+   "stadt_in_app": "Masar-e Scharif",
+   "web": "",
+   "flights_im_land": [
+    "Ariana Afghan Airlines",
+    "Kam Air"
+   ]
+  },
+  {
+   "iata": "LWN",
+   "name": "Shirak International Airport",
+   "ort": "Gyumri",
+   "cc": "AM",
+   "stadt_in_app": "Gjumri",
+   "web": "http://www.aviation.am/eng/gorc/aeroport.htm",
+   "flights_im_land": [
+    "FLYONE",
+    "Zvartnots Airport"
+   ]
+  },
+  {
    "iata": "AEP",
    "name": "Aeroparque Jorge Newbery",
    "ort": "Buenos Aires",
@@ -68,12 +119,60 @@
    ]
   },
   {
+   "iata": "CRD",
+   "name": "General Enrique Mosconi International Airport",
+   "ort": "Comodoro Rivadavia",
+   "cc": "AR",
+   "stadt_in_app": "Comodoro Rivadavia",
+   "web": "http://www.aa2000.com.ar/comrivadavia",
+   "flights_im_land": [
+    "Aerolíneas Argentinas",
+    "Turismocity"
+   ]
+  },
+  {
    "iata": "MDZ",
    "name": "Governor Francisco Gabrielli International Airport",
    "ort": "Mendoza",
    "cc": "AR",
    "stadt_in_app": "Mendoza",
    "web": "https://www.aeropuertosargentina.com/en/MDZ",
+   "flights_im_land": [
+    "Aerolíneas Argentinas",
+    "Turismocity"
+   ]
+  },
+  {
+   "iata": "NQN",
+   "name": "Presidente Perón International Airport",
+   "ort": "Neuquén",
+   "cc": "AR",
+   "stadt_in_app": "Neuquén",
+   "web": "",
+   "flights_im_land": [
+    "Aerolíneas Argentinas",
+    "Turismocity"
+   ]
+  },
+  {
+   "iata": "RES",
+   "name": "Resistencia International Airport",
+   "ort": "Resistencia",
+   "cc": "AR",
+   "stadt_in_app": "Resistencia",
+   "web": "https://www.aeropuertosargentina.com/en/RES",
+   "flights_im_land": [
+    "Aerolíneas Argentinas",
+    "Turismocity"
+   ]
+  },
+  {
+   "iata": "RGL",
+   "name": "Piloto Civil Norberto Fernández International Airport",
+   "ort": "Rio Gallegos",
+   "cc": "AR",
+   "stadt_in_app": "Río Gallegos",
+   "web": "",
    "flights_im_land": [
     "Aerolíneas Argentinas",
     "Turismocity"
@@ -97,6 +196,18 @@
    "ort": "Salta",
    "cc": "AR",
    "stadt_in_app": "Salta",
+   "web": "",
+   "flights_im_land": [
+    "Aerolíneas Argentinas",
+    "Turismocity"
+   ]
+  },
+  {
+   "iata": "TUC",
+   "name": "Teniente Benjamín Matienzo International Airport",
+   "ort": "San Miguel de Tucumán",
+   "cc": "AR",
+   "stadt_in_app": "San Miguel de Tucumán",
    "web": "",
    "flights_im_land": [
     "Aerolíneas Argentinas",
@@ -137,127 +248,6 @@
    "flights_im_land": [
     "Austrian Airlines",
     "meinVIE"
-   ]
-  },
-  {
-   "iata": "ADL",
-   "name": "Adelaide International Airport",
-   "ort": "Adelaide",
-   "cc": "AU",
-   "stadt_in_app": "Adelaide",
-   "web": "",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "BNE",
-   "name": "Brisbane International Airport",
-   "ort": "Brisbane",
-   "cc": "AU",
-   "stadt_in_app": "Brisbane",
-   "web": "",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "CNS",
-   "name": "Cairns International Airport",
-   "ort": "Cairns",
-   "cc": "AU",
-   "stadt_in_app": "Cairns",
-   "web": "https://www.cairnsairport.com.au/",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "DRW",
-   "name": "Darwin International Airport / RAAF Darwin",
-   "ort": "Darwin",
-   "cc": "AU",
-   "stadt_in_app": "Darwin",
-   "web": "https://www.darwinairport.com.au/",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "OOL",
-   "name": "Gold Coast Airport",
-   "ort": "Gold Coast",
-   "cc": "AU",
-   "stadt_in_app": "Gold Coast",
-   "web": "",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "WSI",
-   "name": "Western Sydney International (Nancy-Bird Walton) Airport",
-   "ort": "Sydney",
-   "cc": "AU",
-   "stadt_in_app": "Sydney",
-   "web": "https://www.wsiairport.com.au/",
-   "flights_im_land": [
-    "Jetstar",
-    "Melbourne Airport",
-    "Perth Airport",
-    "Qantas",
-    "Virgin Australia"
-   ]
-  },
-  {
-   "iata": "AUA",
-   "name": "Queen Beatrix International Airport",
-   "ort": "Oranjestad",
-   "cc": "AW",
-   "stadt_in_app": "Oranjestad",
-   "web": "",
-   "flights_im_land": []
-  },
-  {
-   "iata": "GYD",
-   "name": "Heydar Aliyev International Airport",
-   "ort": "Baku",
-   "cc": "AZ",
-   "stadt_in_app": "Baku",
-   "web": "https://www.airport-baku.com/",
-   "flights_im_land": [
-    "AZAL"
-   ]
-  },
-  {
-   "iata": "OMO",
-   "name": "Mostar International Airport",
-   "ort": "Mostar",
-   "cc": "BA",
-   "stadt_in_app": "Mostar",
-   "web": "http://www.mostar-airport.ba/",
-   "flights_im_land": [
-    "Smart Airport Sarajevo"
    ]
   }
  ]
