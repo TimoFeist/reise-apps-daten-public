@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 20:13",
+ "version": "2026-12-13 20:35",
  "categories": [
   {
    "id": "entry",
@@ -749745,9 +749745,23 @@
     {
      "name": "United Club",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.flyaustin.com/fly-aus-blog/ultimate-guide-aus-budget"
+      "https://www.flyaustin.com/fly-aus-blog/ultimate-guide-aus-budget",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -750226,20 +750240,36 @@
      "name": "Lufthansa Senator Lounge",
      "ort": "Terminal 1, Abflugbereich, Zugang bei Gate B20 auf Ebene E1, Lounge auf Ebene E2",
      "hinweis": "Öffnungszeiten und Zugangsregeln nennt der Flughafen nicht, er verweist auf Lufthansa.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      }
+     ],
      "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
      "quelle": [
-      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html"
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
      "name": "Lufthansa Business Lounge",
      "ort": "Terminal 1, Abflugbereich, Zugang bei Gate B20 auf Ebene E1, Lounge auf Ebene E2",
      "hinweis": "Öffnungszeiten und Zugangsregeln nennt der Flughafen nicht, er verweist auf Lufthansa.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
      "quelle": [
-      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html"
+      "https://ber.berlin-airport.de/de/cafes-shops-service/sgs-poi/903-lufthansa-lounge-berlin-t1.html",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     }
    ]
@@ -751999,9 +752029,19 @@
      "ort": "Gates A, nahe Gate A27",
      "zeiten": "täglich 5:00 bis 21:00",
      "hinweis": "Vorübergehender Ersatz für THE LOFT während des Umbaus, für Premium-Gäste von Brussels Airlines, Platz für bis zu 67 Gäste. Während des Umbaus verkauft Brussels Airlines keinen Einzelzutritt und nimmt keine Gäste über Drittanbieter auf.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Brussels Airlines oder einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation"
+      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation",
+      "https://www.brusselsairlines.com/us/en/extra-services/lounges/brussels-airport-lounges"
      ]
     },
     {
@@ -752011,21 +752051,36 @@
      "hinweis": "Platz für bis zu 150 Gäste. Während des Umbaus von THE LOFT auch nachmittags für Premium-Gäste geöffnet.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Brussels Airlines oder einer Star-Alliance-Airline am selben Tag; von 8 bis 13 Uhr nur bei Abflug nach Afrika"
+      },
+      {
        "z": "business",
        "b": "Brussels Airlines Business auf Flügen nach Afrika südlich der Sahara"
       }
      ],
      "quelle": [
-      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation"
+      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation",
+      "https://www.brusselsairlines.com/us/en/extra-services/lounges/brussels-airport-lounges"
      ]
     },
     {
      "name": "Brussels Airlines THE LOFT",
      "ort": "Gates A",
      "hinweis": "Seit Januar 2026 wegen Umbau geschlossen. Die Wiedereröffnung war für Ende Sommer 2026 angekündigt; ob sie wieder offen ist, ließ sich nicht prüfen. Ersatz: Pop-up LOFT an Gate A27.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Brussels Airlines oder einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation"
+      "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation",
+      "https://www.brusselsairlines.com/us/en/extra-services/lounges/brussels-airport-lounges"
      ]
     }
    ]
@@ -753356,9 +753411,23 @@
      "name": "United Club",
      "ort": "Concourse C, bei Gate C14",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.clevelandairport.com/airport/amenities/lounges"
+      "https://www.clevelandairport.com/airport/amenities/lounges",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -753770,6 +753839,10 @@
      "hinweis": "Zugangsregeln legt Thai Airways fest.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Thai Airways oder einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      },
+      {
        "z": "amex",
        "b": "Platinum Card, nach Anmeldung bei Priority Pass über American Express"
       }
@@ -753777,7 +753850,8 @@
      "url": "https://chiangmai.airportthai.co.th/service/facility/detail/952",
      "quelle": [
       "https://chiangmai.airportthai.co.th/service/facility/detail/952",
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CNX/Thai-Airways-Royal-Orchid-Lounge-Domestic-Terminal-Up2jkDHfuD/"
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CNX/Thai-Airways-Royal-Orchid-Lounge-Domestic-Terminal-Up2jkDHfuD/",
+      "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
      ]
     },
     {
@@ -754302,9 +754376,19 @@
      "ort": "2. Stock, Bereich der Abflug-Wartesäle",
      "zeiten": "täglich 4:00 bis 22:00",
      "hinweis": "Betreiber: Avianca.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Avianca oder einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://aeropuertocartagena.com.co/sala-vip/"
+      "https://aeropuertocartagena.com.co/sala-vip/",
+      "https://ayuda.avianca.com/hc/en-us/articles/37716601453467-How-to-access-the-Avianca-VIP-Lounges-when-traveling-with-Star-Alliance"
      ]
     }
    ]
@@ -754800,9 +754884,15 @@
     {
      "name": "Thai Airways Royal Silk Lounge",
      "ort": "Internationales Terminal, Sicherheitsbereich",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Thai Airways oder einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      }
+     ],
      "quelle": [
-      "https://hsia.gov.bd/our-services/lounge-facility-24"
+      "https://hsia.gov.bd/our-services/lounge-facility-24",
+      "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
      ]
     },
     {
@@ -755088,9 +755178,23 @@
      "name": "United Club",
      "ort": "Terminal 2, Eingang in der National Hall, bei Gate B10 bis B22, gegenüber Gate B11",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.flyreagan.com/travel-information/services-amenities/airport-lounges"
+      "https://www.flyreagan.com/travel-information/services-amenities/airport-lounges",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -755471,9 +755575,19 @@
      "name": "Lufthansa Lounge",
      "ort": "Terminal D, bei Gate D16",
      "hinweis": "Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.dfwairport.com/explore/lounges/"
+      "https://www.dfwairport.com/explore/lounges/",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
@@ -755527,9 +755641,23 @@
      "name": "United Club",
      "ort": "Terminal E, bei Gate E6",
      "hinweis": "Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.dfwairport.com/explore/lounges/"
+      "https://www.dfwairport.com/explore/lounges/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -759565,13 +759693,18 @@
      "hinweis": "Business- und Senator-Lounge der Lufthansa.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
        "z": "business",
        "b": "Star Alliance"
       }
      ],
      "quelle": [
       "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/",
-      "https://www.hannover-airport.de/en/all-about-your-flight/business-travelers-frequent-flyers"
+      "https://www.hannover-airport.de/en/all-about-your-flight/business-travelers-frequent-flyers",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
@@ -760890,11 +761023,17 @@
      "ort": "Inlandsterminal, Abflug, Ebene 2, nach der Kontrolle",
      "zeiten": "täglich 8:00 bis 21:00",
      "hinweis": "Zugangsregeln legt Thai Airways fest.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Thai Airways oder einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      }
+     ],
      "url": "https://phuket.airportthai.co.th/service/facility/detail/1194",
      "quelle": [
       "https://phuket.airportthai.co.th/service/facility/detail/1194",
-      "https://phuket.airportthai.co.th/service/facility/detail/234"
+      "https://phuket.airportthai.co.th/service/facility/detail/234",
+      "https://www.thaiairways.com/en-th/content/ground-services/lounges/"
      ]
     },
     {
@@ -761410,18 +761549,42 @@
      "name": "United Club",
      "ort": "Terminal 2, über Gate G3",
      "hinweis": "Lounge von United Airlines, auch genutzt von Air Canada, Air New Zealand und Asiana Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://airports.hawaii.gov/hnl/flights/airport-lounges/"
+      "https://airports.hawaii.gov/hnl/flights/airport-lounges/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
      "name": "ANA Suite Lounge und ANA Lounge",
      "ort": "Terminal 2, über Gate C4",
      "hinweis": "Lounges von All Nippon Airways. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "nur ANA Lounge, bei Abflug mit ANA oder einer Star-Alliance-Airline, mit 1 Gast"
+      },
+      {
+       "z": "first",
+       "b": "First Class von ANA oder einer Star-Alliance-Airline (ANA Suite Lounge)"
+      }
+     ],
      "quelle": [
-      "https://airports.hawaii.gov/hnl/flights/airport-lounges/"
+      "https://airports.hawaii.gov/hnl/flights/airport-lounges/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/international/hnl/"
      ]
     },
     {
@@ -761680,9 +761843,19 @@
      "name": "Lufthansa Lounge",
      "ort": "Concourse B, neben Gate B49 und B51",
      "hinweis": "Vorübergehend wegen Renovierung geschlossen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
@@ -761781,9 +761954,23 @@
      "ort": "Terminal A, bei Gate A9",
      "zeiten": "täglich 7:30 bis 19:00",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all"
+      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -761791,9 +761978,23 @@
      "ort": "Terminal B, bei Gate B11",
      "zeiten": "täglich 5:30 bis 21:00",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all"
+      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -761801,9 +762002,15 @@
      "ort": "Terminal B, bei den B-Gates",
      "zeiten": "täglich 5:30 bis 20:00",
      "hinweis": "Lounge von United Airlines zum Mitnehmen: Speisen, Kaffee von Baristas und alkoholfreie Getränke. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all"
+      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -761836,6 +762043,10 @@
      "hinweis": "Lounge von United Airlines. Weitere Zugänge nach den Regeln der Airline.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
        "z": "first",
        "b": "Air New Zealand, ANA, Singapore Airlines, Turkish Airlines"
       },
@@ -761845,7 +762056,8 @@
       }
      ],
      "quelle": [
-      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all"
+      "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -762678,13 +762890,18 @@
      "ort": "Internationaler Bereich",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline, mit 1 Gast"
+      },
+      {
        "z": "business",
        "b": "bei Flug mit einer Star-Alliance-Airline"
       }
      ],
      "quelle": [
       "https://www.ana.co.jp/en/gb/travel-information/lounges/istanbul/",
-      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+      "https://www.turkishairlines.com/en-us/flights/fly-different/international-lounge/"
      ]
     },
     {
@@ -762706,12 +762923,17 @@
      "hinweis": "Laut Flughafen auch für Vielflieger-Karteninhaber.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Inlandsabflug ab Istanbul, mit 1 Gast"
+      },
+      {
        "z": "business",
        "b": "Turkish Airlines, Inlandsflüge"
       }
      ],
      "quelle": [
-      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+      "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge",
+      "https://www.turkishairlines.com/en-int/flights/fly-different/domestic-lounge/"
      ]
     }
    ]
@@ -764225,9 +764447,23 @@
      "name": "United Club",
      "ort": "D-Gates",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.harryreidairport.com/airport-services"
+      "https://www.harryreidairport.com/airport-services",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -764841,10 +765077,20 @@
      "ort": "Terminal 2, nach der Sicherheitskontrolle",
      "zeiten": "5:00 bis 22:00",
      "hinweis": "Zugangsregeln bei Lufthansa prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.lufthansa.com/gb/en/lounges",
      "quelle": [
-      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
@@ -764852,11 +765098,25 @@
      "ort": "Terminal 2B, Abflugebene, über die Aufzugslobby neben World Duty Free",
      "zeiten": "5:30 bis 22:00",
      "hinweis": "Heathrow nennt 6:00 bis 21:00. Zugangsregeln bei Singapore Airlines prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Singapore Airlines oder einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.singaporeair.com/en_UK/travel-information/lounge-silverkris/lounge-silverkrisoverseas/",
      "quelle": [
       "https://www.singaporeair.com/en_UK/travel-information/lounge-silverkris/lounge-silverkrisoverseas/",
-      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
+      "https://mediacentre.heathrow.com/pressrelease/detail/4534"
      ]
     },
     {
@@ -764864,7 +765124,20 @@
      "ort": "Terminal 2, nach der Sicherheitskontrolle",
      "zeiten": "5:00 bis 22:00",
      "hinweis": "Zugangsregeln bei Air Canada prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Air Canada oder einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      },
+      {
+       "z": "first",
+       "b": "First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
      "quelle": [
       "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
@@ -764876,9 +765149,23 @@
      "ort": "Terminal 2, nach der Sicherheitskontrolle",
      "zeiten": "5:00 bis 22:00",
      "hinweis": "Zugangsregeln bei United prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html"
+      "https://www.heathrow.com/content/experience-fragments/heathrow/en/lounge/t2/other-lounges/master/jcr:content/root/responsivegrid/loungecards.html",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -766452,9 +766739,23 @@
      "name": "United Club",
      "ort": "Gates 30 bis 59",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.flymco.com/shops-restaurants-services/"
+      "https://www.flymco.com/shops-restaurants-services/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -766846,6 +767147,10 @@
      "zeiten": "täglich 3:55 bis 6:25, 7:15 bis 9:45, 13:20 bis 18:55 und 21:35 bis 0:00",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Singapore Airlines oder einer Star-Alliance-Airline"
+      },
+      {
        "z": "first",
        "b": "Singapore Airlines"
       },
@@ -766855,7 +767160,8 @@
       }
      ],
      "quelle": [
-      "https://www.melbourneairport.com.au/membership-lounges"
+      "https://www.melbourneairport.com.au/membership-lounges",
+      "https://www.melbourneairport.com.au/relax/singapore-airlines-silverkris-lounge"
      ]
     },
     {
@@ -767931,9 +768237,23 @@
      "zeiten": "täglich 5:00 bis 18:00, samstags bis 17:15",
      "eintritt": "Tagespass kaufbar",
      "hinweis": "Lounge von United Airlines. Auch für United-Club-Mitglieder und Fluggäste mit Premium-Ticket nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.mspairport.com/airport/msp-airport-lounges"
+      "https://www.mspairport.com/airport/msp-airport-lounges",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -768003,9 +768323,23 @@
      "name": "United Club",
      "ort": "Concourse C, bei Gate C5",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://flymsy.com/amenities/"
+      "https://flymsy.com/amenities/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -770629,9 +770963,23 @@
      "ort": "Concourse E, Mezzanine",
      "zeiten": "täglich 4:30 bis 19:30",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.flypdx.com/Shops-Dining"
+      "https://www.flypdx.com/Shops-Dining",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -771036,9 +771384,23 @@
      "ort": "Verbindung Terminal C/D",
      "zeiten": "täglich 5:00 bis 19:30",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.phl.org/at-phl/services-and-amenities/lounges-and-concierge-services"
+      "https://www.phl.org/at-phl/services-and-amenities/lounges-and-concierge-services",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     },
     {
@@ -771200,9 +771562,23 @@
      "ort": "Terminal 3, bei Gate E3",
      "zeiten": "täglich 5:00 bis 23:30",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.skyharbor.com/at-the-airport/amenities/airport-lounges/"
+      "https://www.skyharbor.com/at-the-airport/amenities/airport-lounges/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -772212,9 +772588,23 @@
      "ort": "Terminal 2, gegenüber Gate D1 und D3",
      "zeiten": "täglich 5:00 bis 19:45",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.rdu.com/services-and-amenities/airline-clubs"
+      "https://www.rdu.com/services-and-amenities/airline-clubs",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -772671,9 +773061,23 @@
      "name": "United Club",
      "ort": "Terminal 2, Zwischengeschoss",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.san.org/relax-before-you-fly/"
+      "https://www.san.org/relax-before-you-fly/",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -772970,12 +773374,17 @@
      "hinweis": "Nur für Fluggäste von Copa Airlines.",
      "zugang": [
       {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      },
+      {
        "z": "amex",
        "b": "Platinum Card, nur bei Abflug mit Copa Airlines oder auf Codeshare-Flügen der Star Alliance"
       }
      ],
      "quelle": [
-      "https://aeropuertolasamericas.com/servicios-premium/salas-vip/"
+      "https://aeropuertolasamericas.com/servicios-premium/salas-vip/",
+      "https://www.copaair.com/en-gs/discover-copa-airlines/airport-experience/copa-club-rules/"
      ]
     }
    ]
@@ -773209,9 +773618,23 @@
      "name": "United Club",
      "ort": "Concourse A, bei Gate A9",
      "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.portseattle.org/services-amenities/airport-lounges"
+      "https://www.portseattle.org/services-amenities/airport-lounges",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -774740,9 +775163,23 @@
      "ort": "Thomas F. Riley Terminal, Aufzug gegenüber Gate 9",
      "zeiten": "Montag bis Samstag 5:30 bis 20:30, Sonntag 6:00 bis 20:30",
      "hinweis": "Für Mitglieder des United Club.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei internationalem Abflug mit einer Star-Alliance-Airline"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://www.ocair.com/travelers/dine-shop-relax/relax/airline-club-lounges"
+      "https://www.ocair.com/travelers/dine-shop-relax/relax/airline-club-lounges",
+      "https://www.united.com/en/us/fly/travel/airport/lounge-access.html"
      ]
     }
    ]
@@ -775027,17 +775464,33 @@
     {
      "name": "Lufthansa Senator Lounge",
      "hinweis": "Nach Umbau am 16.12.2025 wiedereröffnet, Zutritt über ein automatisiertes digitales Zugangssystem. Lage, Öffnungszeiten und Zugangsregeln bitte bei Lufthansa prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      }
+     ],
      "quelle": [
-      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/"
+      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     },
     {
      "name": "Lufthansa Business Lounge",
      "hinweis": "Nach Umbau am 16.12.2025 wiedereröffnet, Zutritt über ein automatisiertes digitales Zugangssystem. Lage, Öffnungszeiten und Zugangsregeln bitte bei Lufthansa prüfen.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "quelle": [
-      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/"
+      "https://newsroom.lufthansagroup.com/en/reopening-of-the-lufthansa-lounge-at-stuttgart-airport/",
+      "https://www.lufthansa.com/cr/de/admission-rules"
      ]
     }
    ]
@@ -777310,11 +777763,21 @@
      "ort": "Nicht-Schengen-Bereich, Erdgeschoss direkt nach der Passkontrolle, über Aufzug oder Rolltreppe beim LOT Transfer Center",
      "zeiten": "täglich 6:00 bis 23:00",
      "hinweis": "Lounge von LOT mit Blick auf das Vorfeld. Zugangsregeln stehen auf lot.com.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag, mit 1 Gast"
+      },
+      {
+       "z": "business",
+       "b": "Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.lot.com/us/en/journey/additional-services/executive-lounges/lot-business-lounge-mazurek",
      "quelle": [
       "https://www.lotnisko-chopina.pl/en/our-services/executive-lounges/",
-      "https://pressoffice.lot.com/395499-comfort-elegance-and-more-space-lot-polish-airlines-unveils-the-redesigned-polonez-business-lounge"
+      "https://pressoffice.lot.com/395499-comfort-elegance-and-more-space-lot-polish-airlines-unveils-the-redesigned-polonez-business-lounge",
+      "https://www.lot.com/us/en/legal-documents/rules-of-entry-to-lot-business-lounges"
      ]
     }
    ]
@@ -778647,20 +779110,32 @@
      "ort": "Airside Center, Passagierbereich",
      "zeiten": "täglich 5:30 bis 22:00",
      "hinweis": "Zugang nach den Regeln von SWISS; die Zugangsregeln konnten auf swiss.com nicht geöffnet werden.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "first",
+       "b": "First Class von SWISS oder Lufthansa am selben Tag"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-airside-center",
      "quelle": [
-      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-airside-center"
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-airside-center",
+      "https://www.swiss.com/ch/en/fly/airport/lounges/admission-rules"
      ]
     },
     {
      "name": "SWISS First Lounge E",
      "ort": "Gates E, Passagierbereich",
      "hinweis": "Zugang nach den Regeln von SWISS; die Zugangsregeln konnten auf swiss.com nicht geöffnet werden.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "first",
+       "b": "First Class von SWISS oder Lufthansa am selben Tag"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-e",
      "quelle": [
-      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-e"
+      "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-first-lounge-e",
+      "https://www.swiss.com/ch/en/fly/airport/lounges/admission-rules"
      ]
     },
     {
