@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 20:35",
+ "version": "2026-12-13 22:43",
  "categories": [
   {
    "id": "entry",
@@ -1588,7 +1588,13 @@
      "pkg": "uk.gov.HomeOffice.ho3",
      "ess": true,
      "ios": 6444912481,
-     "ic": "lFrUOK7HItqD5aszq9pcn3Odt9Ayc9-pPxCUd5M5cOuSxiY_um5JJyK1OXz5o4C42P6he_J9V4A2RQGMLB6NJA"
+     "ic": "lFrUOK7HItqD5aszq9pcn3Odt9Ayc9-pPxCUd5M5cOuSxiY_um5JJyK1OXz5o4C42P6he_J9V4A2RQGMLB6NJA",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Uber",
@@ -271348,7 +271354,14 @@
      "ess": true,
      "ios": 1529604353,
      "pkg": "gov.dhs.cbp.esta",
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Mobile Passport Control",
@@ -273352,7 +273365,12 @@
      "note": "US Grenzschutz Ankunft und I 94 Status",
      "src": "https://play.google.com/store/apps/details?id=gov.dhs.cbp.cbpone",
      "ios": 1466940099,
-     "ic": "A6NXjLWmTX8G9j_faTdik5tJJ_oaHUIDvrJ7tkNq8aXYMuQUJQBDJqeZZY3Ib_qtDLQbiPtPP13V6w25vyns"
+     "ic": "A6NXjLWmTX8G9j_faTdik5tJJ_oaHUIDvrJ7tkNq8aXYMuQUJQBDJqeZZY3Ib_qtDLQbiPtPP13V6w25vyns",
+     "ein": {
+      "art": "freiwillig",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "World of Hyatt",
@@ -313627,7 +313645,13 @@
      "note": "Digitale Einreisekarte FMM der Migrationsbehörde",
      "url": "https://www.inm.gob.mx/fmme/publico/en/solicitud.html",
      "nostore": true,
-     "src": "https://consulmex.sre.gob.mx/vancouver/index.php/es/fmme"
+     "src": "https://consulmex.sre.gob.mx/vancouver/index.php/es/fmme",
+     "ein": {
+      "art": "karte",
+      "bis": 1,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "Cabify",
@@ -319084,7 +319108,12 @@
      "cat": "entry",
      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
      "note": "eVisitor 651 kostenlos über ImmiAccount, nicht ETA-App",
-     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Uber",
@@ -319315,7 +319344,12 @@
      "note": "Steuerrückerstattung vor Ausreise per QR vorbereiten",
      "src": "https://www.bento.travel/australia",
      "ios": 910855751,
-     "ic": "5e8TE2YmIZcx1VORUxQLr-wuEinOQVs9QjxH78sOgd3DfaMWz-dY-lLu5dusvrFhZb6wIMPvltwXmStieMS7Fg"
+     "ic": "5e8TE2YmIZcx1VORUxQLr-wuEinOQVs9QjxH78sOgd3DfaMWz-dY-lLu5dusvrFhZb6wIMPvltwXmStieMS7Fg",
+     "ein": {
+      "art": "freiwillig",
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "AustralianETA",
@@ -319327,7 +319361,12 @@
      "req": "Nur für berechtigte Pässe, Deutsche nutzen meist eVisitor 651",
      "src": "https://www.bento.travel/australia",
      "ios": 1527982364,
-     "ic": "c4LHCvQF_S8JJaPYb74vol6tL_DLhNP0XAqsSczB__mb_Xmay39oWMFONP6QQ0Vp8myXyOfxsVwYl5W31sVF3fg"
+     "ic": "c4LHCvQF_S8JJaPYb74vol6tL_DLhNP0XAqsSczB__mb_Xmay39oWMFONP6QQ0Vp8myXyOfxsVwYl5W31sVF3fg",
+     "ein": {
+      "art": "genehmigung",
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "WikiCamps Australia",
@@ -325849,7 +325888,13 @@
      "pkg": "sg.gov.ica.mobile.app",
      "ess": true,
      "ios": 1584952674,
-     "ic": "f0Cv54oA3R8EojhnvS6mRS0zMh9YtNuiNpofNHqtzDrl7MzQmYBzthYTV_DT0dvcTORo9e4pMGVT0LWj3mrBYA"
+     "ic": "f0Cv54oA3R8EojhnvS6mRS0zMh9YtNuiNpofNHqtzDrl7MzQmYBzthYTV_DT0dvcTORo9e4pMGVT0LWj3mrBYA",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "MyTransport.SG",
@@ -330458,7 +330503,12 @@
      "note": "Offizielle Reiseerklärung der Steuerbehörde SARS",
      "src": "https://www.bento.travel/south-africa",
      "ios": 6473522959,
-     "ic": "CncfT02gG9P_joCA3kgz999NufA-CJX9G_2l1YaO8cKR8uhKTglMoMUKllHX1WdFJ5jI446icIPFIzgQoUr3Gg"
+     "ic": "CncfT02gG9P_joCA3kgz999NufA-CJX9G_2l1YaO8cKR8uhKTglMoMUKllHX1WdFJ5jI446icIPFIzgQoUr3Gg",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Intercape",
@@ -332641,7 +332691,13 @@
      "note": "Offizielle App für Antrag und Ablage der eTA",
      "ess": true,
      "src": "https://etakenya.go.ke/faqs",
-     "ic": "7UDIqbOUsJNcA_HbWvc7RUDUUCgQkZ2phWGJwDhYF7vFgNA_AIdKd8tjs22S96NSLI1_6xia5vTyCLo66ZkC"
+     "ic": "7UDIqbOUsJNcA_HbWvc7RUDUUCgQkZ2phWGJwDhYF7vFgNA_AIdKd8tjs22S96NSLI1_6xia5vTyCLo66ZkC",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "GetRentacar",
@@ -353912,7 +353968,12 @@
      "note": "Offizielles E-Visum vorab online beantragen",
      "url": "https://visa2egypt.gov.eg",
      "nostore": true,
-     "src": "https://visa2egypt.gov.eg"
+     "src": "https://visa2egypt.gov.eg",
+     "ein": {
+      "art": "visum",
+      "bis": 7,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Egymonuments Tickets",
@@ -362028,7 +362089,13 @@
      "pkg": "ca.gc.cbsa.coronavirus",
      "note": "Freiwillige Zollerklärung vorab an 10 Flughäfen",
      "src": "https://www.canada.ca/en/border-services-agency/services/arrivecan.htm",
-     "ic": "IJqxLclW4hVh5FaFWmGZCVDSPHY3rRr6xsYgBvM7oavZQpgyendsyQfKrcLtrMaBh0dWHKprT-q0ZjBv4O_V"
+     "ic": "IJqxLclW4hVh5FaFWmGZCVDSPHY3rRr6xsYgBvM7oavZQpgyendsyQfKrcLtrMaBh0dWHKprT-q0ZjBv4O_V",
+     "ein": {
+      "art": "freiwillig",
+      "ab": 3,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "Parks Canada App",
@@ -387004,7 +387071,13 @@
      "note": "Pflichterklärung zu Zoll und Agrarwaren bei Einreise",
      "url": "https://ingresoachile.cl",
      "nostore": true,
-     "src": "https://www.sag.gob.cl/ambitos-de-accion/declaracion-jurada-sag-de-ingreso-chile"
+     "src": "https://www.sag.gob.cl/ambitos-de-accion/declaracion-jurada-sag-de-ingreso-chile",
+     "ein": {
+      "art": "karte",
+      "ab": 1,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Mercado Pago",
@@ -389590,7 +389663,13 @@
      "pkg": "pe.gob.sunat.controladuanero.pasajero.declaracion",
      "note": "Zollerklärung bei Einreise, SUNAT",
      "src": "https://play.google.com/store/apps/details?id=pe.gob.sunat.controladuanero.pasajero.declaracion",
-     "ic": "l4XTABbFfGIR9IoBBBociRBuBQ7mNzxewfFlejsLm72r5b3Scb8FOsupRJJHy18zCsNZUHsZ35jA1Z5e4OXEIg"
+     "ic": "l4XTABbFfGIR9IoBBBociRBuBQ7mNzxewfFlejsLm72r5b3Scb8FOsupRJJHy18zCsNZUHsZ35jA1Z5e4OXEIg",
+     "ein": {
+      "art": "karte",
+      "ab": 2,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "MigraCheck",
@@ -392083,7 +392162,13 @@
      "note": "ESTA für Umstieg in Honolulu nach Pago Pago",
      "src": "https://esta.cbp.dhs.gov/",
      "ios": 1529604353,
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "MyASTCA",
@@ -392108,7 +392193,13 @@
      "note": "Einreisegenehmigung für 30 Tage online beantragen",
      "url": "https://legalaffairs.as.gov/visitor-visa-home",
      "nostore": true,
-     "src": "https://www.visitamericansamoa.org/entry-requirements"
+     "src": "https://www.visitamericansamoa.org/entry-requirements",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "AS Health Declaration (Web)",
@@ -392116,7 +392207,12 @@
      "note": "Gesundheitserklärung vor der Ankunft online ausfüllen",
      "url": "https://travel.doh.as/",
      "nostore": true,
-     "src": "https://www.visitamericansamoa.org/entry-requirements"
+     "src": "https://www.visitamericansamoa.org/entry-requirements",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": true
+     }
     }
    ],
    "cities": [],
@@ -392554,7 +392650,13 @@
      "ess": true,
      "src": "https://www.bento.travel/new-zealand",
      "ios": 1668684467,
-     "ic": "wHfl2JEbK9jhJ80mR7tlWGrRmKEoMQ64YPFOHQM5oY-HeQRsUrIDjTnYoC5pMjo4NlHaj_T5dJKwDeh0RRouPw"
+     "ic": "wHfl2JEbK9jhJ80mR7tlWGrRmKEoMQ64YPFOHQM5oY-HeQRsUrIDjTnYoC5pMjo4NlHaj_T5dJKwDeh0RRouPw",
+     "ein": {
+      "art": "karte",
+      "ab": 1,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "NZeTA",
@@ -392564,7 +392666,13 @@
      "ess": true,
      "src": "https://www.immigration.govt.nz/about-us/news-centre/requesting-a-new-zealand-electronic-travel-authority",
      "ios": 1470900142,
-     "ic": "kqWWQYgDrjf23kywQkWduO0a3NKeFcPwlbjuIKSo0d0xAt8TODFfZFcEvn7B-khRlT8bBLeyIU9zP3XUw1TEBg"
+     "ic": "kqWWQYgDrjf23kywQkWduO0a3NKeFcPwlbjuIKSo0d0xAt8TODFfZFcEvn7B-khRlT8bBLeyIU9zP3XUw1TEBg",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "MetService",
@@ -395814,7 +395922,12 @@
      "cat": "entry",
      "note": "Pflichtformular zur Einreise, vor dem Boarding online",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/mauritiussicherheit/206994"
+     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/mauritiussicherheit/206994",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Yugo",
@@ -396432,7 +396545,13 @@
      "ess": true,
      "src": "https://appgoblin.info/apps/com.travizory.evisa.sc",
      "ios": 1491477020,
-     "ic": "6ESHmK0hJg2tD8TjU_2pGIUpw523j7V-jIq-J9GJeHOcKVnIMDHhuW-iRyvrT9nyE1vAQqCI8Ox5K4m_mreBmQ"
+     "ic": "6ESHmK0hJg2tD8TjU_2pGIUpw523j7V-jIq-J9GJeHOcKVnIMDHhuW-iRyvrT9nyE1vAQqCI8Ox5K4m_mreBmQ",
+     "ein": {
+      "art": "genehmigung",
+      "ab": 30,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "KOEK",
@@ -399225,7 +399344,12 @@
      "ess": true,
      "url": "https://inbound.nicinsurance.co.tz/",
      "nostore": true,
-     "src": "https://www.norway.no/en/tanzania/norway-tanzania/news-events/mandatory-travel-insurance/"
+     "src": "https://www.norway.no/en/tanzania/norway-tanzania/news-events/mandatory-travel-insurance/",
+     "ein": {
+      "art": "versicherung",
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Tanzania Meteorological Authority",
@@ -399394,7 +399518,12 @@
      "note": "Offizielles Online-Visum der Einwanderungsbehörde",
      "url": "https://visa.immigration.go.tz/",
      "nostore": true,
-     "src": "https://visa.immigration.go.tz/"
+     "src": "https://visa.immigration.go.tz/",
+     "ein": {
+      "art": "visum",
+      "bis": 5,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Air Tanzania",
@@ -400238,7 +400367,13 @@
      "ess": true,
      "url": "https://arriveantigua.com/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/antiguaundbarbuda-node/antiguaundbarbudasicherheit-227042"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/antiguaundbarbuda-node/antiguaundbarbudasicherheit-227042",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -400953,7 +401088,13 @@
      "ess": true,
      "url": "https://www.dviajeros.mitrans.gob.cu/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kubasicherheit-212208"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kubasicherheit-212208",
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -401987,7 +402128,13 @@
      "note": "Pflichtformular für Ein- und Ausreise mit QR Code",
      "url": "https://eticket.migracion.gob.do",
      "nostore": true,
-     "src": "https://migracion.gob.do/en/e-ticket-electronic-ticket-of-entry-and"
+     "src": "https://migracion.gob.do/en/e-ticket-electronic-ticket-of-entry-and",
+     "ein": {
+      "art": "karte",
+      "bis": 0,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "BeforeBoarding",
@@ -404801,7 +404948,14 @@
      "note": "Online-Registrierung bei Migración Colombia vor Flug",
      "url": "https://apps.migracioncolombia.gov.co/pre-registro/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kolumbiensicherheit-201516"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kolumbiensicherheit-201516",
+     "ein": {
+      "art": "freiwillig",
+      "bis": 0,
+      "ab": 3,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "Expreso Bolivariano",
@@ -410282,7 +410436,14 @@
      "ess": true,
      "src": "https://cbp.gov/newsroom/national-media-release/esta-mobile-app-launches-40-countries-and-24-languages",
      "ios": 1529604353,
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "STROLL Guam Ride Hailing",
@@ -411479,7 +411640,12 @@
      "cat": "entry",
      "note": "Einreise und Zoll vorab online erfassen, QR-Code bei Ankunft",
      "src": "https://www.digital.go.jp/en/services/visit_japan_web-en/",
-     "ios": 6471913222
+     "ios": 6471913222,
+     "ein": {
+      "art": "freiwillig",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Uber",
@@ -449723,7 +449889,14 @@
      "ess": true,
      "url": "https://evisa.bj",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/beninsicherheit-208984"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/beninsicherheit-208984",
+     "ein": {
+      "art": "visum",
+      "bis": 7,
+      "ab": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Bénin Tourisme",
@@ -450957,7 +451130,13 @@
      "nostore": true,
      "use": "limited",
      "req": "Visum vor Reise beantragen",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/algerien-node/algeriensicherheit/219044"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/algerien-node/algeriensicherheit/219044",
+     "ein": {
+      "art": "visum",
+      "bis": 14,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "ECCP Algérie Poste",
@@ -452147,7 +452326,13 @@
      "note": "Offizielles Portal für das E-Visum von Burkina Faso",
      "url": "https://www.visaburkina.bf/",
      "nostore": true,
-     "src": "https://www.visaburkina.bf/"
+     "src": "https://www.visaburkina.bf/",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "MOOV MONEY BF",
@@ -452813,7 +452998,10 @@
      "note": "Visumantrag vorab ausfüllen, Gebühr per Kreditkarte",
      "url": "https://migration.gov.bi/Apply/step1/2",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/burundisicherheit-222614"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/burundisicherheit-222614",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "IGEBU Wetterdienst",
@@ -453241,7 +453429,13 @@
      "note": "Pflicht-Vorregistrierung mit Flughafengebühr",
      "url": "https://www.ease.gov.cv",
      "nostore": true,
-     "src": "https://www.ease.gov.cv"
+     "src": "https://www.ease.gov.cv",
+     "ein": {
+      "art": "karte",
+      "bis": 5,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "INMG",
@@ -453688,7 +453882,13 @@
      "cat": "entry",
      "note": "Pflicht-Einreisekarte als Webformular, 7 Tage vorher",
      "ess": true,
-     "src": "https://www.aruba.com/us/plan-your-visit/getting-to-aruba/online-ed-card"
+     "src": "https://www.aruba.com/us/plan-your-visit/getting-to-aruba/online-ed-card",
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Aruba Taxi App",
@@ -454500,7 +454700,13 @@
      "note": "Einreise- und Zollformular vor Ankunft online",
      "url": "https://www.travelform.gov.bb",
      "nostore": true,
-     "src": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements"
+     "src": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "BajanAlert",
@@ -455351,7 +455557,12 @@
      "note": "Zollerklärung für die Einreise vorab digital abgeben",
      "src": "https://www.bahamascustoms.gov.bs/",
      "ios": 1565654465,
-     "ic": "9-6Fo8IDml4P7j52bWuCa_tIOh_xo9Pgcd1qN7vDLo09Q7YfDgrzUoeJ07xmkfA-S68HvAahGOFL74MJCkkcSnQ"
+     "ic": "9-6Fo8IDml4P7j52bWuCa_tIOh_xo9Pgcd1qN7vDLo09Q7YfDgrzUoeJ07xmkfA-S68HvAahGOFL74MJCkkcSnQ",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "The Out Islands of The Bahamas",
@@ -457401,7 +457612,13 @@
      "cat": "entry",
      "note": "Pflicht-Webformular für Ein- und Ausreise, 48 h vorher",
      "ess": true,
-     "src": "https://guyanapoliceforce.gy/?p=5000"
+     "src": "https://guyanapoliceforce.gy/?p=5000",
+     "ein": {
+      "art": "karte",
+      "bis": 2,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "BookARideGY",
@@ -460259,7 +460476,13 @@
      "ess": true,
      "src": "https://www.bento.travel/fr/indonesia",
      "ic": "CKIpPE6DJJJ7WaJyeMg3dB6-EjpIyrak_xaknBcOADJfQcRv2cuUnwvm9qW5awWGSILWueA4niGcJVCNsp8Cd1A",
-     "ios": 6749558272
+     "ios": 6749558272,
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Indonesia eVisa",
@@ -463796,13 +464019,25 @@
      "src": "https://www.auswaertiges-amt.de/de/service/laender/korea-node/koreasicherheit-216132",
      "pkg": "kr.go.keta",
      "ic": "m13ayKNGrlN56maUcsv1OCdXE71O_5Fp2ej_XTrT9KyXYP6OYuQ3Ww8FD7KvMxtqu3A68SYf37LpB0bVSQov",
-     "ios": 1562976724
+     "ios": 1562976724,
+     "ein": {
+      "art": "genehmigung",
+      "vf": 90,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "e-Arrival Card",
      "cat": "entry",
      "note": "Einreisekarte online bis 3 Tage vor Ankunft ausfüllen",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/korea-node/koreasicherheit-216132"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/korea-node/koreasicherheit-216132",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 90,
+      "bez": "ankunft"
+     }
     },
     {
      "name": "k.ride",
@@ -468244,7 +468479,14 @@
      "cat": "entry",
      "note": "Pflicht-Einreisekarte online, kostenlos, keine App",
      "ess": true,
-     "src": "https://www.thailand.go.th/guide-book-detail/thailand-digital-arrival-card--tdac---2-2"
+     "src": "https://www.thailand.go.th/guide-book-detail/thailand-digital-arrival-card--tdac---2-2",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 30,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Grab",
@@ -471166,7 +471408,13 @@
      "name": "Vietnam E-Visa",
      "cat": "entry",
      "note": "Offizielles Portal für das E-Visum bis 90 Tage",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/vietnam-node/vietnamsicherheit-217274"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/vietnam-node/vietnamsicherheit-217274",
+     "ein": {
+      "art": "visum",
+      "vf": 45,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Grab",
@@ -474347,7 +474595,14 @@
      "ess": true,
      "url": "https://evisacam.com/ords/dl_portal/r/public_portal/home",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/kamerun-node/kamerunsicherheit-208874"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/kamerun-node/kamerunsicherheit-208874",
+     "ein": {
+      "art": "visum",
+      "bis": 10,
+      "ab": 180,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Bookaam",
@@ -474990,7 +475245,14 @@
      "ess": true,
      "url": "https://evisa.td/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+     "ein": {
+      "art": "visum",
+      "bis": 7,
+      "ab": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -475310,7 +475572,12 @@
      "cat": "entry",
      "note": "Einreiseformular vorab online ausfüllen, Webformular",
      "ess": true,
-     "src": "https://www.gotobermuda.com/bta/press-release/bermuda-visitors-win-perks-by-completing-online-arrival-card"
+     "src": "https://www.gotobermuda.com/bta/press-release/bermuda-visitors-win-perks-by-completing-online-arrival-card",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Shorelink",
@@ -475937,14 +476204,25 @@
      "cat": "entry",
      "note": "Einreisesteuer Bonaire online zahlen, QR-Code per Mail",
      "ess": true,
-     "src": "https://bonaire.com/en/travel-info/tourist-tax/"
+     "src": "https://bonaire.com/en/travel-info/tourist-tax/",
+     "ein": {
+      "art": "freiwillig",
+      "ab": 7,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "STINAPA Nature Fee",
      "cat": "entry",
      "note": "Naturgebühr für Tauchen und Nationalparks online kaufen",
      "ess": true,
-     "src": "https://www.bes-reporter.com/news/nature/83585/stinapa-launches-2026-nature-fee-to-support-conservation-efforts-on-bonaire"
+     "src": "https://www.bes-reporter.com/news/nature/83585/stinapa-launches-2026-nature-fee-to-support-conservation-efforts-on-bonaire",
+     "ein": {
+      "art": "freiwillig",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Zeli",
@@ -476383,7 +476661,13 @@
      "cat": "entry",
      "note": "Pflicht-Einreisekarte als Webformular vor der Ankunft",
      "ess": true,
-     "src": "https://www.curacao.com/en/questions/digital-immigration-card/what-is-the-digital-immigration-card"
+     "src": "https://www.curacao.com/en/questions/digital-immigration-card/what-is-the-digital-immigration-card",
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "ABC Curaçao",
@@ -476612,7 +476896,12 @@
      "ic": "7kTCunfpJHwHM26YdNJ_kl0YkFZqPJjEFM0cR9E3qyJUPrh7H_FdHHz8A4qaIs-laXpOYOMT0m7ScKbIvLu2llc",
      "an": [
       "UA"
-     ]
+     ],
+     "ein": {
+      "art": "freiwillig",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Health Online",
@@ -477550,14 +477839,26 @@
      "cat": "entry",
      "note": "Touristenkarte online beantragen und ausgedruckt mitführen",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit/220450"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit/220450",
+     "ein": {
+      "art": "genehmigung",
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "ICF Einreiseformular",
      "cat": "entry",
      "note": "Pflicht-Webformular icf.sr, frühestens 7 Tage vor Abflug",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit/220450"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit/220450",
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Hertog Taxi",
@@ -477695,7 +477996,13 @@
      "note": "Amtliche E-Visa-App von VFS Global für Suriname",
      "src": "https://gov.sr/wp-content/uploads/2025/04/Bekendmaking-2025.04.30.pdf",
      "ios": 6743924418,
-     "ic": "xFEsjwFX1YLNf8kSiR8JI1uKl3XpAdPFnod75qZgV8xtKckREKG9NSHV2QkXskaJsY3vU7dzfjeCrIZX5Y_u"
+     "ic": "xFEsjwFX1YLNf8kSiR8JI1uKl3XpAdPFnod75qZgV8xtKckREKG9NSHV2QkXskaJsY3vU7dzfjeCrIZX5Y_u",
+     "ein": {
+      "art": "visum",
+      "vf": 90,
+      "bez": "abflug",
+      "de": false
+     }
     }
    ],
    "cities": [
@@ -480856,7 +481163,12 @@
      "nostore": true,
      "use": "limited",
      "req": "Nur bis 7 Tage und teurer, sonst Visum über Botschaft Berlin",
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kongodemokratischerepubliksicherheit-203202"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kongodemokratischerepubliksicherheit-203202",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Air Congo",
@@ -481793,7 +482105,13 @@
      "cat": "entry",
      "note": "Offizieller Dienstleister für das E-Visum, nur diesen nutzen",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/cotedivoiresicherheit-209460"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/cotedivoiresicherheit-209460",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Yango",
@@ -482517,7 +482835,11 @@
      "note": "Offizielles Portal für das elektronische Visum",
      "url": "https://www.evisa.gouv.dj/",
      "nostore": true,
-     "src": "https://www.evisa.gouv.dj/"
+     "src": "https://www.evisa.gouv.dj/",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug"
+     }
     },
     {
      "name": "EDR Passenger",
@@ -482828,7 +483150,13 @@
      "cat": "entry",
      "note": "Einreise- und Zollkarte als Webformular vor dem Flug",
      "ess": true,
-     "src": "https://edcard.dominica.gov.dm/"
+     "src": "https://edcard.dominica.gov.dm/",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Shaufa",
@@ -483238,7 +483566,13 @@
      "cat": "entry",
      "note": "Einreise- und Zollformular als Webformular vor Ankunft",
      "ess": true,
-     "src": "https://expert.puregrenada.com/grenadas-online-ed-card-is-now-live/"
+     "src": "https://expert.puregrenada.com/grenadas-online-ed-card-is-now-live/",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -485767,7 +486101,12 @@
      "note": "Australisches Onlinevisum, gilt auch für Norfolk",
      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
      "nostore": true,
-     "src": "https://www.infrastructure.gov.au/node/31744"
+     "src": "https://www.infrastructure.gov.au/node/31744",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     }
    ],
    "cities": [],
@@ -486445,7 +486784,13 @@
      "cat": "entry",
      "note": "Offizielle App für die Online-Einreisekarte",
      "ess": true,
-     "src": "https://english.shanghai.gov.cn/en-OnlineApplication/20260805/698aae992e9b4232a58f00e9e49dd22b.html"
+     "src": "https://english.shanghai.gov.cn/en-OnlineApplication/20260805/698aae992e9b4232a58f00e9e49dd22b.html",
+     "ein": {
+      "art": "karte",
+      "vf": 30,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Alipay",
@@ -497287,7 +497632,13 @@
      "req": "e-Channel für Deutsche erst nach Anmeldung vor Ort, ab 18",
      "src": "https://www.discoverhongkong.com/de/plan/traveller-info/travel-apps.html",
      "ic": "exS8ndYuYB6hmg3M1zrYCiNmc6ZF5VfppoX7ikeQT1rCNOsp8jakkwlpdF525PcifybFAxs11AVLzGJAEMzDjg",
-     "ios": 6791511543
+     "ios": 6791511543,
+     "ein": {
+      "art": "freiwillig",
+      "vf": 90,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Hong Kong Immigration Department",
@@ -497295,7 +497646,13 @@
      "pkg": "hk.gov.immd.mobileapps",
      "note": "Offizielle Infos der Einwanderungsbehörde",
      "src": "https://www.discoverhongkong.com/de/plan/traveller-info/travel-apps.html",
-     "ic": "pXx6QpLarijgy_jrVPQOS1_kGDbdAd1Z-7fuPC0depNMtTiL6GZ3dDGSSF_L1zo6IqzlCq6AbS76sntgN3lyCg"
+     "ic": "pXx6QpLarijgy_jrVPQOS1_kGDbdAd1Z-7fuPC0depNMtTiL6GZ3dDGSSF_L1zo6IqzlCq6AbS76sntgN3lyCg",
+     "ein": {
+      "art": "info",
+      "vf": 90,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Uber",
@@ -499239,7 +499596,13 @@
      "src": "https://www.businesstoday.com.my/2025/12/24/top-features-of-the-new-immigration-application-from-the-home-ministry/",
      "pkg": "my.gov.onegovappstore.niise",
      "ic": "wZTf4itjyUvHm-_wpAKFAcl0Hf1p0BUtGkjdZFQn8ZWVMGdQWdF-uSOVmn6Z8Gy5vD4gEW8dNAWr3gRqo2qO",
-     "ios": 6744350770
+     "ios": 6744350770,
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Grab",
@@ -503162,7 +503525,13 @@
      "cat": "entry",
      "note": "Kostenlose Pflichtregistrierung vor der Einreise",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/philippinen-node/philippinensicherheit/212492"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/philippinen-node/philippinensicherheit/212492",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Grab",
@@ -505577,7 +505946,12 @@
      "note": "Offizielles Portal evisa.gov.et für das E-Visum",
      "ess": true,
      "req": "Gilt nur bei Einreise über Flughafen Addis Abeba Bole",
-     "src": "https://ethioembassy.org.uk/?p=3594"
+     "src": "https://ethioembassy.org.uk/?p=3594",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "ankunft"
+     }
     },
     {
      "name": "Yango",
@@ -506603,7 +506977,12 @@
      "ess": true,
      "url": "https://equatorialguinea-evisa.com/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/aequatorialguinea-node/aequatorialguineasicherheit-226768"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/aequatorialguinea-node/aequatorialguineasicherheit-226768",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Muni Dinero",
@@ -507397,7 +507776,12 @@
      "ess": true,
      "use": "limited",
      "req": "Nur für Touristen; Gebühr laut Quelle teils bar bei Ankunft am Flughafen",
-     "src": "https://visasnews.com/en/gabon-toward-a-fully-digital-e-visa-by-december-2025/"
+     "src": "https://visasnews.com/en/gabon-toward-a-fully-digital-e-visa-by-december-2025/",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "HOLEB",
@@ -507870,7 +508254,13 @@
      "note": "Offizielles Portal evisa.immigration.gov.gh für das E-Visum",
      "ess": true,
      "req": "Gebühr für Touristenvisum 260 USD, Pass sechs Monate gültig",
-     "src": "https://www.myjoyonline.com/ghanas-new-e-visa-what-it-is-and-how-to-apply/"
+     "src": "https://www.myjoyonline.com/ghanas-new-e-visa-what-it-is-and-how-to-apply/",
+     "ein": {
+      "art": "visum",
+      "bis": 4,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Uber",
@@ -509937,7 +510327,12 @@
      "note": "Offizielle Zollerklärung bei Ankunft per Flug oder Schiff",
      "src": "https://www.bento.travel/guatemala",
      "ic": "ZBr31wL8Et92_r-MSB3StfuLLJB57C0cDGlB9wpXGy6DU-EpftUZGjcGY4qPkYpCB3i4HWR1mtA7kVaWCDbC",
-     "ios": 6747825999
+     "ios": 6747825999,
+     "ein": {
+      "art": "karte",
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "INSIVUMEH Alerta de Terremotos",
@@ -512328,7 +512723,14 @@
      "cat": "entry",
      "note": "Pflicht-Webformular für Ein- und Ausreise, keine App",
      "ess": true,
-     "src": "https://visasnews.com/haiti-le-formulaire-numerique-dentree-et-de-sortie-ikat-obligatoire-depuis-le-1er-octobre-2026/"
+     "src": "https://visasnews.com/haiti-le-formulaire-numerique-dentree-et-de-sortie-ikat-obligatoire-depuis-le-1er-octobre-2026/",
+     "ein": {
+      "art": "karte",
+      "bis": 2,
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -512776,7 +513178,14 @@
      "ess": true,
      "src": "https://cbp.gov/newsroom/national-media-release/esta-mobile-app-launches-40-countries-and-24-languages",
      "ios": 1529604353,
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Star Marianas Air",
@@ -513404,14 +513813,25 @@
      "cat": "entry",
      "note": "Visum vor der Reise online beantragen, nur Webseite",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/papuaneuguinea-node/papuaneuguineasicherheit-220698"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/papuaneuguinea-node/papuaneuguineasicherheit-220698",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "PNG Digital Arrival Card",
      "cat": "entry",
      "note": "Pflicht-Einreisekarte bis 72 Stunden vor Ankunft, Webseite",
      "ess": true,
-     "src": "https://pngdac.ica.gov.pg/sbs-external-manual-doc/en/FAQ.html"
+     "src": "https://pngdac.ica.gov.pg/sbs-external-manual-doc/en/FAQ.html",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -513853,7 +514273,13 @@
      "cat": "entry",
      "note": "Pflicht-Einreiseformular online, QR-Code mitbringen",
      "ess": true,
-     "src": "https://pristineparadisepalau.com/travelers-tips/"
+     "src": "https://pristineparadisepalau.com/travelers-tips/",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "AliiPass",
@@ -514281,7 +514707,13 @@
      "ess": true,
      "src": "https://nriinformation.com/visa-oci/su-swagatam-app",
      "ic": "GVxaezZUek2qtqVkAQA5nx_jirzx1vPEJWrkJHUCQbjkUv7MxoWZ5i-oV_xCG3WeQMn8f0OeoIZetyS9zUlFsA",
-     "ios": 1573902563
+     "ios": 1573902563,
+     "ein": {
+      "art": "visum",
+      "bis": 4,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Uber",
@@ -524720,7 +525152,12 @@
      "cat": "entry",
      "note": "Gebührenfreie Einreisegenehmigung vorab online beantragen",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/aussenpolitik/laender/srilanka-node/srilankasicherheit-212254"
+     "src": "https://www.auswaertiges-amt.de/de/aussenpolitik/laender/srilanka-node/srilankasicherheit-212254",
+     "ein": {
+      "art": "genehmigung",
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "PickMe",
@@ -526222,7 +526659,13 @@
      "cat": "entry",
      "note": "Kostenlose Einreiseerklärung bis 96 Stunden vor Ankunft",
      "ess": true,
-     "src": "https://www.bento.travel/maldives"
+     "src": "https://www.bento.travel/maldives",
+     "ein": {
+      "art": "karte",
+      "ab": 4,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "RTL Travel App",
@@ -527524,7 +527967,13 @@
      "note": "Online-Ankunftskarte, kostenlos, vor Anreise",
      "url": "https://twac.immigration.gov.tw",
      "nostore": true,
-     "src": "https://www.immigration.gov.tw/5475/5478/141457/142068/398041/"
+     "src": "https://www.immigration.gov.tw/5475/5478/141457/142068/398041/",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "URiDE",
@@ -531644,7 +532093,12 @@
      "ess": true,
      "url": "https://www.paf.gov.gn/visa",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/guinea-node/guineasicherheit-206098"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/guinea-node/guineasicherheit-206098",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Orange Money Africa",
@@ -533553,7 +534007,14 @@
      "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/jamaikasicherheit-226490",
      "pkg": "jm.gov.jca.enterja",
      "ios": 6751239166,
-     "ic": "c5XDCa3s-VrXgJmD2EN_oWvsYkVk-4qtLXyB6q4L4PWjdp4ukzxEyAihtJQgDZqw18zslIX1ZnYB2G0LzQYw-MI"
+     "ic": "c5XDCa3s-VrXgJmD2EN_oWvsYkVk-4qtLXyB6q4L4PWjdp4ukzxEyAihtJQgDZqw18zslIX1ZnYB2G0LzQYw-MI",
+     "ein": {
+      "art": "karte",
+      "ab": 30,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Grindr",
@@ -534603,7 +535064,13 @@
      "cat": "entry",
      "note": "Einreise- und Zollformular online vor der Ankunft",
      "ess": true,
-     "src": "https://visitmontserrat.com/sea"
+     "src": "https://visitmontserrat.com/sea",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Visitor Driving Permit",
@@ -534908,7 +535375,14 @@
      "cat": "entry",
      "note": "Webformular für Einreise auf dem Land- oder Seeweg",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/nicaraguasicherheit-223316"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/nicaraguasicherheit-223316",
+     "ein": {
+      "art": "karte",
+      "bis": 7,
+      "vf": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -535995,7 +536469,13 @@
      "note": "Offizielles E-Visum Portal, Visum nötig",
      "url": "https://evisa.gov.ly/",
      "nostore": true,
-     "src": "https://evisa.gov.ly/"
+     "src": "https://evisa.gov.ly/",
+     "ein": {
+      "art": "visum",
+      "bis": 7,
+      "bez": "ankunft",
+      "de": true
+     }
     }
    ],
    "cities": [
@@ -537811,7 +538291,12 @@
      "note": "Offizielles Visumportal, Visum seit 2026 nötig",
      "url": "https://evisa.gov.mw",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/malawisicherheit/208508"
+     "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/malawisicherheit/208508",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Gogo",
@@ -538648,7 +539133,14 @@
      "ess": true,
      "src": "https://www.knatravelform.kn/",
      "ic": "5xiU_daANtMgVf_rYBf2OhAWIGcEPVKnG_jbQMgRQNvZ5g64-RI7ETCdUXvIeF0cyJ_2GRdMKlzG-pnMMnl17W4",
-     "ios": 6744722428
+     "ios": 6744722428,
+     "ein": {
+      "art": "genehmigung",
+      "bis": 14,
+      "ab": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -539105,7 +539597,12 @@
      "name": "Zollerklärung online",
      "cat": "entry",
      "note": "Pflicht bei Bargeld oder Waren über 10.000 USD",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/panama-node/panamasicherheit-206378"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/panama-node/panamasicherheit-206378",
+     "ein": {
+      "art": "karte",
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -540282,7 +540779,14 @@
      "src": "https://www.cbp.gov/newsroom/national-media-release/esta-mobile-app-launches-40-countries-and-24-languages",
      "pkg": "gov.dhs.cbp.esta",
      "ios": 1529604353,
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -542132,7 +542636,13 @@
      "note": "Visumfrei bis 90 Tage, Reisepass und Rückflug",
      "url": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790",
+     "ein": {
+      "art": "info",
+      "vf": 90,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "CellMoni",
@@ -543340,7 +543850,13 @@
      "note": "Elektronische Reiseerlaubnis vor der Einreise beantragen",
      "url": "https://israel-entry.piba.gov.il/",
      "nostore": true,
-     "src": "https://new.embassies.gov.il/berlin/en/services/foreign-citizens/entry-visa-visiting-or-touring-israel"
+     "src": "https://new.embassies.gov.il/berlin/en/services/foreign-citizens/entry-visa-visiting-or-touring-israel",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Bus Nearby",
@@ -549660,7 +550176,11 @@
      "pkg": "com.moi.ministry.ministry_project",
      "note": "App des Innenministeriums für das Visum vorab",
      "src": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit-218008",
-     "ic": "rA7IKjZsDGTVBcYKW2cwbSdGIibmF4wDAJw1djk-AkcnLFOBYtxCIadE0tjsY4zyRnJ38T2gVMegB6vDDmJq"
+     "ic": "rA7IKjZsDGTVBcYKW2cwbSdGIibmF4wDAJw1djk-AkcnLFOBYtxCIadE0tjsY4zyRnJ38T2gVMegB6vDDmJq",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug"
+     }
     },
     {
      "name": "GOJO",
@@ -551054,7 +551574,13 @@
      "note": "Offizielle E-Visum-App, nur nötig wenn Hayya verlangt wird",
      "src": "https://www.bento.travel/qatar",
      "ic": "KggrxgDOOwBd8nDv2yd2HO09G2VRRdoHU8jYmQb9OPG1SzHkWZ7WEg5TPLxTIVscyr3qdmHxEvQDMF9MajhgGg",
-     "ios": 1593845586
+     "ios": 1593845586,
+     "ein": {
+      "art": "visum",
+      "vf": 90,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Q Weather",
@@ -552144,7 +552670,11 @@
      "note": "Offizieller Antrag fürs Touristen eVisum",
      "url": "https://visa.visitsaudi.com",
      "nostore": true,
-     "src": "https://visa.visitsaudi.com"
+     "src": "https://visa.visitsaudi.com",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug"
+     }
     },
     {
      "name": "Taxi أجرة",
@@ -554251,7 +554781,12 @@
      "note": "eVisum vorab online beantragen, Pflicht seit 2025",
      "url": "https://anrpts.gov.mr/visa/requestvisa",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/mauretanien-node/mauretaniensicherheit-219190"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/mauretanien-node/mauretaniensicherheit-219190",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Sedad",
@@ -554706,7 +555241,12 @@
      "note": "Offizielles Portal für die eTA bis 30 Tage, Gebühr vorab online",
      "ess": true,
      "url": "https://evisa.gov.mz",
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mosambiksicherheit-221782"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mosambiksicherheit-221782",
+     "ein": {
+      "art": "genehmigung",
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Yango",
@@ -555219,7 +555759,11 @@
      "cat": "entry",
      "note": "Offizielles Portal des Innenministeriums, vor Abreise beantragen",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
+     "ein": {
+      "art": "visum",
+      "bez": "abflug"
+     }
     },
     {
      "name": "Yango",
@@ -556438,7 +556982,13 @@
      "cat": "entry",
      "note": "Online Einreise und Zollformular, QR Code vorzeigen",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/stluciasicherheit-226750"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/stluciasicherheit-226750",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "abflug",
+      "de": false
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -557314,7 +557864,13 @@
      "note": "Zollerklärung vorab bei Einreise nach Kanada",
      "src": "https://airsaintpierre.com/",
      "pkg": "ca.gc.cbsa.coronavirus",
-     "ic": "IJqxLclW4hVh5FaFWmGZCVDSPHY3rRr6xsYgBvM7oavZQpgyendsyQfKrcLtrMaBh0dWHKprT-q0ZjBv4O_V"
+     "ic": "IJqxLclW4hVh5FaFWmGZCVDSPHY3rRr6xsYgBvM7oavZQpgyendsyQfKrcLtrMaBh0dWHKprT-q0ZjBv4O_V",
+     "ein": {
+      "art": "freiwillig",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -558407,7 +558963,13 @@
      "note": "Offizielles Portal evisa.immigration.gov.ng, Visum in ca. 48 h",
      "ess": true,
      "req": "Vor der Reise beantragen, Visum mit QR-Code mitführen",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/nigeria-node/nigeriasicherheit/205788"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/nigeria-node/nigeriasicherheit/205788",
+     "ein": {
+      "art": "visum",
+      "bis": 2,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Landing and Exit Card",
@@ -558415,7 +558977,13 @@
      "note": "Digitale Ein- und Ausreisekarte über lecard.immigration.gov.ng",
      "ess": true,
      "req": "Online vorab ausfüllen, Nachweis während des Aufenthalts mitführen",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/nigeria-node/nigeriasicherheit/205788"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/nigeria-node/nigeriasicherheit/205788",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Bolt",
@@ -560695,7 +561263,12 @@
      "src": "https://support.irembo.gov.rw/en/support/solutions/articles/47001155415-how-to-apply-for-visa",
      "pkg": "rw.irembo.irembo_super_mobile_app",
      "ios": 6738236272,
-     "ic": "QHbeYRQ9p8b29dEx5ACBJQF5nbpwL92_VbaPvwglkjZaZeT8k_9sFwz-YjtSdnH2NUFuBwvtM6O3HVqEiqDVK4I"
+     "ic": "QHbeYRQ9p8b29dEx5ACBJQF5nbpwL92_VbaPvwglkjZaZeT8k_9sFwz-YjtSdnH2NUFuBwvtM6O3HVqEiqDVK4I",
+     "ein": {
+      "art": "visum",
+      "bis": 4,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Vuba Vuba",
@@ -561177,7 +561750,13 @@
      "cat": "entry",
      "note": "Kostenlose digitale Einreisekarte, bis 7 Tage vorher",
      "ess": true,
-     "src": "https://www.businesswire.com/news/home/20260225415051/en"
+     "src": "https://www.businesswire.com/news/home/20260225415051/en",
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -562341,7 +562920,14 @@
      "cat": "entry",
      "note": "Pflichtformular für Ein- und Ausreise auf travel.gov.tt",
      "ess": true,
-     "src": "https://foreign.gov.tt/resources/news/launch-of-trinidad-and-tobago-online-arrivaldeparture-platform/"
+     "src": "https://foreign.gov.tt/resources/news/launch-of-trinidad-and-tobago-online-arrivaldeparture-platform/",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -563173,7 +563759,14 @@
      "cat": "entry",
      "note": "Digitale Ein und Ausreisekarte, Barcode per E-Mail",
      "ess": true,
-     "src": "https://www.gov.vg/news/embarkationdisembarkation-cards-are-now-digital-vi"
+     "src": "https://www.gov.vg/news/embarkationdisembarkation-cards-are-now-digital-vi",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -576325,7 +576918,12 @@
      "note": "Offizielles Portal für das elektronische Visum",
      "url": "https://www.evisa.gov.bh",
      "nostore": true,
-     "src": "https://www.servisum.de/en/performance-profile/visa/visa-application-entry-requirements/bahrain/"
+     "src": "https://www.servisum.de/en/performance-profile/visa/visa-application-entry-requirements/bahrain/",
+     "ein": {
+      "art": "visum",
+      "bis": 5,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Gulf Air",
@@ -580105,7 +580703,10 @@
      "url": "https://kuwaitvisa.moi.gov.kw/",
      "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130",
      "ios": 1662792755,
-     "ic": "4TQOEeaMMPQ3GLRbfA-2MaIYbol19VG44IRQNzvqDt2wM49umo9X5qKXrj1Dih010FazPzHTme0FROt_9FnJeHE"
+     "ic": "4TQOEeaMMPQ3GLRbfA-2MaIYbol19VG44IRQNzvqDt2wM49umo9X5qKXrj1Dih010FazPzHTme0FROt_9FnJeHE",
+     "ein": {
+      "art": "visum"
+     }
     }
    ],
    "cities": [
@@ -580689,7 +581290,10 @@
      "note": "eVisum und Verlängerung der Royal Oman Police",
      "url": "https://evisa.rop.gov.om",
      "nostore": true,
-     "src": "https://gulfnews.com/living-in-uae/visa-immigration/over-100-nationalities-can-enter-oman-visa-free---all-you-need-to-know-1.1679063584099"
+     "src": "https://gulfnews.com/living-in-uae/visa-immigration/over-100-nationalities-can-enter-oman-visa-free---all-you-need-to-know-1.1679063584099",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "Oman Air",
@@ -581316,7 +581920,12 @@
      "note": "Kurzzeit-Einreiseerlaubnis, bei Ankunft erteilt",
      "url": "https://www.sainthelena.gov.sh/public-services/immigration/short-term-entry-permit/",
      "nostore": true,
-     "src": "https://www.sainthelena.gov.sh/st-helena/entry-requirements/"
+     "src": "https://www.sainthelena.gov.sh/st-helena/entry-requirements/",
+     "ein": {
+      "art": "genehmigung",
+      "vf": 90,
+      "de": false
+     }
     },
     {
      "name": "TransportHub St Helena",
@@ -581592,7 +582201,11 @@
      "ess": true,
      "url": "https://evisa.sl",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+     "ein": {
+      "art": "visum",
+      "de": true
+     }
     },
     {
      "name": "Securipass",
@@ -581601,7 +582214,11 @@
      "ess": true,
      "url": "https://securipass.sl/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+     "ein": {
+      "art": "karte",
+      "de": true
+     }
     },
     {
      "name": "Gesundheitserklärung (NPHA)",
@@ -581610,7 +582227,13 @@
      "ess": true,
      "url": "https://poep.npha.gov.sl/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "National Tourist Board Sierra Leone",
@@ -582818,7 +583441,12 @@
      "name": "eVisa São Tomé e Príncipe",
      "cat": "entry",
      "note": "Online-Visum für Aufenthalte über 15 Tage",
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+     "ein": {
+      "art": "visum",
+      "vf": 15,
+      "de": false
+     }
     },
     {
      "name": "Dobra Digital",
@@ -583146,7 +583774,14 @@
      "src": "https://www.cbp.gov/newsroom/national-media-release/esta-mobile-app-launches-40-countries-and-24-languages",
      "pkg": "gov.dhs.cbp.esta",
      "ios": 1529604353,
-     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx"
+     "ic": "KsvmP2rcKVwtHEXNNo1t60vU7TiqA3NqS1oAGjDKlXHSPR7RX-Q3PWE0bow3LaeNBo2lWZl-UXVOtHkO_wJx",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -608216,7 +608851,13 @@
      "cat": "entry",
      "note": "Offizielles Portal für das e-Visum bis 30 Tage, Fake Seiten meiden",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/aserbaidschan-node/aserbaidschansicherheit/201888"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/aserbaidschan-node/aserbaidschansicherheit/201888",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Bolt",
@@ -613291,7 +613932,13 @@
      "ess": true,
      "src": "https://www.bento.travel/cambodia",
      "ic": "S2_kx8b5q2hP0wNEl-hthZ5vTRjdojPg9g0EHo-jhn7-vElUergwmYMH_4vigxvrA66U-ZdrV0sWLIl_2jz0",
-     "ios": 1492455515
+     "ios": 1492455515,
+     "ein": {
+      "art": "karte",
+      "ab": 7,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Cambodia eVisa",
@@ -613300,7 +613947,12 @@
      "ess": true,
      "src": "https://www.bento.travel/cambodia",
      "pkg": "com.ptel.cambodia_evisa",
-     "ic": "gR0otMNXyEr-gz3fjAeL2YL6qdv8uudU3MI3vUMBPPOxha4VGYDOWS1HDlGvRv1XO_EhwcfUTJQdozcgbxBxTJo"
+     "ic": "gR0otMNXyEr-gz3fjAeL2YL6qdv8uudU3MI3vUMBPPOxha4VGYDOWS1HDlGvRv1XO_EhwcfUTJQdozcgbxBxTJo",
+     "ein": {
+      "art": "visum",
+      "bis": 14,
+      "bez": "abflug"
+     }
     },
     {
      "name": "Grab",
@@ -615388,13 +616040,21 @@
      "cat": "entry",
      "note": "Elektronischer Visumantrag vor der Reise über etas.gov.so",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+     "ein": {
+      "art": "visum",
+      "de": true
+     }
     },
     {
      "name": "Somaliland Einreisegenehmigung (Web)",
      "cat": "entry",
      "note": "Eigenes Visum und Einreisegenehmigung über slimmigration.com",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+     "ein": {
+      "art": "genehmigung",
+      "de": true
+     }
     },
     {
      "name": "Geeye",
@@ -616094,7 +616754,13 @@
      "cat": "entry",
      "note": "Offizielles Portal evisa.gov.ss für das Visum vor der Reise",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/suedsudan-node/suedsudansicherheit/244250"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/suedsudan-node/suedsudansicherheit/244250",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "mGurush",
@@ -616464,7 +617130,13 @@
      "note": "Offizielles Portal voyage.gouv.tg für Registrierung und e-Visum",
      "ess": true,
      "req": "Antrag mindestens fünf Tage vor Einreise, Gelbfieberimpfung Pflicht",
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/togosicherheit-213850"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/togosicherheit-213850",
+     "ein": {
+      "art": "visum",
+      "bis": 5,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "Mixx Togo",
@@ -623343,7 +624015,11 @@
      "cat": "entry",
      "note": "Visum bei Ankunft und Einreisekarte vorab online, keine App",
      "ess": true,
-     "src": "https://bangladeshmonitor.com.bd/en/bangladesh-introduces-online-system-for-visa-on-arrival-applications"
+     "src": "https://bangladeshmonitor.com.bd/en/bangladesh-introduces-online-system-for-visa-on-arrival-applications",
+     "ein": {
+      "art": "freiwillig",
+      "de": false
+     }
     },
     {
      "name": "Pathao",
@@ -624540,14 +625216,26 @@
      "cat": "entry",
      "note": "Offizielles E-Visum für 30 Tage, Antrag online, keine App",
      "ess": true,
-     "src": "https://laoevisa.gov.la/faq"
+     "src": "https://laoevisa.gov.la/faq",
+     "ein": {
+      "art": "visum",
+      "bis": 5,
+      "ab": 60,
+      "bez": "ankunft"
+     }
     },
     {
      "name": "Lao Digital Immigration Form (LDIF)",
      "cat": "entry",
      "note": "Pflicht-Onlineregistrierung bis 3 Tage vor Ein- und Ausreise",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/laossicherheit-201048"
+     "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/laossicherheit-201048",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "LOCA",
@@ -625153,7 +625841,12 @@
      "ess": true,
      "src": "https://discover.passportindex.org/policy-and-regulations/nepal-prepares-to-fully-launch-its-e-visa-system-on-august-17-2026/",
      "pkg": "com.govnp.doi",
-     "ic": "tmKuNN9ZggHAfSpooRMRISsp3n6YcawANmGqyzac04OkS1-4kf5W-zfULMrC04W-4M4Zr0itkeRDmx5KZiMz"
+     "ic": "tmKuNN9ZggHAfSpooRMRISsp3n6YcawANmGqyzac04OkS1-4kf5W-zfULMrC04W-4M4Zr0itkeRDmx5KZiMz",
+     "ein": {
+      "art": "visum",
+      "ab": 15,
+      "bez": "ankunft"
+     }
     },
     {
      "name": "FNMIS (Foreign Nationals Management Information System)",
@@ -626930,7 +627623,13 @@
      "note": "Offizielles eVisum, vorab beantragen",
      "url": "https://visas.immigration.go.ug",
      "nostore": true,
-     "src": "https://washington.mofa.go.ug/node/18"
+     "src": "https://washington.mofa.go.ug/node/18",
+     "ein": {
+      "art": "visum",
+      "bis": 10,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "inDrive",
@@ -628200,7 +628899,12 @@
      "cat": "entry",
      "note": "Offizielles Visumportal im Web, auch KAZA Univisa",
      "ess": true,
-     "src": "https://www.evisa.gov.zw/faq.html"
+     "src": "https://www.evisa.gov.zw/faq.html",
+     "ein": {
+      "art": "visum",
+      "bis": 21,
+      "bez": "abflug"
+     }
     },
     {
      "name": "inDrive",
@@ -631675,7 +632379,14 @@
      "cat": "entry",
      "note": "Pflicht, online auf imm.gov.bn, frühestens 72 Std. vorher",
      "ess": true,
-     "src": "https://www.trip.com/guide/arrival/brunei-arrival-card.html"
+     "src": "https://www.trip.com/guide/arrival/brunei-arrival-card.html",
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "BruHealth",
@@ -631684,14 +632395,26 @@
      "src": "https://www.auswaertiges-amt.de/de/service/laender/bruneidarussalam-node/bruneidarussalamsicherheit-224526",
      "pkg": "egnc.moh.bruhealth",
      "ic": "s5YR6gvOj7YpGSKDbGWBAR_0pHVNV34V0155dMx4sXO0v207qHTW5wOPbmHkijb8hktkssj2FP-tKNuw0XyP",
-     "ios": 1509620170
+     "ios": 1509620170,
+     "ein": {
+      "art": "karte",
+      "ab": 3,
+      "vf": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "customs.bn",
      "cat": "entry",
      "note": "Mitgebrachten Alkohol beim Zoll anmelden",
      "src": "https://www.auswaertiges-amt.de/de/service/laender/bruneidarussalam-node/bruneidarussalamsicherheit-224526",
-     "ios": 6449696019
+     "ios": 6449696019,
+     "ein": {
+      "art": "karte",
+      "vf": 90,
+      "de": false
+     }
     },
     {
      "name": "Dart",
@@ -632189,7 +632912,13 @@
      "note": "Offizielles Online-Visum, meist über Reiseveranstalter",
      "url": "https://www.immi.gov.bt",
      "nostore": true,
-     "src": "https://www.doi.gov.bt/wp-content/uploads/2025/06/Public-notification_Non-tourist-system.pdf"
+     "src": "https://www.doi.gov.bt/wp-content/uploads/2025/06/Public-notification_Non-tourist-system.pdf",
+     "ein": {
+      "art": "visum",
+      "bis": 5,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Bhutan Weather",
@@ -632809,7 +633538,11 @@
      "note": "Kostenloses Online-Visum für Australien und Gebiete",
      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
      "nostore": true,
-     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+     "ein": {
+      "art": "visum",
+      "de": true
+     }
     },
     {
      "name": "Emergency Plus",
@@ -634363,7 +635096,13 @@
      "note": "E-Visum für bis zu 30 Tage online beantragen",
      "url": "https://electronic-visa.kdmid.ru/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536",
+     "ein": {
+      "art": "visum",
+      "bis": 4,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Maxim",
@@ -649868,7 +650607,11 @@
      "note": "Kostenloses Online-Visum Australiens, gilt auch hier",
      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
      "nostore": true,
-     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+     "src": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+     "ein": {
+      "art": "visum",
+      "de": true
+     }
     },
     {
      "name": "Emergency Plus",
@@ -650073,14 +650816,21 @@
      "cat": "entry",
      "note": "Pflicht für Zentralirak, Aufenthalt bis 30 Tage",
      "ess": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/irak-node/iraksicherheit/202738"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/irak-node/iraksicherheit/202738",
+     "ein": {
+      "art": "visum",
+      "de": true
+     }
     },
     {
      "name": "Kurdistan E-Visum (visit.gov.krd)",
      "cat": "entry",
      "note": "Visum der Region Kurdistan, gilt nicht für Zentralirak",
      "ess": true,
-     "src": "https://www.fragomen.com/insights/iraqi-kurdistan-electronic-visa-portal-launched.html"
+     "src": "https://www.fragomen.com/insights/iraqi-kurdistan-electronic-visa-portal-launched.html",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "Careem",
@@ -651533,7 +652283,10 @@
      "note": "Visumantrag beim iranischen Außenministerium",
      "url": "https://evisa.mfa.ir/",
      "nostore": true,
-     "src": "https://evisa.mfa.ir/"
+     "src": "https://evisa.mfa.ir/",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "Ghasedak24",
@@ -655157,7 +655910,14 @@
      "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/kasachstansicherheit/206342",
      "pkg": "com.qazeta",
      "ic": "EAe7pDxoQyBj_5XgPMt0X4GxTDTNmjir8ZOmMHC1ia43rUknYlZoWck7awJckq-GSDh9v0Q58kbh2OjjZ-1W",
-     "ios": 6748705452
+     "ios": 6748705452,
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 30,
+      "bez": "ankunft",
+      "de": false
+     }
     },
     {
      "name": "Sicher Reisen",
@@ -655649,7 +656409,12 @@
      "note": "Gästeregistrierung für Ausländer, Kazakh Tourism",
      "src": "https://play.google.com/store/apps/details?id=kz.eqonaq.app",
      "ic": "tPW3OH0F42gUYcIAiQJpOzyi_flfRD2vyLLHEBOsU434hps5ixO2asD0dBEmkqejLpZwmIBiGV5UQb77apmw",
-     "ios": 1555481976
+     "ios": 1555481976,
+     "ein": {
+      "art": "info",
+      "vf": 30,
+      "de": false
+     }
     },
     {
      "name": "AirKz",
@@ -661857,7 +662622,13 @@
      "cat": "entry",
      "note": "Offizielles Portal für das Touristen-E-Visum",
      "ess": true,
-     "src": "https://evisa.moip.gov.mm"
+     "src": "https://evisa.moip.gov.mm",
+     "ein": {
+      "art": "visum",
+      "bis": 3,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Grab",
@@ -662918,7 +663689,10 @@
      "cat": "entry",
      "note": "Visum vorab online beantragen, für Deutsche gebührenfrei",
      "ess": true,
-     "src": "https://mofa.gov.pk/frankfurt-visa-prior-to-arrival"
+     "src": "https://mofa.gov.pk/frankfurt-visa-prior-to-arrival",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "inDrive",
@@ -665356,7 +666130,14 @@
      "note": "Elektron. Einreisegenehmigung Israel, Zugang Westjordanland",
      "url": "https://israel-entry.piba.gov.il/",
      "nostore": true,
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/israel-node/israelsicherheit-203814",
+     "ein": {
+      "art": "genehmigung",
+      "bis": 3,
+      "vf": 90,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "Rocab Rider",
@@ -669985,7 +670766,10 @@
      "nostore": true,
      "use": "limited",
      "req": "Reisewarnung des Auswärtigen Amts beachten",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit/204278"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit/204278",
+     "ein": {
+      "art": "visum"
+     }
     },
     {
      "name": "Zakinn",
@@ -671484,7 +672268,12 @@
      "name": "Tajikistan e-Visa",
      "cat": "entry",
      "note": "Offizielles E-Visum für bis zu 60 Tage, nicht verlängerbar",
-     "src": "https://www.auswaertiges-amt.de/de/service/laender/tadschikistan-node/tadschikistansicherheit-206756"
+     "src": "https://www.auswaertiges-amt.de/de/service/laender/tadschikistan-node/tadschikistansicherheit-206756",
+     "ein": {
+      "art": "visum",
+      "vf": 30,
+      "de": false
+     }
     },
     {
      "name": "Rakhsh Taxi",
@@ -672201,7 +672990,14 @@
      "cat": "entry",
      "note": "Pflicht: Zollerklärung bis 5 Tage vor Ankunft, QR-Code",
      "ess": true,
-     "src": "https://timorleste.tl/plan-your-trip/arrival-card"
+     "src": "https://timorleste.tl/plan-your-trip/arrival-card",
+     "ein": {
+      "art": "karte",
+      "ab": 5,
+      "vf": 90,
+      "bez": "ankunft",
+      "de": true
+     }
     },
     {
      "name": "GoTimor",
@@ -672694,7 +673490,13 @@
      "ess": true,
      "use": "limited",
      "req": "System neu, laut Berichten ist ein Einladungsschreiben evtl. weiter nötig",
-     "src": "https://timesca.com/turkmenistan-launches-e-visa-system-but-questions-remain/"
+     "src": "https://timesca.com/turkmenistan-launches-e-visa-system-but-questions-remain/",
+     "ein": {
+      "art": "visum",
+      "bis": 7,
+      "bez": "abflug",
+      "de": true
+     }
     },
     {
      "name": "State Customs Service of Turkmenistan",
@@ -672702,7 +673504,10 @@
      "note": "Zollregeln nachlesen und Reisendenerklärung ausfüllen",
      "src": "https://turkmenistan.gov.tm/en/post/92256/mobile-application-state-customs-service-turkmenistan-has-been-launched",
      "pkg": "tm.gov.customs",
-     "ic": "xrVT6NgarJJdrzna6ZOPjtocBUneBoe-aXgegRcuvDPldUda4lJYdUaTfHnq149ar_U_KAuW0A8hxMXsXm3J"
+     "ic": "xrVT6NgarJJdrzna6ZOPjtocBUneBoe-aXgegRcuvDPldUda4lJYdUaTfHnq149ar_U_KAuW0A8hxMXsXm3J",
+     "ein": {
+      "art": "karte"
+     }
     },
     {
      "name": "Ynamly taksi",
