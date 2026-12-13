@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-12",
+"checked": "2026-12-13",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -8012,6 +8012,15 @@
 ]
 },
 {
+"id": "rydeasker",
+"cc": "NO",
+"loc": "Asker",
+"name": "Ryde Asker",
+"url": "https://www.ryde-technology.com/",
+"pkg": "com.ryde_android",
+"ff": []
+},
+{
 "id": "getaround_baerum",
 "cc": "NO",
 "loc": "Baerum",
@@ -10791,6 +10800,10 @@
 "com.ridedott.rider": {
 "t": "Dott (previously TIER)",
 "checked": "2026-11-26"
+},
+"com.ryde_android": {
+"t": "Ryde - Always nearby",
+"checked": "2026-12-13"
 },
 "com.tam_way.mobiletickets": {
 "t": "M'Ticket - TaM mobile ticket",
