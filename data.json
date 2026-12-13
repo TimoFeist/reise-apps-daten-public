@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 17:21",
+ "version": "2026-12-13 17:48",
  "categories": [
   {
    "id": "entry",
@@ -751968,6 +751968,28 @@
     }
    ]
   },
+  "BSZ": {
+   "cc": "KG",
+   "name": "Bischkek",
+   "quelle": "https://airport.kg/en/businesslounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge Manas",
+     "ort": "Flughafen Manas, 3. Stock, Sicherheitsbereich nach der Kontrolle, internationaler Bereich",
+     "zeiten": "24 Stunden",
+     "eintritt": "Eintritt kaufbar für Fluggäste jeder Airline und Klasse: 3000 Som für bis zu 3 Stunden vor dem planmäßigen Abflug, online oder direkt am Empfang der Lounge",
+     "hinweis": "Wegen Renovierung vorübergehend geschlossen. Zugang auch für Fluggäste der Premiumklassen von Airlines mit Servicevertrag. Mit Dusche, Sandwichbar, Gebetsraum und Bar mit Alkohol gegen Aufpreis; barrierefrei.",
+     "zugang": [],
+     "url": "https://vip-lounge.kg/services/business-lounges/manas-airport",
+     "quelle": [
+      "https://airport.kg/en/businesslounge",
+      "https://vip-lounge.kg/services/business-lounges/manas-airport",
+      "https://vip-lounge.kg/services/business-lounges"
+     ]
+    }
+   ]
+  },
   "BTH": {
    "cc": "ID",
    "name": "Batam",
@@ -752907,6 +752929,36 @@
    "programme": {
     "pp": "https://www.prioritypass.com/en/lounges/new-zealand/christchurch-international/chc-manaia-lounge"
    }
+  },
+  "CIT": {
+   "cc": "KZ",
+   "name": "Schymkent",
+   "quelle": "https://cit.aero/in-airport/lounges/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sky Hall (Inlandsflüge)",
+     "ort": "Terminal A, 3. Stock, für Inlandsabflüge",
+     "hinweis": "Getrennte Lounges für Inlands- und Auslandsabflüge; Zugang je nach Flug und Programm.",
+     "zugang": [],
+     "url": "https://cit.aero/in-airport/infrastructure/?place=sky-hall",
+     "quelle": [
+      "https://cit.aero/in-airport/lounges/",
+      "https://cit.aero/in-airport/infrastructure/?place=sky-hall"
+     ]
+    },
+    {
+     "name": "Sky Hall (internationale Flüge)",
+     "ort": "Terminal A, 5. Stock, für internationale Abflüge",
+     "hinweis": "Getrennte Lounges für Inlands- und Auslandsabflüge; Zugang je nach Flug und Programm.",
+     "zugang": [],
+     "url": "https://cit.aero/in-airport/infrastructure/?place=sky-hall",
+     "quelle": [
+      "https://cit.aero/in-airport/lounges/",
+      "https://cit.aero/in-airport/infrastructure/?place=sky-hall"
+     ]
+    }
+   ]
   },
   "CLJ": {
    "cc": "RO",
@@ -759322,6 +759374,53 @@
     }
    ]
   },
+  "HIJ": {
+   "cc": "JP",
+   "name": "Hiroshima",
+   "quelle": "https://www.hij.airport.jp/service/lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Hiroshima Airport Lounge „YAMANAMI VILLA“",
+     "ort": "Inlandsterminal, 3. Stock, Warteraum der Inlandsflüge nach der Sicherheitskontrolle",
+     "zeiten": "täglich 6:45 bis 20:40, je nach Flugbetrieb",
+     "eintritt": "Eintritt kaufbar, 1.760 Yen pro Person",
+     "hinweis": "Kostenlos mit vielen japanischen Gold- und Platinkreditkarten (unter anderem Diners Club, JCB, Visa-Karten der VJA-Gruppe, in Japan ausgegebene American-Express-Karten) bei Vorlage der Karte und der Bordkarte vom selben Tag. Ein Getränk oder Snack zur Begrüßung inklusive. Offene Terrasse. Keine Aufrufe zum Einsteigen in der Lounge.",
+     "zugang": [],
+     "url": "https://www.hij.airport.jp/service/lounge.html",
+     "quelle": [
+      "https://www.hij.airport.jp/service/lounge.html"
+     ]
+    },
+    {
+     "name": "ANA LOUNGE",
+     "ort": "Inlandsterminal, 2. Stock, Abflughalle, zwischen Sicherheitskontrolle und Flugsteig C",
+     "zeiten": "täglich 6:35 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Inlandsflügen mit ANA-Flugnummer. Auch für ANA-Premiummitglieder, ANA Super Flyers und Inhaber der ANA Card Premium.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem von ANA durchgeführten Inlandsflug"
+      }
+     ],
+     "url": "https://www.ana.co.jp/ja/jp/serviceinfo/domestic/inflight/guide/lounge/detail/hij.html",
+     "quelle": [
+      "https://www.ana.co.jp/ja/jp/serviceinfo/domestic/inflight/guide/lounge/detail/hij.html",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/",
+      "https://www.hij.airport.jp/service/lounge.html"
+     ]
+    },
+    {
+     "name": "JAL Lounge",
+     "ort": "Inlandsterminal, 2. Stock, Abflughalle",
+     "hinweis": "Lounge der Japan Airlines für Inlandsflüge.",
+     "zugang": [],
+     "quelle": [
+      "https://www.hij.airport.jp/service/lounge.html"
+     ]
+    }
+   ]
+  },
   "HKG": {
    "cc": "HK",
    "name": "Hongkong",
@@ -761155,6 +761254,25 @@
     }
    ]
   },
+  "IKA": {
+   "cc": "IR",
+   "name": "Teheran (Imam Khomeini)",
+   "quelle": "https://www.ikac.ir/fa-IR/airport.ikac/5072/page/%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%84%D8%A7%D9%86%D8%AC",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Abflugbereich (Transitbereich) nach der Pass- und Sicherheitskontrolle, Internationale Abflüge; Treffpunkt am Business-Lounge-Schalter in der Abflughalle neben den Rolltreppen zur Ankunftsebene",
+     "eintritt": "Eintritt kaufbar als „Business Lounge Full Service“, Reservierung online über das Buchungssystem des Flughafens oder telefonisch rund um die Uhr",
+     "hinweis": "Im Full Service sind eigene Sicherheits- und Passkontrolle (Fast Track) sowie Speisen und Getränke in der Lounge bis zum Boarding enthalten. Gepäckaufgabe und Bordkarte erledigt der Fluggast selbst am Schalter der Airline. Reservierungstelefon: +98 21 5100 7227.",
+     "zugang": [],
+     "url": "https://www.ikac.ir/fa-IR/airport.ikac/5072/page/%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%84%D8%A7%D9%86%D8%AC",
+     "quelle": [
+      "https://www.ikac.ir/fa-IR/airport.ikac/5072/page/%D8%A8%DB%8C%D8%B2%DB%8C%D9%86%D8%B3-%D9%84%D8%A7%D9%86%D8%AC"
+     ]
+    }
+   ]
+  },
   "INC": {
    "cc": "CN",
    "name": "Yinchuan",
@@ -761330,6 +761448,44 @@
      ],
      "quelle": [
       "https://www.istairport.com/hizmetler/kesfet/iga-pass-deneyimleri/iga-pass-premium-servisler/iga-lounge"
+     ]
+    }
+   ]
+  },
+  "ITM": {
+   "cc": "JP",
+   "name": "Osaka-Itami",
+   "quelle": "https://www.ana.co.jp/ja/jp/serviceinfo/domestic/inflight/guide/lounge/detail/itm.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA SUITE LOUNGE",
+     "ort": "Südterminal, 4. Stock",
+     "zeiten": "täglich 6:00 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Inlandsflügen mit ANA-Flugnummer. Für ANA Diamond, Inhaber der Lounge Access Card des ANA Million Miler Program und mit Gutschein für die ANA SUITE LOUNGE. Direkt verbunden mit dem Schalter ANA PREMIUM CHECK-IN.",
+     "zugang": [],
+     "url": "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/itm-suite/",
+     "quelle": [
+      "https://www.ana.co.jp/ja/jp/guide/lounge/domestic/itm-suite/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/"
+     ]
+    },
+    {
+     "name": "ANA LOUNGE",
+     "ort": "Südterminal, 4. Stock",
+     "zeiten": "täglich 6:00 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Inlandsflügen mit ANA-Flugnummer. Auch für ANA-Premiummitglieder, ANA Super Flyers und Inhaber der ANA Card Premium. Direkt verbunden mit dem Schalter ANA PREMIUM CHECK-IN.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem von ANA durchgeführten Inlandsflug"
+      }
+     ],
+     "url": "https://www.ana.co.jp/ja/jp/serviceinfo/domestic/inflight/guide/lounge/detail/itm.html",
+     "quelle": [
+      "https://www.ana.co.jp/ja/jp/serviceinfo/domestic/inflight/guide/lounge/detail/itm.html",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/ja/jp/guide/lounge/search/card/"
      ]
     }
    ]
@@ -761877,6 +762033,41 @@
     }
    ]
   },
+  "KIN": {
+   "cc": "JM",
+   "name": "Kingston",
+   "quelle": "https://www.aeropuertosgap.com.mx/en/kingston-3/services-en/vip-room-en-3.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Club Kingston VIP Departure Lounge",
+     "ort": "Hauptterminal, nach der Sicherheitskontrolle die Rolltreppe hinauf, rechts",
+     "zeiten": "täglich 5:00 bis 20:00, je nach Flugplan der Saison",
+     "eintritt": "Eintritt kaufbar, Vorbuchung oder spontan nach Verfügbarkeit: Erwachsene 35 US-$, Kinder 2 bis 12 Jahre 23 US-$, unter 2 Jahren frei",
+     "hinweis": "Mit eigener schneller Spur durch die Sicherheitskontrolle. Höchstens 3 Stunden Aufenthalt. Duschen vorhanden.",
+     "zugang": [
+      {
+       "z": "dp",
+       "b": "nach Verfügbarkeit"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://www.vipattractions.com/club-kingston-vip-departure-lounge-service/",
+     "quelle": [
+      "https://www.vipattractions.com/club-kingston-vip-departure-lounge-service/",
+      "https://www.vipattractions.com/guest-instructions/",
+      "https://www.vipattractions.com/faqs/",
+      "https://www.vipattractions.com/how-to-access/",
+      "https://www.vipattractions.com/our-partners/",
+      "https://www.aeropuertosgap.com.mx/en/kingston-3/services-en/vip-room-en-3.html",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/KIN"
+     ]
+    }
+   ]
+  },
   "KIX": {
    "cc": "JP",
    "name": "Osaka (Kansai)",
@@ -761943,6 +762134,173 @@
     }
    ]
   },
+  "KKJ": {
+   "cc": "JP",
+   "name": "Kitakyushu",
+   "quelle": "https://www.kitakyu-air.jp/rev-airport-guide/rev-lounge.php",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Lounge Himawari",
+     "ort": "Terminal, 2. Etage, Inlandsbereich, im Abflugwartebereich nach der Sicherheitskontrolle",
+     "zeiten": "täglich 7:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 880 Yen, Kinder von 3 bis 11 Jahren 440 Yen",
+     "hinweis": "Nur vor dem Abflug, nicht nach der Ankunft. Freier Eintritt mit bestimmten in Japan ausgegebenen Kreditkarten (meist Gold- oder Platinkarten). Zahlung nur mit Kreditkarte. Softdrinks inklusive, Alkohol gegen Gebühr. Wenn keine Abflüge anstehen, kann die Lounge zeitweise geschlossen sein.",
+     "zugang": [],
+     "url": "https://www.kitakyu-air.jp/rev-airport-guide/rev-lounge.php",
+     "quelle": [
+      "https://www.kitakyu-air.jp/rev-airport-guide/rev-lounge.php"
+     ]
+    }
+   ]
+  },
+  "KMI": {
+   "cc": "JP",
+   "name": "Miyazaki",
+   "quelle": "https://www.miyazaki-airport.co.jp/shisetsu",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Lounge Oyodo",
+     "ort": "Terminal, 2. Etage, im Abflugwartebereich bei Gate 7 und 8",
+     "zeiten": "täglich 6:50 bis zum letzten Abflug",
+     "hinweis": "Gemeinsame Lounge. Bei ANA auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program. Keine Durchsagen zu ANA-Flügen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.miyazaki-airport.co.jp/shisetsu/%e3%83%a9%e3%82%a6%e3%83%b3%e3%82%b8%e5%a4%a7%e6%b7%80",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/kmi/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.ana.co.jp/en/us/guide/flight_service_info/dom-service/premiumclass/lounge/",
+      "https://www.miyazaki-airport.co.jp/shisetsu/%e3%83%a9%e3%82%a6%e3%83%b3%e3%82%b8%e5%a4%a7%e6%b7%80"
+     ]
+    }
+   ]
+  },
+  "KMJ": {
+   "cc": "JP",
+   "name": "Kumamoto",
+   "quelle": "https://www.kumamoto-airport.co.jp/facilities/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Lounge ASO",
+     "ort": "Terminal, 3. Etage, Inlandsbereich, im Abflugwartebereich bei Gate 5",
+     "zeiten": "täglich 6:30 bis zum letzten Abflug",
+     "hinweis": "Gemeinsame Lounge für Fluggäste mit Lounge-Berechtigung ihrer Airline und Inhaber bestimmter in Japan ausgegebener Kreditkarten (meist Gold- oder Platinkarten). Nur vor dem Abflug. Bei ANA auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program. Getränke, Zeitungen und Zeitschriften.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.kumamoto-airport.co.jp/facilities/lounge/",
+     "quelle": [
+      "https://www.kumamoto-airport.co.jp/facilities/lounge/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/kmj/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/"
+     ]
+    }
+   ]
+  },
+  "KMQ": {
+   "cc": "JP",
+   "name": "Komatsu",
+   "quelle": "https://www.komatsuairport.jp/facility/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Terminal, 2. Etage, im Abflugwartebereich bei Gate 2",
+     "zeiten": "täglich 6:35 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Flügen der ANA-Gruppe oder unter ANA-Flugnummer. Auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.ana.co.jp/en/jp/guide/lounge/domestic/kmq/",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/kmq/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.komatsuairport.jp/facility/"
+     ]
+    },
+    {
+     "name": "JAL Lounge",
+     "ort": "Terminal, im Abflugwartebereich nach der Sicherheitskontrolle",
+     "hinweis": "Nur für Fluggäste von Japan Airlines, Zugangsregeln legt JAL fest.",
+     "zugang": [],
+     "quelle": [
+      "https://www.komatsuairport.jp/facility/",
+      "https://www.komatsuairport.jp/facility/service02.html"
+     ]
+    }
+   ]
+  },
+  "KOJ": {
+   "cc": "JP",
+   "name": "Kagoshima",
+   "quelle": "https://www.koj-ab.co.jp/floor-map.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Inlandsterminal, 2. Etage, im Abflugwartebereich zwischen Gate 5 und 6",
+     "zeiten": "täglich 6:15 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Flügen der ANA-Gruppe oder unter ANA-Flugnummer, nur vor dem Abflug. Auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.ana.co.jp/en/jp/guide/lounge/domestic/koj/",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/koj/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.koj-ab.co.jp/service/ana-lounge.html"
+     ]
+    },
+    {
+     "name": "JAL Sakura Lounge",
+     "ort": "Inlandsterminal, 2. Etage",
+     "zeiten": "täglich 6:30 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste von Japan Airlines, Zugangsregeln legt JAL fest.",
+     "zugang": [],
+     "url": "https://www.jal.co.jp/jp/ja/dom/service/lounge/koj/",
+     "quelle": [
+      "https://www.koj-ab.co.jp/service/jal-sakura-lounge.html.html",
+      "https://www.koj-ab.co.jp/floor-map.html"
+     ]
+    }
+   ]
+  },
   "KRK": {
    "cc": "PL",
    "name": "Krakau",
@@ -762001,6 +762359,47 @@
      "quelle": [
       "https://krakowairport.pl/en/passenger/travel/vip-business-services-en/business-lounge-en",
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/KRK/Krakow-Airport-Business-Lounge-Schengen-International-Terminal-iChURQ17Ht/"
+     ]
+    }
+   ]
+  },
+  "KTI": {
+   "cc": "KH",
+   "name": "Phnom Penh (Techo)",
+   "quelle": "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Plaza Premium First",
+     "ort": "Internationaler Abflug, Ebene 3, Zwischengeschoss im Sicherheitsbereich, J1",
+     "zeiten": "täglich 6:00 bis 0:00",
+     "eintritt": "Eintritt über Plaza Premium buchbar",
+     "hinweis": "Mit Duschraum und Raucherbereich. Massagen gegen Gebühr nach Verfügbarkeit. Alkohol erst ab 19 Jahren.",
+     "zugang": [],
+     "url": "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip/loung-and-vip-premium-first",
+     "quelle": [
+      "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip/loung-and-vip-premium-first",
+      "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip",
+      "https://www.cathaypacific.com/cx/en_KH/destinations/lounges/krong-ta-khmau-kti.html",
+      "https://www.cathaypacific.com/cx/en_KH/destinations/lounges/all-lounges-admittance.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge",
+     "ort": "Internationaler Abflug, Ebene 3, Zwischengeschoss im Sicherheitsbereich, H1",
+     "eintritt": "Eintritt über Plaza Premium buchbar",
+     "hinweis": "Mit Duschraum und Raucherbereich.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip/lounge-and-vip-phnom-penh",
+     "quelle": [
+      "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip/lounge-and-vip-phnom-penh",
+      "https://www.techoairport.com.kh/facilities-and-services/lounges-and-vip",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/KTI"
      ]
     }
    ]
@@ -766532,6 +766931,47 @@
     }
    ]
   },
+  "MYJ": {
+   "cc": "JP",
+   "name": "Matsuyama",
+   "quelle": "https://www.matsuyama-airport.co.jp/service/airport-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Inlandsterminal, 2. Etage, im Abflugwartebereich bei Gate D",
+     "zeiten": "täglich 6:20 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Flügen der ANA-Gruppe oder unter ANA-Flugnummer. Auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.ana.co.jp/en/jp/guide/lounge/domestic/matsuyama/",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/matsuyama/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.matsuyama-airport.co.jp/service/airport-lounge.html"
+     ]
+    },
+    {
+     "name": "JAL Sakura Lounge",
+     "ort": "Inlandsterminal, 2. Etage, im Abflugwartebereich",
+     "hinweis": "Nur für Fluggäste von Japan Airlines, Zugangsregeln legt JAL fest.",
+     "zugang": [],
+     "url": "https://www.jal.co.jp/jp/ja/dom/service/lounge/myj/",
+     "quelle": [
+      "https://www.matsuyama-airport.co.jp/service/airport-lounge.html"
+     ]
+    }
+   ]
+  },
   "NAN": {
    "cc": "FJ",
    "name": "Nadi",
@@ -767132,6 +767572,47 @@
     }
    ]
   },
+  "NQZ": {
+   "cc": "KZ",
+   "name": "Astana",
+   "quelle": "https://nn-airport.kz/pages/sapar_lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sapar Lounge",
+     "ort": "Terminal 1, internationale Abflüge, Sicherheitsbereich, bei den Gates A5 bis A6, neben dem Duty Free",
+     "hinweis": "Auch für Lounge Pass, Lounge Club und Diners Club. Ob die eigene Bankkarte den Zugang enthält, erfährt man bei der ausgebenden Bank. Kinderbereich und Schließfächer für Handgepäck vorhanden.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      }
+     ],
+     "url": "https://nn-airport.kz/pages/sapar_lounge",
+     "quelle": [
+      "https://nn-airport.kz/pages/sapar_lounge"
+     ]
+    },
+    {
+     "name": "Business-Lounge Terminal 1",
+     "ort": "Terminal 1, 2. Stock, internationale Abflüge, nach Pass- und Sicherheitskontrolle, gegenüber den Gates A1 bis A2",
+     "zeiten": "rund um die Uhr",
+     "hinweis": "Für Fluggäste in den gehobenen Klassen der Fluggesellschaften und Inhaber von Airline-Karten auf internationalen Flügen, mit Einladung, die am Business-Class-Schalter beim Check-in ausgegeben wird. Auch für Inhaber von Visa Platinum Business, Visa Signature und Visa Infinite. Duschen und Besprechungsräume vorhanden.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei internationalen Abflügen, mit Einladung der Fluggesellschaft vom Business-Class-Schalter"
+      }
+     ],
+     "url": "https://nn-airport.kz/pages/business-class_passengers",
+     "quelle": [
+      "https://nn-airport.kz/pages/business-class_passengers"
+     ]
+    }
+   ]
+  },
   "NRT": {
    "cc": "JP",
    "name": "Tokio Narita",
@@ -767585,6 +768066,46 @@
      "quelle": [
       "https://www.naha-airport.co.jp/service/pay_area/lounge_ryuwa/",
       "https://www.naha-airport.co.jp/en/service/pay_area/lounge_ryuwa/"
+     ]
+    }
+   ]
+  },
+  "OKJ": {
+   "cc": "JP",
+   "name": "Okayama",
+   "quelle": "https://www.okayama-airport.org/facility/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Terminal, 2. Etage, im Abflugwartebereich bei Gate 1",
+     "zeiten": "täglich 6:15 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Flügen der ANA-Gruppe oder unter ANA-Flugnummer. Auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program. Die Sicherheitskontrolle ist zu bestimmten Zeiten geschlossen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.ana.co.jp/en/jp/guide/lounge/domestic/okj/",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/okj/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.okayama-airport.org/facility/"
+     ]
+    },
+    {
+     "name": "JAL Sakura Lounge",
+     "ort": "Terminal, 2. Etage",
+     "hinweis": "Nur für Fluggäste von Japan Airlines, Zugangsregeln legt JAL fest.",
+     "zugang": [],
+     "quelle": [
+      "https://www.okayama-airport.org/facility/"
      ]
     }
    ]
@@ -770089,6 +770610,46 @@
    "programme": {
     "pp": "https://www.prioritypass.com/en-GB/lounges/spain/santiago-de-compostela"
    }
+  },
+  "SDJ": {
+   "cc": "JP",
+   "name": "Sendai",
+   "quelle": "https://www.sendai-airport.co.jp/service/airline-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Terminal, 2. Etage, Inlandsbereich, im Abflugwartebereich bei Gate 5",
+     "zeiten": "täglich 6:35 bis zum letzten Abflug",
+     "hinweis": "Nur für Fluggäste auf Flügen der ANA-Gruppe oder unter ANA-Flugnummer. Auch für ANA Diamond, Platinum und Bronze Service, ANA Super Flyers und Inhaber der Lounge Access Card des ANA Million Miler Program.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einem Inlandsflug, den die ANA-Gruppe selbst durchführt"
+      },
+      {
+       "z": "first",
+       "b": "ANA-Inlandsflug in der First Class (Premium Class)"
+      }
+     ],
+     "url": "https://www.ana.co.jp/en/jp/guide/lounge/domestic/sdj/",
+     "quelle": [
+      "https://www.ana.co.jp/en/jp/guide/lounge/domestic/sdj/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/",
+      "https://www.ana.co.jp/en/jp/guide/lounge/search/class/",
+      "https://www.sendai-airport.co.jp/service/airline-lounge.html"
+     ]
+    },
+    {
+     "name": "JAL Sakura Lounge",
+     "ort": "Terminal, 2. Etage, Inlandsbereich, im Abflugwartebereich",
+     "hinweis": "Nur für Fluggäste von Japan Airlines, Zugangsregeln legt JAL fest.",
+     "zugang": [],
+     "quelle": [
+      "https://www.sendai-airport.co.jp/service/airline-lounge.html"
+     ]
+    }
+   ]
   },
   "SDQ": {
    "cc": "DO",
@@ -773314,6 +773875,59 @@
     }
    ]
   },
+  "TRV": {
+   "cc": "IN",
+   "name": "Thiruvananthapuram",
+   "quelle": "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge (Terminal 1)",
+     "ort": "Terminal 1, Inlandsabflug, Sicherheitsbereich, gegenüber dem Passagieraufzug",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Auch für Inhaber berechtigter Karten. Zutritt ab 3 Stunden vor dem planmäßigen Abflug. Selbstbedienungsbuffet, warme und kalte Getränke, alkoholische Getränke gegen Aufpreis, WLAN.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "je nach Airline"
+      }
+     ],
+     "url": "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge by TFS (Terminal 2)",
+     "ort": "Terminal 2, internationaler Abflug, Sicherheitsbereich, bei Gate 1 und 2",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Nur für Fluggäste der Business Class. Zutritt ab 3 Stunden vor dem planmäßigen Abflug. Selbstbedienungsbuffet, Frühstück und Snacks aus Südindien, alkoholische Getränke inklusive, WLAN.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "je nach Airline"
+      }
+     ],
+     "url": "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "The Lounge (Terminal 2)",
+     "ort": "Terminal 2, internationaler Abflug, Sicherheitsbereich, bei Gate 4",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Auch für Inhaber berechtigter Karten. Zutritt ab 3 Stunden vor dem planmäßigen Abflug. Selbstbedienungsbuffet, Frühstück und Snacks aus Südindien, WLAN.",
+     "zugang": [],
+     "url": "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://thiruvananthapuram.adaniairports.com/en/airport-services/lounges"
+     ]
+    }
+   ]
+  },
   "TSA": {
    "cc": "TW",
    "name": "Taipeh Songshan",
@@ -773877,6 +774491,63 @@
      "quelle": [
       "https://www.airbaltic.com/en/extra-services/business-lounge",
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/VNO/Aspire-Lounge-Main-Terminal-JewxzzTwlV/"
+     ]
+    }
+   ]
+  },
+  "VTE": {
+   "cc": "LA",
+   "name": "Vientiane",
+   "quelle": "https://www.laoairlines.com/airport-lounges/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Lao Airlines Champa Lounge",
+     "ort": "Internationales Terminal, internationale Abflughalle, 2. Stock, bei den Abfluggates",
+     "zeiten": "8:00 bis 22:30",
+     "hinweis": "Lounge von Lao Airlines. Auch bei einem Upgrade in die Business Class am Abflugtag nutzbar.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Lao Airlines"
+      }
+     ],
+     "url": "https://www.laoairlines.com/airport-lounges/",
+     "quelle": [
+      "https://www.laoairlines.com/airport-lounges/",
+      "https://www.laoairlines.com/seat-upgrade-on-departure-date/"
+     ]
+    }
+   ]
+  },
+  "VTZ": {
+   "cc": "IN",
+   "name": "Visakhapatnam",
+   "quelle": "https://encalm.com/location/vizag",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Encalm Lounge (Inland)",
+     "ort": "Alluri Sitarama Raju International Airport, Bhogapuram, Inlandsabflug, Sicherheitsbereich, Ebene 2",
+     "eintritt": "Eintritt kaufbar, Zahlung am Eingang: 2.550 INR für bis zu 2 Stunden, jede weitere Stunde 770 INR, Kinder 6 bis 11 Jahre 1.800 INR",
+     "hinweis": "Speisen, Getränke und Bar, WLAN, Fluginformationen, Zeitungen und Zeitschriften. Keine Haustiere.",
+     "zugang": [],
+     "url": "https://encalm.com/location/vizag",
+     "quelle": [
+      "https://encalm.com/location/vizag",
+      "https://encalm.com/services/encalmlounge"
+     ]
+    },
+    {
+     "name": "Encalm Lounge (International)",
+     "ort": "Alluri Sitarama Raju International Airport, Bhogapuram, internationaler Abflug, Sicherheitsbereich, Ebene 1",
+     "eintritt": "Eintritt kaufbar, Zahlung am Eingang: 4.150 INR für bis zu 2 Stunden, jede weitere Stunde 1.680 INR, Kinder 6 bis 11 Jahre 2.900 INR",
+     "hinweis": "Speisen, Getränke und Bar, WLAN, Fluginformationen, Zeitungen und Zeitschriften. Keine Haustiere.",
+     "zugang": [],
+     "url": "https://encalm.com/location/vizag",
+     "quelle": [
+      "https://encalm.com/location/vizag",
+      "https://encalm.com/services/encalmlounge"
      ]
     }
    ]
