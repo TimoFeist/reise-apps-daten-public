@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 19:01",
+ "version": "2026-12-13 20:13",
  "categories": [
   {
    "id": "entry",
@@ -759361,7 +759361,16 @@
     {
      "name": "SWISS Lounge",
      "hinweis": "Laut Genève Aéroport eine Airline-Lounge, nicht über das VIP Pack; Zugang nach den Bedingungen von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.swiss.com/ch/en/fly/airport/lounges/lounges-geneva",
      "quelle": [
       "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
@@ -778659,7 +778668,20 @@
      "ort": "Airside Center, Passagierbereich",
      "zeiten": "täglich 5:30 bis 22:00",
      "hinweis": "Business und Senator Lounge mit getrennten Eingängen und teilweise gemeinsamen Zonen. Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationale First Class einer Star-Alliance-Airline"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-and-senator-lounge-airside-center",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-and-senator-lounge-airside-center"
@@ -778670,7 +778692,16 @@
      "ort": "Airside Center, Passagierbereich",
      "zeiten": "täglich 5:30 bis 18:00",
      "hinweis": "Vom Flughafen als Business- und Senator-Lounge von SWISS geführt. Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-alpine-lounge-airside-center",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-alpine-lounge-airside-center",
@@ -778682,7 +778713,16 @@
      "ort": "Gates D, Passagierbereich, für Transferpassagiere ohne Einreise in den Schengen-Raum",
      "zeiten": "täglich 5:30 bis 22:00",
      "hinweis": "Laut Flughafen für berechtigte Transferpassagiere, die nicht in den Schengen-Raum einreisen. Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-d",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-d"
@@ -778693,7 +778733,12 @@
      "ort": "Gates D, Passagierbereich, für Transferpassagiere ohne Einreise in den Schengen-Raum",
      "zeiten": "täglich 5:30 bis 22:00",
      "hinweis": "Laut Flughafen für Transferpassagiere, die nicht in den Schengen-Raum einreisen. Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-d",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-d"
@@ -778703,7 +778748,16 @@
      "name": "SWISS Business Lounge E",
      "ort": "Gates E, Passagierbereich",
      "hinweis": "Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "internationale Business Class einer Star-Alliance-Airline"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-e",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-business-lounge-e"
@@ -778714,7 +778768,12 @@
      "ort": "Gates E, Passagierbereich",
      "zeiten": "täglich 6:00 bis 22:00",
      "hinweis": "Zugang nach den Regeln von SWISS.",
-     "zugang": [],
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit einer Star-Alliance-Airline am selben Tag"
+      }
+     ],
      "url": "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-e",
      "quelle": [
       "https://www.flughafen-zuerich.ch/de/passagiere/praktisches/services/services-fuer-reisende/lounges/swiss-senator-lounge-e"
