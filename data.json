@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 13:49",
+ "version": "2026-12-13 15:18",
  "categories": [
   {
    "id": "entry",
@@ -747862,6 +747862,70 @@
  ],
  "events_src": "Webseiten der Veranstalter",
  "lounges": {
+  "AGP": {
+   "cc": "ES",
+   "name": "Málaga",
+   "quelle": "https://www.aena.es/en/malaga-costa-del-sol/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Costa del Sol",
+     "ort": "Terminal, Ebene 2, Abflugbereich",
+     "zeiten": "täglich 4:00 bis 23:59",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 48 €, Kinder 6 bis 10 Jahre 22,20 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig. Eigener Empfangsschalter für Fluggäste mit Business-Bordkarte. Von Priority Pass als „Highly Commended Lounge“ ausgezeichnet.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/malaga/salas-vip/malaga",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/malaga/salas-vip/malaga",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/malaga/salas-vip/malaga",
+      "https://www.aena.es/en/malaga-costa-del-sol/vip-services/vip-lounges/vip-lounge-malaga-airport.html",
+      "https://www.aena.es/en/malaga-costa-del-sol/vip-services/vip-lounges.html"
+     ]
+    },
+    {
+     "name": "Sala VIP Relax & Go",
+     "ort": "Terminal, Ebene 1, Abflugbereich, Nicht-Schengen, bei Gate C30 bis C31",
+     "zeiten": "11:00 bis 19:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 48 €, Kinder 6 bis 10 Jahre 22,20 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Derzeit vorübergehend geschlossen. Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug.",
+     "zugang": [],
+     "url": "https://www.aena.es/en/malaga-costa-del-sol/vip-services/vip-lounges/vip-lounge-relax--go.html",
+     "quelle": [
+      "https://www.aena.es/en/malaga-costa-del-sol/vip-services/vip-lounges/vip-lounge-relax--go.html",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/malaga/salas-vip/relaxgo"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/malaga"
+   }
+  },
+  "ALC": {
+   "cc": "ES",
+   "name": "Alicante",
+   "quelle": "https://www.aena.es/en/alicante-elche-miguel-hernandez/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Costa Blanca",
+     "ort": "Terminal, Ebene 1, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 4:00 bis 23:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/alicante-elche/salas-vip/costa-blanca",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/alicante-elche/salas-vip/costa-blanca",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/alicante-elche/salas-vip/costa-blanca",
+      "https://www.aena.es/en/alicante-elche-miguel-hernandez/vip-services/vip-lounges/costa-blanca-vip-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/alicante-elche"
+   }
+  },
   "AMS": {
    "cc": "NL",
    "name": "Amsterdam",
@@ -747998,15 +748062,6 @@
       "https://www.swedavia.com/arlanda/service/pearl-lounge32/",
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ARN"
      ]
-    },
-    {
-     "name": "Pearl Lounge Terminal 2",
-     "ort": "Terminal 2, nach der Sicherheitskontrolle links am Tax Free Shop vorbei, oben an der ersten (grünen) Treppe",
-     "hinweis": "Laut American Express nur für Abflüge ab Terminal 2 und für Schengen-Ankünfte in Terminal 2, Aufenthalt höchstens 3 Stunden, gepflegte Kleidung, keine kurzen Hosen.",
-     "zugang": [],
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ARN/Pearl-Lounge-Terminal-2-MUMVDvnziW/"
-     ]
     }
    ]
   },
@@ -748060,8 +748115,8 @@
     },
     {
      "name": "Goldair CIP Lounge A (Nicht-Schengen)",
-     "ort": "Hauptterminal, Bereich A (Nicht-Schengen), nach Pass- und Sicherheitskontrolle, Ebene 2 der Abflughalle",
-     "hinweis": "Laut American Express nur für Nicht-Schengen-Abflüge von den Gates A1 bis A30, nicht für Halle B und das Satellitenterminal. Aufenthalt höchstens 3 Stunden, Kinder unter 6 Jahren frei, Gebetsraum, Kleiderordnung.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -748070,12 +748125,13 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ATH/Goldair-CIP-Lounge-Terminal-A-Non-Schengen-C89sXBTWCo/"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "Goldair CIP Lounge B (Schengen)",
-     "ort": "Hauptterminal, Bereich B (Schengen), nach der Sicherheitskontrolle, Ebene 1 der Abflughalle gegenüber Gate B13",
-     "hinweis": "Laut American Express nur für Schengen-Abflüge aus dem Hauptterminal, nicht für Halle A und das Satellitenterminal. Aufenthalt höchstens 3 Stunden, Kinder unter 6 Jahren frei, nur mit Bordkarte.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -748084,12 +748140,13 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ATH/Goldair-CIP-Lounge-Terminal-B-Schengen-RnRsDeQIu1/"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "Goldair Handling x AIA Lounge",
-     "ort": "Satellitenterminal, nach der Sicherheitskontrolle und vor der Passkontrolle, 2. Stock; etwa 10 bis 15 Minuten zu Fuß vom Hauptterminal",
-     "hinweis": "Laut American Express Aufenthalt höchstens 3 Stunden, Kinder unter 6 Jahren frei.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -748098,12 +748155,13 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ATH/Goldair-Handling-x-AIA-Lounge-Satellite-Terminal-uKgbTvUKmc/"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "Skyserv Aristotle Onassis Lounge",
-     "ort": "Hauptterminal, Bereich A (Nicht-Schengen), nach Pass- und Sicherheitskontrolle, 2. Stock hinter dem Duty Free bei Gate A7",
-     "hinweis": "Laut American Express nur für Nicht-Schengen-Abflüge von den Gates A1 bis A30. Aufenthalt höchstens 4 Stunden, Kinder unter 3 Jahren frei, Kleiderordnung.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -748112,12 +748170,13 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ATH/Skyserv-Aristotle-Onassis-Lounge-Terminal-A-Non-Schengen-QJcAvjj9Ia/"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "Skyserv Melina Merkouri Lounge",
-     "ort": "Hauptterminal, Bereich B (Schengen), nach der Sicherheitskontrolle gegenüber Gate B11",
-     "hinweis": "Laut American Express nur für Schengen-Abflüge, nicht für Halle A und das Satellitenterminal. Aufenthalt höchstens 4 Stunden, Kinder unter 3 Jahren frei, Kleiderordnung.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -748126,6 +748185,247 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ATH/Skyserv-Melina-Merkouri-Lounge-Terminal-B-Schengen-uiYiMG3bbo/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "ATL": {
+   "cc": "US",
+   "name": "Atlanta",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Concourse E, nach der Sicherheitskontrolle, neben Gate E11",
+     "zeiten": "täglich 6:00 bis 23:00",
+     "hinweis": "Unter 18 Jahren nur mit Erwachsenen. Außenterrasse und Whiskey-Bar.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "mit Bordkarte für einen Abflug am selben Tag, frühestens 3 Stunden vor Abflug (bei Umstieg 5 Stunden), nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/The-Centurion-Lounge-Concourse-E-KF4QDCUsaM/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/The-Centurion-Lounge-Concourse-E-KF4QDCUsaM/"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse A (Mitte)",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-A-f2OpquXsRx/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-A-f2OpquXsRx/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate A17",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-A17-Concourse-A-68xGCXRr8c/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-A17-Concourse-A-68xGCXRr8c/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate B18",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-B18-Concourse-B-FTrOQlK18u/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-B18-Concourse-B-FTrOQlK18u/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse C",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-C-OzrhfGYKTh/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-C-OzrhfGYKTh/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate D18",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-D18-Concourse-D-kMdOgz1A00/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Gate-D18-Concourse-D-kMdOgz1A00/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse E",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-E-52XbVSKeX1/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-E-52XbVSKeX1/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse F",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-F-P7OlISdHvO/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-F-P7OlISdHvO/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Concourse T",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-T-rYNj5JSWp5/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ATL/Delta-Sky-Club-Concourse-T-rYNj5JSWp5/",
+      "https://www.delta.com/us/en/delta-sky-club/access"
      ]
     }
    ]
@@ -748206,6 +748506,42 @@
     }
    ]
   },
+  "BAH": {
+   "cc": "BH",
+   "name": "Bahrain",
+   "quelle": "https://www.bahrainairport.bh/at-the-airport/relax/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Pearl Lounge",
+     "ort": "Abflug",
+     "hinweis": "Auch für berechtigte Vielflieger von Gulf Air und anderen Airlines. Während der Renovierung der Falcon Gold Lounge auch für berechtigte Gulf-Air-Fluggäste und Falconflyer-Mitglieder. Zehn Bereiche, Ruheraum, Duschen, Stillraum, Familienbereich und Kinderbereich. Betreiber: Hala Bahrain Hospitality.",
+     "zugang": [
+      {
+       "z": "first"
+      },
+      {
+       "z": "business"
+      }
+     ],
+     "url": "https://www.bahrainairport.bh/airport-service/?category=1574&service=1588",
+     "quelle": [
+      "https://www.bahrainairport.bh/airport-service/?category=1574&service=1588",
+      "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585"
+     ]
+    },
+    {
+     "name": "Gulf Air Falcon Gold Lounge",
+     "ort": "Abflug",
+     "hinweis": "Seit 7. Oktober 2026 wegen Renovierung vorübergehend geschlossen. Berechtigte Gulf-Air-Fluggäste und Falconflyer-Mitglieder nutzen in dieser Zeit The Pearl Lounge, die Zugangsregeln bleiben gleich.",
+     "zugang": [],
+     "url": "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585",
+     "quelle": [
+      "https://www.bahrainairport.bh/airport-service/?category=1574&service=1585"
+     ]
+    }
+   ]
+  },
   "BCN": {
    "cc": "ES",
    "name": "Barcelona",
@@ -748261,6 +748597,30 @@
      "quelle": [
       "https://serviciosvip.aena.es/vip/es/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip/canudas",
       "https://serviciosvip.aena.es/vip/en/aeropuertos/josep-tarradellas-barcelona-el-prat/salas-vip"
+     ]
+    }
+   ]
+  },
+  "BEG": {
+   "cc": "RS",
+   "name": "Belgrad",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Club",
+     "ort": "",
+     "zeiten": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BEG/Business-Club-Terminal-2-XdKupo7MAN/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BEG/"
      ]
     }
    ]
@@ -748332,6 +748692,207 @@
      ]
     }
    ]
+  },
+  "BFS": {
+   "cc": "GB",
+   "name": "Belfast",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Causeway Lounge",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 2 Stunden, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BFS/Causeway-Lounge-Main-Terminal-z2wzsozDh5/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "BGO": {
+   "cc": "NO",
+   "name": "Bergen",
+   "quelle": "https://www.avinor.no/en/airport/bergen/info/lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Bergen Lounge",
+     "ort": "Internationaler Bereich",
+     "zeiten": "5:00 bis 19:00",
+     "eintritt": "Eintritt kaufbar, 495 NOK, Kinder von 2 bis 12 Jahren 180 NOK, unter 2 Jahren frei, nach Verfügbarkeit, Zahlung mit Karte",
+     "hinweis": "Betrieben von SSP. Gültige Bordkarte für einen internationalen Flug am selben Tag nötig, Zutritt höchstens 3 Stunden vor Abflug. Unter 18 Jahren nur mit Eltern oder Erziehungsberechtigten. Auch für American Express Centurion und Platinum (in Norwegen, Schweden oder Finnland ausgegeben), HON Circle und Senator bei Flug mit Edelweiss, LOT oder Lufthansa, airBaltic Club VIP, Icelandair Saga Gold und Saga Silver, Iberia Plus Elite und Iberia Singular, Widerøe Flex und Full Flex sowie Norwegian Reward Priority.",
+     "zugang": [
+      {
+       "z": "lk",
+       "b": "nur mit in Norwegen ausgegebenen Karten von Danske Bank, DNB Saga, Handelsbanken, Nordea, SEB Selected, SpareBank 1 und bestimmten Klarna-Mitgliedschaften, höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "dp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Flug mit Edelweiss, LOT oder Lufthansa"
+      },
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug mit Finnair oder Iberia"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug mit Finnair oder Iberia"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei Flug mit Air France, KLM oder SAS"
+      },
+      {
+       "z": "first",
+       "b": "bei Flug mit Lufthansa"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit airBaltic, Air France, Edelweiss, Finnair, Iberia, Icelandair, KLM, LOT, Lufthansa oder SAS"
+      }
+     ],
+     "url": "https://www.avinor.no/en/airport/bergen/info/lounge/",
+     "quelle": [
+      "https://www.avinor.no/en/airport/bergen/info/lounge/",
+      "https://www.avinor.no/flyplass/bergen/info/lounge/"
+     ]
+    }
+   ]
+  },
+  "BHX": {
+   "cc": "GB",
+   "name": "Birmingham",
+   "quelle": "https://no1lounges.com/locations/birmingham/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "No1 Lounge Birmingham",
+     "ort": "Nach der Sicherheitskontrolle durch World Duty Free in die Abflughalle, geradeaus zwischen WH Smith und JD Sports",
+     "zeiten": "täglich 4:30 bis 20:00",
+     "eintritt": "Eintritt kaufbar, ab 40 £",
+     "hinweis": "Für alle Fluggäste jeder Airline und Klasse. Zugang ab 3 Stunden vor Abflug, zusätzliche Stunden kaufbar. Auch für Premium-Fluggäste von TUI, Turkish Airlines und Saudia sowie für DreamFolks. Kinder unter 12 Jahren nur mit Erwachsenen, unter 2 Jahren frei. Kleiderordnung smart casual.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach Verfügbarkeit, Vorbuchung gegen Gebühr möglich"
+      },
+      {
+       "z": "lk",
+       "b": "nach Verfügbarkeit, Vorbuchung gegen Gebühr möglich"
+      },
+      {
+       "z": "dp",
+       "b": "nach Verfügbarkeit, Vorbuchung gegen Gebühr möglich"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://no1lounges.com/lounges-by-location/no1-lounge-at-birmingham/",
+     "quelle": [
+      "https://no1lounges.com/lounges-by-location/no1-lounge-at-birmingham/",
+      "https://no1lounges.com/locations/birmingham/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BHX/No1-Lounges-Birmingham-Main-Terminal-3ptKa3GpHx/"
+     ]
+    },
+    {
+     "name": "Clubrooms Birmingham",
+     "ort": "Erdgeschoss, Abflugpier, neben Gate 47",
+     "zeiten": "täglich 4:00 bis 20:30",
+     "eintritt": "Eintritt kaufbar, ab 46 £",
+     "hinweis": "Für alle Fluggäste ab 12 Jahren, unabhängig von Airline und Klasse. Tischservice, Champagner gegen Aufpreis. Kleiderordnung smart casual.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "gegen Aufpreis"
+      },
+      {
+       "z": "lk",
+       "b": "gegen Aufpreis"
+      },
+      {
+       "z": "dp",
+       "b": "gegen Aufpreis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, gegen Aufpreis, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://no1lounges.com/lounges-by-location/clubrooms-at-birmingham/",
+     "quelle": [
+      "https://no1lounges.com/lounges-by-location/clubrooms-at-birmingham/",
+      "https://no1lounges.com/locations/birmingham/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BHX/Clubrooms-Birmingham-Additional-Fee-Applies-Main-Terminal-qNITQixNdA/"
+     ]
+    },
+    {
+     "name": "Aspire Lounge (Süd)",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BHX/Aspire-Lounge-South-Main-Terminal-FBNMmMfz5R/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "BIO": {
+   "cc": "ES",
+   "name": "Bilbao",
+   "quelle": "https://www.aena.es/en/bilbao/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Nervión",
+     "ort": "Terminal, Zwischengeschoss (Ebene 2), Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:30 bis 22:30",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug, bei Verspätung entsprechend länger. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/bilbao/salas-vip/bilbao",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/bilbao/salas-vip/bilbao",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/bilbao/salas-vip/bilbao",
+      "https://www.aena.es/en/bilbao/vip-services/vip-lounges/nervion-vip-lounge-bilbao-airport.html"
+     ]
+    },
+    {
+     "name": "Sala VIP Urdaibai",
+     "ort": "Terminal, Ebene 3, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:30 bis 22:30",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug, bei Verspätung entsprechend länger. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/bilbao/salas-vip/urdaibai",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/bilbao/salas-vip/urdaibai",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/bilbao/salas-vip/urdaibai",
+      "https://www.aena.es/en/bilbao/vip-services/vip-lounges/urdaibai-vip-lounge-bilbao-airport.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/bilbao"
+   }
   },
   "BKK": {
    "cc": "TH",
@@ -748846,6 +749407,369 @@
     "pp": "https://www.prioritypass.com/airport-guides/bangkok-suvarnabhumi-international"
    }
   },
+  "BLQ": {
+   "cc": "IT",
+   "name": "Bologna",
+   "quelle": "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/?idC=62738",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Prima Vista Lounge",
+     "ort": "1. Stock, vor der Sicherheitskontrolle, mit eigenem Fast Track in den Abflugbereich",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, direkt an der Lounge 40 €, auch online buchbar; Kinder bis 2 Jahre frei",
+     "hinweis": "Vom Flughafen als Business Lounge bezeichnet, betrieben von Aviapartner. Auch mit Vielfliegerkarten der Partnerairlines; mit TAP auch für TAP Miles&Go Navigator und Gold. Zutritt frühestens 3 Stunden vor Abflug, Aufenthalt höchstens 3 Stunden am Tag. Kein aufgegebenes Gepäck in der Lounge. Mit Duschen und Besprechungsraum. Gäste der Lounge können die BLQ Fitness Lounge im 2. Stock nutzen, Einzeleintritt 15 €, Montag bis Freitag.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "dp",
+       "b": "höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit TAP Air Portugal"
+      },
+      {
+       "z": "business",
+       "b": "Partnerairlines der Lounge, darunter TAP Air Portugal"
+      }
+     ],
+     "url": "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/business-lounge/?idC=62261",
+     "quelle": [
+      "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/business-lounge/?idC=62261",
+      "https://www.bologna-airport.it/en/at-the-airport/lounge-and-premium-services-/blq-fitness-lounge/?idC=62873",
+      "https://www.flytap.com/en-ro/at-the-airport/lounges",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BLQ/Prima-Vista-Lounge-Main-Terminal-PMZ9exz1px/"
+     ]
+    }
+   ]
+  },
+  "BOD": {
+   "cc": "FR",
+   "name": "Bordeaux",
+   "quelle": "https://store.bordeaux.aeroport.fr/services/salon-hall-a",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon Hall A",
+     "ort": "Hall A, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "eintritt": "Eintritt kaufbar, 38 €",
+     "hinweis": "Nur für Abflüge aus Hall A, mit Bordkarte. Nicht für easyJet-Fluggäste ab dem Terminal Billi. Zutritt nach Verfügbarkeit. Blick auf die Startbahn.",
+     "zugang": [],
+     "url": "https://store.bordeaux.aeroport.fr/services/salon-hall-a",
+     "quelle": [
+      "https://store.bordeaux.aeroport.fr/services/salon-hall-a",
+      "https://www.bordeaux.aeroport.fr/commerces-services"
+     ]
+    }
+   ]
+  },
+  "BOM": {
+   "cc": "IN",
+   "name": "Mumbai",
+   "quelle": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Adani Lounge T1B",
+     "ort": "Terminal 1B, Inlandsabflug",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, Kinder unter 3 Jahren frei",
+     "hinweis": "Auch mit vielen Kreditkarten über Dreamfolks und Amex India. Aufenthalt höchstens 3 Stunden.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "höchstens 3 Stunden"
+      },
+      {
+       "z": "dp",
+       "b": "höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Travel Club Lounge",
+     "ort": "Terminal 1C, gegenüber Gate 22",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Warmes und kaltes Buffet mit Jain-Gerichten, Bar gegen Bezahlung, WLAN.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Good Times Bar",
+     "ort": "Terminal 1B, bei Gate 10",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar",
+     "hinweis": "Lounge mit Bar. Warmes und kaltes Buffet mit Jain-Gerichten, Getränke gegen Bezahlung, WLAN.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge Loyalty (Inland)",
+     "ort": "Terminal 2, Inlandsabflug, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zutritt ab 3 Stunden vor Abflug. Buffet, Business Center, Alkohol und Spa gegen Aufpreis.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge Business Class (Inland)",
+     "ort": "Terminal 2, Inlandsabflug, Ebene 3",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Business-Class-Lounge der Airlines. Zutritt ab 3 Stunden vor Abflug. Buffet mit Live-Station, Business Center, Alkohol und Spa gegen Aufpreis.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal 2, Inlandsabflug, Ebene 3, bei Gate 65, gegenüber Burger King",
+     "hinweis": "Vorübergehend geschlossen. In dieser Zeit können Platinum-Karteninhaber die Adani Lounge und Centurion-Mitglieder die Lounge im Restaurant Coco Club nutzen, beide in Terminal 2.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "American Express Platinum, mit Bordkarte für einen Abflug am selben Tag mit beliebiger Airline"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOM/The-Centurion-Lounge-Terminal-2-Domestic-FvydWly2vt/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOM/The-Centurion-Lounge-Terminal-2-Domestic-FvydWly2vt/",
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge Loyalty (International, Ost)",
+     "ort": "Terminal 2, internationaler Abflug, Ebene 4, Ostseite",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Zutritt ab 4 Stunden vor Abflug. Buffet, Bar, Duschen, Business Center, 15 Minuten Fußmassage nach Verfügbarkeit.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge Loyalty, First und Premium Business (Ebene 4, West)",
+     "ort": "Terminal 2, internationaler Abflug, Ebene 4, Westseite",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Lounge für First Class und Premium Business. Zutritt ab 4 Stunden vor Abflug. Buffet, Bar, Duschen, Business Center, Fußmassage nach Verfügbarkeit.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    },
+    {
+     "name": "Adani Lounge Loyalty, First und Premium Business (Ebene 3, West)",
+     "ort": "Terminal 2, internationaler Abflug, Ebene 3, Westseite",
+     "zeiten": "täglich 24 Stunden",
+     "hinweis": "Lounge für First Class und Premium Business. Zutritt ab 4 Stunden vor Abflug. Empfang mit Champagner, À-la-carte-Service, Bar, Duschen, 30 Minuten Fußmassage nach Verfügbarkeit.",
+     "zugang": [],
+     "url": "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges",
+     "quelle": [
+      "https://csmia-mumbai.adaniairports.com/en/airport-services/lounges"
+     ]
+    }
+   ]
+  },
+  "BOS": {
+   "cc": "US",
+   "name": "Boston",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Delta One Lounge",
+     "ort": "Terminal E, bei Gate E13, Eingang über den Delta Sky Club E13",
+     "zeiten": "täglich 12:00 bis 22:45",
+     "hinweis": "Kein Zugang mit Sky-Club-Mitgliedschaft, Kreditkarten oder American Express. Delta 360° mit Delta First am selben Tag (nicht First Basic). Basic Business ab 19.01.2027 ohne Lounge-Zugang. Unter 18 Jahren nur mit Erwachsenen. Fluggäste in Air France oder KLM Business nutzen in Boston die Air France Lounge in Terminal E oder die Delta Sky Clubs.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Air France La Première, Korean Air First"
+      },
+      {
+       "z": "business",
+       "b": "Delta One am selben Tag; auch Air France Business (Langstrecke), KLM Business, Korean Air Prestige, LATAM Premium Business, Virgin Atlantic Upper Class"
+      }
+     ],
+     "url": "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge",
+     "quelle": [
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Terminal E",
+     "ort": "Terminal E, bei Gate E13",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Terminal-E-xCaCyeurbb/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Terminal-E-xCaCyeurbb/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate A7",
+     "ort": "Terminal A",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Gate-A7-Main-Terminal-BL6VPYxwkr/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Gate-A7-Main-Terminal-BL6VPYxwkr/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate A18",
+     "ort": "Terminal A",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Gate-A18-Satellite-Terminal-A-wbwndicfOq/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BOS/Delta-Sky-Club-Gate-A18-Satellite-Terminal-A-wbwndicfOq/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Air France Lounge",
+     "ort": "Terminal E",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Air France und KLM"
+      }
+     ],
+     "quelle": [
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "Chase Sapphire Lounge by The Club",
+     "ort": "Terminal B, bei Gate B40",
+     "zeiten": "täglich 5:00 bis 23:00 (kann abweichen)",
+     "hinweis": "Für Chase Sapphire Reserve und Sapphire Reserve for Business. Mit den Gates der Terminals B, C und E verbunden. Alkohol erst ab 8:00 (sonntags ab 10:00).",
+     "zugang": [],
+     "url": "https://www.chase.com/sapphire-cards/lounges/bos",
+     "quelle": [
+      "https://www.chase.com/sapphire-cards/lounges/bos"
+     ]
+    }
+   ]
+  },
+  "BRE": {
+   "cc": "DE",
+   "name": "Bremen",
+   "quelle": "https://www.bremen-airport.com/am-flughafen/shops-gastronomie/the-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "THE LOUNGE",
+     "ort": "Abflugbereich, linkes Kopfende, bei Gate A01",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 30 €, mit EC- oder Kreditkarte am Counter der Lounge",
+     "hinweis": "Kostenlos auch für Vielflieger ab Goldstatus von KLM, der Lufthansa Group und Turkish Airlines sowie mit Lounge Pass, Diners Club und ON Pass.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "business"
+      }
+     ],
+     "url": "https://www.bremen-airport.com/am-flughafen/shops-gastronomie/the-lounge",
+     "quelle": [
+      "https://www.bremen-airport.com/am-flughafen/shops-gastronomie/the-lounge",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/BRE/"
+     ]
+    }
+   ]
+  },
   "BRU": {
    "cc": "BE",
    "name": "Brüssel",
@@ -748908,6 +749832,36 @@
      "zugang": [],
      "quelle": [
       "https://press.brusselsairlines.com/brussels-airlines-opens-pop-up-lounge-for-premium-passengers-during-the-loft-renovation"
+     ]
+    }
+   ]
+  },
+  "BSL": {
+   "cc": "FR",
+   "name": "Basel-Mülhausen",
+   "quelle": "https://www.euroairport.com/de/entspannung",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "EuroAirport Skyview Lounge",
+     "ort": "Abflugbereich, Mitte des Terminals neben dem Duty-Free-Shop, Abflugebene",
+     "zeiten": "täglich 5:00 bis 21:00, an den Flugbetrieb angepasst",
+     "eintritt": "Eintritt kaufbar, direkt am Welcome Desk der Lounge",
+     "hinweis": "Für alle Passagiere mit gültiger Bordkarte. Laut Flughafen auch mit Lounge Pass nutzbar. Reservierung über die Lounge-Seite des Flughafens möglich. Duschen und Konferenzräume gegen Gebühr.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach den Richtlinien von Priority Pass"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://www.euroairport.com/de/entspannung#-euroairport-skyview-lounge",
+     "quelle": [
+      "https://www.euroairport.com/de/entspannung",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/BSL/EuroAirport-Skyview-Lounge-Terminal-Y-6uOJHyLfKI/"
      ]
     }
    ]
@@ -749040,13 +749994,13 @@
   "CGN": {
    "cc": "DE",
    "name": "Köln/Bonn",
-   "quelle": "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-1-m6ruwH63NN",
+   "quelle": "",
    "stand": "2026-12-10",
    "lounges": [
     {
      "name": "The Lounge Köln-Bonn (Terminal 1)",
-     "ort": "Terminal 1, Concourse C, an den C-Gates, nur für Passagiere mit internationalen Zielen",
-     "hinweis": "Laut American Express hat ein Kind unter 12 Jahren in Begleitung jedes Karteninhabers freien Zutritt.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -749055,12 +750009,13 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-1-m6ruwH63NN"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "The Lounge Köln-Bonn (Terminal 2)",
-     "ort": "Terminal 2, nach der Passkontrolle, Concourse D, obere Ebene, gegenüber Gate D50, nur für internationale Flüge ab Terminal 2",
-     "hinweis": "Laut American Express hat ein Kind unter 12 Jahren in Begleitung jedes Karteninhabers freien Zutritt.",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
@@ -749069,7 +750024,8 @@
      ],
      "quelle": [
       "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/CGN/The-Lounge-Koeln-Bonn-Terminal-2-HlzUJUuNEw"
-     ]
+     ],
+     "zeiten": ""
     }
    ]
   },
@@ -749198,6 +750154,401 @@
      "url": "https://www.cph.dk/en/practical/workspaces-and-lounges/regus-express",
      "quelle": [
       "https://www.cph.dk/en/practical/workspaces-and-lounges/regus-express"
+     ]
+    }
+   ]
+  },
+  "CTA": {
+   "cc": "IT",
+   "name": "Catania",
+   "quelle": "https://www.aeroporto.catania.it/en/vip-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "VIP Lounge Angelo D'Arrigo",
+     "ort": "Abflugebene, nach der Sicherheitskontrolle, gegenüber den Gates 5 und 6",
+     "zeiten": "täglich 6:30 bis 21:00",
+     "eintritt": "Tageskarte direkt an der Lounge oder online kaufbar, online gekaufte Karte 60 Tage gültig",
+     "hinweis": "Lounge des Flughafenbetreibers SAC, über 400 m² und 200 Plätze, Buffet, Arbeitsplätze. Zutritt mit Premium-Karten, über Partnerschaften und mit der VIP Card des Flughafens; immer nur mit Bordkarte für einen Abflug am selben Tag. Kinder ohne Altersbeschränkung.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.aeroporto.catania.it/en/vip-lounge",
+     "quelle": [
+      "https://www.aeroporto.catania.it/en/vip-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CTA/VIP-Lounge-Angelo-D-Arrigo-Main-Terminal-podCGcBg0N/"
+     ]
+    },
+    {
+     "name": "ITA Airways Lounge Piazza Vincenzo Bellini",
+     "ort": "Vor der Sicherheitskontrolle, wenige Meter vom Fast Track",
+     "zeiten": "täglich 4:00 bis 21:00",
+     "hinweis": "Lounge von ITA Airways. Check-in direkt in der Lounge, danach über den nahen Fast Track in den Abflugbereich. Zutritt auch mit der VIP Card des Flughafens.",
+     "zugang": [],
+     "url": "https://www.aeroporto.catania.it/en/vip-lounge",
+     "quelle": [
+      "https://www.aeroporto.catania.it/en/vip-lounge"
+     ]
+    }
+   ]
+  },
+  "DEL": {
+   "cc": "IN",
+   "name": "Delhi",
+   "quelle": "https://www.newdelhiairport.in/encalm-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Encalm Lounge Terminal 1",
+     "ort": "Terminal 1, Inlandsabflug, Zwischengeschoss Ebene 5, beim Food Court",
+     "eintritt": "Eintritt kaufbar, 2.550 INR für 2 Stunden, Kinder 6 bis 11 Jahre 1.800 INR, unter 6 Jahren frei",
+     "hinweis": "Zugang auch mit vielen Kredit- und Debitkarten. Dienstags und mittwochs von 23:00 bis 2:00 eingeschränkter Service wegen Reinigung.",
+     "zugang": [],
+     "url": "https://encalm.com/services/encalmlounge",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/",
+      "https://encalm.com/services/encalmlounge",
+      "https://encalm.com/location/delhi"
+     ]
+    },
+    {
+     "name": "Encalm Lounge Terminal 2",
+     "ort": "Terminal 2, Inlandsabflug, 2. Etage, Sicherheitsbereich, beim Food Court",
+     "eintritt": "Eintritt kaufbar, 2.550 INR für 2 Stunden, Kinder 6 bis 11 Jahre 1.800 INR, unter 6 Jahren frei",
+     "hinweis": "Zugang auch mit vielen Kredit- und Debitkarten. Dienstags und mittwochs von 23:00 bis 2:00 eingeschränkter Service wegen Reinigung.",
+     "zugang": [],
+     "url": "https://encalm.com/services/encalmlounge",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/",
+      "https://encalm.com/services/encalmlounge",
+      "https://encalm.com/location/delhi"
+     ]
+    },
+    {
+     "name": "Encalm Lounge Terminal 3 Inland",
+     "ort": "Terminal 3, Inlandsabflug, Zwischengeschoss beim Food Court",
+     "eintritt": "Eintritt kaufbar, 2.550 INR für 2 Stunden, Kinder 6 bis 11 Jahre 1.800 INR, unter 6 Jahren frei",
+     "hinweis": "Zugang auch mit vielen Kredit- und Debitkarten.",
+     "zugang": [],
+     "url": "https://encalm.com/services/encalmlounge",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/",
+      "https://encalm.com/services/encalmlounge",
+      "https://encalm.com/location/delhi"
+     ]
+    },
+    {
+     "name": "Encalm Lounge Terminal 3 International",
+     "ort": "Terminal 3, internationaler Abflug, Zwischengeschoss beim Food Court",
+     "eintritt": "Eintritt kaufbar, 4.150 INR für 2 Stunden, Kinder 6 bis 11 Jahre 2.900 INR, unter 6 Jahren frei",
+     "hinweis": "Zugang auch mit vielen Kredit- und Debitkarten.",
+     "zugang": [],
+     "url": "https://encalm.com/services/encalmlounge",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/",
+      "https://encalm.com/services/encalmlounge",
+      "https://encalm.com/location/delhi"
+     ]
+    },
+    {
+     "name": "Encalm Privé Terminal 1",
+     "ort": "Terminal 1",
+     "eintritt": "Eintritt kaufbar, 4.000 INR für 2 Stunden, Kinder 6 bis 11 Jahre 2.800 INR, unter 6 Jahren frei",
+     "zugang": [],
+     "url": "https://www.newdelhiairport.in/encalm-lounge/",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/"
+     ]
+    },
+    {
+     "name": "Encalm Privé Terminal 3",
+     "ort": "Terminal 3, internationaler Abflug, Ebene 3 (nach dem Einkaufsbereich rechts, mit dem Aufzug zu Ebene 3)",
+     "eintritt": "Eintritt kaufbar, 5.150 INR für 2 Stunden, Kinder 6 bis 11 Jahre 3.600 INR",
+     "hinweis": "Business-Class-Lounge mit Spa, Live-Cooking, Ruheräumen, Duschen und Bibliothek. Kostenloser Buggy-Service zum Gate.",
+     "zugang": [],
+     "url": "https://www.newdelhiairport.in/encalm-lounge/",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/",
+      "https://encalm.com/location/delhi"
+     ]
+    },
+    {
+     "name": "Encalm Xenia",
+     "ort": "Terminal 3",
+     "eintritt": "Eintritt kaufbar, 12.000 INR für bis zu 2 Stunden, Kinder 8.400 INR, alles inklusive",
+     "hinweis": "First-Class-Lounge mit À-la-carte-Restaurant, privatem Speiseraum, Bar, Spa und Buggy-Service zum Gate.",
+     "zugang": [],
+     "url": "https://www.newdelhiairport.in/encalm-lounge/",
+     "quelle": [
+      "https://www.newdelhiairport.in/encalm-lounge/"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal 1D, Inland, Ebene 4, bei Gate 2 im Sicherheitsbereich",
+     "hinweis": "Ein Gast frei, Kinder unter 12 Jahren frei, weitere Gäste 28 USD. Unter 18 Jahren nur in Begleitung Erwachsener. Nichtraucher-Lounge.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "American Express Platinum, mit Bordkarte für einen Abflug am selben Tag mit beliebiger Airline"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DEL/The-Centurion-Lounge-Terminal-1D-Domestic-9I3BrxTcBc/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DEL/The-Centurion-Lounge-Terminal-1D-Domestic-9I3BrxTcBc/"
+     ]
+    }
+   ]
+  },
+  "DFW": {
+   "cc": "US",
+   "name": "Dallas/Fort Worth",
+   "quelle": "https://www.dfwairport.com/explore/lounges/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Admirals Club, Terminal A",
+     "ort": "Terminal A, bei Gate A24",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Admirals Club, Terminal B",
+     "ort": "Terminal B, bei Gate B3",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Admirals Club, Terminal C",
+     "ort": "Terminal C, bei Gate C20",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Admirals Club, Terminal D",
+     "ort": "Terminal D, bei Gate D24",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Admirals Club, Terminal E",
+     "ort": "Terminal E, bei Gate E22",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Flagship Lounge",
+     "ort": "Terminal D, bei Gate D23",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Flagship First Dining",
+     "ort": "Terminal D, neben der Flagship Lounge",
+     "hinweis": "Lounge von American Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Terminal D, gegenüber Gate D12",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "hinweis": "Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "mit Bordkarte für einen Abflug am selben Tag, frühestens 3 Stunden vor Abflug (bei Umstieg 5 Stunden), nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/The-Centurion-Lounge-Terminal-D-y4FS7hGiJz/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/The-Centurion-Lounge-Terminal-D-y4FS7hGiJz/",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Capital One Lounge",
+     "ort": "Terminal D, bei Gate D22",
+     "eintritt": "Eintritt mit bestimmten Capital-One-Karten kaufbar, 45 US$ (Kinder bis 17 Jahre 25 US$, unter 2 Jahren frei)",
+     "hinweis": "Kostenlos für Venture X und Venture X Business. Zutritt frühestens 3 Stunden vor Abflug, nur mit Bordkarte mit Sitzplatz.",
+     "zugang": [],
+     "url": "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=DFW&loungeId=C1%3A51A4560C-5A73-481B-B241-820539F92DAA",
+     "quelle": [
+      "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=DFW&loungeId=C1%3A51A4560C-5A73-481B-B241-820539F92DAA",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Chase Sapphire Lounge by The Club",
+     "ort": "Terminal D, bei Gate D25",
+     "zeiten": "täglich 5:00 bis 22:00 (kann abweichen)",
+     "hinweis": "Für Chase Sapphire Reserve und Sapphire Reserve for Business. Vor 6:00 nur alkoholfreie Getränke.",
+     "zugang": [],
+     "url": "https://www.chase.com/sapphire-cards/lounges/dfw",
+     "quelle": [
+      "https://www.chase.com/sapphire-cards/lounges/dfw",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "The Club DFW",
+     "ort": "Terminal D, bei Gate D27",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal D",
+     "ort": "Terminal D",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag, höchstens 3 Stunden Aufenthalt, frühestens 3,5 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Plaza-Premium-Lounge-Terminal-D-pd661vkY65/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Plaza-Premium-Lounge-Terminal-D-pd661vkY65/",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal E",
+     "ort": "Terminal E",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag, höchstens 3 Stunden Aufenthalt, frühestens 3,5 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Plaza-Premium-Lounge-Terminal-E-XxJjkgfkOm/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Plaza-Premium-Lounge-Terminal-E-XxJjkgfkOm/",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Plaza Premium First",
+     "ort": "Terminal D, bei Gate D16",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Air France Lounge",
+     "ort": "Terminal D, bei Gate D16",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Emirates Lounge",
+     "ort": "Terminal D, bei Gate D16",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Korean Air Lounge",
+     "ort": "Terminal D, bei Gate D16",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Lufthansa Lounge",
+     "ort": "Terminal D, bei Gate D16",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "Terminal D, bei Gate D27",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Qantas Business Lounge",
+     "ort": "Terminal D, bei Gate D27",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "Delta Sky Club",
+     "ort": "Terminal E, bei Gate E10",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Delta-Sky-Club-Terminal-E-Xt2iJikIZ5/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DFW/Delta-Sky-Club-Terminal-E-Xt2iJikIZ5/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.dfwairport.com/explore/lounges/"
+     ]
+    },
+    {
+     "name": "United Club",
+     "ort": "Terminal E, bei Gate E6",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.dfwairport.com/explore/lounges/"
      ]
     }
    ]
@@ -749382,6 +750733,29 @@
      "quelle": [
       "https://www.dohahamadairport.com/lounge/al-maha-lounge-south"
      ]
+    }
+   ]
+  },
+  "DRS": {
+   "cc": "DE",
+   "name": "Dresden",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge Dresden",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 4 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/DRS/The-Lounge-Dresden-Main-Terminal-HXUUJI7ZN7"
+     ],
+     "zeiten": ""
     }
    ]
   },
@@ -749733,6 +751107,69 @@
     }
    ]
   },
+  "EDI": {
+   "cc": "GB",
+   "name": "Edinburgh",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Escape Lounge",
+     "ort": "Untere Ebene, neben Gate 4 und der British Airways Lounge",
+     "zeiten": "Sonntag bis Freitag 4:00 bis 19:00, Samstag 4:00 bis 18:00, 25. Dezember geschlossen",
+     "eintritt": "Eintritt kaufbar, Vorbuchung ab 36,99 £, ohne Buchung 49 £",
+     "hinweis": "Für alle Fluggäste jeder Airline und Klasse. Zugang ab 3 Stunden vor Abflug. Kinder unter 3 Jahren frei. Kleiderordnung smart casual, keine Fußballtrikots und Kostüme.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "lk",
+       "b": "nach Verfügbarkeit"
+      },
+      {
+       "z": "dp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://escapelounges.com/uk/airport-lounges/edinburgh/",
+     "quelle": [
+      "https://escapelounges.com/uk/airport-lounges/edinburgh/",
+      "https://escapelounges.com/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/EDI/Escape-Lounges-Main-Terminal-5FeQp3xlNN/"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge by Plaza Premium Group",
+     "ort": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/EDI/Turkish-Airlines-Lounge-by-Plaza-Premium-Group-Main-Terminal-TJ8rAlVSRL/"
+     ],
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "Untere Ebene, bei Gate 4",
+     "hinweis": "Zugang nach den Regeln von British Airways.",
+     "zugang": [],
+     "quelle": [
+      "https://escapelounges.com/uk/airport-lounges/edinburgh/"
+     ]
+    }
+   ]
+  },
   "EWR": {
    "cc": "US",
    "name": "Newark",
@@ -749819,36 +751256,65 @@
     },
     {
      "name": "Delta Sky Club",
-     "ort": "Terminal A, bei Gate A8",
-     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit).",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
        "b": "Platinum: 10 Besuche pro Medallion-Jahr; Centurion mit qualifizierendem Ticket"
-      },
-      {
-       "z": "st_plus",
-       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
       }
      ],
      "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/Delta-Sky-Club-Terminal-A-c7RIFTPDYX/",
      "quelle": [
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/Delta-Sky-Club-Terminal-A-c7RIFTPDYX/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "FAO": {
+   "cc": "PT",
+   "name": "Faro",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge (Schengen)",
+     "ort": "Schengen-Bereich, nach der Sicherheitskontrolle Richtung Gates A, 1. Stock zwischen Geschäften und Restaurants",
+     "zeiten": "November bis März täglich 7:00 bis 19:00",
+     "hinweis": "Auch als CIP Lounge bezeichnet. Mit TAP auch für TAP Miles&Go Navigator und Gold. Von November bis Februar nutzen Reisende im Schengen-Bereich die Lounge im Nicht-Schengen-Bereich. Kinder unter 3 Jahren in Begleitung eines Erwachsenen frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden, nach Verfügbarkeit"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit TAP Air Portugal"
+      },
+      {
+       "z": "business",
+       "b": "TAP Air Portugal"
+      }
+     ],
+     "quelle": [
+      "https://www.flytap.com/en-ro/at-the-airport/lounges",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/FAO/CIP-Lounge-Schengen-Main-Terminal-VZJTG5AY3w/"
      ]
     },
     {
-     "name": "Minute Suites",
-     "ort": "Terminal C, bei Gate C125",
-     "hinweis": "Private Ruheräume mit Schlafsofa und Arbeitsplatz, keine klassische Lounge. Snacks, Getränke und Duschen gegen Gebühr. Nach Verfügbarkeit.",
+     "name": "ANA Lounge (Nicht-Schengen)",
+     "ort": "",
+     "zeiten": "",
+     "hinweis": "",
      "zugang": [
       {
-       "z": "pp",
-       "b": "eine Stunde Ruheraum pro Besuch, jede weitere Stunde 40 US$; bis zu 3 Begleiter im selben Raum kostenlos"
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden, nach Verfügbarkeit"
       }
      ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/Minute-Suites-Terminal-C-SGLnv63UBr/",
      "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/EWR/Minute-Suites-Terminal-C-SGLnv63UBr/"
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/FAO/CIP-Lounge-Non-Schengen-Main-Terminal-PorAMeuHWT/"
      ]
     }
    ]
@@ -750073,6 +751539,76 @@
      "quelle": [
       "https://www.adr.it/web/aeroporti-di-roma-en/emirates-lounge",
       "https://www.adr.it/web/aeroporti-di-roma-en/lounge"
+     ]
+    }
+   ]
+  },
+  "FMO": {
+   "cc": "DE",
+   "name": "Münster/Osnabrück",
+   "quelle": "https://www.fmo.de/lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge",
+     "ort": "Abflugbereich hinter der Sicherheitskontrolle, gegenüber Gate C13",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 26 €, am Empfang der Lounge",
+     "hinweis": "Kostenlos auch für Lufthansa HON Circle und Senator sowie mit Lounge Pass und Diners Club.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "sa_gold",
+       "b": "Lufthansa-Gäste"
+      },
+      {
+       "z": "first",
+       "b": "Lufthansa"
+      },
+      {
+       "z": "business",
+       "b": "Lufthansa, Condor und Marabu"
+      }
+     ],
+     "url": "https://www.fmo.de/lounge/",
+     "quelle": [
+      "https://www.fmo.de/lounge/",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/FMO/"
+     ]
+    }
+   ]
+  },
+  "FNC": {
+   "cc": "PT",
+   "name": "Funchal",
+   "quelle": "https://www.flytap.com/en-ro/at-the-airport/lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "zeiten": "täglich 7:00 bis 22:00",
+     "hinweis": "Mit TAP auch für TAP Miles&Go Navigator und Gold. Zutritt nur am Reisetag, bei hoher Auslastung eingeschränkt.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit TAP Air Portugal"
+      },
+      {
+       "z": "business",
+       "b": "TAP Air Portugal"
+      }
+     ],
+     "quelle": [
+      "https://www.flytap.com/en-ro/at-the-airport/lounges"
      ]
     }
    ]
@@ -750547,6 +752083,121 @@
     }
    ]
   },
+  "GDN": {
+   "cc": "PL",
+   "name": "Danzig",
+   "quelle": "https://www.airport.gdansk.pl/en/passengers/executive-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Executive Lounge",
+     "ort": "Terminal 2, Schengen-Abflugbereich, links bei den Gates 11 bis 18",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 150 PLN pro Person (online)",
+     "hinweis": "Zutritt frühestens 3 Stunden vor dem planmäßigen Abflug. Kostenlos laut Flughafen auch für Saga Club Silver und Gold bei Flug mit Icelandair, Einladungen von LOT, Lufthansa, SWISS, KLM, SAS, Icelandair und Finnair sowie DreamFolks und Lounge Pass der VeloBank. Ermäßigter Eintritt für 100 PLN, nur an der Rezeption: Star Alliance Silver, SkyTeam Elite, oneworld Ruby, Inhaber von Gold-, Elite-Plus-, Sapphire- und Emerald-Status bei Flug mit einer Airline außerhalb ihrer Allianz, Kinder von 2 bis 12 Jahren; Familie mit 2 Erwachsenen und 2 Kindern 400 PLN. Snacks, Getränke auch mit Alkohol, WLAN, Computer und Drucker.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "Bedingungen des Kartenausgebers"
+      },
+      {
+       "z": "lk",
+       "b": "Bedingungen des Kartenausgebers"
+      },
+      {
+       "z": "dp",
+       "b": "Bedingungen des Kartenausgebers"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Flug mit LOT, Lufthansa oder SWISS"
+      },
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug mit Finnair"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug mit Finnair"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei Flug mit KLM oder SAS"
+      },
+      {
+       "z": "business",
+       "b": "bei LOT, Lufthansa, SWISS, KLM oder SAS; bei Icelandair in Business Flex"
+      }
+     ],
+     "url": "https://www.airport.gdansk.pl/en/passengers/executive-lounge",
+     "quelle": [
+      "https://www.airport.gdansk.pl/en/passengers/executive-lounge",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/GDN/Executive-Lounge-Terminal-2-3dAJVLscJz/"
+     ]
+    }
+   ]
+  },
+  "GLA": {
+   "cc": "GB",
+   "name": "Glasgow",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "UpperDeck",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/GLA/UpperDeck---Glasgow-Main-Terminal-3D5ROLXNLB/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "GRZ": {
+   "cc": "AT",
+   "name": "Graz",
+   "quelle": "https://graz-airport.at/reisende/rund-um-den-flug/lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Graz Airport Lounge",
+     "ort": "Obergeschoss des Abflugbereichs, über Treppe oder Aufzug",
+     "zeiten": "je nach Flugplan, in der Regel 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 35 €, an der Information",
+     "hinweis": "Zugang auf Einladung der Airline über QR-Code auf der Bordkarte oder am Check-in. Auch mit Diners Club Kreditkarte.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "Loungeticket ab 5:30 an der Information abholen"
+      },
+      {
+       "z": "dp",
+       "b": "Loungeticket ab 5:30 an der Information abholen"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://graz-airport.at/reisende/rund-um-den-flug/lounge/",
+     "quelle": [
+      "https://graz-airport.at/reisende/rund-um-den-flug/lounge/",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/GRZ/"
+     ]
+    }
+   ]
+  },
   "GVA": {
    "cc": "CH",
    "name": "Genf",
@@ -750638,6 +752289,69 @@
      "zugang": [],
      "quelle": [
       "https://www.gva.ch/en/passengers/travel-preparation/services/our-services/salons"
+     ]
+    }
+   ]
+  },
+  "HAJ": {
+   "cc": "DE",
+   "name": "Hannover",
+   "quelle": "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Karl Jatho Lounge",
+     "ort": "Terminal A, Sicherheitsbereich, bei Gate 6",
+     "hinweis": "Ein Kind unter 12 Jahren in Begleitung von Amex-Karteninhabern frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/",
+      "https://www.hannover-airport.de/en/all-about-your-flight/business-travelers-frequent-flyers",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/HAJ/Karl-Jatho-Lounge-Terminal-A-hKXl2llnuA/"
+     ]
+    },
+    {
+     "name": "Hannover Club Lounge",
+     "ort": "Sicherheitsbereich, Verbindungsgang zwischen Terminal A und B, bei Gate 6",
+     "zugang": [],
+     "quelle": [
+      "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/"
+     ]
+    },
+    {
+     "name": "Lufthansa Lounge",
+     "ort": "Terminal A, Sicherheitsbereich, bei Gate 6, Obergeschoss",
+     "hinweis": "Business- und Senator-Lounge der Lufthansa.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Star Alliance"
+      }
+     ],
+     "quelle": [
+      "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/",
+      "https://www.hannover-airport.de/en/all-about-your-flight/business-travelers-frequent-flyers"
+     ]
+    },
+    {
+     "name": "Melli-Beese Lounge",
+     "ort": "Terminal C, Sicherheitsbereich, gegenüber Gate 19",
+     "hinweis": "Ein Kind unter 12 Jahren in Begleitung von Amex-Karteninhabern frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.hannover-airport.de/rund-ums-fliegen/vip-vielflieger/",
+      "https://www.hannover-airport.de/en/all-about-your-flight/business-travelers-frequent-flyers",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/HAJ/Melli-Beese-Lounge-Terminal-C-4VxUfeuVGj/"
      ]
     }
    ]
@@ -750877,6 +752591,45 @@
       "https://www.finavia.fi/en/newsroom/2026/helsinki-airport-welcomes-new-lounge-plaza-premium-lounge-concept-expands",
       "https://customerservice.finavia.fi/en/support/solutions/articles/79000120325-what-lounges-there-are-at-helsinki-airport-"
      ]
+    }
+   ]
+  },
+  "HER": {
+   "cc": "GR",
+   "name": "Heraklion",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Goldair Handling Lounge",
+     "zeiten": "saisonal geöffnet, derzeit geschlossen, Wiedereröffnung 2027",
+     "hinweis": "Nur in der Saison geöffnet. Kalte Gerichte, Snacks und Desserts der kretischen Küche, Blick aufs Meer.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "url": "https://www.goldair-handling.gr/our-services/lounges/international-airport-of-heraklion-crete-n-kazantzakis/",
+     "quelle": [
+      "https://www.goldair-handling.gr/our-services/lounges/international-airport-of-heraklion-crete-n-kazantzakis/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/HER/goldair-handling-lounge-main-terminal-ws9LQLV9Wl/"
+     ]
+    },
+    {
+     "name": "Filoxenia Lounge (Schengen)",
+     "ort": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-th/travel/lounges/the-platinum-card/HER/filoxenia-lounge-schengen-main-terminal-sJwNCTzNlV/"
+     ],
+     "zeiten": "",
+     "hinweis": ""
     }
    ]
   },
@@ -751476,19 +753229,6 @@
      ]
     },
     {
-     "name": "Airport Cafe Lounge NODOKA",
-     "ort": "Haneda Airport Garden, 2. Etage, vor Sicherheits- und Passkontrolle",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "Bordkarte mit Abflug innerhalb von 12 Stunden, höchstens 3 Stunden"
-      }
-     ],
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/HND/Airport-Cafe-Lounge-NODOKA-Haneda-Airport-Garden-koXSDrLwpQ/"
-     ]
-    },
-    {
      "name": "Power Lounge South, Terminal 1",
      "ort": "Terminal 1, Inlandsabflug, 2. Etage, Südflügel, bei Gate 9",
      "zeiten": "täglich 6:00 bis 21:00",
@@ -751591,6 +753331,166 @@
      ]
     }
    ]
+  },
+  "IAD": {
+   "cc": "US",
+   "name": "Washington",
+   "quelle": "https://www.flydulles.com/travel-information/services-amenities/airport-lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air France Lounge",
+     "ort": "Concourse A, neben Gate A19",
+     "hinweis": "Auch für Emirates, KLM, Korean Air, Icelandair und weitere SkyTeam-Partner. Speisen vorhanden. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Etihad Airways Lounge",
+     "ort": "Concourse A, neben Gate A14",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Virgin Atlantic Clubhouse",
+     "ort": "Concourse A, neben Gate A32",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "gegenüber der AeroTrain-Station der B-Gates, mit dem Aufzug von der Concourse-Ebene",
+     "hinweis": "Auch für Aer Lingus. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge Washington D.C.",
+     "ort": "Concourse B, neben Gate B43",
+     "hinweis": "Auch für Air Canada, Air China, Air India, ANA, Austrian, Avianca, Brussels Airlines, Royal Air Maroc, Copa, Egyptair, Ethiopian, Lufthansa, SAS, TAP, United und Qatar Airways. Walk-in-Gäste werden angenommen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Lufthansa Lounge",
+     "ort": "Concourse B, neben Gate B49 und B51",
+     "hinweis": "Vorübergehend wegen Renovierung geschlossen.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Club, C7",
+     "ort": "Concourse C, neben Gate C7",
+     "hinweis": "Lounge von United Airlines. Genaue Zugangsregeln legt United fest.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Club, C17",
+     "ort": "Concourse C, neben Gate C17",
+     "hinweis": "Lounge von United Airlines. Genaue Zugangsregeln legt United fest.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Club, D8",
+     "ort": "Concourse D, neben Gate D8",
+     "hinweis": "Lounge von United Airlines. Genaue Zugangsregeln legt United fest.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Club, AeroTrain-Station E",
+     "ort": "Concourse E, neben der AeroTrain-Station",
+     "hinweis": "Lounge von United Airlines. Genaue Zugangsregeln legt United fest.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      }
+     ],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Polaris Lounge",
+     "ort": "Concourse C, bei Gate C18",
+     "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Capital One Lounge",
+     "ort": "Ticketing-Ebene, direkt hinter TSA PreCheck zwischen der Ost- und der West-Sicherheitskontrolle",
+     "eintritt": "Eintritt mit bestimmten Capital-One-Karten kaufbar, 45 US$ (Kinder bis 17 Jahre 25 US$, unter 2 Jahren frei)",
+     "hinweis": "Kostenlos für Venture X und Venture X Business. Zutritt frühestens 3 Stunden vor Abflug, nur mit Bordkarte mit Sitzplatz.",
+     "zugang": [],
+     "url": "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=IAD&loungeId=C1%3AA8D52922-4931-4D6F-849A-BD8E25ACAA4F",
+     "quelle": [
+      "https://www.capitalone.com/travel/airport-lounges/lounge/?airportId=IAD&loungeId=C1%3AA8D52922-4931-4D6F-849A-BD8E25ACAA4F",
+      "https://www.flydulles.com/travel-information/services-amenities/airport-lounges"
+     ]
+    }
+   ]
+  },
+  "IBZ": {
+   "cc": "ES",
+   "name": "Ibiza",
+   "quelle": "https://www.aena.es/en/ibiza/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Cap des Falcó",
+     "ort": "Terminal, Ebene 1, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 5:45 bis 23:30",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/ibiza/salas-vip/cap-des-falco",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/ibiza/salas-vip/cap-des-falco",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/ibiza/salas-vip/cap-des-falco",
+      "https://www.aena.es/en/ibiza/vip-services/vip-lounges/sala-vip-cap-des-falco.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/ibiza"
+   }
   },
   "ICN": {
    "cc": "KR",
@@ -751986,6 +753886,29 @@
     "pp": "https://www.prioritypass.com/airport-guides/seoul-incheon-international"
    }
   },
+  "INN": {
+   "cc": "AT",
+   "name": "Innsbruck",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Tyrol Lounge",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/INN/Tyrol-Lounge-Main-Terminal-9MfPN8qYye/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
   "IST": {
    "cc": "TR",
    "name": "Istanbul",
@@ -752072,7 +753995,7 @@
   "JFK": {
    "cc": "US",
    "name": "New York",
-   "quelle": "https://www.americanexpress.com/en-US/travel/lounges/the-platinum-card/JFK",
+   "quelle": "",
    "stand": "2026-12-10",
    "lounges": [
     {
@@ -752185,91 +754108,11 @@
      ]
     },
     {
-     "name": "Air India Lounge",
-     "ort": "Terminal 4, Ebene 4 nach der Sicherheitskontrolle, neben Gate A5",
-     "hinweis": "Nur für Abflüge ab Terminal 4. Zutritt frühestens 3,5 Stunden vor Abflug, höchstens 3 Stunden Aufenthalt. Nur ab 18 Jahren.",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "höchstens 2 Stunden Aufenthalt, nach Verfügbarkeit"
-      }
-     ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/air-india-maharajah-lounge-terminal-4-ETOehxhjy3/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/air-india-maharajah-lounge-terminal-4-ETOehxhjy3/"
-     ]
-    },
-    {
-     "name": "Virgin Atlantic Clubhouse",
-     "ort": "Terminal 4, Concourse A, über Gate A4 und A5",
-     "hinweis": "Duschen 15 US$. Gepäckaufbewahrung kostenlos.",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "nur zu festgelegten Zeiten, nach Verfügbarkeit, höchstens 3 Stunden vor Abflug"
-      }
-     ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Virgin-Atlantic-Clubhouse-Terminal-4-DMHP3tl5GB/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Virgin-Atlantic-Clubhouse-Terminal-4-DMHP3tl5GB/"
-     ]
-    },
-    {
      "name": "HelloSky Lounge",
      "ort": "Terminal 4",
      "zugang": [],
      "quelle": [
       "https://www.jfkairport.com/explore-jfk/terminals/terminal-4"
-     ]
-    },
-    {
-     "name": "Lufthansa Business Lounge",
-     "ort": "Terminal 1, direkt nach der TSA-Kontrolle links",
-     "hinweis": "Nur für Abflüge ab Terminal 1.",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "nur dienstags und mittwochs 17:30 bis 22:30, nach Verfügbarkeit"
-      }
-     ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Lufthansa-Business-Lounge-Terminal-1-dudBG0tLk6/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Lufthansa-Business-Lounge-Terminal-1-dudBG0tLk6/"
-     ]
-    },
-    {
-     "name": "Turkish Airlines Lounge New York",
-     "ort": "Terminal 1, zwischen Gate 2 und 3",
-     "hinweis": "Nur für Abflüge ab Terminal 1. Gepflegte Freizeitkleidung erwünscht.",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "höchstens 3 Stunden vor Abflug, nach Verfügbarkeit"
-      }
-     ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Turkish-Airlines-Lounge-New-York-Terminal-1-OIvTJszM5H/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Turkish-Airlines-Lounge-New-York-Terminal-1-OIvTJszM5H/"
-     ]
-    },
-    {
-     "name": "Air France Lounge",
-     "ort": "Terminal 1, nach der Sicherheitskontrolle, beim Air-France-Abflugbereich an Gate 1",
-     "hinweis": "Laut American Express für Karteninhaber täglich 13:00 bis 17:00 kein Zutritt, höchstens 3 Stunden Aufenthalt, nur ab 21 Jahren.",
-     "zugang": [],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Air-France-Lounge-Terminal-1-rlGZuFbCWA/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Air-France-Lounge-Terminal-1-rlGZuFbCWA/"
-     ]
-    },
-    {
-     "name": "Primeclass Lounge",
-     "ort": "Terminal 1, neben Gate 8 und 9",
-     "hinweis": "Nur für Abflüge ab Terminal 1, nur ab 18 Jahren, Zutritt frühestens 3 Stunden vor Abflug.",
-     "zugang": [],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Primeclass-Lounge-Terminal-1-hNI6gKWdfl/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Primeclass-Lounge-Terminal-1-hNI6gKWdfl/"
      ]
     },
     {
@@ -752291,6 +754134,127 @@
      "url": "https://news.aa.com/news/news-details/2026/Provisions-by-Admirals-Club-lounge-lands-at-JFK-offering-travelers-a-fresh-take-on-lounge-convenience-MKG-LNGE-06/",
      "quelle": [
       "https://news.aa.com/news/news-details/2026/Provisions-by-Admirals-Club-lounge-lands-at-JFK-offering-travelers-a-fresh-take-on-lounge-convenience-MKG-LNGE-06/"
+     ]
+    }
+   ]
+  },
+  "KEF": {
+   "cc": "IS",
+   "name": "Keflavík (Reykjavík)",
+   "quelle": "https://www.kefairport.com/services/saga-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Icelandair Saga Lounge",
+     "zeiten": "täglich ab 5:00 bis zum letzten Abflug von Icelandair, in der Regel bis 17:00",
+     "hinweis": "Lounge von Icelandair, Zugangsregeln und Gästeregeln bei Icelandair. Duschen mit Seife und Handtüchern, Kinderbereich mit Spielecke, Kamin.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Flug mit airBaltic und airBaltic-Ticket für denselben Tag, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.icelandair.com/support/airports/saga-lounge/",
+     "quelle": [
+      "https://www.kefairport.com/services/saga-lounge",
+      "https://www.kefairport.is/thjonusta/saga-lounge",
+      "https://www.airbaltic.com/en/extra-services/business-lounge"
+     ]
+    }
+   ]
+  },
+  "KRK": {
+   "cc": "PL",
+   "name": "Krakau",
+   "quelle": "https://krakowairport.pl/en/passenger/travel/vip-business-services-en/business-lounge-en",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Passagierterminal, nach der Sicherheitskontrolle, 1. Etage, gegenüber Gate 2; für Schengen- und Nicht-Schengen-Abflüge",
+     "zeiten": "Mo 4:30 bis 23:00, Di 4:30 bis 20:30, Mi und Do 4:30 bis 21:30, Fr bis So 4:30 bis 22:30",
+     "eintritt": "Eintritt kaufbar, 260 PLN, Zahlung mit Karte oder bar",
+     "hinweis": "Zutritt ab 3 Stunden vor dem planmäßigen Abflug; Verlängerung bis höchstens 6 Stunden gegen Aufpreis. Fluggäste in Nicht-Schengen-Länder sollen die Lounge rechtzeitig für die Passkontrolle verlassen. Zweistöckige Lounge mit 850 m², Arbeitsplätzen, Snacks und Getränken sowie Spielzimmer für Kinder. Kostenlos laut Flughafen außerdem für: Miles & More HON Circle und Senator bei Flug mit Aegean, Air Dolomiti, Austrian, Brussels Airlines, Lufthansa, Luxair, SWISS oder Turkish Airlines; Flying Blue Ultimate bei Air France und KLM; SAS EuroBonus Pandion, Diamond und Gold bei SAS; Finnair Plus Platinum Lumo, Platinum und Gold bei Finnair; British Airways Premier, Gold und Silver sowie Aer Lingus AerClub Concierge und Platinum bei British Airways; Etihad Guest Gold und Platinum bei Air Serbia; Etihad Guest mit Status in der Economy bei Etihad; ITA Airways Volare Premium und Executive bei Austrian, Brussels Airlines, Lufthansa und SWISS; Turkish Airlines Corporate Club Polen; Einladung von flydubai; Diners Club, Capital One Venture X und einige polnische Bank- und Kundenkarten.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "bei Abflug mit jeder Airline"
+      },
+      {
+       "z": "lk",
+       "b": "bei Abflug mit jeder Airline"
+      },
+      {
+       "z": "dp",
+       "b": "bei Abflug mit jeder Airline"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Flug mit Aegean, Air Dolomiti, Austrian, Brussels Airlines, Lufthansa, SWISS oder Turkish Airlines"
+      },
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug mit British Airways oder Finnair"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug mit British Airways oder Finnair"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei Flug mit Air France, KLM oder SAS; nicht mit Karte von Aeroflot"
+      },
+      {
+       "z": "first",
+       "b": "bei Flug mit Etihad Airways"
+      },
+      {
+       "z": "business",
+       "b": "bei Aegean, airBaltic, Air Dolomiti, Air France, Air Serbia, Austrian, British Airways, Brussels Airlines, Etihad (ohne Tarif Business Value), Finnair, flydubai, KLM, Lufthansa, Luxair, SAS, SWISS oder Turkish Airlines"
+      }
+     ],
+     "url": "https://krakowairport.pl/en/passenger/travel/vip-business-services-en/business-lounge-en",
+     "quelle": [
+      "https://krakowairport.pl/en/passenger/travel/vip-business-services-en/business-lounge-en",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/KRK/Krakow-Airport-Business-Lounge-Schengen-International-Terminal-iChURQ17Ht/"
+     ]
+    }
+   ]
+  },
+  "KWI": {
+   "cc": "KW",
+   "name": "Kuwait",
+   "quelle": "https://www.kuwaitairways.com/en/information/pages/products-services.aspx",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Kuwait Airways Elite Lounge",
+     "ort": "Terminal 4",
+     "hinweis": "Auch für Oasis Club Platinum bei Flug mit Kuwait Airways (2 Gäste) und Oasis Club Gold bei Flug in Business Class mit Kuwait Airways (1 Gast).",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Kuwait Airways Royal und First Class"
+      }
+     ],
+     "quelle": [
+      "https://www.kuwaitairways.com/en/information/pages/products-services.aspx",
+      "https://www.kuwaitairways.com/en/Oasis/Pages/OasisPlatinum.aspx",
+      "https://www.kuwaitairways.com/en/Oasis/Pages/OasisGold.aspx"
+     ]
+    },
+    {
+     "name": "Kuwait Airways Al Mubarakiya Lounge",
+     "ort": "Terminal 4",
+     "hinweis": "Für Oasis Club Silver bei Flug mit Kuwait Airways. Internationales Buffet und Bürobereich.",
+     "zugang": [],
+     "quelle": [
+      "https://www.kuwaitairways.com/en/Oasis/Pages/OasisSilver.aspx",
+      "https://www.kuwaitairways.com/en/information/pages/products-services.aspx"
      ]
     }
    ]
@@ -752437,38 +754401,20 @@
      ]
     },
     {
-     "name": "Virgin Atlantic Clubhouse",
-     "ort": "Tom Bradley International Terminal, 6. Etage, nach der Sicherheitskontrolle mit dem Aufzug beim Uhrturm",
-     "hinweis": "Kino in der Lounge, Gepäckaufbewahrung kostenlos, Duschen nach Verfügbarkeit.",
-     "zugang": [
-      {
-       "z": "pp",
-       "b": "Zusatzgebühr 35 US$ pro Person; zwischen 12:00 und 22:30 kann der Zugang wegen Auslastung eingeschränkt sein"
-      }
-     ],
-     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/Virgin-Atlantic-Clubhouse-Additional-Fee-Applies-International-Terminal-0vQ79n6O7E/",
-     "quelle": [
-      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/Virgin-Atlantic-Clubhouse-Additional-Fee-Applies-International-Terminal-0vQ79n6O7E/"
-     ]
-    },
-    {
      "name": "Delta Sky Club",
-     "ort": "Terminal 3, im Sky-Way-Gang zwischen Terminal 2 und 3",
-     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit).",
+     "ort": "",
+     "hinweis": "",
      "zugang": [
       {
        "z": "amex",
        "b": "Platinum: 10 Besuche pro Medallion-Jahr; Centurion mit qualifizierendem Ticket"
-      },
-      {
-       "z": "st_plus",
-       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
       }
      ],
      "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/Delta-Sky-Club-Terminal-3-WGr0qFHejX/",
      "quelle": [
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/Delta-Sky-Club-Terminal-3-WGr0qFHejX/"
-     ]
+     ],
+     "zeiten": ""
     },
     {
      "name": "Delta One Lounge, Terminal 3",
@@ -752509,6 +754455,76 @@
      "quelle": [
       "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
      ]
+    }
+   ]
+  },
+  "LCA": {
+   "cc": "CY",
+   "name": "Larnaka",
+   "quelle": "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Skala Lounge",
+     "ort": "3. Stock",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, Buchung online bei Hermes Airports",
+     "hinweis": "Betrieben vom Flughafen. Getränke mit Alkohol im Eintrittspreis, Familienbereich mit Spielkonsole, ruhiger Arbeitsbereich, Zahlung in der eigenen Währung möglich.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "url": "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/skala-lounge/",
+     "quelle": [
+      "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/skala-lounge/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LCA/Skala-Lounge-Main-Terminal-ywwpwSasOV"
+     ]
+    },
+    {
+     "name": "AEGEAN Business Lounge",
+     "ort": "3. Stock",
+     "zeiten": "täglich 3:00 bis 20:30",
+     "hinweis": "Auch für AEGEAN Miles+Bonus Gold. Buffet, Computerraum mit Internet.",
+     "zugang": [
+      {
+       "z": "sa_gold"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit AEGEAN"
+      }
+     ],
+     "url": "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/aegean/",
+     "quelle": [
+      "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/aegean/",
+      "https://www.hermesairports.com/prepare-your-journey/fly-out/lounges/"
+     ]
+    }
+   ]
+  },
+  "LEJ": {
+   "cc": "DE",
+   "name": "Leipzig/Halle",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge Leipzig/Halle",
+     "ort": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 4 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/LEJ/The-Lounge-Leipzig-Halle-B--S0xWVLIVKz",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/LEJ/"
+     ],
+     "zeiten": "",
+     "hinweis": ""
     }
    ]
   },
@@ -753180,6 +755196,52 @@
     }
    ]
   },
+  "LIN": {
+   "cc": "IT",
+   "name": "Mailand Linate",
+   "quelle": "https://www.milanolinate-airport.com/en/airport/vip-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Leonardo Exclusive Lounge",
+     "ort": "Abflugbereich für Schengen- und Nicht-Schengen-Flüge, nach der Sicherheitskontrolle, Gates A17 bis A18",
+     "zeiten": "täglich 5:30 bis 21:30",
+     "eintritt": "Eintritt online im Shop des Flughafens kaufbar, Preis wird bei der Buchung angezeigt; Kinder unter 2 Jahren frei",
+     "hinweis": "Lounge des Flughafenbetreibers SEA, 145 Plätze, Bereich für Haustiere. Nur mit Bordkarte, mit gekauftem Eintritt ohne Zeitlimit. Mitglieder von Club SEA haben Zutritt zu allen SEA-Lounges.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 2 Stunden, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.milanolinate-airport.com/en/airport/vip-lounge/leonardo-lounge",
+     "quelle": [
+      "https://www.milanolinate-airport.com/en/airport/vip-lounge/leonardo-lounge",
+      "https://www.milanairports-shop.com/en/vip-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LIN/Leonardo-Exclusive-Lounge-Main-Terminal-tfp7q7qsAC/"
+     ]
+    },
+    {
+     "name": "Piranesi Classic Lounge",
+     "ort": "1. Stock der Abflugebene, Check-in-Bereich 1, vor der Sicherheitskontrolle",
+     "zeiten": "täglich 6:00 bis 18:00",
+     "eintritt": "Eintritt online im Shop des Flughafens kaufbar, Preis wird bei der Buchung angezeigt; Kinder unter 2 Jahren frei",
+     "hinweis": "Lounge des Flughafenbetreibers SEA vor der Sicherheitskontrolle, 40 Plätze, Bereich für Hunde. Nur mit Bordkarte, mit gekauftem Eintritt ohne Zeitlimit. Mitglieder von Club SEA haben Zutritt zu allen SEA-Lounges.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 2 Stunden, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.milanolinate-airport.com/en/airport/vip-lounge/piranesi-lounge",
+     "quelle": [
+      "https://www.milanolinate-airport.com/en/airport/vip-lounge/piranesi-lounge",
+      "https://www.milanairports-shop.com/en/vip-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LIN/Piranesi-Classic-Lounge-Main-Terminal-Tid2EqTqph/"
+     ]
+    }
+   ]
+  },
   "LIS": {
    "cc": "PT",
    "name": "Lissabon",
@@ -753224,6 +755286,222 @@
      "url": "https://www.flytap.com/en-ro/at-the-airport/lounges",
      "quelle": [
       "https://www.flytap.com/en-ro/at-the-airport/lounges"
+     ]
+    }
+   ]
+  },
+  "LJU": {
+   "cc": "SI",
+   "name": "Ljubljana",
+   "quelle": "https://www.lju-airport.si/en/airport/business-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "nach der Sicherheitskontrolle rechts, neben dem Ausgang des Geschäfts YOU ARE HERE; 1. Etage, gegenüber Gate 1",
+     "zeiten": "während des Linienflugbetriebs, von 2 Stunden vor dem ersten bis zum letzten planmäßigen Abflug; nicht für Nachtflüge und frühe Charterflüge",
+     "eintritt": "Eintritt online zusammen mit einer Buchung im Parkhaus kaufbar; Einlass nach Kapazität",
+     "hinweis": "Zutritt bis 2 Stunden vor dem planmäßigen Abflug, längerer Aufenthalt gegen Aufpreis. Bei Überfüllung kann der Zutritt beschränkt werden. Kostenlos laut Flughafen auch für Miles & More HON Circle und Senator (Lufthansa, SWISS, Brussels Airlines, LOT, Luxair, Aegean), Miles&Smiles Elite und Elite Plus (Turkish Airlines), Flying Blue Platinum und Gold (Air France, KLM), Finnair Plus Platinum, Gold, VIP und Lumo (Finnair), Etihad Guest bzw. Air Serbia Gold und Platinum (Air Serbia), airBaltic Carrier Club VIP (airBaltic) sowie Emirates Skywards IO, Gold und Platinum (flydubai). Nach freien Plätzen auch für Mastercard World Elite, Mastercard World (Zahlung an der Kasse von All Yours) und Nutzer der App Mileonair/OnPass. Kinder unter 2 Jahren frei. 390 m² mit Terrasse und Blick auf die Julischen Alpen, Selbstbedienungsbar, Arbeitsplätze, WLAN.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach freien Plätzen, höchstens 2 Stunden vor Abflug"
+      },
+      {
+       "z": "lk",
+       "b": "nach freien Plätzen"
+      },
+      {
+       "z": "dp",
+       "b": "nach freien Plätzen, höchstens 2 Stunden vor Abflug"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Flug mit Lufthansa, SWISS, Brussels Airlines, LOT, Luxair, Aegean oder Turkish Airlines"
+      },
+      {
+       "z": "ow_emerald",
+       "b": "bei Flug mit Finnair oder British Airways"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Flug mit Finnair oder British Airways"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei Flug mit Air France oder KLM"
+      },
+      {
+       "z": "business",
+       "b": "bei Lufthansa, SWISS, Brussels Airlines, Air France, KLM, Air Montenegro, Air Serbia, Turkish Airlines, LOT, Finnair, British Airways, flydubai, Aegean, Luxair oder airBaltic"
+      }
+     ],
+     "url": "https://www.lju-airport.si/en/airport/business-lounge/",
+     "quelle": [
+      "https://www.lju-airport.si/en/airport/business-lounge/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LJU/Business-Lounge-Main-Terminal-KDRRiOVCUh/"
+     ]
+    }
+   ]
+  },
+  "LPA": {
+   "cc": "ES",
+   "name": "Gran Canaria",
+   "quelle": "https://www.aena.es/en/gran-canaria/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Galdós",
+     "ort": "Terminal, Bereich C, Ebene 2, Abflugbereich, Bereich nur für Fluggäste, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Terrasse mit Blick aufs Meer. Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/gran-canaria/salas-vip/galdos",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/gran-canaria/salas-vip/galdos",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/gran-canaria/salas-vip/galdos",
+      "https://www.aena.es/en/gran-canaria/vip-services/vip-lounges/gran-canaria-airport-vip-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/gran-canaria"
+   }
+  },
+  "LTN": {
+   "cc": "GB",
+   "name": "London Luton",
+   "quelle": "https://www.london-luton.co.uk/executive-lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "My Lounge",
+     "ort": "Nach Sicherheitskontrolle und Duty Free in der Abflughalle, neben Accessorize",
+     "zeiten": "täglich 4:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, Erwachsene und Kinder ab 11 Jahren 37,99 £, Kinder 2 bis 11 Jahre 21,49 £, unter 2 Jahren frei",
+     "hinweis": "Für alle Fluggäste ab Luton. Getränke inklusive außer Champagner und Sekt. Spielbereich und Familienbereich. Kleiderordnung, keine Kostüme, Sporttrikots oder Badelatschen.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "lk",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "dp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://www.london-luton.co.uk/executive-lounges/mylounge",
+     "quelle": [
+      "https://www.london-luton.co.uk/executive-lounges/mylounge",
+      "https://www.london-luton.co.uk/executive-lounges",
+      "https://no1lounges.com/locations/london-luton/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LTN/My-Lounge-Main-Terminal-m6W96yrCEj/"
+     ]
+    },
+    {
+     "name": "No1 Lounge Luton",
+     "ort": "Hauptterminal nach der Sicherheitskontrolle, Erdgeschoss neben Gate 17",
+     "zeiten": "täglich 4:00 bis 20:00",
+     "eintritt": "Eintritt kaufbar, Erwachsene und Kinder ab 12 Jahren ab 38 £, Kinder 2 bis 11 Jahre 20 £, unter 2 Jahren frei",
+     "hinweis": "Für alle Fluggäste jeder Airline und Klasse. Zugang ab 3 Stunden vor Abflug, zusätzliche Stunden kaufbar. Auch für Vielflieger und Premium-Fluggäste von El Al. Champagner gegen Aufpreis. Kleiderordnung, keine Kostüme, Sporttrikots oder Badelatschen.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "lk",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "dp",
+       "b": "nach Verfügbarkeit, Vorbuchung möglich"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden vor Abflug"
+      },
+      {
+       "z": "business",
+       "b": "El Al"
+      }
+     ],
+     "url": "https://www.london-luton.co.uk/executive-lounges/no1-lounge",
+     "quelle": [
+      "https://www.london-luton.co.uk/executive-lounges/no1-lounge",
+      "https://no1lounges.com/lounges-by-location/no1-lounge-at-luton-airport/",
+      "https://no1lounges.com/locations/london-luton/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LTN/No1-Lounge-Luton-Main-Terminal-z5tLrD861g/"
+     ]
+    }
+   ]
+  },
+  "LUX": {
+   "cc": "LU",
+   "name": "Luxemburg",
+   "quelle": "https://www.lux-airport.lu/business-and-vip/business-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Direkt nach der Sicherheitskontrolle, vor der Rolltreppe zur Abflugebene rechts durch den Gang",
+     "zeiten": "Montag bis Freitag und Sonntag 4:00 bis 21:00, Samstag 4:00 bis 18:00",
+     "hinweis": "Fragen zum Zugang beantworten die eigene Fluggesellschaft oder das Vielfliegerprogramm. Kostenloses WLAN.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://www.lux-airport.lu/business-and-vip/business-lounge/",
+     "quelle": [
+      "https://www.lux-airport.lu/business-and-vip/business-lounge/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/LUX/The-Lounge-Main-Terminal-ca4HVqeQVW/"
+     ]
+    }
+   ]
+  },
+  "LYS": {
+   "cc": "FR",
+   "name": "Lyon",
+   "quelle": "https://store.lyonaeroports.com/offres-salons-lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon Confluence",
+     "ort": "Terminal 1, Place des Lumières, Schengen",
+     "zeiten": "Mo bis Fr und So 4:30 bis 20:15; Sa 4:30 bis 19:00",
+     "eintritt": "Eintritt kaufbar, online 34 €, Kinder von 2 bis 12 Jahren 16 €",
+     "hinweis": "Für Abflüge in den Schengen-Raum. Kinder unter 2 Jahren frei. Das Ticket gilt 12 Monate ab Kauf und für den Salon, der zum Ziel des Fluges passt. Duschen derzeit nicht verfügbar.",
+     "zugang": [],
+     "url": "https://store.lyonaeroports.com/offres-salons-lounges",
+     "quelle": [
+      "https://store.lyonaeroports.com/offres-salons-lounges"
+     ]
+    },
+    {
+     "name": "Salon Mont Blanc",
+     "ort": "Terminal 1, Abflugbereich C (Place des Lumières), Obergeschoss, nach der Grenzkontrolle, Nicht-Schengen",
+     "zeiten": "Mo 8:00 bis 21:30; Di 8:30 bis 19:30; Mi 8:30 bis 18:45; Do 8:30 bis 19:30; Fr 8:30 bis 21:00; Sa 8:00 bis 21:30; So 8:30 bis 21:00",
+     "eintritt": "Eintritt kaufbar, online 34 €, Kinder von 2 bis 12 Jahren 16 €",
+     "hinweis": "Für Abflüge außerhalb des Schengen-Raums. Kinder unter 2 Jahren frei. Das Ticket gilt 12 Monate ab Kauf und für den Salon, der zum Ziel des Fluges passt. Duschen derzeit nicht verfügbar.",
+     "zugang": [],
+     "url": "https://store.lyonaeroports.com/offres-salons-lounges",
+     "quelle": [
+      "https://store.lyonaeroports.com/offres-salons-lounges"
      ]
     }
    ]
@@ -753538,6 +755816,350 @@
      "quelle": [
       "https://www.manchesterairport.co.uk/at-the-airport/airport-lounges/",
       "https://mediacentre.manchesterairport.co.uk/from-relaxed-hideaways-to-high-end-luxury-manchester-airports-lounge-options-for-every-kind-of-traveller/"
+     ]
+    }
+   ]
+  },
+  "MCT": {
+   "cc": "OM",
+   "name": "Maskat",
+   "quelle": "https://www.muscatairport.co.om/en/content/primeclass-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Primeclass Lounge",
+     "ort": "Abflug, 5. Etage, nach der Passkontrolle",
+     "eintritt": "Eintritt kaufbar, 25 OMR inkl. MwSt. für 3 Stunden, Kinder bis 2 Jahre frei",
+     "hinweis": "Auch mit Lounge Pass, Diners Club und Karten lokaler Banken. Warmes und kaltes Buffet, private Suiten nach Verfügbarkeit, Spa gegen Aufpreis.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "first",
+       "b": "bei Vertragsairlines"
+      },
+      {
+       "z": "business",
+       "b": "bei Vertragsairlines"
+      }
+     ],
+     "url": "https://www.muscatairport.co.om/en/content/primeclass-lounge",
+     "quelle": [
+      "https://www.muscatairport.co.om/en/content/primeclass-lounge"
+     ]
+    },
+    {
+     "name": "Majan Lounge",
+     "ort": "Abflug, 7. Etage",
+     "hinweis": "Kostenloses WLAN.",
+     "zugang": [],
+     "url": "https://www.muscatairport.co.om/en/content/majan-lounge",
+     "quelle": [
+      "https://www.muscatairport.co.om/en/content/majan-lounge"
+     ]
+    }
+   ]
+  },
+  "MIA": {
+   "cc": "US",
+   "name": "Miami",
+   "quelle": "https://www.miami-airport.com/clubs-and-lounges.asp",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Flagship Lounge",
+     "ort": "Nordterminal, Concourse D, nach der Sicherheitskontrolle, gegenüber Gate D30",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "eintritt": "Einzelpass (Flagship Pass) kaufbar, nach Verfügbarkeit",
+     "hinweis": "Lounge von American Airlines. Auch für AAdvantage-Statuskunden und ConciergeKey. American plant eine neue Flagship Lounge in Concourse D.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp",
+      "https://news.aa.com/news/news-details/2026/Serve-sip-relax-American-aces-the-lounge-experience-in-Miami-MKG-LNGE-03/default.aspx"
+     ]
+    },
+    {
+     "name": "Admirals Club, Gate D15",
+     "ort": "Nordterminal, Concourse D, 3. Etage über Gate D15",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "eintritt": "One-Day Pass kaufbar, 79 US$ oder 7.900 AAdvantage-Meilen, nach Verfügbarkeit",
+     "hinweis": "Lounge von American Airlines. Für Admirals-Club-Mitglieder.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "nicht über AAdvantage, mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "nicht über AAdvantage, mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp",
+      "https://news.aa.com/news/news-details/2026/Serve-sip-relax-American-aces-the-lounge-experience-in-Miami-MKG-LNGE-03/default.aspx"
+     ]
+    },
+    {
+     "name": "Admirals Club, Gate D30",
+     "ort": "Nordterminal, Concourse D, gegenüber Gate D30",
+     "zeiten": "täglich 6:00 bis 20:30",
+     "eintritt": "One-Day Pass kaufbar, 79 US$ oder 7.900 AAdvantage-Meilen, nach Verfügbarkeit",
+     "hinweis": "Lounge von American Airlines. Für Admirals-Club-Mitglieder.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "nicht über AAdvantage, mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "nicht über AAdvantage, mit Ticket für American oder eine oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "qualifizierende Tickets von American oder einer oneworld-Airline am selben Tag"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp",
+      "https://news.aa.com/news/news-details/2026/Serve-sip-relax-American-aces-the-lounge-experience-in-Miami-MKG-LNGE-03/default.aspx"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Nordterminal, Concourse D, 4. Etage, bei Gate D12",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "hinweis": "Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "mit Bordkarte für einen Abflug am selben Tag, frühestens 3 Stunden vor Abflug (bei Umstieg 5 Stunden), nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MIA/The-Centurion-Lounge-North-Terminal-Concourse-D-oqAlwnCGyo/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MIA/The-Centurion-Lounge-North-Terminal-Concourse-D-oqAlwnCGyo/",
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge, Concourse E",
+     "ort": "Zentralterminal, Concourse E, Ebene 2, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Tagespass kaufbar mit Bordkarte für einen Flug am selben Tag",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "first",
+       "b": "Turkish Airlines, United, Aer Lingus, LOT, TAP und Star-Alliance-Airlines im Terminal"
+      },
+      {
+       "z": "business",
+       "b": "Turkish Airlines, United, Aer Lingus, LOT, TAP und Star-Alliance-Airlines im Terminal"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "British Airways Lounge",
+     "ort": "Zentralterminal, Satellit E, Ebene 4, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 13:00 bis 22:30",
+     "hinweis": "Auch für British Airways Club Gold und Silver. Genutzt von Alaska, American, British Airways, Finnair, Iberia, Qatar Airways und Royal Air Maroc.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Transatlantikflug"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Transatlantikflug"
+      },
+      {
+       "z": "first",
+       "b": "British Airways"
+      },
+      {
+       "z": "business",
+       "b": "British Airways Club World"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "Delta Sky Club",
+     "ort": "Südterminal, Concourse H, Ebene 2, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 4:15 bis 21:30",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MIA/Delta-Sky-Club-South-Terminal-Concourse-H-TTweYGtWx2/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MIA/Delta-Sky-Club-South-Terminal-Concourse-H-TTweYGtWx2/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "Turkish Airlines Lounge, Concourse H",
+     "ort": "Südterminal, Concourse H, Ebene 3, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 4:00 bis 22:00, je nach Flugplan",
+     "eintritt": "Tagespass kaufbar, nach Verfügbarkeit",
+     "hinweis": "Auch für Turkish Airlines Elite und Elite Plus.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "first",
+       "b": "Star-Alliance-Airlines"
+      },
+      {
+       "z": "business",
+       "b": "Star-Alliance-Airlines"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "Avianca und TAP Portugal Lounge",
+     "ort": "Südterminal, Concourse J, nach der Sicherheitskontrolle, gegenüber Gate J6",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Tagespass kaufbar, nach Verfügbarkeit",
+     "hinweis": "Auch für LifeMiles Gold und Diamond.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "sa_gold"
+      },
+      {
+       "z": "first",
+       "b": "Avianca, TAP und Star-Alliance-Airlines"
+      },
+      {
+       "z": "business",
+       "b": "Avianca, TAP und Star-Alliance-Airlines"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    },
+    {
+     "name": "The VIP Lounge (LATAM)",
+     "ort": "Südterminal, Concourse J, nach der Sicherheitskontrolle, bei Gate J6",
+     "eintritt": "Tagespass für 3 Stunden kaufbar, nach Verfügbarkeit",
+     "hinweis": "Betrieben von LATAM.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "auf Einladung der Mitgliedsairlines"
+      },
+      {
+       "z": "business",
+       "b": "auf Einladung der Mitgliedsairlines"
+      }
+     ],
+     "quelle": [
+      "https://www.miami-airport.com/clubs-and-lounges.asp"
+     ]
+    }
+   ]
+  },
+  "MRS": {
+   "cc": "FR",
+   "name": "Marseille",
+   "quelle": "https://store.marseille.aeroport.fr/fr_FR/reservation/services/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon Vols Union Européenne",
+     "ort": "Terminal 1, Halle B, 1. Stock, nach der Sicherheitskontrolle, Schengen",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 29 €",
+     "hinweis": "Für Inlandsflüge (Frankreich) und Flüge im Schengen-Raum ab Terminal 1. Kein Salon im Terminal 2. Zutritt gilt 4 Stunden ab Eintritt. Ein Kind unter 12 Jahren mit einem Erwachsenen frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 4 Stunden, nur für Inlands- und Schengen-Flüge"
+      }
+     ],
+     "url": "https://store.marseille.aeroport.fr/fr_FR/reservation/services/",
+     "quelle": [
+      "https://store.marseille.aeroport.fr/fr_FR/reservation/services/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/MRS/VIP-European-Union-Flights-Lounge-Terminal-1-63X4bqycAa/"
+     ]
+    },
+    {
+     "name": "Salon Vols Internationaux",
+     "ort": "Terminal 1, nach Sicherheits- und Passkontrolle, Nicht-Schengen",
+     "zeiten": "So, Mo, Mi, Fr 7:00 bis 21:00; Di, Do, Sa 7:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, 39 €",
+     "hinweis": "Für Flüge außerhalb des Schengen-Raums ab Terminal 1. Kein Salon im Terminal 2. Zutritt gilt 4 Stunden ab Eintritt. Ein Kind unter 12 Jahren mit einem Erwachsenen frei. Neuer Salon mit über 600 m².",
+     "zugang": [],
+     "url": "https://store.marseille.aeroport.fr/fr_FR/reservation/services/",
+     "quelle": [
+      "https://store.marseille.aeroport.fr/fr_FR/reservation/services/"
      ]
     }
    ]
@@ -753939,6 +756561,38 @@
     }
    ]
   },
+  "NAP": {
+   "cc": "IT",
+   "name": "Neapel",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Pearl Lounge",
+     "ort": "1. Stock, gegenüber Gate C17",
+     "zeiten": "täglich 5:00 bis 21:00",
+     "hinweis": "Mit TAP auch für TAP Miles&Go Navigator und Gold. Mit Duschen und Arbeitsecke. Kinder unter 3 Jahren in Begleitung eines Erwachsenen frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden, nach Verfügbarkeit"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit TAP Air Portugal"
+      },
+      {
+       "z": "business",
+       "b": "TAP Air Portugal"
+      }
+     ],
+     "quelle": [
+      "https://www.flytap.com/en-ro/at-the-airport/lounges",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/NAP/Pearl-Lounge-Main-Terminal-rOK3yuHGbd/"
+     ]
+    }
+   ]
+  },
   "NCE": {
    "cc": "FR",
    "name": "Nizza",
@@ -754332,6 +756986,89 @@
     }
    ]
   },
+  "NUE": {
+   "cc": "DE",
+   "name": "Nürnberg",
+   "quelle": "https://www.airport-nuernberg.de/de/duerer-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Dürer Lounge",
+     "ort": "Warteraum bei den Gates, neben dem Duty Free Shop",
+     "zeiten": "täglich 4:00 bis 19:00",
+     "eintritt": "Eintritt kaufbar, vor Ort 41 €, online ab 30,90 €",
+     "hinweis": "Nur mit Bordkarte, höchstens 2,5 Stunden. Kostenlos auch für Lufthansa HON Circle und Senator (je ein Gast frei) sowie Turkish Airlines Miles&Smiles ELIT, ELIT PLUS und ELIT Card (ELIT Card mit einem Gast). Bei Air France und KLM ein Gast frei für Business, First und Elite Plus. Kinder unter 12 Jahren in Begleitung eines Lounge-Gasts frei. Tickets an der Hauptinformation, am Eingang der Lounge und online.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Lufthansa oder Turkish Airlines, ein Gast frei"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei Abflug mit Air France oder KLM, ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Air France, KLM und Lufthansa, ein Gast frei"
+      },
+      {
+       "z": "business",
+       "b": "Air France, Condor, KLM, Lufthansa, Marabu und Turkish Airlines"
+      }
+     ],
+     "url": "https://www.airport-nuernberg.de/de/duerer-lounge",
+     "quelle": [
+      "https://www.airport-nuernberg.de/de/duerer-lounge",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/NUE/"
+     ]
+    }
+   ]
+  },
+  "OPO": {
+   "cc": "PT",
+   "name": "Porto",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "ANA Lounge",
+     "ort": "Nach der Sicherheitskontrolle, Ebene 3, bei den Gates 31 und 32",
+     "zeiten": "täglich 4:00 bis 21:00",
+     "hinweis": "Mit TAP auch für TAP Miles&Go Navigator und Gold, für Silver nur auf Interkontinentalflügen von TAP. Mit der TAP Platinum Visa auf Flügen von TAP und TAP Express in jedem Tarif, wenn die Kundennummer bei der Buchung angegeben wurde. Kinder unter 1 Jahr in Begleitung eines Erwachsenen frei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit TAP Air Portugal"
+      },
+      {
+       "z": "business",
+       "b": "TAP Air Portugal"
+      }
+     ],
+     "quelle": [
+      "https://www.flytap.com/en-ro/at-the-airport/lounges",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/OPO/ANA-Airport-Lounge-Main-Terminal-Cm3UA9JZaa/"
+     ]
+    }
+   ]
+  },
   "ORD": {
    "cc": "US",
    "name": "Chicago",
@@ -754554,6 +757291,42 @@
     }
    ]
   },
+  "ORY": {
+   "cc": "FR",
+   "name": "Paris",
+   "quelle": "https://www.extime.com/en/paris/services/extime-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Extime Lounge Orly 4",
+     "ort": "Orly 4",
+     "zeiten": "täglich 5:00 bis 21:30 (je nach Flugplan und Saison)",
+     "eintritt": "Eintritt kaufbar, ab 72 € (Preis für Webmitglieder)",
+     "hinweis": "Nur für ausgewählte Flüge ab Orly 4 buchbar. Online-Buchung derzeit vorübergehend nicht möglich. Duschen und Kinderbereich.",
+     "zugang": [],
+     "url": "https://www.extime.com/en/paris/services/extime-lounge/orly4-paris-orly",
+     "quelle": [
+      "https://www.extime.com/en/paris/services/extime-lounge/orly4-paris-orly",
+      "https://www.extime.com/en/paris/services/extime-lounge"
+     ]
+    },
+    {
+     "name": "Premium Traveller Lounge Paris-Orly",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 2 Stunden, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/ORY/Premium-Traveller-Lounge-Paris-Orly-Terminal-1-4E4YJKQZGk/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
   "OSL": {
    "cc": "NO",
    "name": "Oslo Gardermoen",
@@ -754641,6 +757414,55 @@
      "url": "https://www.avinor.no/en/airport/oslo/info/lounge/",
      "quelle": [
       "https://www.avinor.no/en/airport/oslo/info/lounge/"
+     ]
+    }
+   ]
+  },
+  "OTP": {
+   "cc": "RO",
+   "name": "Bukarest",
+   "quelle": "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon Business Dacia",
+     "ort": "Abflugterminal, 2. Etage, über Gate 3; für Schengen-Abflüge",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar an der Rezeption, 45,76 € pro Person für 4 Stunden, ohne Reservierung",
+     "hinweis": "Business Lounge des Flughafens. Zugang auch mit Einladung der Fluggesellschaft oder mit berechtigten Premium-Karten rumänischer Banken. Aufenthalt bis 4 Stunden, Verlängerung gegen Aufpreis. Zeitungen, Zeitschriften, WLAN, Ladestationen, Raucherbereich, Blick auf das Vorfeld.",
+     "zugang": [],
+     "url": "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+     "quelle": [
+      "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+      "https://bucharestairports.ro/vip/saloane-si-facilitati/henri-coanda/",
+      "https://bucharestairports.ro/vip/tarife/aeroportul-international-henri-coanda-bucuresti/"
+     ]
+    },
+    {
+     "name": "Salon Business Satelit",
+     "ort": "Abflugterminal, 2. Etage, über Gate 9; für Nicht-Schengen-Abflüge",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar an der Rezeption, 45,76 € pro Person für 4 Stunden, ohne Reservierung",
+     "hinweis": "Business Lounge des Flughafens. Zugang auch mit Einladung der Fluggesellschaft oder mit berechtigten Premium-Karten rumänischer Banken. Aufenthalt bis 4 Stunden, Verlängerung gegen Aufpreis. Zeitungen, Zeitschriften, WLAN, Ladestationen, Raucherbereich, Blick auf das Vorfeld.",
+     "zugang": [],
+     "url": "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+     "quelle": [
+      "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+      "https://bucharestairports.ro/vip/saloane-si-facilitati/henri-coanda/",
+      "https://bucharestairports.ro/vip/tarife/aeroportul-international-henri-coanda-bucuresti/"
+     ]
+    },
+    {
+     "name": "Salon Business Vest",
+     "ort": "im Bereich von Gate 57; für Schengen-Abflüge",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar an der Rezeption, 45,76 € pro Person für 4 Stunden, ohne Reservierung",
+     "hinweis": "Business Lounge des Flughafens. Zugang auch mit Einladung der Fluggesellschaft oder mit berechtigten Premium-Karten rumänischer Banken. Aufenthalt bis 4 Stunden, Verlängerung gegen Aufpreis. Zeitungen, Zeitschriften, WLAN, Ladestationen, Raucherbereich.",
+     "zugang": [],
+     "url": "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+     "quelle": [
+      "https://bucharestairports.ro/vip/servicii-protocol-henri-coanda/servicii-business-lounge/",
+      "https://bucharestairports.ro/vip/tarife/aeroportul-international-henri-coanda-bucuresti/"
      ]
     }
    ]
@@ -754798,6 +757620,330 @@
      "quelle": [
       "https://www.prg.aero/en/visa-lounge",
       "https://www.prg.aero/en/lounges-and-vip-service"
+     ]
+    }
+   ]
+  },
+  "RHO": {
+   "cc": "GR",
+   "name": "Rhodos",
+   "quelle": "https://www.rho-airport.gr/en/at-the-airport/airport-services",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge Rhodes",
+     "ort": "Ebene 2, Schengen-Bereich",
+     "zeiten": "täglich 7:00 bis 24:00",
+     "eintritt": "Eintritt kaufbar, Zahlung mit Visa oder Mastercard",
+     "hinweis": "Gehört zum Global Lounge Network. Auch mit Lounge Pass und On Pass. Spielzimmer für Kinder, Ruheraum.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "url": "https://www.rho-airport.gr/en/shop-detailed-page/shop_id-365/nd_id-1622",
+     "quelle": [
+      "https://www.rho-airport.gr/en/shop-detailed-page/shop_id-365/nd_id-1622",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/RHO/The-Lounge-Rhodes-New-Terminal-Building-UKwmcCiqg7/"
+     ]
+    },
+    {
+     "name": "Goldair Handling Lounge",
+     "ort": "Ebene 2, gegenüber Gate 12",
+     "zeiten": "in der Saison täglich 7:00 bis 24:00 (2026 vom 1. April bis 7. November), derzeit geschlossen, Wiedereröffnung 2027",
+     "hinweis": "Nur in der Saison geöffnet. Für Abflüge innerhalb und außerhalb des Schengen-Raums. Blick aufs Meer, Arbeitsbereich mit WLAN, barrierefrei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit airBaltic und airBaltic-Ticket für denselben Tag, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.goldair-handling.gr/our-services/lounges/rhodes-international-airport-diagoras/",
+     "quelle": [
+      "https://www.rho-airport.gr/en/shop-detailed-page/shop_id-362/nd_id-1622",
+      "https://www.goldair-handling.gr/our-services/lounges/rhodes-international-airport-diagoras/",
+      "https://www.airbaltic.com/en/extra-services/business-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/RHO/Goldair-Handling-Lounge-New-Terminal-Building-EJjQnhtKBA"
+     ]
+    }
+   ]
+  },
+  "RIX": {
+   "cc": "LV",
+   "name": "Riga",
+   "quelle": "https://www.airbaltic.com/en/extra-services/business-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Primeclass Business Lounge",
+     "ort": "neben dem Transferzentrum",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "hinweis": "Auch für airBaltic Club VIP. Getränke, Snacks, warme Speisen und Zeitungen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit airBaltic und airBaltic-Ticket für denselben Tag, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.riga-airport.com/en/business-lounge",
+     "quelle": [
+      "https://www.airbaltic.com/en/extra-services/business-lounge",
+      "https://www.airbaltic.com/en/check-in-information/transferring-at-riga-airport",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/RIX/Primeclass-Business-Lounge-Terminal-E-OJomEQ38a1"
+     ]
+    }
+   ]
+  },
+  "SEA": {
+   "cc": "US",
+   "name": "Seattle",
+   "quelle": "https://www.portseattle.org/services-amenities/airport-lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Alaska Lounge, Concourse C",
+     "ort": "Concourse C, Zwischengeschoss neben Gate C16",
+     "zeiten": "täglich 5:00 bis 19:00",
+     "eintritt": "Tagespass kaufbar",
+     "hinweis": "Lounge von Alaska Airlines. Auch für Lounge-Mitglieder. Die Vielfliegernummer muss vor dem Check-in in der Buchung stehen. Emerald und Sapphire dürfen einen Gast mitbringen. Kapazität kann begrenzt werden.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "first",
+       "b": "Alaska oder Hawaiian mit einem Flug ab 2.000 Meilen am selben Tag; oneworld-Airline mit First auf dem internationalen Teilstück"
+      },
+      {
+       "z": "business",
+       "b": "oneworld-Airline mit Business auf dem internationalen Teilstück"
+      }
+     ],
+     "url": "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+     "quelle": [
+      "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+      "https://www.alaskaair.com/content/airport-lounge/policies-and-rules",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Alaska Lounge, Concourse D",
+     "ort": "Concourse D, direkt hinter der Sicherheitskontrolle 4",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "eintritt": "Tagespass kaufbar",
+     "hinweis": "Lounge von Alaska Airlines. Auch für Lounge-Mitglieder. Die Vielfliegernummer muss vor dem Check-in in der Buchung stehen. Emerald und Sapphire dürfen einen Gast mitbringen. Kapazität kann begrenzt werden.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "first",
+       "b": "Alaska oder Hawaiian mit einem Flug ab 2.000 Meilen am selben Tag; oneworld-Airline mit First auf dem internationalen Teilstück"
+      },
+      {
+       "z": "business",
+       "b": "oneworld-Airline mit Business auf dem internationalen Teilstück"
+      }
+     ],
+     "url": "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+     "quelle": [
+      "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+      "https://www.alaskaair.com/content/airport-lounge/policies-and-rules",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Alaska Lounge, Concourse N",
+     "ort": "Concourse N, Zwischengeschoss über Gate N13 bis N18",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "eintritt": "Tagespass kaufbar",
+     "hinweis": "Lounge von Alaska Airlines. Auch für Lounge-Mitglieder. Die Vielfliegernummer muss vor dem Check-in in der Buchung stehen. Emerald und Sapphire dürfen einen Gast mitbringen. Kapazität kann begrenzt werden.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "Status über Atmos Rewards oder AAdvantage: nur bei oneworld-Flug mit Ziel außerhalb von USA, Kanada und Mexiko; Status anderer oneworld-Programme ohne diese Einschränkung"
+      },
+      {
+       "z": "first",
+       "b": "Alaska oder Hawaiian mit einem Flug ab 2.000 Meilen am selben Tag; oneworld-Airline mit First auf dem internationalen Teilstück"
+      },
+      {
+       "z": "business",
+       "b": "oneworld-Airline mit Business auf dem internationalen Teilstück"
+      }
+     ],
+     "url": "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+     "quelle": [
+      "https://www.alaskaair.com/content/airport-lounge/location-and-hours",
+      "https://www.alaskaair.com/content/airport-lounge/policies-and-rules",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Delta One Lounge",
+     "ort": "Concourse A, bei Gate A11, obere Ebene des Delta Sky Club A11",
+     "zeiten": "täglich 8:00 bis 21:30",
+     "hinweis": "Kein Zugang mit Sky-Club-Mitgliedschaft, Kreditkarten oder American Express. Delta 360° mit Delta First am selben Tag (nicht First Basic). Basic Business ab 19.01.2027 ohne Lounge-Zugang. Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Air France La Première, Korean Air First"
+      },
+      {
+       "z": "business",
+       "b": "Delta One am selben Tag; auch Air France Business (Langstrecke), KLM Business, Korean Air Prestige, LATAM Premium Business, Virgin Atlantic Upper Class"
+      }
+     ],
+     "url": "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge",
+     "quelle": [
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate A1",
+     "ort": "Concourse A, bei Gate A1",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-1-A-Concourse-ZqCfgThylg/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-1-A-Concourse-ZqCfgThylg/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "Delta Sky Club, Gate A11",
+     "ort": "Concourse A, bei Gate A11",
+     "hinweis": "Zutritt frühestens 3 Stunden vor Abflug (Umsteiger jederzeit). Auch für Sky-Club-Mitglieder. Weitere Besuche über das Kartenkontingent hinaus 50 US$. Kein Zugang mit Basic-Tarifen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum: 10 Besuche pro Medallion-Jahr; Platinum und Centurion nur bei Delta-Flug am selben Tag"
+      },
+      {
+       "z": "st_plus",
+       "b": "bei internationalem Flug mit einer SkyTeam-Airline am selben Tag"
+      },
+      {
+       "z": "first",
+       "b": "internationaler SkyTeam-Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Delta One oder internationaler SkyTeam-Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-11-A-Concourse-b5SwQ7bzBz/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/Delta-Sky-Club-Gate-11-A-Concourse-b5SwQ7bzBz/",
+      "https://www.delta.com/us/en/delta-sky-club/access",
+      "https://www.portseattle.org/services-amenities/airport-lounges",
+      "https://www.delta.com/us/en/delta-sky-club/delta-one-lounge"
+     ]
+    },
+    {
+     "name": "The Centurion Lounge",
+     "ort": "Central Terminal, Zwischengeschoss über dem Food Court, Aufzug links von der Fensterfront",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "hinweis": "Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "mit Bordkarte für einen Abflug am selben Tag, frühestens 3 Stunden vor Abflug (bei Umstieg 5 Stunden), nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/The-Centurion-Lounge-Central-Terminal-qaepzzmahS/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SEA/The-Centurion-Lounge-Central-Terminal-qaepzzmahS/",
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "The Club SEA, Concourse A",
+     "ort": "Concourse A, bei Gate A12",
+     "zeiten": "täglich 5:00 bis 0:00",
+     "eintritt": "Tagespass kaufbar",
+     "zugang": [],
+     "quelle": [
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "The Club SEA, Concourse S",
+     "ort": "Concourse S, Zwischengeschoss über Gate S10",
+     "zeiten": "täglich 6:00 bis 0:00",
+     "eintritt": "Tagespass kaufbar",
+     "zugang": [],
+     "quelle": [
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "British Airways Terraces Lounge",
+     "ort": "Concourse S, bei Gate S10",
+     "hinweis": "Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.portseattle.org/services-amenities/airport-lounges"
+     ]
+    },
+    {
+     "name": "United Club",
+     "ort": "Concourse A, bei Gate A9",
+     "hinweis": "Lounge von United Airlines. Zugang nach den Regeln der Airline.",
+     "zugang": [],
+     "quelle": [
+      "https://www.portseattle.org/services-amenities/airport-lounges"
      ]
     }
    ]
@@ -755160,6 +758306,27 @@
       "https://www.flysfo.com/passengers/shop-dine-relax/lounges?page=1",
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/Virgin-Atlantic-Clubhouse-International-Terminal-A-3s798Nw5BT/",
       "https://www.staralliance.com/en/lounge-finder?from=San+Francisco-San+Francisco+%5BSFO%5D%2C+United+States"
+     ]
+    }
+   ]
+  },
+  "SHJ": {
+   "cc": "AE",
+   "name": "Schardscha",
+   "quelle": "https://www.sharjahairport.ae/en/traveller/airport-facilities/dining/lounge-area/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge",
+     "ort": "zentral im Terminal",
+     "zeiten": "täglich 24 Stunden",
+     "eintritt": "Eintritt kaufbar, Gutschein am Empfang der Lounge, Kinder bis 2 Jahre frei, 2 bis 12 Jahre halber Preis",
+     "hinweis": "Gutschein auch über Reisebüro, Airline, Transferschalter oder Check-in. Zutritt ab 3 Stunden vor Abflug, bei Platzmangel eingeschränkt. Schlafen nicht erlaubt. Über 230 Plätze, Ruhezone, Kinderspielbereich, eigener Check-in-Schalter für Airline-Gäste.",
+     "zugang": [],
+     "url": "https://www.sharjahairport.ae/en/traveller/airport-facilities/dining/the-airport-lounge/",
+     "quelle": [
+      "https://www.sharjahairport.ae/en/traveller/airport-facilities/dining/the-airport-lounge/",
+      "https://www.sharjahairport.ae/en/traveller/airport-facilities/dining/lounge-area/"
      ]
     }
    ]
@@ -755537,6 +758704,137 @@
     "pp": "https://www.prioritypass.com/airport-guides/singapore-changi"
    }
   },
+  "SKG": {
+   "cc": "GR",
+   "name": "Thessaloniki",
+   "quelle": "https://www.skg-airport.gr/en/at-the-airport/airport-services",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "AEGEAN Business Lounge",
+     "ort": "Erdgeschoss, Abflugebene, nach der Sicherheitskontrolle",
+     "hinweis": "Lounge von AEGEAN, Zugangsregeln bei AEGEAN. Eigenes Gate in der Lounge, von dem man direkt zum Flugzeug geht.",
+     "zugang": [],
+     "url": "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-289/nd_id-1619",
+     "quelle": [
+      "https://www.skg-airport.gr/en/at-the-airport/airport-services",
+      "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-289/nd_id-1619"
+     ]
+    },
+    {
+     "name": "The Lounge Thessaloniki",
+     "ort": "2. Stock, nach der Sicherheitskontrolle",
+     "eintritt": "Eintritt kaufbar, Zahlung mit Visa oder Mastercard",
+     "hinweis": "Gehört zum Global Lounge Network. Auch mit Lounge Pass. Spielzimmer für Kinder, Ruheraum.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "url": "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-290/nd_id-1619",
+     "quelle": [
+      "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-290/nd_id-1619",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SKG/The-Lounge-Thessaloniki-Terminal-2-VuJVOQMXO8/"
+     ]
+    },
+    {
+     "name": "Skyserv Lounge",
+     "ort": "2. Stock, nach der Sicherheitskontrolle",
+     "hinweis": "Buffet mit Gerichten der griechischen Küche.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      }
+     ],
+     "url": "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-291/nd_id-1619",
+     "quelle": [
+      "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-291/nd_id-1619",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SKG/Skyserv-Lounge-Terminal-2-HXNheDKOIJ"
+     ]
+    },
+    {
+     "name": "Prima Vista Lounge",
+     "ort": "2. Stock, nach der Sicherheitskontrolle",
+     "hinweis": "Ruhebereiche, Arbeitsplätze mit WLAN und USB-Anschlüssen.",
+     "zugang": [],
+     "url": "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-366/nd_id-1619",
+     "quelle": [
+      "https://www.skg-airport.gr/en/shop-detailed-page/shop_id-366/nd_id-1619"
+     ]
+    }
+   ]
+  },
+  "SOF": {
+   "cc": "BG",
+   "name": "Sofia",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Primeclass Lounge",
+     "ort": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/SOF/Primeclass-Lounge-Terminal-2-7lEGIUrHOg/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/SOF/"
+     ],
+     "zeiten": ""
+    }
+   ]
+  },
+  "STN": {
+   "cc": "GB",
+   "name": "London Stansted",
+   "quelle": "https://www.stanstedairport.com/at-the-airport/escape-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Essence by Escape Lounges",
+     "ort": "Bei Gates 1 bis 19, mit dem Stansted Transit System zur Haltestelle Gates 1 bis 19, dann Rolltreppe zur Gate-Ebene und Schildern Premium Lounge folgen",
+     "zeiten": "täglich 4:45 bis 19:30, Heiligabend 4:45 bis 13:30, 25. Dezember geschlossen",
+     "eintritt": "Eintritt kaufbar, Vorbuchung ab 28,99 £, ohne Buchung ab 35 £",
+     "hinweis": "Nur für Fluggäste von Air Algérie, Arkia, British Airways Cityflyer, Corendon Airlines, Emirates, Flyone, HiSky, Jet2, Lufthansa, Pegasus, Royal Air Maroc, Royal Jordanian, SunExpress, TUI und Turkish Airlines. Fluggäste von Ryanair und easyJet haben keinen Zugang. Von den Gates 1 bis 19 geht es nicht zurück ins Hauptterminal. Zugang ab 3 Stunden vor Abflug. Kinder unter 3 Jahren frei. Kalte Speisen, Wein und Flaschenbier inklusive.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "nur bei Abflug mit einer berechtigten Airline ab Gates 1 bis 19, nach Verfügbarkeit"
+      },
+      {
+       "z": "lk",
+       "b": "nur bei Abflug mit einer berechtigten Airline ab Gates 1 bis 19, nach Verfügbarkeit"
+      },
+      {
+       "z": "dp",
+       "b": "nur bei Abflug mit einer berechtigten Airline ab Gates 1 bis 19, nach Verfügbarkeit"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, nur berechtigte Airlines, höchstens 3 Stunden vor Abflug"
+      }
+     ],
+     "url": "https://escapelounges.com/uk/airport-lounges/london-stansted/essence/",
+     "quelle": [
+      "https://www.stanstedairport.com/at-the-airport/escape-lounge/",
+      "https://escapelounges.com/uk/airport-lounges/london-stansted/essence/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/STN/Essence-by-Escape-Lounges-Main-Terminal-qm0KZmpU6l/"
+     ]
+    }
+   ]
+  },
   "STR": {
    "cc": "DE",
    "name": "Stuttgart",
@@ -755560,6 +758858,31 @@
      ]
     }
    ]
+  },
+  "SVQ": {
+   "cc": "ES",
+   "name": "Sevilla",
+   "quelle": "https://www.aena.es/en/sevilla/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Azahar",
+     "ort": "Terminal, Ebene 1, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/sevilla/salas-vip/azahar",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/sevilla/salas-vip/azahar",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/sevilla/salas-vip/azahar",
+      "https://www.aena.es/en/seville/vip-services/vip-lounges/azahar-vip-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/seville"
+   }
   },
   "SYD": {
    "cc": "AU",
@@ -755854,6 +759177,158 @@
     }
    ]
   },
+  "SZG": {
+   "cc": "AT",
+   "name": "Salzburg",
+   "quelle": "https://www.salzburg-airport.com/am-flughafen/services/business-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Terminal 1",
+     "zeiten": "Mo, Sa, So 5:00 bis 19:00; Di, Mi 5:00 bis 20:00; Do, Fr 5:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 45 €, nach Verfügbarkeit, am Check-in Assistance & Sales Desk",
+     "hinweis": "Kostenlos auch für berechtigte Statuskunden von British Airways, Eurowings, Flydubai, Lufthansa und Turkish Airlines.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "business",
+       "b": "British Airways, Eurowings, Flydubai, Lufthansa und Turkish Airlines"
+      }
+     ],
+     "url": "https://www.salzburg-airport.com/am-flughafen/services/business-lounge",
+     "quelle": [
+      "https://www.salzburg-airport.com/am-flughafen/services/business-lounge",
+      "https://www.americanexpress.com/de-de/travel/lounges/the-platinum-card/SZG/"
+     ]
+    }
+   ]
+  },
+  "TFS": {
+   "cc": "ES",
+   "name": "Teneriffa Süd",
+   "quelle": "https://www.aena.es/en/tenerife-sur/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Montaña Roja",
+     "ort": "Terminal, Abflugebene, Bereich nur für Fluggäste, Schengen und Nicht-Schengen",
+     "zeiten": "Mo 7:00 bis 22:00, Di 7:00 bis 23:00, Mi und Do 7:00 bis 21:00, Fr 7:00 bis 0:00, Sa 7:00 bis 23:00, So 7:00 bis 22:30",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug. Ticket 3 Monate gültig. Koscheres Essen auf Anfrage 72 Stunden im Voraus.",
+     "zugang": [],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/tenerife-sur/salas-vip/montana-roja",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/tenerife-sur/salas-vip/montana-roja",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/tenerife-sur/salas-vip/montana-roja",
+      "https://www.aena.es/en/tenerife-sur/vip-services/vip-lounges/montana-roja-vip-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/tenerife-south-reina-sofia"
+   }
+  },
+  "TLL": {
+   "cc": "EE",
+   "name": "Tallinn",
+   "quelle": "https://airport.ee/en/services/airport-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Airport Lounge",
+     "ort": "Passagierterminal, 2. Etage, Schengen-Bereich, nach der zentralen Sicherheitskontrolle und dem Einkaufsbereich links",
+     "zeiten": "täglich 4:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar, 45 € für 3 Stunden; Kinder von 2 bis 12 Jahren 22 €, unter 2 Jahren frei",
+     "hinweis": "Aufenthalt bis 3 Stunden vor Abflug. Kostenlos laut Flughafen auch für Inhaber von Vielfliegerkarten von airBaltic, Finnair, LOT, Lufthansa, SAS, SWISS und Turkish Airlines; welche Karte berechtigt, sagt die jeweilige Airline. Inhaber von Karten und Gutscheinen einiger Partner, darunter Priority Pass, LoungeKey und DragonPass, erhalten Vorzugsbedingungen. Warmes Mittagessen 12:00 bis 17:00, Snacks und Getränke auch mit Alkohol inklusive, Besprechungsraum, Spielbereich für Kinder, Außenterrasse. Unter 18 Jahren nur mit Erwachsenen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden"
+      },
+      {
+       "z": "business",
+       "b": "bei allen Abflügen"
+      }
+     ],
+     "url": "https://airport.ee/en/services/airport-lounge/",
+     "quelle": [
+      "https://airport.ee/en/services/airport-lounge/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/TLL/Tallinn-Airport-Lounge-Main-Terminal-1RuDD16Qs5/"
+     ]
+    }
+   ]
+  },
+  "TLS": {
+   "cc": "FR",
+   "name": "Toulouse",
+   "quelle": "https://www.toulouse.aeroport.fr/shopping-et-services/salon-premium",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon La Croix du Sud",
+     "ort": "Hall C, gegenüber Gate 36, nach der Sicherheitskontrolle, Schengen",
+     "zeiten": "Mo bis Fr 5:15 bis 21:00; Sa 5:15 bis 20:00; So 5:45 bis 21:00",
+     "eintritt": "Eintritt kaufbar, 30 €, Kinder von 6 bis 12 Jahren 18,90 €",
+     "hinweis": "Täglich geöffnet, auch an Sonn- und Feiertagen. Kinder unter 6 Jahren frei. Auch als 5er-Karte (119 €) und Duo-Ticket (45 €) erhältlich. Fluggäste außerhalb des Schengen-Raums müssen den Salon vor der Passkontrolle aufsuchen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://www.toulouse.aeroport.fr/shopping-et-services/salon-premium",
+     "quelle": [
+      "https://www.toulouse.aeroport.fr/shopping-et-services/salon-premium",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/TLS/La-Croix-Du-Sud-Main-Terminal-Hall-C-AOhB1eyuC6/"
+     ]
+    }
+   ]
+  },
+  "VCE": {
+   "cc": "IT",
+   "name": "Venedig",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Marco Polo Club",
+     "ort": "",
+     "zeiten": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nur für abfliegende Fluggäste, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/VCE/Marco-Polo-Club-Main-Terminal-VdKdV0ttP0/"
+     ]
+    },
+    {
+     "name": "Aspire Executive Lounge",
+     "ort": "",
+     "zeiten": "",
+     "hinweis": "",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, höchstens 3 Stunden vor Abflug, nach Verfügbarkeit"
+      }
+     ],
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/VCE/Aspire-Executive-Lounge-Main-Terminal-dXLaboDKU0/"
+     ]
+    }
+   ]
+  },
   "VIE": {
    "cc": "AT",
    "name": "Wien",
@@ -756002,6 +759477,62 @@
      "zugang": [],
      "quelle": [
       "https://viennaairport.com/passagiere/flughafen/lounges/austrian_lounges"
+     ]
+    }
+   ]
+  },
+  "VLC": {
+   "cc": "ES",
+   "name": "Valencia",
+   "quelle": "https://www.aena.es/en/valencia/vip-services/vip-lounges.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Sala VIP Joan Olivert",
+     "ort": "Terminal, Ebene 1, Abflugbereich, Schengen und Nicht-Schengen",
+     "zeiten": "täglich 4:00 bis 23:00",
+     "eintritt": "Eintritt kaufbar: Erwachsene und Kinder ab 11 Jahren 45,95 €, Kinder 6 bis 10 Jahre 21,25 €, Kinder bis 5 Jahre frei",
+     "hinweis": "Kostenlos auch mit den Clubkarten der Fluggesellschaften, die einen Vertrag mit Aena haben. Zahlung vor Ort bar oder mit Karte möglich. Höchstens 3 Stunden Aufenthalt vor dem planmäßigen Abflug.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Fluggesellschaften mit Vertrag mit Aena"
+      }
+     ],
+     "url": "https://serviciosvip.aena.es/vip/en/aeropuertos/valencia/salas-vip/joan-olivert",
+     "quelle": [
+      "https://serviciosvip.aena.es/vip/en/aeropuertos/valencia/salas-vip/joan-olivert",
+      "https://serviciosvip.aena.es/vip/es/aeropuertos/valencia/salas-vip/joan-olivert",
+      "https://www.aena.es/en/valencia/vip-services/vip-lounges/joan-olivert-lounge.html"
+     ]
+    }
+   ],
+   "programme": {
+    "pp": "https://www.prioritypass.com/en-GB/lounges/spain/valencia"
+   }
+  },
+  "VNO": {
+   "cc": "LT",
+   "name": "Vilnius",
+   "quelle": "https://www.airbaltic.com/en/extra-services/business-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Aspire Lounge",
+     "ort": "Sicherheitsbereich, 3. Etage",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, Anmeldung bei Priority Pass über American Express nötig"
+      },
+      {
+       "z": "business",
+       "b": "bei Flug mit airBaltic und airBaltic-Ticket für denselben Tag, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.airbaltic.com/en/extra-services/business-lounge",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/VNO/Aspire-Lounge-Main-Terminal-JewxzzTwlV/"
      ]
     }
    ]
@@ -756176,6 +759707,341 @@
      "quelle": [
       "https://www.lotnisko-chopina.pl/en/our-services/executive-lounges/",
       "https://pressoffice.lot.com/395499-comfort-elegance-and-more-space-lot-polish-airlines-unveils-the-redesigned-polonez-business-lounge"
+     ]
+    }
+   ]
+  },
+  "YVR": {
+   "cc": "CA",
+   "name": "Vancouver",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air Canada Maple Leaf Lounge, Inland",
+     "ort": "Inlandsabflüge",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge, USA",
+     "ort": "Abflüge in die USA",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge, International",
+     "ort": "Internationale Abflüge (nicht USA)",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr. Die Air Canada Signature Suite ist davon ausgenommen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge, Inland Gate B15",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Domestic-Gate-B15-Domestic-Terminal-USWFYJQpwy/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Domestic-Gate-B15-Domestic-Terminal-USWFYJQpwy/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, Inland Gate C29",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Domestic-Gate-C29-Domestic-Terminal-zGxnf20KP9/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Domestic-Gate-C29-Domestic-Terminal-zGxnf20KP9/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, USA",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Transborder-Terminal-USA-Flights--xbka7sM7Kn/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-Transborder-Terminal-USA-Flights--xbka7sM7Kn/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, International",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag, höchstens 3 Stunden Aufenthalt"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-International-Terminal-Non-USA--WrjacJPkij/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YVR/Plaza-Premium-Lounge-International-Terminal-Non-USA--WrjacJPkij/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    }
+   ]
+  },
+  "YYZ": {
+   "cc": "CA",
+   "name": "Toronto",
+   "quelle": "",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air Canada Maple Leaf Lounge, Inland",
+     "ort": "Inlandsabflüge",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr. Im Inlandsbereich gibt es außerdem ein Air Canada Café.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge, USA",
+     "ort": "Abflüge in die USA",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr. Im USA-Bereich gibt es außerdem eine Maple Leaf Lounge Express.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Air Canada Maple Leaf Lounge, International",
+     "ort": "Internationale Abflüge (nicht USA)",
+     "hinweis": "Lounge von Air Canada. Öffnungszeiten richten sich nach dem Flugplan von Air Canada. Weitere Gäste gegen Gebühr. Die Air Canada Signature Suite ist davon ausgenommen.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "mit Ticket oder Bordkarte für einen Flug am selben Tag; ein Gast frei"
+      },
+      {
+       "z": "first",
+       "b": "Ticket für einen Flug am selben Tag"
+      },
+      {
+       "z": "business",
+       "b": "Ticket für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+     "quelle": [
+      "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal 1 Inland",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-1-Domestic-SIEG1zAF9z/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-1-Domestic-SIEG1zAF9z/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal 1 USA",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-1-Transborder-USA-Flights--I9XAsRB5jv/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-1-Transborder-USA-Flights--I9XAsRB5jv/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal 3 Inland",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-Domestic-24G4ku0GKu/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-Domestic-24G4ku0GKu/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal 3 USA",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-Transborder-USA-Flights--r3ouHGvGMJ/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-Transborder-USA-Flights--r3ouHGvGMJ/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    },
+    {
+     "name": "Plaza Premium Lounge, Terminal 3 International",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Bordkarte für einen Flug am selben Tag"
+      }
+     ],
+     "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-International-Non-USA--O3yLc1vU2M/",
+     "quelle": [
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/YYZ/Plaza-Premium-Lounge-Terminal-3-International-Non-USA--O3yLc1vU2M/"
+     ],
+     "ort": "",
+     "zeiten": "",
+     "hinweis": ""
+    }
+   ]
+  },
+  "ZAG": {
+   "cc": "HR",
+   "name": "Zagreb",
+   "quelle": "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/102",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Primeclass Business Lounge",
+     "ort": "Schengen-Abflugbereich, Ebene 2, direkt nach der Sicherheitskontrolle, gegenüber Gate 23; vor der Passkontrolle, daher auch für internationale Abflüge",
+     "zeiten": "täglich 5:00 bis 22:00, je nach Flugplan",
+     "eintritt": "Eintritt kaufbar, 45 € inklusive MwSt.",
+     "hinweis": "Öffnet eine Stunde vor dem ersten und schließt mit dem letzten planmäßigen Abflug eines Flugs ab 70 Sitzplätzen. Unbegrenzter Aufenthalt am Tag des Zutritts. Laut Flughafen auch für Diners Club, TAV und ausgewählte Vielfliegerprogramme, etwa von Qatar Airways, Lufthansa, Turkish Airlines und LOT. Croatia Airlines nennt die Lounge als Vertragslounge für ihre Business-Class-Gäste und Star Alliance Gold (ein Gast auf demselben Flug). Warme und kalte Snacks, Getränke auch mit Alkohol, WLAN; keine Duschen.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Flug mit einer Star-Alliance-Airline, etwa Croatia Airlines, Lufthansa, LOT oder Turkish Airlines; nicht auf Inlandsflügen von Croatia Airlines"
+      },
+      {
+       "z": "business",
+       "b": "bei berechtigten Airlines"
+      }
+     ],
+     "url": "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/primeclass-business-lounge/110",
+     "quelle": [
+      "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/primeclass-business-lounge/110",
+      "https://www.croatiaairlines.com/Travel-info/At-the-airport/Airport-lounges/Airport-lounges-for-Croatia-Airlines-Business-Clas",
+      "https://www.zagreb-airport.hr/UserDocsImages/dokumenti/Terms%20of%20use%20-%20Prime%20Class%20Lounge.pdf"
      ]
     }
    ]
