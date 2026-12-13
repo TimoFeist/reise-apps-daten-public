@@ -1,0 +1,1145 @@
+{
+ "stand": "2026-12-13",
+ "hinweis": "Einreise-Fristen je App der Kategorie entry, Schlüssel Land|Name. Nur amtliche Quellen (Behörde des Ziellandes oder Auswärtiges Amt). bis/ab: spätestens/frühestens so viele Tage vor dem Bezugstag bez. de: für Deutsche nötig. vf: Deutsche ohne den Eintrag bis zu so vielen Tagen erlaubt.",
+ "apps": {
+  "GB|UK ETA": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.gov.uk/eta/apply",
+   "beleg": "You'll usually get a decision by email within a day, but it can take up to 3 working days."
+  },
+  "US|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.cbp.gov/newsroom/national-media-release/cbp-reminds-travelers-allow-72-hours-esta",
+   "beleg": "no later than 72 hours prior to departure"
+  },
+  "US|CBP Link": {
+   "art": "freiwillig",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://www.cbp.gov/travel/international-visitors/i-94",
+   "beleg": "VWP travelers are encouraged to use the I-94 website or CBP Link mobile app to apply for an I-94"
+  },
+  "MX|FMM digital (INM)": {
+   "art": "karte",
+   "bis": 1,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.inm.gob.mx/spublic/appsm/publico/ayuda/inmx_fd.pdf",
+   "beleg": "registro de su documento de identidad de viaje en el portal mínimo 24 horas antes de su viaje"
+  },
+  "AU|eVisitor (ImmiAccount, Web)": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+   "beleg": "Do not arrange to travel to Australia until we let you know in writing that we have granted"
+  },
+  "AU|Tourist Refund Scheme": {
+   "art": "freiwillig",
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme",
+   "beleg": "buy the goods within 60 days of leaving Australia"
+  },
+  "AU|AustralianETA": {
+   "art": "genehmigung",
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+   "beleg": "In most cases, you will be notified of the result of your ETA application immediately."
+  },
+  "SG|MyICA Mobile": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+   "beleg": "You must submit the SGAC within 3 days (including the day of arrival) before you arrive in Singapore."
+  },
+  "ZA|SA Traveller Management System": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.sars.gov.za/wp-content/uploads/Ops/Policies/SC-PA-01-11-Traveller-Processing-External-Policy.pdf",
+   "beleg": "Before entering or leaving South Africa, travellers must complete an online declaration on the South African Traveller Management System"
+  },
+  "KE|Kenya ETA": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.etakenya.go.ke/faqs",
+   "beleg": "Applications are generally processed within three (3) business days/72 hours."
+  },
+  "EG|Egypt e-Visa Portal": {
+   "art": "visum",
+   "bis": 7,
+   "bez": "abflug",
+   "quelle": "https://www.visa2egypt.gov.eg/eVisa/Home",
+   "beleg": "You have to create an e-Visa application at least 7 days before your departure."
+  },
+  "CA|ArriveCAN": {
+   "art": "freiwillig",
+   "ab": 3,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.canada.ca/en/border-services-agency/services/arrivecan.html",
+   "beleg": "from the location of your choice, up to 72 hours before a flight"
+  },
+  "CL|Declaración Jurada Digital SAG/Aduana": {
+   "art": "karte",
+   "ab": 1,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.sag.gob.cl/ambitos-de-accion/ingreso-por-controles-con-declaracion-jurada-digital",
+   "beleg": "hasta un día antes de su llegada a Chile"
+  },
+  "PE|Bienvenido al Perú": {
+   "art": "karte",
+   "ab": 2,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.sunat.gob.pe/operatividadaduanera/novedades/aduanas/comunicados/2022/junio/co070622.html",
+   "beleg": "desde 48 horas anteriores a su viaje al país"
+  },
+  "AS|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.cbp.gov/newsroom/national-media-release/cbp-reminds-travelers-allow-72-hours-esta",
+   "beleg": "no later than 72 hours prior to departure"
+  },
+  "AS|AS Visitor Permit (Web)": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://legalaffairs.as.gov/usvisa30day",
+   "beleg": "Applications must be submitted online within 3 business days prior to travel."
+  },
+  "AS|AS Health Declaration (Web)": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://travel.doh.as",
+   "beleg": "A traveler entering American Samoa must complete a health declaration."
+  },
+  "NZ|NZTD": {
+   "art": "karte",
+   "ab": 1,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.travellerdeclaration.govt.nz/",
+   "beleg": "The earliest you can submit your declaration is 24 hours before you start your trip to New Zealand."
+  },
+  "NZ|NZeTA": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta",
+   "beleg": "It can take up to 3 days for us to complete our checks."
+  },
+  "MU|All in One Travel Form": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements",
+   "beleg": "You must fill in the Mauritius All in One travel form online before you arrive."
+  },
+  "SC|Seychelles E-Border": {
+   "art": "genehmigung",
+   "ab": 30,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.gov.uk/foreign-travel-advice/seychelles/entry-requirements",
+   "beleg": "You can apply up to 30 days before you arrive."
+  },
+  "TZ|NIC Inbound Travel Insurance": {
+   "art": "versicherung",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.norway.no/en/tanzania/norway-tanzania/news-events/mandatory-travel-insurance/",
+   "beleg": "must obtain inbound Travel insurance from NIC ... will officially commence on October 1st, 2026"
+  },
+  "TZ|e-Visa Tanzania": {
+   "art": "visum",
+   "bis": 5,
+   "bez": "abflug",
+   "quelle": "https://www.ca.tzembassy.go.tz/services/category/visa-information",
+   "beleg": "Visa processing takes a minimum of five (5) working days for regular process."
+  },
+  "AG|ArriveAntigua": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements",
+   "beleg": "within 72 hours of travel ... though it is not mandatory"
+  },
+  "CU|D'Viajeros": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.dviajeros.mitrans.gob.cu/",
+   "beleg": "The form can be filled out from 7 days before your arrival in the Republic of Cuba"
+  },
+  "DO|E-Ticket Dominikanische Republik": {
+   "art": "karte",
+   "bis": 0,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://es.godominicanrepublic.com/planea-tu-viaje/requisitos-de-viaje",
+   "beleg": "debe completarse antes de llegar al mostrador de la aerolínea en el aeropuerto"
+  },
+  "CO|Check-MIG": {
+   "art": "freiwillig",
+   "bis": 0,
+   "ab": 3,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://www.migracioncolombia.gov.co/tramites-y-servicios/aplicativos/checkmig",
+   "beleg": "hasta con 72 horas de anticipación, o hasta una hora antes del mismo"
+  },
+  "GU|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.cbp.gov/newsroom/national-media-release/cbp-reminds-travelers-allow-72-hours-esta",
+   "beleg": "no later than 72 hours prior to departure"
+  },
+  "JP|Visit Japan Web": {
+   "art": "freiwillig",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://www.customs.go.jp/english/passenger/declaration/declaration_app.html",
+   "beleg": "The existing paper version of the Customs Declaration Form can still be used"
+  },
+  "BJ|Bénin e-Visa": {
+   "art": "visum",
+   "bis": 7,
+   "ab": 90,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.bj/foire-aux-questions",
+   "beleg": "faire votre demande d’eVisa en ligne au-moins 7 jours avant votre date d’entrée au Bénin"
+  },
+  "DZ|Visum Algerien": {
+   "art": "visum",
+   "bis": 14,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://embberlin.mfa.gov.dz/de/services-for-foreigners/entry-visa-to-algeria-1",
+   "beleg": "Die gesetzliche Mindestbearbeitungszeit beträgt 14 Tage ab dem Eingang der Unterlagen"
+  },
+  "BF|Visa Burkina": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.visaburkina.bf/obtenir-son-visa-en-ligne/",
+   "beleg": "Soixante-douze heures (72h) après la soumission de votre demande de visa, l’ambassade vous informera"
+  },
+  "BI|Burundi Visa online": {
+   "art": "visum",
+   "quelle": "https://migration.gov.bi/Apply",
+   "beleg": "Il est obtenu en ligne, à l’Aéroport International Melchior Ndadaye et au niveau des ambassades"
+  },
+  "CV|EASE Vorregistrierung": {
+   "art": "karte",
+   "bis": 5,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.gov.uk/foreign-travel-advice/cape-verde/entry-requirements",
+   "beleg": "You must fill in a traveller entry form at least 5 days before you arrive in the country."
+  },
+  "AW|Aruba ED-Card": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.aruba.com/us/plan-your-visit/getting-to-aruba/online-ed-card",
+   "beleg": "You can fill in the ED-Card within the 7 days before your travel to Aruba."
+  },
+  "BB|Barbados Online ED Form": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://immigration.gov.bb/pages/visitor.aspx",
+   "beleg": "available 72 hours prior to your arrival in Barbados"
+  },
+  "BS|Exempt": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://www.bahamascustoms.gov.bs/visitor-info/arriving/",
+   "beleg": "An oral baggage declaration is required for all visitors travelling with only used personal belongings."
+  },
+  "GY|Guyana ED Form": {
+   "art": "karte",
+   "bis": 2,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://portal.gov.gy/apps/guyana-immigration-form",
+   "beleg": "submits at least 48 hours before arrival or departure"
+  },
+  "ID|All Indonesia": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.imigrasi.go.id/",
+   "beleg": "All travellers are required to submit an arrival card within 3 (three) days prior arrival in Indonesia"
+  },
+  "KR|K-ETA": {
+   "art": "genehmigung",
+   "bez": "abflug",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://deu.mofa.go.kr/de-de/brd/m_7229/view.do?seq=761799",
+   "beleg": "Staatsangehörige aus Deutschland sind von der Regelung befreit. (bis zum 31. Dezember 2027)"
+  },
+  "KR|e-Arrival Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "vf": 90,
+   "quelle": "https://www.e-arrivalcard.go.kr/portal/main/index.do?locale=EN",
+   "beleg": "Complete and submit within 3 days before arrival in Korea."
+  },
+  "TH|Thailand Digital Arrival Card (TDAC)": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "vf": 30,
+   "de": true,
+   "quelle": "https://tdac.immigration.go.th/manual/en/faq.html",
+   "beleg": "The card should be submitted within 3 days in advance of arriving in Thailand (including the date of arrival)."
+  },
+  "VN|Vietnam E-Visa": {
+   "art": "visum",
+   "bez": "ankunft",
+   "vf": 45,
+   "de": false,
+   "quelle": "https://www.vietnambotschaft.org/konsularische-informationen/reise-nach-vietnam/",
+   "beleg": "sie nicht länger als 45 Tage in Vietnam verbleiben, einschließlich der Ein- und Ausreisetage"
+  },
+  "CM|Cameroun e-Visa": {
+   "art": "visum",
+   "bis": 10,
+   "ab": 180,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://cameroonhighcommission.co.uk/faq-e-visa.html",
+   "beleg": "Apply at least 10 days before your planned entry."
+  },
+  "TD|Tchad e-Visa": {
+   "art": "visum",
+   "bis": 7,
+   "ab": 90,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.td/",
+   "beleg": "faire votre demande de e-Visa en ligne au moins sept (7) jours avant votre date d’entrée au Tchad"
+  },
+  "BM|Bermuda Arrival Card": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.gotobermuda.com/bermuda-arrival-card",
+   "beleg": "Visitors arriving in Bermuda by air or private yacht must complete the Bermuda Arrival Card before or upon arrival.",
+   "hinweis": "Pflicht, aber auch noch bei Ankunft möglich; keine Frist genannt. Quelle ist das Bermuda Tourism Authority."
+  },
+  "BQ|Bonaire Visitor Entry Tax": {
+   "art": "freiwillig",
+   "ab": 7,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://bonairegov.com/en/products-and-services/nature-and-environment/visitor-entry-tax",
+   "beleg": "Payment can be made up to 7 days before your trip to Bonaire via credit card or iDEAL.",
+   "hinweis": "Steuer ist Pflicht, Vorab-Zahlung online freiwillig; sonst Zahlung am Flughafen-Kiosk."
+  },
+  "BQ|STINAPA Nature Fee": {
+   "art": "freiwillig",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://stinapabonaire.org/contact/frequently-asked-questions/",
+   "beleg": "The Stinapa Bonaire nature fee is mandatory for all users of the Bonaire National Marine Park",
+   "hinweis": "Nur für Meer- und Nationalparknutzung, keine Einreisebedingung; gilt je Kalenderjahr."
+  },
+  "CW|Digital Immigration Card": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://dicardcuracao.com/portal",
+   "beleg": "You can fill out the Digital Immigration card up to 7 days prior to departure.",
+   "hinweis": "Laut curacao.com bis eine Stunde vor Ankunft möglich."
+  },
+  "CW|Airside Digital Identity": {
+   "art": "freiwillig",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://curacao.com/en/questions/curacao-express-pass-service/what-is-the-curacao-express-pass",
+   "beleg": "after online check-in with the airline",
+   "hinweis": "Schnellspur, nur zusätzlich zur Pflicht-DI-Card; amtliche Frist nicht genannt (Entrust nennt 7 Tage, kein Amt)."
+  },
+  "SR|Suriname e-Tourist Card": {
+   "art": "genehmigung",
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/reizen-naar-suriname/",
+   "beleg": "Met deze maatregel moeten alle Staatsburgers de Entry Fee betalen om toegelaten te worden tot het Surinaams grondgebied.",
+   "hinweis": "Deutsche visumfrei bis 90 Tage, aber Entry Fee (50 USD/EUR) online über VFS vorab; AA nennt es online zu beantragende Touristenkarte, ausgedruckt mitführen. Keine Bearbeitungsfrist amtlich genannt."
+  },
+  "SR|ICF Einreiseformular": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://icf.sr/",
+   "beleg": "Mandatory for all passengers traveling to and from Suriname. Starting from 7 days prior to arrival and departure.",
+   "hinweis": "Laut Auswärtigem Amt frühestens sieben Tage vor Abflug."
+  },
+  "SR|Suriname E-Visa": {
+   "art": "visum",
+   "bez": "abflug",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://gov.sr/wp-content/uploads/2025/04/Bekendmaking-2025.04.30.pdf",
+   "beleg": "Via de applicatie kan ook de vereiste Entry Fee worden betaald.",
+   "hinweis": "Visum für deutsche Touristen nicht nötig (visumfrei 90 Tage); App dient für Visum, Touristenkarte und Entry Fee."
+  },
+  "CD|RDC e-Visa": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kongodemokratischerepubliksicherheit-203202",
+   "beleg": "Es ist mittlerweile möglich, ein Visum für Kurzaufenthalte bis zu sieben Tage online zu beantragen.",
+   "hinweis": "Botschaftsvisum: Mindestbearbeitungsdauer zehn Tage (gilt nicht ausdrücklich für das Online-Visum). Teilreisewarnung."
+  },
+  "CI|Snedai E-Visa": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/cotedivoiresicherheit-209460",
+   "beleg": "spätestens drei Tage vor geplanter Abreise",
+   "hinweis": "Zitat aus Suchauszug der AA-Seite (Seite selbst war wegen Rate-Limit nicht direkt abrufbar)."
+  },
+  "DJ|E-Visa Djibouti": {
+   "art": "visum",
+   "bez": "abflug",
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibutisicherheit-212168",
+   "beleg": "Darüber hinaus kann ein E-Visum beantragt werden.",
+   "hinweis": "Visumpflicht; laut AA alternativ Botschaft Berlin oder Visum bei Einreise. Keine amtliche Bearbeitungsfrist gefunden. Zitat aus Suchauszug."
+  },
+  "DM|ED Card Dominica": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://edcard.dominica.gov.dm/",
+   "beleg": "The ED card should be submitted no more than three (3) days before travel to Dominica.",
+   "hinweis": "Pflicht abgeleitet aus: Each passenger MUST have the following (Flugdaten, Pass)."
+  },
+  "GD|Grenada Online ED Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://edcard.gov.gd/en",
+   "beleg": "the form will be available 72 hours prior to your arrival",
+   "hinweis": "Zitat aus Suchauszug der amtlichen Portalseite (direkt nicht abrufbar, Browser-Prüfung). Ersetzt seit 1.3.2026 das Papierformular."
+  },
+  "NF|Australisches eVisitor-Visum": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+   "beleg": "Up to 3 months at a time",
+   "hinweis": "Norfolk folgt den australischen Visaregeln; eVisitor kostenlos, Antrag von außerhalb Australiens. Home Affairs nennt keine feste Frist, nur Bearbeitungszeit-Tool. Bei Anreise vom australischen Festland kein Visum nötig (laut infrastructure.gov.au, Suchauszug)."
+  },
+  "CN|NIA 12367": {
+   "art": "karte",
+   "bez": "ankunft",
+   "vf": 30,
+   "de": false,
+   "quelle": "https://hamburg.china-consulate.gov.cn/det/zttzs/202511/t20251128_11762822.htm",
+   "beleg": "Foreigners who cannot fill in the information online in advance may complete the process upon arriving at the immigration inspection site",
+   "hinweis": "Einreisekarte Pflicht, online vorab aber optional. 30 Tage visumfrei laut AA (Suchauszug), Regelung bis 31.12.2028."
+  },
+  "HK|Go Hong Kong": {
+   "art": "freiwillig",
+   "bez": "ankunft",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.immd.gov.hk/eng/services/echannel_visitors.html",
+   "beleg": "A German visitor is eligible to enrol for the e-Channel service if he/she is: Aged 18 or above",
+   "hinweis": "Anmeldung vor Ort in einem Enrolment Office (Fingerabdruck, Foto). 90 Tage visumfrei laut ImmD-Liste."
+  },
+  "HK|Hong Kong Immigration Department": {
+   "art": "info",
+   "bez": "ankunft",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "beleg": "GERMANY | 90 Days",
+   "hinweis": "Nur Info-App, nichts vorab zu tun."
+  },
+  "MY|MyNIISe": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigner",
+   "beleg": "Compulsory online submission of the Malaysia Digital Arrival Card (MDAC) three (3) days before the arrival date.",
+   "hinweis": "Frist gilt für die MDAC (imigresen-online.imi.gov.my); AA: MDAC innerhalb von drei Tagen vor Einreise erforderlich. Ob MyNIISe für Touristen nutzbar ist, amtlich nicht bestätigt."
+  },
+  "PH|Philippine eTravel": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://etravel.gov.ph/frequently-asked-questions",
+   "beleg": "You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines.",
+   "hinweis": "Nachweis vor dem Boarding vorzeigen."
+  },
+  "ET|Ethiopia e-Visa": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "ankunft",
+   "quelle": "https://www.evisa.gov.et/information/tourist",
+   "beleg": "travelers should submit their application at least 3 days before their estimated date of arrival",
+   "hinweis": "Visumpflicht besteht, laut Auswärtigem Amt für Touristen aber auch Visum bei Ankunft möglich; E-Visum nur über Flughafen Bole."
+  },
+  "GQ|Equatorial Guinea eVisa": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/aequatorialguinea-node/aequatorialguineasicherheit-226768",
+   "beleg": "Bei Einreise per Flugzeug wird ein eVisum benötigt, das online beantragt werden kann.",
+   "hinweis": "Zitat aus Suchauszug der AA-Seite; keine Frist genannt."
+  },
+  "GA|Gabon e-Visa": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/gabun-node/gabunsicherheit-226324",
+   "beleg": "Gabun hat ein befristetes e-Visumsverfahren nur für Touristen eingerichtet.",
+   "hinweis": "AA warnt: angegebene Bearbeitungsfrist wurde teils nicht eingehalten, Zeit einplanen. Portal evisa.dgdi.ga nicht abrufbar. Zitat aus Suchauszug."
+  },
+  "GH|Ghana e-Visa": {
+   "art": "visum",
+   "bis": 4,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.immigration.gov.gh/applicant-guide.html",
+   "beleg": "Standard 96 hours US$260 | Priority 48 hours US$338 | Express 5 hours US$442",
+   "hinweis": "Standard 96 h (= 4 Tage); Express 5 h gegen Aufpreis. Visum gilt 90 Tage zur Einreise, daher nicht früher beantragen."
+  },
+  "GT|Declaracion Del Viajero SAT-GT": {
+   "art": "karte",
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://agn.gt/guatemala-lanza-declaracion-jurada-regional-de-viajero-electronica/",
+   "beleg": "Las personas podrán hacer su declaración 15 días antes de su vuelo",
+   "hinweis": "Staatliche Nachrichtenagentur AGN (2023) nennt widersprüchlich 15 bzw. drei Tage vorher; Papierformular bleibt laut IGM gültig. SAT-Seite nicht abrufbar. Daher keine Frist eingetragen."
+  },
+  "HT|iKat": {
+   "art": "karte",
+   "bis": 2,
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://immigration.mict.gouv.ht/formulaire-electronique-dentree-et-de-sortie-ikat/",
+   "beleg": "Chaque passager est averti qu'il doit obligatoirement remplir le formulaire 48 heures à l'avance.",
+   "hinweis": "Gleiche Seite: Angaben 72h avant leur arrivée ou départ; Behördenangaben uneinheitlich (72 h bzw. 48 h)."
+  },
+  "MP|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.cbp.gov/newsroom/national-media-release/cbp-reminds-travelers-allow-72-hours-esta",
+   "beleg": "apply as soon as possible but not less than 72 hours before their international flight is scheduled to depart.",
+   "hinweis": "Ältere CBP-Mitteilung (archiviert); aktuelle FAQ: so früh wie möglich. Deutsche nutzen das US-Visa-Waiver-Programm (90 Tage)."
+  },
+  "PG|PNG eVisa": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/papuaneuguinea-node/papuaneuguineasicherheit-220698",
+   "beleg": "Deutsche Staatsangehörige benötigen für die Einreise nach Papua-Neuguinea ein Visum.",
+   "hinweis": "Sinngemäß aus Suchauszug der AA-Seite; ICSA-Bearbeitungsdauer nicht direkt abrufbar (Seiten leiten um)."
+  },
+  "PG|PNG Digital Arrival Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://pngdac.ica.gov.pg/sbs-external-manual-doc/en/FAQ.html",
+   "beleg": "The card should be submitted within 72 hours before arriving in Papua New Guinea (including the date of arrival).",
+   "hinweis": "Seit Aug. 2026 prüfen Airlines vor dem Boarding."
+  },
+  "PW|Palau Entry Form": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://pristineparadisepalau.com/travel-entry-requirements",
+   "beleg": "Form submissions must be within 72 hours or less prior to your arrival time in the Republic of Palau.",
+   "hinweis": "Quelle ist die Palau Visitors Authority."
+  },
+  "IN|Su-Swagatam": {
+   "art": "visum",
+   "bis": 4,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+   "beleg": "For e-Tourist and e-Business visa, Applicants of the eligible countries/territories may apply online minimum 4 days in advance of the date of arrival.",
+   "hinweis": "Zusätzlich E-Arrival-Card: within 72 hours before their arrival (gleiche Seite), also frühestens 3 Tage vorher."
+  },
+  "LK|Sri Lanka ETA": {
+   "art": "genehmigung",
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US",
+   "beleg": "are required to obtain an Electronic Travel Authorization (ETA) prior to their arrival in Sri Lanka.",
+   "hinweis": "Seit 25.05.2026 für Deutsche gebührenfrei, gilt 30 Tage. Keine Bearbeitungsfrist genannt."
+  },
+  "MV|IMUGA Traveller Declaration": {
+   "art": "karte",
+   "ab": 4,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://imuga.immigration.gov.mv/",
+   "beleg": "Mandatory declaration form within 96 hours of arrival or departure."
+  },
+  "TW|Taiwan Arrival Card (TWAC)": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.immigration.gov.tw/5475/5478/141457/142068/398041/",
+   "beleg": "Foreign travelers may complete the form online on the official TWAC website within three days before arrival."
+  },
+  "GN|Visa Guinée (PAF)": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/guinea-node/guineasicherheit-206098",
+   "beleg": "Deutsche Staatsangehörige benötigen für die Einreise ein Visum, das vor der Reise online auf der Webseite der guineischen Grenzpolizei beantragt werden muss.",
+   "hinweis": "Keine Frist genannt."
+  },
+  "JM|PICA Enter Jamaica": {
+   "art": "karte",
+   "ab": 30,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://jis.gov.jm/information/get-the-facts/the-goj-online-immigration-form-travel-with-ease/",
+   "beleg": "This new online version will now allow individuals up to 30 days to submit their application before their travel date.",
+   "hinweis": "Pflicht vor Reisebeginn und 90 Tage visumfrei laut Auswärtigem Amt (Suchauszug)."
+  },
+  "MS|Travel Montserrat": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.travelmontserrat.gov.ms/en",
+   "hinweis": "Laut Suchauszug der amtlichen Portalseite öffnet das Formular 72 Stunden vor Reise; Seite direkt nicht abrufbar (Browser-Prüfung), daher kein wörtliches Zitat."
+  },
+  "NI|Einreiseformular MINT": {
+   "art": "karte",
+   "bis": 7,
+   "bez": "ankunft",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/nicaragua-node/nicaraguasicherheit-223316",
+   "hinweis": "Laut AA (Suchauszug, Seite direkt nicht abrufbar): bei Einreise auf dem Land- oder Seeweg Formular sieben Tage vorher an solicitudes@mint.gob.ni senden. Per Flug über Airline bzw. Papierformular. 90 Tage visumfrei."
+  },
+  "LY|Libya e-Visa": {
+   "art": "visum",
+   "bis": 7,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.gov.ly/",
+   "beleg": "In general, processing an E-Visa application for Libya typically takes several days to a week.",
+   "hinweis": "Reisewarnung des Auswärtigen Amts beachten."
+  },
+  "MW|Malawi eVisa": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "abflug",
+   "quelle": "https://evisa.gov.mw/Faq",
+   "beleg": "E-Visa applications are processed within three (3) working days.",
+   "hinweis": "3 Werktage. Visumpflicht seit Jan. 2026, laut AA aber auch Visum bei Einreise möglich; Gültigkeit ab Ausstellung."
+  },
+  "KN|e-border St. Kitts Nevis": {
+   "art": "genehmigung",
+   "bis": 14,
+   "ab": 90,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.sknis.gov.kn/2025/05/22/saint-kitts-and-nevis-introduces-effortless-digital-entry-enhanced-security-smoother-travel-for-visitors/",
+   "beleg": "The eTA application can be submitted up to 90 days before travel.",
+   "hinweis": "Pflicht: eTA required for travellers holding non-SKN passports (technology.gov.kn). Empfehlung mind. 2 Wochen vorher steht laut Suchindex in den FAQ auf knatravelform.kn (Seite direkt nicht lesbar); Bearbeitung meist binnen 24 h."
+  },
+  "PA|Zollerklärung online": {
+   "art": "karte",
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/panama-node/panamasicherheit-206378",
+   "hinweis": "Laut AA (Suchauszug) Erklärungspflicht erst ab Gegenwert über 10.000 PAB (Bargeld, Wertsachen, Waren); Formular online. Keine Frist."
+  },
+  "PR|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.cbp.gov/newsroom/national-media-release/cbp-reminds-travelers-allow-72-hours-esta",
+   "beleg": "apply as soon as possible but not less than 72 hours before their international flight is scheduled to depart.",
+   "hinweis": "Ältere CBP-Mitteilung (archiviert); aktuelle FAQ: so früh wie möglich. Puerto Rico gehört zum US-Einreisegebiet."
+  },
+  "TO|Einreise Tonga (Auswärtiges Amt)": {
+   "art": "info",
+   "bez": "ankunft",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/tonga-node/tongasicherheit-213790",
+   "hinweis": "Laut AA (Suchauszug) visumfrei bis 90 Tage pro Halbjahr; Rück- oder Weiterflugticket nötig."
+  },
+  "IL|ETA-IL": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://embassies.gov.il/berlin/en/services/foreign-citizens/application-eta-il-approval",
+   "beleg": "ETA-IL answer will be sent to your mail whithin 72 hours after submitting the request- there is no express option!",
+   "hinweis": "Bearbeitung bis 72 Stunden; gilt bis 2 Jahre."
+  },
+  "JO|MOI Jordanien (eVisa)": {
+   "art": "visum",
+   "bez": "abflug",
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit-218008",
+   "beleg": "Bei Einreise muss das elektronisch ausgestellte Visum mitgeführt werden.",
+   "hinweis": "Laut AA Vorabbeantragung für Deutsche nicht verpflichtend (Visum bei Ankunft in Amman/Aqaba, 40 JOD), aber empfohlen; Pflicht bei Einreise über King-Hussein-Brücke. Zitat aus Suchauszug."
+  },
+  "QA|Hayya to Qatar": {
+   "art": "visum",
+   "bez": "ankunft",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/katarsicherheit-202280",
+   "hinweis": "Laut AA (Suchauszug) kostenlose Visumbefreiung bei Ankunft, 180 Tage gültig, Aufenthalt bis 90 Tage. Hayya für Deutsche mit normalem Reisepass nicht nötig."
+  },
+  "SA|Saudi eVisa (Visit Saudi)": {
+   "art": "visum",
+   "bez": "abflug",
+   "quelle": "https://visa.visitsaudi.com/",
+   "beleg": "The eVisa will be a one-year, multiple entry visa, allowing tourists to spend up to 90 days in the country.",
+   "hinweis": "Visumpflicht; laut AA auch Visa on Arrival für Touristen möglich, AA rät zur rechtzeitigen Beantragung vorab. Keine Bearbeitungsfrist genannt."
+  },
+  "MR|eVisa Mauretanien": {
+   "art": "visum",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+   "beleg": "Visum, das seit Januar 2025 ausschließlich vor der Einreise online zu beantragen ist.",
+   "hinweis": "Keine amtliche Bearbeitungsdauer gefunden. Zitat aus Suchauszug der AA-Seite."
+  },
+  "MZ|eVisa Moçambique": {
+   "art": "genehmigung",
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://evisa.gov.mz/",
+   "beleg": "The ETA allows a stay for up to 30 days fo All Types of passport.",
+   "hinweis": "Laut AA Registrierung vor Reiseantritt grundsätzlich verpflichtend; Übergangsweise evtl. noch Visum bei Einreise. Keine Bearbeitungsfrist gefunden."
+  },
+  "NA|Namibia E-Visum (Visa on Arrival online)": {
+   "art": "visum",
+   "bez": "abflug",
+   "quelle": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
+   "beleg": "Das namibische Innenministerium empfiehlt, das Visum vor Reisebeginn online als E-Visum zu beantragen.",
+   "hinweis": "Visumpflicht seit April 2025; alternativ Visum bei Einreise an bestimmten Grenzübergängen oder Botschaft. Botschaft Berlin: mindestens 3 Werktage Bearbeitung (allgemein, nicht E-Visum). Ministeriumsseiten nicht abrufbar."
+  },
+  "LC|Saint Lucia Online ED Form": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "de": false,
+   "quelle": "https://stlucia.org/en/plan-your-saint-lucia-trip/visa-electronic-entry-form/",
+   "beleg": "Complete and submit your form up to 3 days before travel to Saint Lucia",
+   "hinweis": "Nur 'encouraged', auch bei Ankunft am Flughafen möglich. Quelle: Saint Lucia Tourism Authority."
+  },
+  "PM|ArriveCAN": {
+   "art": "freiwillig",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": false,
+   "quelle": "https://www.canada.ca/en/border-services-agency/services/arrivecan/declaration.html",
+   "beleg": "Submit the declaration 72 hours prior to arriving in Canada."
+  },
+  "NG|Nigeria e-Visa": {
+   "art": "visum",
+   "bis": 2,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/nigeriasicherheit-205788",
+   "beleg": "Visa werden innerhalb von ca. 48 Stunden erteilt und gemeinsam mit einem QR-Code per E-Mail"
+  },
+  "NG|Landing and Exit Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://lecard.immigration.gov.ng/faq",
+   "beleg": "you can only create a landing card 72 hours before your arrival in the country."
+  },
+  "RW|Irembo": {
+   "art": "visum",
+   "bis": 4,
+   "bez": "abflug",
+   "quelle": "https://support.irembo.gov.rw/en/support/solutions/articles/47001155415-how-to-apply-for-visa",
+   "beleg": "The service's processing time is 4 days and the price depends on the type of visa."
+  },
+  "SX|Sint Maarten ED Form (entry.sx)": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.entry.sx/faq",
+   "beleg": "Travelers may complete the Entry Form up to seven (7) days before arrival."
+  },
+  "TT|Online Arrival/Departure Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://foreign.gov.tt/resources/news/launch-of-trinidad-and-tobago-online-arrivaldeparture-platform/",
+   "beleg": "the form can be completed up to 72 hours before travel"
+  },
+  "VG|BVI ED Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigteskoenigreichsicherheit-206408",
+   "beleg": "Das Onlineformular steht 72 Stunden vor Ankunft zur Verfügung."
+  },
+  "BH|Bahrain eVisa": {
+   "art": "visum",
+   "bis": 5,
+   "bez": "abflug",
+   "quelle": "https://www.evisa.gov.bh/VisaBhr7En.html",
+   "beleg": "Processing applications will take approximately 3-5 working days."
+  },
+  "KW|Kuwait Visa (Innenministerium)": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kuwaitsicherheit-204130",
+   "beleg": "Dies kann vorab bei der zuständigen kuwaitischen Auslandsvertretung, online oder direkt bei Einreise"
+  },
+  "OM|ROP eVisa": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/omansicherheit-204160",
+   "beleg": "für einen touristischen Aufenthalt bis zu 14 Tagen ein kostenloses Visum bei Einreise erhalten können"
+  },
+  "SH|St Helena Entry Permit": {
+   "art": "genehmigung",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigteskoenigreichsicherheit-206408",
+   "beleg": "Bei Einreise wird ein “Visitor's pass”, gültig für drei Monate, ausgestellt."
+  },
+  "SL|Sierra Leone eVisa": {
+   "art": "visum",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+   "beleg": "ein eVisum, das rechtzeitig vor der Einreise online beantragt und bezahlt werden muss"
+  },
+  "SL|Securipass": {
+   "art": "karte",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+   "beleg": "Die Bezahlung erfolgt vor der Reise über die Webseite securipass.sl."
+  },
+  "SL|Gesundheitserklärung (NPHA)": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/sierraleonesicherheit-203500",
+   "beleg": "online eine Gesundheitserklärung innerhalb von 72 Stunden vor Reisebeginn ausfüllen und abschicken"
+  },
+  "ST|eVisa São Tomé e Príncipe": {
+   "art": "visum",
+   "vf": 15,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+   "beleg": "benötigen für die Einreise und einen Aufenthalt bis zu 15 Tagen sowie die Durchreise kein Visum"
+  },
+  "VI|ESTA Mobile": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/usasicherheit-201382",
+   "beleg": "Die zuständigen US-Behörden empfehlen, den Antrag mindestens 72 Stunden vor Reiseantritt zu stellen."
+  },
+  "AZ|evisa.gov.az": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://evisa.gov.az/en/information",
+   "beleg": "at least 3 working days before their planned date of arrival"
+  },
+  "KH|Cambodia e-Arrival": {
+   "art": "karte",
+   "ab": 7,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kambodschasicherheit-220008",
+   "beleg": "Die Einreise kann bereits bis zu sieben Tage vor Ankunft über die Cambodia e-Arrival App angemeldet werden."
+  },
+  "KH|Cambodia eVisa": {
+   "art": "visum",
+   "bis": 14,
+   "bez": "abflug",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kambodschasicherheit-220008",
+   "beleg": "Der Antrag sollte mindestens zwei Wochen vor dem geplanten Reiseantritt gestellt werden"
+  },
+  "SO|Somalia eTAS": {
+   "art": "visum",
+   "de": true,
+   "quelle": "https://immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+   "beleg": "all foreign nationals wishing to travel to Somalia are required to apply"
+  },
+  "SO|Somaliland Einreisegenehmigung (Web)": {
+   "art": "genehmigung",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/somaliasicherheit-203132",
+   "beleg": "wird für Aufenthalte von bis zu 30 Tagen ebenfalls eine gebührenpflichtige Genehmigung zur Einreise benötigt"
+  },
+  "SS|South Sudan eVisa": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://evisa.gov.ss/",
+   "beleg": "Download your e-visa PDF from anywhere within 72 hours"
+  },
+  "TG|Voyage Togo e-Visa": {
+   "art": "visum",
+   "bis": 5,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/togosicherheit-213850",
+   "beleg": "Das Visum muss spätestens fünf Tage vor Einreise online im Rahmen der Registrierung der Einreise"
+  },
+  "BD|Visa on Arrival und E-Arrival Card (Special Branch)": {
+   "art": "freiwillig",
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bangladeschsicherheit-206292",
+   "beleg": "bietet die bangladeschische Regierung die Möglichkeit, die Einreisekarte bzw. die Ausreisekarte vorab digital zu erstellen"
+  },
+  "LA|Lao eVisa": {
+   "art": "visum",
+   "bis": 5,
+   "ab": 60,
+   "bez": "ankunft",
+   "quelle": "https://laoevisa.gov.la/faq",
+   "beleg": "The eVisa system only allows applicant to apply 05 days before the arrival date"
+  },
+  "LA|Lao Digital Immigration Form (LDIF)": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/laossicherheit-201048",
+   "beleg": "jeweils innerhalb von drei Tagen vor der Ein- und Ausreise"
+  },
+  "NP|Nepal Immigration Online Visa": {
+   "art": "visum",
+   "ab": 15,
+   "bez": "ankunft",
+   "quelle": "https://immigration.gov.np/visa-information",
+   "beleg": "Print the submission receipt with barcode - valid for 15 days."
+  },
+  "UG|Uganda eVisa": {
+   "art": "visum",
+   "bis": 10,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda",
+   "beleg": "submit their visa applications at least ten days before their intended date of travel"
+  },
+  "ZW|Zimbabwe eVisa": {
+   "art": "visum",
+   "bis": 21,
+   "bez": "abflug",
+   "quelle": "https://www.evisa.gov.zw/faq.html",
+   "beleg": "Apply at least 3 weeks before your travel date."
+  },
+  "BN|Brunei e-Arrival Card": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.mfa.gov.bn/australia-canberra/SitePages/consularservices.aspx",
+   "beleg": "3 days prior to arrive Brunei Darussalam, it is mandatory for visitors to complete Brunei Immigration e-Arrival Card"
+  },
+  "BN|BruHealth": {
+   "art": "karte",
+   "ab": 3,
+   "bez": "ankunft",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://www.mfa.gov.bn/australia-canberra/SitePages/consularservices.aspx",
+   "beleg": "3 days prior to arrive Brunei Darussalam, it is mandatory for visitors to complete"
+  },
+  "BN|customs.bn": {
+   "art": "karte",
+   "vf": 90,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bruneidarussalamsicherheit-224526",
+   "beleg": "Sie kann auch an bei der Zollkontrolle bereitstehenden Terminals deklariert werden."
+  },
+  "BT|Department of Immigration Bhutan": {
+   "art": "visum",
+   "bis": 5,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://bhutan.travel/visa",
+   "beleg": "Once submitted, it will be reviewed within five working days."
+  },
+  "CX|Australien eVisitor": {
+   "art": "visum",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/australiensicherheit-213920",
+   "beleg": "Die Beantragung muss vor Reiseantritt erfolgen."
+  },
+  "RU|Russisches E-Visum": {
+   "art": "visum",
+   "bis": 4,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://electronic-visa.kdmid.ru/index_en.html",
+   "beleg": "An e-visa is issued within 4 calendar days, including week-ends and bank holidays."
+  },
+  "CC|Australisches eVisitor (651)": {
+   "art": "visum",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/australiensicherheit-213920",
+   "beleg": "Die Beantragung muss vor Reiseantritt erfolgen."
+  },
+  "IQ|Irak E-Visum (evisa.iq)": {
+   "art": "visum",
+   "de": true,
+   "quelle": "https://mofa.gov.iq/ottawa/?page_id=554&lang=en",
+   "beleg": "must apply in advance for the electronic visa"
+  },
+  "IQ|Kurdistan E-Visum (visit.gov.krd)": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/iraksicherheit-202738",
+   "beleg": "wird ein Visum für die Dauer von 30 Tagen ausgestellt"
+  },
+  "IR|E-Visa Iran (MFA)": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/iransicherheit-202396",
+   "beleg": "Vor Einreise kann ein Online-Visum (e-Visa) für die Einreise nach Iran beantragt werden."
+  },
+  "KZ|QazETA": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "ankunft",
+   "vf": 30,
+   "de": false,
+   "quelle": "https://www.gov.kz/org/mfa-helsinki/press/news/details/1319051?lang=en",
+   "beleg": "Applications must be submitted at least 72 hours before the intended entry into Kazakhstan."
+  },
+  "KZ|eQonaq": {
+   "art": "info",
+   "vf": 30,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kasachstansicherheit-206342",
+   "beleg": "Zuständig für die Anzeige ist die einladende Partei (Privatperson, Firma, Hotel, Krankenhaus etc.)"
+  },
+  "MM|Myanmar eVisa": {
+   "art": "visum",
+   "bis": 3,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://evisa.moip.gov.mm/assets/dist/img/guide/userGuide.pdf",
+   "beleg": "Approval process may take a minimum of 3 working days."
+  },
+  "PK|Pakistan Online Visa (NADRA)": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/pakistansicherheit-204974",
+   "beleg": "pakistanisches Einreisevisum, das möglichst vor Reiseantritt beantragt werden sollte"
+  },
+  "PS|ETA-IL": {
+   "art": "genehmigung",
+   "bis": 3,
+   "bez": "abflug",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://israel-entry.piba.gov.il/",
+   "beleg": "recommends that travel authorization applications be submitted at least 72 hours prior to any booking"
+  },
+  "SY|Visum bei Einreise": {
+   "art": "visum",
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/syriensicherheit-204278",
+   "beleg": "Das Visum kann in der Regel bei der Einreise mit einem deutschen Reisepass erworben werden."
+  },
+  "TJ|Tajikistan e-Visa": {
+   "art": "visum",
+   "vf": 30,
+   "de": false,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tadschikistansicherheit-206756",
+   "beleg": "Tadschikistan gewährt deutschen Staatsangehörigen für Aufenthalte bis zu 30 Tagen eine visumsfreie Einreise."
+  },
+  "TL|Customs e-Declaration": {
+   "art": "karte",
+   "ab": 5,
+   "bez": "ankunft",
+   "vf": 90,
+   "de": true,
+   "quelle": "https://timorleste.tl/plan-your-trip/arrival-card",
+   "beleg": "Submit the form any time up to 5 days before your arrival in Dili."
+  },
+  "TM|Turkmenistan e-Visa": {
+   "art": "visum",
+   "bis": 7,
+   "bez": "abflug",
+   "de": true,
+   "quelle": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+   "beleg": "Es soll in der Regel innerhalb von sieben Tagen in Form eines QR-Codes erteilt"
+  },
+  "TM|State Customs Service of Turkmenistan": {
+   "art": "karte",
+   "quelle": "https://turkmenistan.gov.tm/en/post/92256/mobile-application-state-customs-service-turkmenistan-has-been-launched",
+   "beleg": "Users can also fill out a passenger declaration through this software"
+  }
+ }
+}

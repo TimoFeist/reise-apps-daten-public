@@ -572,6 +572,34 @@ def add_nightlife(data):
     return n
 
 
+def add_entry_rules(data):
+    """Einreise-Fristen aus info/einreise-fristen.json (amtliche Quellen, gepflegt von Hand) als "ein" an den Apps der
+    Kategorie "entry": {"art", "bis"?, "ab"?, "bez"?, "de"?, "vf"?}. Schlüssel "Land|Name". art: visum, genehmigung,
+    karte, versicherung, freiwillig, info. bis/ab: spätestens/frühestens so viele Tage vor dem Bezugstag bez (ankunft oder
+    abflug). de: für Deutsche nötig (true/false). vf: Deutsche ohne den Eintrag bis zu so vielen Tagen erlaubt.
+    Quelle und Beleg bleiben in der Datei."""
+    p = os.path.join(HERE, "info", "einreise-fristen.json")
+    regeln = json.load(open(p, encoding="utf-8")).get("apps", {}) if os.path.exists(p) else {}
+    n = 0
+    for c in data["countries"]:
+        for a in c["apps"]:
+            a.pop("ein", None)
+            r = regeln.get(c["code"] + "|" + a["name"]) if a.get("cat") == "entry" else None
+            if not r or not r.get("art"):
+                continue
+            e = {"art": r["art"]}
+            for k in ("bis", "ab", "vf"):
+                if isinstance(r.get(k), int) and r[k] >= 0:
+                    e[k] = r[k]
+            if r.get("bez") in ("ankunft", "abflug"):
+                e["bez"] = r["bez"]
+            if isinstance(r.get("de"), bool):
+                e["de"] = r["de"]
+            a["ein"] = e
+            n += 1
+    return n
+
+
 def add_region(data):
     """Store-Regionen (info/region.json, erzeugt von tools/region.py): "pn" = Länder aus data["region_ref"], in denen
     die App nicht bei Google Play steht, "an" = dasselbe für den Apple App Store. ["*"] = in keinem davon.
@@ -644,6 +672,7 @@ def main():
     print("Sehenswürdigkeiten: %s" % add_sights(data))
     print("Bars und Clubs: %s" % add_nightlife(data))
     print("Store-Regionen: %s Hinweise" % add_region(data))
+    print("Einreise-Fristen: %s" % add_entry_rules(data))
     # Version nur hochsetzen, wenn sich der Inhalt geändert hat (sonst bleibt data.json unverändert)
     geaendert = inhalt_hash(data) != alt_hash
     if version:
