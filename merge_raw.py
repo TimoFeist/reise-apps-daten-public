@@ -555,6 +555,23 @@ def add_sights(data):
     return n
 
 
+def add_nightlife(data):
+    """Bars und Clubs aus info/nachtleben.json (eigene Liste, gepflegt mit tools/nachtleben.py) als "night" an den
+    Städten: [{"n", "k", "a", "u", "q"?}]. Quellen bleiben in info/nachtleben.json."""
+    p = os.path.join(HERE, "info", "nachtleben.json")
+    st = json.load(open(p, encoding="utf-8")).get("cities", {}) if os.path.exists(p) else {}
+    n = 0
+    for c in data["countries"]:
+        for ci in c.get("cities", []):
+            s = st.get(c["code"] + "|" + ci["name"])
+            if s and s.get("orte"):
+                ci["night"] = [{k: o[k] for k in ("n", "k", "a", "u", "q") if k in o} for o in s["orte"]]
+                n += len(ci["night"])
+            else:
+                ci.pop("night", None)
+    return n
+
+
 def add_region(data):
     """Store-Regionen (info/region.json, erzeugt von tools/region.py): "pn" = Länder aus data["region_ref"], in denen
     die App nicht bei Google Play steht, "an" = dasselbe für den Apple App Store. ["*"] = in keinem davon.
@@ -625,6 +642,7 @@ def main():
     add_prides(data, "events.json", "events")
     print("Lounges: %s" % add_lounges(data))
     print("Sehenswürdigkeiten: %s" % add_sights(data))
+    print("Bars und Clubs: %s" % add_nightlife(data))
     print("Store-Regionen: %s Hinweise" % add_region(data))
     # Version nur hochsetzen, wenn sich der Inhalt geändert hat (sonst bleibt data.json unverändert)
     geaendert = inhalt_hash(data) != alt_hash
