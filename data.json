@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-13 17:48",
+ "version": "2026-12-13 18:03",
  "categories": [
   {
    "id": "entry",
@@ -748351,6 +748351,39 @@
     }
    ]
   },
+  "ACA": {
+   "cc": "MX",
+   "name": "Acapulco",
+   "quelle": "https://aeropuertoacapulco.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "Abflugwartebereich nach der Sicherheitskontrolle, gegenüber Gate 4",
+     "eintritt": "Eintritt kaufbar, Day Pass 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke je Gast. Kein Zugang über Fluggesellschaften.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "lk",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://aeropuertoacapulco.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertoacapulco.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ACA/OMA-Premium-Lounge-Main-Terminal-CqcF6hsfUk/"
+     ]
+    }
+   ]
+  },
   "ACC": {
    "cc": "GH",
    "name": "Accra",
@@ -748687,6 +748720,31 @@
    "programme": {
     "pp": "https://www.prioritypass.com/en-GB/lounges/spain/malaga"
    }
+  },
+  "AGU": {
+   "cc": "MX",
+   "name": "Aguascalientes",
+   "quelle": "https://www.aeropuertosgap.com.mx/es/aguascalientes/servicios/salas-vip.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "VIP Lounge Aguascalientes",
+     "ort": "Abflugwartebereich nach der Sicherheitskontrolle, links bis zum Eingang der Lounge",
+     "zeiten": "täglich 4:00 bis 24:00, je nach Flugplan",
+     "hinweis": "Einzige Lounge am Flughafen.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.aeropuertosgap.com.mx/es/aguascalientes/servicios/salas-vip.html",
+     "quelle": [
+      "https://www.aeropuertosgap.com.mx/es/aguascalientes/servicios/salas-vip.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/AGU/VIP-Lounge-Aguascalientes-Terminal-1-ih3mgbc32I/"
+     ]
+    }
+   ]
   },
   "AKL": {
    "cc": "NZ",
@@ -749811,6 +749869,49 @@
     }
    ]
   },
+  "BCD": {
+   "cc": "PH",
+   "name": "Bacolod",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "zeiten": "täglich 4:00 bis 23:30",
+     "hinweis": "Auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen. Plätze begrenzt, zu Stoßzeiten kann die Lounge voll sein.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
+     ]
+    }
+   ]
+  },
+  "BCM": {
+   "cc": "RO",
+   "name": "Bacău",
+   "quelle": "https://www.bacauairport.ro/regulament-acces-si-utilizare-business-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Terminal, Abflugwartesaal, Schengen-Bereich, nach der Sicherheitskontrolle",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 10 € pro Person für 3 Stunden; online über die Flughafenseite, per QR-Code im Flughafen oder am Check-in-Schalter (Kartenzahlung)",
+     "hinweis": "Nur mit gültiger Bordkarte. Der Zugangscode kommt per E-Mail und wird an der Türtastatur eingegeben. Auch für Fluggäste zu Nicht-Schengen-Zielen; nach dem Wechsel in den Nicht-Schengen-Bereich ist keine Rückkehr in die Lounge möglich. 10 Sitzplätze, Wasser, Kaffee, Tee, Erfrischungsgetränke, WLAN, TV, Zeitschriften. Höchstens 5 Tickets pro Person.",
+     "zugang": [],
+     "url": "https://www.bacauairport.ro/regulament-acces-si-utilizare-business-lounge/",
+     "quelle": [
+      "https://www.bacauairport.ro/regulament-acces-si-utilizare-business-lounge/"
+     ]
+    }
+   ]
+  },
   "BCN": {
    "cc": "ES",
    "name": "Barcelona",
@@ -750351,6 +750452,58 @@
    "programme": {
     "pp": "https://www.prioritypass.com/en-GB/lounges/spain/bilbao"
    }
+  },
+  "BJX": {
+   "cc": "MX",
+   "name": "León/Guanajuato",
+   "quelle": "https://www.aeropuertosgap.com.mx/es/guanajuato/servicios/salas-vip.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "VIP Lounge Bajío",
+     "ort": "Abflugwartebereich nach der Sicherheitskontrolle, mit der Rolltreppe nach oben, gegenüber Gate 3",
+     "zeiten": "täglich 4:00 bis 23:00, je nach Flugplan",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.aeropuertosgap.com.mx/es/guanajuato/servicios/salas-vip.html",
+     "quelle": [
+      "https://www.aeropuertosgap.com.mx/es/guanajuato/servicios/salas-vip.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BJX/VIP-Lounge-Bajio-Main-Terminal-mV7ggwOiMp/"
+     ]
+    }
+   ]
+  },
+  "BKI": {
+   "cc": "MY",
+   "name": "Kota Kinabalu",
+   "quelle": "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Travel Club Lounge (Inland)",
+     "ort": "Hauptterminal, Ebene 2, Inlandsabflug (L2A48 und L2A49)",
+     "zeiten": "täglich 4:00 bis 24:00",
+     "hinweis": "Partnerlounge von Malaysia Airlines. Auch für Malaysia Airlines Enrich Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, mit Anmeldung"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit Malaysia Airlines in Business Class oder Business Suite"
+      }
+     ],
+     "quelle": [
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/BKI/Travel-Club-Lounge-Terminal-1-ZhxJxkOvZb/"
+     ]
+    }
+   ]
   },
   "BKK": {
    "cc": "TH",
@@ -752832,6 +752985,29 @@
     }
    ]
   },
+  "CGY": {
+   "cc": "PH",
+   "name": "Cagayan de Oro (Laguindingan)",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "zeiten": "täglich 4:00 bis 24:00",
+     "hinweis": "Auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen. Plätze begrenzt, zu Stoßzeiten kann die Lounge voll sein.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
+     ]
+    }
+   ]
+  },
   "CHC": {
    "cc": "NZ",
    "name": "Christchurch",
@@ -752956,6 +753132,40 @@
      "quelle": [
       "https://cit.aero/in-airport/lounges/",
       "https://cit.aero/in-airport/infrastructure/?place=sky-hall"
+     ]
+    }
+   ]
+  },
+  "CJS": {
+   "cc": "MX",
+   "name": "Ciudad Juárez",
+   "quelle": "https://aeropuertociudadjuarez.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "nach der Sicherheitskontrolle, im Abflugwartebereich",
+     "zeiten": "täglich 5:00 bis 22:00",
+     "eintritt": "Eintritt kaufbar, Day Pass 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke je Gast. Kein Zugang über Fluggesellschaften.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "lk",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://aeropuertociudadjuarez.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertociudadjuarez.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CJS/OMA-Premium-Lounge-Main-Terminal-sKMK8omKMW/"
      ]
     }
    ]
@@ -753943,6 +754153,40 @@
     }
    ]
   },
+  "CUL": {
+   "cc": "MX",
+   "name": "Culiacán",
+   "quelle": "https://aeropuertoculiacan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "nach der Sicherheitskontrolle, im Abflugwartebereich",
+     "zeiten": "täglich 6:00 bis 20:30",
+     "eintritt": "Eintritt kaufbar, Day Pass 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke je Gast. Kein Zugang über Fluggesellschaften.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "lk",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://aeropuertoculiacan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertoculiacan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CUL/OMA-Premium-Lounge-Main-Terminal-9gTnocCAoM/"
+     ]
+    }
+   ]
+  },
   "CUN": {
    "cc": "MX",
    "name": "Cancún",
@@ -753994,6 +754238,50 @@
      "quelle": [
       "https://globalloungenetwork.com/lounge/cun-terminal-4-cancun/",
       "https://www.asur.com.mx/contenido/cancun/shopping/salones-vip"
+     ]
+    }
+   ]
+  },
+  "CUU": {
+   "cc": "MX",
+   "name": "Chihuahua",
+   "quelle": "https://aeropuertochihuahua.oma.aero/servicios-y-establecimientos/experiencia/salones-vip.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "nach der Sicherheitskontrolle, im Abflugwartebereich",
+     "zeiten": "täglich 5:00 bis 21:30",
+     "eintritt": "Eintritt kaufbar, Day Pass 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke je Gast. Kein Zugang über Fluggesellschaften.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "lk",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://aeropuertochihuahua.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertochihuahua.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CUU/OMA-Premium-Lounge-Main-Terminal-urGcN7EEHB/"
+     ]
+    },
+    {
+     "name": "Aeroméxico Salón Premier",
+     "ort": "Abflugwartebereich, Erdgeschoss",
+     "zeiten": "5:00 bis 20:30",
+     "hinweis": "Lounge von Aeroméxico.",
+     "zugang": [],
+     "quelle": [
+      "https://aeropuertochihuahua.oma.aero/servicios-y-establecimientos/experiencia/salones-vip.html"
      ]
     }
    ]
@@ -754065,6 +754353,28 @@
      "url": "https://www.egsa-constantine.dz/services/salleVIP.html",
      "quelle": [
       "https://www.egsa-constantine.dz/services/salleVIP.html"
+     ]
+    }
+   ]
+  },
+  "CZM": {
+   "cc": "MX",
+   "name": "Cozumel",
+   "quelle": "https://www.asur.com.mx/contenido/cozumel/alimentos",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Caral VIP Lounge",
+     "ort": "Abflugwartebereich",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "quelle": [
+      "https://www.asur.com.mx/contenido/cozumel/alimentos",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/CZM/Caral-VIP-Lounge-Main-Terminal-ugFSPRLKFZ/"
      ]
     }
    ]
@@ -755566,6 +755876,29 @@
      "url": "https://www.dus.com/de-de/informieren/lounges/emirates-lounge",
      "quelle": [
       "https://www.dus.com/de-de/informieren/lounges/emirates-lounge"
+     ]
+    }
+   ]
+  },
+  "DVO": {
+   "cc": "PH",
+   "name": "Davao",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "zeiten": "Sa bis Do 0:15 bis 22:30, Fr 1:30 bis 22:30",
+     "hinweis": "Auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen. Plätze begrenzt, zu Stoßzeiten kann die Lounge voll sein.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
      ]
     }
    ]
@@ -757563,6 +757896,28 @@
      "quelle": [
       "https://www.airport.gdansk.pl/en/passengers/executive-lounge",
       "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/GDN/Executive-Lounge-Terminal-2-3dAJVLscJz/"
+     ]
+    }
+   ]
+  },
+  "GES": {
+   "cc": "PH",
+   "name": "General Santos",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "hinweis": "Wegen Reparaturen bis auf Weiteres vorübergehend geschlossen. Sonst auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
      ]
     }
    ]
@@ -759859,6 +760214,31 @@
     }
    ]
   },
+  "HMO": {
+   "cc": "MX",
+   "name": "Hermosillo",
+   "quelle": "https://www.aeropuertosgap.com.mx/es/hermosillo/servicios/salas-vip.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "VIP Lounge Hermosillo",
+     "ort": "Abflugwartebereich, Obergeschoss",
+     "zeiten": "Montag bis Samstag 5:00 bis 22:00, Sonntag 6:00 bis 22:00, je nach Flugplan",
+     "hinweis": "Mit Besprechungsraum.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://www.aeropuertosgap.com.mx/es/hermosillo/servicios/salas-vip.html",
+     "quelle": [
+      "https://www.aeropuertosgap.com.mx/es/hermosillo/servicios/salas-vip.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/HMO/VIP-Lounge-Main-Terminal-oRpeKoN51l/"
+     ]
+    }
+   ]
+  },
   "HND": {
    "cc": "JP",
    "name": "Tokio Haneda",
@@ -760427,6 +760807,32 @@
     }
    ]
   },
+  "HUX": {
+   "cc": "MX",
+   "name": "Huatulco",
+   "quelle": "https://globalloungenetwork.com/lounge/hux-internacional-bahias-de-huatulco-mexico/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge Mexico by Global Lounge Network",
+     "ort": "nach der Sicherheitskontrolle, erster Stock, im Abflugwartebereich",
+     "zeiten": "täglich 6:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar, Day Pass online, Aufenthalt bis 4 Stunden",
+     "hinweis": "Rauchfrei und barrierefrei.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung, nach Verfügbarkeit"
+      }
+     ],
+     "url": "https://globalloungenetwork.com/lounge/hux-internacional-bahias-de-huatulco-mexico/",
+     "quelle": [
+      "https://globalloungenetwork.com/lounge/hux-internacional-bahias-de-huatulco-mexico/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/HUX/The-Lounge-By-Global-Lounge-Network-Main-Terminal-8zJE64bRDg/"
+     ]
+    }
+   ]
+  },
   "HYD": {
    "cc": "IN",
    "name": "Hyderabad",
@@ -760805,6 +761211,41 @@
      ],
      "quelle": [
       "https://www.fly2houston.com/iah/shop-dine-relax/?scope=all"
+     ]
+    }
+   ]
+  },
+  "IAS": {
+   "cc": "RO",
+   "name": "Iași",
+   "quelle": "https://aeroport-iasi.ro/la-aeroport/lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge by Elite Air",
+     "ort": "Terminal T4, nach der Sicherheitskontrolle",
+     "zeiten": "täglich 6:00 bis 21:00",
+     "eintritt": "Eintritt kaufbar für bis zu 3 Stunden: 25 € für Erwachsene und Kinder über 7 Jahre, 12,50 € für Kinder von 5 bis 7 Jahren, Kinder unter 5 Jahren frei (höchstens 2 je Paar)",
+     "hinweis": "Zugang auch mit Visa Gold, Platinum, Signature oder Infinite und Mastercard Gold, Platinum, World oder World Elite, wenn das Kartenpaket der Bank die Lounge in Iași einschließt, sowie mit bestimmten Karten von Diners Club, UnionPay, JCB und Discover über Partnerprogramme. Aufenthalt bis 3 Stunden. WLAN, Snacks und Getränke, Ladestationen, Blick auf das Vorfeld.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, nur bei Abflug mit Inlandsflügen, höchstens 3 Stunden"
+      }
+     ],
+     "url": "https://aeroport-iasi.ro/la-aeroport/lounge/",
+     "quelle": [
+      "https://aeroport-iasi.ro/la-aeroport/lounge/",
+      "https://www.americanexpress.com/en-gb/travel/lounges/the-platinum-card/IAS/Elite-Air-Main-Terminal-43uaN7cITG/"
      ]
     }
    ]
@@ -761273,6 +761714,29 @@
     }
    ]
   },
+  "ILO": {
+   "cc": "PH",
+   "name": "Iloilo",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "zeiten": "täglich 4:00 bis 22:35",
+     "hinweis": "Auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen. Plätze begrenzt, zu Stoßzeiten kann die Lounge voll sein.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
+     ]
+    }
+   ]
+  },
   "INC": {
    "cc": "CN",
    "name": "Yinchuan",
@@ -761365,6 +761829,35 @@
       "https://salonesvip.cl/producto/pase-diario-6-hrs-max",
       "https://salonesvip.cl/politicas",
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/IQQ/Salones-VIP-Pacific-Club-Main-Terminal-f5ZG42ekXs/"
+     ]
+    }
+   ]
+  },
+  "ISB": {
+   "cc": "PK",
+   "name": "Islamabad",
+   "quelle": "https://islamabadairport.com.pk/Services/Services-CIPLounge.aspx",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "CIP Airlines Lounge",
+     "ort": "Im internationalen Abflugbereich nach den Ausreiseformalitäten",
+     "eintritt": "Eintritt kaufbar: 20 US-Dollar pro Person bei internationalen Flügen, 800 PKR pro Person bei Inlandsflügen",
+     "hinweis": "Kostenloses WLAN und Erfrischungen.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "bei internationalen Flügen"
+      },
+      {
+       "z": "business",
+       "b": "bei internationalen Flügen"
+      }
+     ],
+     "url": "https://islamabadairport.com.pk/Services/Services-CIPLounge.aspx",
+     "quelle": [
+      "https://islamabadairport.com.pk/Services/Services-CIPLounge.aspx",
+      "https://islamabadairport.com.pk/Procedures/Departures/Pro-Departures.aspx"
      ]
     }
    ]
@@ -761687,6 +762180,35 @@
     }
    ]
   },
+  "JHB": {
+   "cc": "MY",
+   "name": "Johor Bahru",
+   "quelle": "https://www.senaiairport.com/Shop-Dine/Food-Beverages",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Plaza Premium Lounge",
+     "ort": "Terminal, 1. Stock, bei Gate 2 (Lot FF3 bis FF6)",
+     "zeiten": "täglich 5:00 bis 23:00",
+     "hinweis": "Partnerlounge von Malaysia Airlines. Auch für Malaysia Airlines Enrich Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit Malaysia Airlines in Business Class oder Business Suite"
+      }
+     ],
+     "quelle": [
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+      "https://www.senaiairport.com/Shop-Dine/Food-Beverages",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JHB/Plaza-Premium-Lounge-International-Departures-Main-Terminal-p0Pr2j8XR8/"
+     ]
+    }
+   ]
+  },
   "JHG": {
    "cc": "CN",
    "name": "Jinghong",
@@ -761890,6 +762412,34 @@
      "quelle": [
       "https://amaelounge.com/nuestros-salones/",
       "https://www.aeropuertosargentina.com/es/JUJ/servicios/servicios-vip"
+     ]
+    }
+   ]
+  },
+  "KCH": {
+   "cc": "MY",
+   "name": "Kuching",
+   "quelle": "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Travel Club Lounge",
+     "ort": "Abflugebene Inland (Lot L202A)",
+     "zeiten": "täglich 4:00 bis 22:30",
+     "hinweis": "Partnerlounge von Malaysia Airlines. Auch für Malaysia Airlines Enrich Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, mit Anmeldung"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit Malaysia Airlines in Business Class oder Business Suite"
+      }
+     ],
+     "quelle": [
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/KCH/Travel-Club-Lounge-Main-Terminal-ANDFYl14tJ/"
      ]
     }
    ]
@@ -764368,6 +764918,70 @@
     }
    ]
   },
+  "LUZ": {
+   "cc": "PL",
+   "name": "Lublin",
+   "quelle": "https://www.airport.lublin.pl/business-executive-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Executive Lounge Schengen",
+     "ort": "Abflughalle, Sicherheitsbereich, Schengen",
+     "zeiten": "während der Abfertigung planmäßiger Flüge",
+     "eintritt": "Eintritt kaufbar, 130 PLN pro Person, Zahlung am Empfang mit Karte oder bar in PLN; Kinder unter 2 Jahren frei.",
+     "hinweis": "Zutritt nur mit Bordkarte für denselben Tag, höchstens 3 Stunden Aufenthalt. Auch mit Diners Club International und Gutscheinen des Flughafens. Terrasse vorhanden.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit LOT"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit LOT"
+      }
+     ],
+     "url": "https://www.airport.lublin.pl/business-executive-lounge/",
+     "quelle": [
+      "https://www.airport.lublin.pl/business-executive-lounge/",
+      "https://www.airport.lublin.pl/wp-content/uploads/2026/05/REGULAMINBEL.pdf"
+     ]
+    },
+    {
+     "name": "Business Executive Lounge Non-Schengen",
+     "ort": "Abflughalle, Sicherheitsbereich, außerhalb des Schengen-Raums",
+     "zeiten": "während der Abfertigung planmäßiger Flüge",
+     "eintritt": "Eintritt kaufbar, 130 PLN pro Person, Zahlung am Empfang mit Karte oder bar in PLN; Kinder unter 2 Jahren frei.",
+     "hinweis": "Zutritt nur mit Bordkarte für denselben Tag, höchstens 3 Stunden Aufenthalt. Auch mit Diners Club International und Gutscheinen des Flughafens. Blick auf das Vorfeld.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "dp"
+      },
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit LOT"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit LOT"
+      }
+     ],
+     "url": "https://www.airport.lublin.pl/business-executive-lounge/",
+     "quelle": [
+      "https://www.airport.lublin.pl/business-executive-lounge/",
+      "https://www.airport.lublin.pl/wp-content/uploads/2026/05/REGULAMINBEL.pdf"
+     ]
+    }
+   ]
+  },
   "LXA": {
    "cc": "CN",
    "name": "Lhasa",
@@ -765889,6 +766503,43 @@
     }
    ]
   },
+  "MID": {
+   "cc": "MX",
+   "name": "Mérida",
+   "quelle": "https://www.asur.com.mx/contenido/merida/otros-servicios",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Aeroméxico Salón Premier",
+     "ort": "Erdgeschoss",
+     "hinweis": "Lounge von Aeroméxico.",
+     "zugang": [],
+     "quelle": [
+      "https://www.asur.com.mx/contenido/merida/otros-servicios"
+     ]
+    }
+   ]
+  },
+  "MLA": {
+   "cc": "MT",
+   "name": "Malta",
+   "quelle": "https://maltairport.com/passenger/services/airport-lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "La Valette Club Lounge",
+     "ort": "Abflugbereich",
+     "hinweis": "Lounge des Flughafens für abfliegende Fluggäste, offen für Mitglieder des La Valette Club und für Einzelbesucher. Snacks und Getränke an der Bar, Terrasse mit Blick auf das Vorfeld, kostenloses WLAN, digitale Zeitungen und Zeitschriften.",
+     "zugang": [],
+     "url": "https://lavaletteclub.com/",
+     "quelle": [
+      "https://maltairport.com/passenger/services/airport-lounges",
+      "https://maltairport.com/passenger-services/",
+      "https://maltairport.com/corporate/shareholder-relations/investments/"
+     ]
+    }
+   ]
+  },
   "MLE": {
    "cc": "MV",
    "name": "Malé",
@@ -766972,6 +767623,40 @@
     }
    ]
   },
+  "MZT": {
+   "cc": "MX",
+   "name": "Mazatlán",
+   "quelle": "https://aeropuertomazatlan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "Wartebereich an den Gates nach der Sicherheitskontrolle",
+     "zeiten": "täglich 8:00 bis 19:30",
+     "eintritt": "Eintritt kaufbar (Day Pass), 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke und 3 Snacks je Gast. Keine Airline-Verträge.",
+     "zugang": [
+      {
+       "z": "pp",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "lk",
+       "b": "mit Bordkarte und amtlichem Ausweis"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung bei Priority Pass"
+      }
+     ],
+     "url": "https://aeropuertomazatlan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertomazatlan.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/MZT/OMA-Premium-Lounge-Main-Terminal-TSkNHLCdBV/"
+     ]
+    }
+   ]
+  },
   "NAN": {
    "cc": "FJ",
    "name": "Nadi",
@@ -767461,6 +768146,38 @@
     }
    ]
   },
+  "NLU": {
+   "cc": "MX",
+   "name": "Mexiko-Stadt Felipe Ángeles",
+   "quelle": "https://www.aifa.aero/servicios/salas-vip",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Grand Lounge Elite",
+     "ort": "Ebene 3, Sicherheitsbereich, bei Gate 108",
+     "zeiten": "rund um die Uhr",
+     "eintritt": "Eintritt kaufbar, 37 USD zuzüglich 5 USD Reservierungsgebühr, höchstens 3 Stunden",
+     "hinweis": "Mit Duschen und Gepäckaufbewahrung.",
+     "zugang": [],
+     "url": "https://thegrandloungeelite.com.mx/lounge/the-grand-lounge-elite-aifa",
+     "quelle": [
+      "https://www.aifa.aero/servicios/salas-vip",
+      "https://thegrandloungeelite.com.mx/lounge/the-grand-lounge-elite-aifa",
+      "https://thegrandloungeelite.com.mx/"
+     ]
+    },
+    {
+     "name": "VIPort Lounges",
+     "ort": "Ebene 3, Sicherheitsbereich, bei Gate 107",
+     "zeiten": "rund um die Uhr",
+     "zugang": [],
+     "url": "https://www.viport.com.mx/",
+     "quelle": [
+      "https://www.aifa.aero/servicios/salas-vip"
+     ]
+    }
+   ]
+  },
   "NMI": {
    "cc": "IN",
    "name": "Navi Mumbai",
@@ -767568,6 +768285,34 @@
      "url": "https://www.irelandwestairport.com/at-the-airport/airport-lounge/",
      "quelle": [
       "https://www.irelandwestairport.com/at-the-airport/airport-lounge/"
+     ]
+    }
+   ]
+  },
+  "NOU": {
+   "cc": "NC",
+   "name": "Nouméa",
+   "quelle": "https://www.aircalin.nc/en/lounges",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Aircalin Hibiscus Lounge",
+     "ort": "2. Stock, nach der Sicherheitskontrolle, mit Blick auf die Start- und Landebahn",
+     "zeiten": "öffnet 2 Stunden vor Abflug, bei Flügen nach Paris, Bangkok, Singapur und Papeete 2 Stunden 30 Minuten vor Abflug",
+     "eintritt": "Eintritt kaufbar für Fluggäste der Economy und Premium Economy auf Aircalin-Flügen (Flugnummer SB), 6000 XPF pro Person; Buchung bis 24 Stunden vor Abflug online, in „My Booking“, in einem Verkaufsbüro oder im Reisebüro, nach Verfügbarkeit, nicht erstattbar",
+     "hinweis": "Auch für besondere Kunden von Aircalin. Gekaufter Zugang gilt nur am Abflugtag ab dem Check-in bis zum Boarding, höchstens 3 Stunden, nicht bei Umstieg oder Ankunft. Minderjährige nur in Begleitung eines Erwachsenen.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Aircalin (Business Hibiscus) oder in der Business Class einer Partner-Airline von Aircalin"
+      }
+     ],
+     "url": "https://www.aircalin.nc/en/lounges",
+     "quelle": [
+      "https://www.aircalin.nc/en/lounges",
+      "https://www.aircalin.nc/en/lounge-access",
+      "https://www.aircalin.nc/en/business-hibiscus-class",
+      "https://www.aircalin.fr/en/lounges"
      ]
     }
    ]
@@ -768693,6 +769438,26 @@
     "pp": "https://www.prioritypass.com/en-GB/lounges/spain/asturias-oviedo"
    }
   },
+  "PBC": {
+   "cc": "MX",
+   "name": "Puebla",
+   "quelle": "https://globalloungenetwork.com/lounge/pbc-the-lounge-mexico-at-hermanos-serdan-international-airport/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge Mexico by Global Lounge Network",
+     "ort": "nach der Sicherheitskontrolle, am Ende der Rampe links",
+     "zeiten": "täglich 5:30 bis 22:00",
+     "eintritt": "Eintritt kaufbar (Day Pass)",
+     "hinweis": "Digitale Mitgliedskarten werden angenommen.",
+     "zugang": [],
+     "url": "https://globalloungenetwork.com/lounge/pbc-the-lounge-mexico-at-hermanos-serdan-international-airport/",
+     "quelle": [
+      "https://globalloungenetwork.com/lounge/pbc-the-lounge-mexico-at-hermanos-serdan-international-airport/"
+     ]
+    }
+   ]
+  },
   "PBH": {
    "cc": "BT",
    "name": "Paro",
@@ -768890,6 +769655,53 @@
    "programme": {
     "pp": "https://www.prioritypass.com/airport-guides/beijing-capital-international"
    }
+  },
+  "PEN": {
+   "cc": "MY",
+   "name": "Penang",
+   "quelle": "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Plaza Premium Lounge (Inland)",
+     "ort": "Ebene 2, Inlandsabflug, bei Gate A1A",
+     "zeiten": "täglich 6:00 bis 22:00",
+     "hinweis": "Partnerlounge von Malaysia Airlines. Auch für Malaysia Airlines Enrich Platinum und Gold.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nur bei Inlandsflügen"
+      },
+      {
+       "z": "business",
+       "b": "bei Abflug mit Malaysia Airlines in Business Class oder Business Suite"
+      }
+     ],
+     "quelle": [
+      "https://www.malaysiaairlines.com/my/en/experience/lounge/lounge-partners.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/PEN/Plaza-Premium-Lounge-Domestic-Departures-Domestic-Terminal-Z1c4hJKxGj/"
+     ]
+    },
+    {
+     "name": "Plaza Premium Lounge (International)",
+     "ort": "Ebene 3, Zwischengeschoss, internationaler Abflug, bei Gate A3",
+     "zeiten": "täglich 6:00 bis 22:30",
+     "hinweis": "Partnerlounge von Cathay Pacific.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card, nur bei Auslandsflügen"
+      }
+     ],
+     "url": "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/penang-pen/plaza-premium-lounge.html",
+     "quelle": [
+      "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/penang-pen/plaza-premium-lounge.html",
+      "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/penang-pen.html",
+      "https://www.cathaypacific.com/cx/en_GB/destinations/lounges/all-lounges-admittance.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/PEN/Plaza-Premium-Lounge-International-Departures-International-Terminal-kKIuOGAE0z/"
+     ]
+    }
+   ]
   },
   "PER": {
    "cc": "AU",
@@ -769620,6 +770432,72 @@
     }
    ]
   },
+  "POM": {
+   "cc": "PG",
+   "name": "Port Moresby",
+   "quelle": "https://www.qantas.com/en-au/at-the-airport/lounges/locations/port-moresby-partner",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air Niugini Paradise Lounge",
+     "ort": "Internationales Terminal, Abflughalle nach der Sicherheitskontrolle, nahe Gate 3 und 4",
+     "hinweis": "Von Air Niugini betrieben, Partner-Lounge von Qantas. Für Fluggäste von Qantas ab 4 Stunden vor einem von Qantas durchgeführten Abflug geöffnet. Bar, Erfrischungen, Duschen und WLAN vorhanden.",
+     "zugang": [],
+     "url": "https://www.qantas.com/en-au/at-the-airport/lounges/locations/port-moresby-partner",
+     "quelle": [
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/port-moresby-partner"
+     ]
+    }
+   ]
+  },
+  "PPS": {
+   "cc": "PH",
+   "name": "Puerto Princesa",
+   "quelle": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "PAL Mabuhay Lounge",
+     "zeiten": "täglich 5:30 bis 20:00",
+     "hinweis": "Auch für Fluggäste der Comfort Class auf Inlandsflügen von Philippine Airlines mit Bordkarte vom selben Tag sowie für Mabuhay Miles Elite, Premier Elite (plus 1 Gast) und Million Miler (plus 2 Gäste), jeweils nur mit Flug am selben Tag; Gäste müssen auf demselben Flug reisen. Plätze begrenzt, zu Stoßzeiten kann die Lounge voll sein.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Philippine Airlines, Bordkarte vom selben Tag"
+      }
+     ],
+     "url": "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge",
+     "quelle": [
+      "https://www.philippineairlines.com/en/before-you-fly/at-the-airport/domestic-lounge"
+     ]
+    }
+   ]
+  },
+  "PPT": {
+   "cc": "PF",
+   "name": "Papeete",
+   "quelle": "https://www.airtahitinui.com/tahiti-international-airport-ppt",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air Tahiti Nui Lounge",
+     "ort": "Internationaler Abflugbereich nach der Sicherheitskontrolle, 1. Stock, nahe Duty-Free",
+     "eintritt": "Eintritt kaufbar als Lounge Pass für Fluggäste von Air Tahiti Nui in Moana Economy und Mānava Premium, 6000 XPF (nur Abflug), nach Verfügbarkeit; online, telefonisch, im Reisebüro oder am Check-in-Schalter in Papeete.",
+     "hinweis": "Auch für Mitglieder von Club Tiare Gold. Die Lounge richtet sich nach dem Flugplan und ist nicht rund um die Uhr geöffnet. Duschen, Arbeitsbereich mit Computer und Drucker, Garderobe und Raucherbereich vorhanden.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "bei Abflug mit Air Tahiti Nui in Poerava Business"
+      }
+     ],
+     "url": "https://www.airtahitinui.com/tahiti-international-airport-ppt",
+     "quelle": [
+      "https://www.airtahitinui.com/tahiti-international-airport-ppt",
+      "https://au.airtahitinui.com/lounge-pass"
+     ]
+    }
+   ]
+  },
   "PRG": {
    "cc": "CZ",
    "name": "Prag",
@@ -769998,6 +770876,56 @@
     }
    ]
   },
+  "QRO": {
+   "cc": "MX",
+   "name": "Querétaro",
+   "quelle": "https://www.aiq.com.mx/salas-vip.php",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Intercontinental Aviation Club",
+     "ort": "Wartebereich B an den Gates, 2. Stock",
+     "zeiten": "täglich 3:30 bis 17:30",
+     "eintritt": "Eintritt kaufbar (Day Pass), 450 MXN",
+     "hinweis": "Zahlung mit allen Karten möglich.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung bei Priority Pass"
+      }
+     ],
+     "quelle": [
+      "https://www.aiq.com.mx/salas-vip.php",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/QRO/Intercontinental-Aviation-Club-Terminal-1-qnddmHcju2/"
+     ]
+    },
+    {
+     "name": "The Lounge & Catering",
+     "ort": "Wartebereich A an den Gates, 2. Stock",
+     "zeiten": "täglich 4:45 bis 23:00",
+     "hinweis": "Auch mit Diners Club.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung bei Priority Pass"
+      }
+     ],
+     "quelle": [
+      "https://www.aiq.com.mx/salas-vip.php",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/QRO/The-Lounge-and-Catering-Terminal-1-w1AlhWNzu2/"
+     ]
+    }
+   ]
+  },
   "RAK": {
    "cc": "MA",
    "name": "Marrakesch",
@@ -770050,6 +770978,23 @@
      "quelle": [
       "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/international-lounges",
       "https://www.airport.gov.ck/lounge-at-rarotonga-airport"
+     ]
+    }
+   ]
+  },
+  "RBA": {
+   "cc": "MA",
+   "name": "Rabat",
+   "quelle": "https://www.royalairmaroc.com/de-de/lounge-bereichen",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "NAS Lounge",
+     "hinweis": "Partner-Lounge von Royal Air Maroc. Auch für Safar Flyer Gold und Platinum von Royal Air Maroc.",
+     "zugang": [],
+     "quelle": [
+      "https://www.royalairmaroc.com/de-de/lounge-bereichen",
+      "https://www.royalairmaroc.com/us-en/partners-lounge"
      ]
     }
    ]
@@ -770398,6 +771343,61 @@
     }
    ]
   },
+  "RUN": {
+   "cc": "RE",
+   "name": "Saint-Denis (Réunion)",
+   "quelle": "https://www.reunion.aeroport.fr/passagers/salon",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Salon Corsair",
+     "ort": "Ebene 1, Abflughalle (Salle d'embarquement)",
+     "hinweis": "Lounge der Fluggesellschaft Corsair für ihre Fluggäste. Fluggäste in Economy oder Premium können den Zugang bei Corsair kaufen (bei der Buchung, unter Ma réservation oder am Corsair-Schalter), nach Verfügbarkeit; nur auf von Corsair durchgeführten Flügen.",
+     "zugang": [],
+     "url": "https://www.flycorsair.com/fr/information/avant-voyage/services-aeroport/salon-privatif",
+     "quelle": [
+      "https://www.flycorsair.com/fr/information/avant-voyage/services-aeroport/salon-privatif",
+      "https://www.reunion.aeroport.fr/sites/default/files/documents/2026-11/Plan%20d%27acces%20logo%20du%20salon.pdf"
+     ]
+    },
+    {
+     "name": "Salon Air France",
+     "ort": "Ebene 1, Abflughalle (Salle d'embarquement)",
+     "hinweis": "Lounge der Fluggesellschaft Air France.",
+     "zugang": [],
+     "quelle": [
+      "https://www.reunion.aeroport.fr/sites/default/files/documents/2026-11/Plan%20d%27acces%20logo%20du%20salon.pdf"
+     ]
+    },
+    {
+     "name": "Salon Air Austral",
+     "ort": "Ebene 1, Abflughalle (Salle d'embarquement)",
+     "hinweis": "Lounge der Fluggesellschaft Air Austral.",
+     "zugang": [],
+     "quelle": [
+      "https://www.reunion.aeroport.fr/sites/default/files/documents/2026-11/Plan%20d%27acces%20logo%20du%20salon.pdf"
+     ]
+    }
+   ]
+  },
+  "RZE": {
+   "cc": "PL",
+   "name": "Rzeszów",
+   "quelle": "https://www.rzeszowairport.pl/pl/pasazer/vip-biznes/business-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Abflugbereich nach der Sicherheitskontrolle, Schengen, bei Gate 4",
+     "hinweis": "Betrieben von Baltona.",
+     "zugang": [],
+     "url": "https://www.rzeszowairport.pl/pl/pasazer/vip-biznes/business-lounge",
+     "quelle": [
+      "https://www.rzeszowairport.pl/pl/pasazer/vip-biznes/business-lounge"
+     ]
+    }
+   ]
+  },
   "SAN": {
    "cc": "US",
    "name": "San Diego",
@@ -770526,6 +771526,34 @@
      "zugang": [],
      "quelle": [
       "https://www.sabihagokcen.aero/passengers-and-visitors/before-flight/cip-and-lounges"
+     ]
+    }
+   ]
+  },
+  "SBZ": {
+   "cc": "RO",
+   "name": "Sibiu",
+   "quelle": "https://www.sibiuairport.ro/ro/info/business-lounge/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Business Lounge",
+     "ort": "Abflugbereich Schengen",
+     "zeiten": "täglich vom ersten bis zum letzten Flug",
+     "eintritt": "Eintritt kaufbar in der Lounge, 30 €, Zahlung mit Karte",
+     "hinweis": "Betrieben in Partnerschaft mit Lagardère Travel Retail. 250 m², 55 Plätze. Ruhebereich, schnelles Internet, Fluginformationen, Ladestationen, Kaffeespezialitäten, Tee, warme und kalte Getränke, Snacks, Sandwiches, Salate und Desserts.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      }
+     ],
+     "url": "https://www.sibiuairport.ro/en/info/business-lounge/",
+     "quelle": [
+      "https://www.sibiuairport.ro/ro/info/business-lounge/",
+      "https://www.sibiuairport.ro/en/info/business-lounge/"
      ]
     }
    ]
@@ -772084,6 +773112,67 @@
     }
    ]
   },
+  "SJU": {
+   "cc": "PR",
+   "name": "San Juan",
+   "quelle": "https://globalloungenetwork.com/lounge/sju-terminal-a-puerto-rico/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "The Lounge San Juan Terminal A",
+     "ort": "Terminal A, nach der Sicherheitskontrolle links hinter den Duty-free-Geschäften",
+     "zeiten": "täglich 6:00 bis 20:00",
+     "eintritt": "Eintritt kaufbar (Day Pass)",
+     "hinweis": "Betrieben von Global Lounge Network. Nichtraucherbereich, rollstuhlgerecht.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://globalloungenetwork.com/lounge/sju-terminal-a-puerto-rico/",
+     "quelle": [
+      "https://globalloungenetwork.com/lounge/sju-terminal-a-puerto-rico/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SJU"
+     ]
+    },
+    {
+     "name": "The Lounge San Juan Terminal C",
+     "ort": "Terminal C, nach der Sicherheitskontrolle B den Schildern zu Terminal C folgen, mit dem Aufzug in den 3. Stock (Taste 3R)",
+     "zeiten": "täglich 6:00 bis 20:00, Abweichungen möglich",
+     "eintritt": "Eintritt kaufbar (Day Pass)",
+     "hinweis": "Betrieben von Global Lounge Network. Nichtraucherbereich, rollstuhlgerecht.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://globalloungenetwork.com/lounge/sju-terminal-c-puerto-rico/",
+     "quelle": [
+      "https://globalloungenetwork.com/lounge/sju-terminal-c-puerto-rico/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SJU"
+     ]
+    },
+    {
+     "name": "Escape Lounge",
+     "ort": "Concourse B, gegenüber Gate B2",
+     "eintritt": "Eintritt kaufbar, an der Tür 65 USD pro Person, nur Kartenzahlung; Vorbuchung mindestens 24 Stunden vorher möglich. Kinder unter 3 Jahren frei.",
+     "hinweis": "Offen für alle Reisenden unabhängig von Airline und Klasse. Kostenlos auch mit der Delta SkyMiles Reserve Card bei einem Flug mit Delta am selben Tag.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum Card"
+      }
+     ],
+     "url": "https://escapelounges.com/us/airport-lounges/luis-munoz-marin/",
+     "quelle": [
+      "https://escapelounges.com/us/airport-lounges/luis-munoz-marin/",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SJU"
+     ]
+    }
+   ]
+  },
   "SJW": {
    "cc": "CN",
    "name": "Shijiazhuang",
@@ -772258,6 +773347,34 @@
      "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Concourse-B-QwpjoOEs8k/",
      "quelle": [
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Concourse-B-QwpjoOEs8k/"
+     ]
+    }
+   ]
+  },
+  "SLL": {
+   "cc": "OM",
+   "name": "Salala",
+   "quelle": "https://www.salalahairport.co.om/en/content/airport-lounge",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Oman Air Al Khareef Lounge",
+     "ort": "gegenüber Abfluggate 3B",
+     "zeiten": "rund um die Uhr",
+     "hinweis": "Auch über das Vielfliegerprogramm Sindbad von Oman Air. Mit Check-in-Schalter von Oman Air, Familien- und Kinderbereich, Massagesesseln und Ruhezone.",
+     "zugang": [
+      {
+       "z": "first",
+       "b": "Oman Air"
+      },
+      {
+       "z": "business",
+       "b": "Oman Air"
+      }
+     ],
+     "url": "https://www.salalahairport.co.om/en/content/airport-lounge",
+     "quelle": [
+      "https://www.salalahairport.co.om/en/content/airport-lounge"
      ]
     }
    ]
@@ -773597,6 +774714,30 @@
     "pp": "https://www.prioritypass.com/en-GB/lounges/spain/tenerife-south-reina-sofia"
    }
   },
+  "TIJ": {
+   "cc": "MX",
+   "name": "Tijuana",
+   "quelle": "https://www.aeropuertosgap.com.mx/es/tijuana/servicios/salas-vip.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "VIP Lounge Tijuana",
+     "ort": "nach der Sicherheitskontrolle rechts",
+     "zeiten": "rund um die Uhr",
+     "hinweis": "Mit Kinderbereich und Raucherbereich. Lounge-Gäste ohne aufgegebenes Gepäck können eine eigene Sicherheitskontrolle nutzen. Öffnungszeiten können sich nach dem Flugplan richten.",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung bei Priority Pass"
+      }
+     ],
+     "quelle": [
+      "https://www.aeropuertosgap.com.mx/es/tijuana/servicios/salas-vip.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/TIJ/VIP-Lounge-Main-Terminal-QrSezJ8UDU/"
+     ]
+    }
+   ]
+  },
   "TLL": {
    "cc": "EE",
    "name": "Tallinn",
@@ -774213,6 +775354,28 @@
     }
    ]
   },
+  "VER": {
+   "cc": "MX",
+   "name": "Veracruz",
+   "quelle": "https://www.asur.com.mx/Contenido/Veracruz/shopping",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Caral VIP Lounge",
+     "ort": "Wartebereich an den Gates, Obergeschoss",
+     "zugang": [
+      {
+       "z": "amex",
+       "b": "Platinum, mit Anmeldung bei Priority Pass"
+      }
+     ],
+     "quelle": [
+      "https://www.asur.com.mx/Contenido/Veracruz/shopping",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/VER/Caral-VIP-Lounge-Terminal-1-iUAecHk4zh/"
+     ]
+    }
+   ]
+  },
   "VGO": {
    "cc": "ES",
    "name": "Vigo",
@@ -774722,6 +775885,94 @@
      "quelle": [
       "https://www.lotnisko-chopina.pl/en/our-services/executive-lounges/",
       "https://pressoffice.lot.com/395499-comfort-elegance-and-more-space-lot-polish-airlines-unveils-the-redesigned-polonez-business-lounge"
+     ]
+    }
+   ]
+  },
+  "WLG": {
+   "cc": "NZ",
+   "name": "Wellington",
+   "quelle": "https://www.wellingtonairport.co.nz/services/lounges/",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air New Zealand Domestic Koru Lounge",
+     "ort": "Inlandsbereich, Ebene 2 des Südwest-Piers, bei den Gates 13 bis 17",
+     "zeiten": "täglich ab 1 Stunde vor dem ersten bis zum letzten Abflug",
+     "hinweis": "Für Mitglieder des Koru Club sowie Koru Gold, Platinum und Black bei Flügen von Air New Zealand; Koru Silver mit Lounge-Gutschein nach Verfügbarkeit. Zutritt frühestens 4 Stunden vor Abflug. Duschen.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "nur mit Anschluss an oder von einem internationalen Business-Premier-Flug von Air New Zealand auf demselben Ticket"
+      }
+     ],
+     "url": "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/domestic-lounges",
+     "quelle": [
+      "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/domestic-lounges",
+      "https://www.wellingtonairport.co.nz/services/lounges/"
+     ]
+    },
+    {
+     "name": "Air New Zealand Regional Koru Lounge",
+     "ort": "Hauptterminal, erster Stock, bei den Regionalgates",
+     "zeiten": "Montag bis Freitag, ab 1 Stunde vor dem ersten Regionalflug",
+     "hinweis": "Für Mitglieder des Koru Club sowie Koru Gold, Platinum und Black bei Flügen von Air New Zealand; Koru Silver mit Lounge-Gutschein nach Verfügbarkeit. Zutritt frühestens 4 Stunden vor Abflug.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "nur mit Anschluss an oder von einem internationalen Business-Premier-Flug von Air New Zealand auf demselben Ticket"
+      }
+     ],
+     "url": "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/regional-lounges",
+     "quelle": [
+      "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/regional-lounges",
+      "https://www.wellingtonairport.co.nz/services/lounges/"
+     ]
+    },
+    {
+     "name": "Air New Zealand International Koru Lounge",
+     "ort": "Internationaler Abflugbereich, nach Zoll und Sicherheitskontrolle, vom Duty-free-Geschäft aus rechts",
+     "zeiten": "für internationale Abflüge, öffnet 90 Minuten vor Abflug",
+     "hinweis": "Für Mitglieder des Koru Club sowie Koru Gold, Platinum und Black bei Flügen von Air New Zealand; Koru Silver mit Lounge-Gutschein nach Verfügbarkeit. Kein Zugang für Transitreisende. Duschen.",
+     "zugang": [
+      {
+       "z": "business",
+       "b": "Air New Zealand Business Premier, auch bei Anschluss an oder von einem internationalen Business-Premier-Flug auf demselben Ticket"
+      }
+     ],
+     "url": "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/international-lounges",
+     "quelle": [
+      "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/international-lounges",
+      "https://www.wellingtonairport.co.nz/services/lounges/"
+     ]
+    },
+    {
+     "name": "Qantas International Lounge",
+     "ort": "Internationaler Abflugbereich, nach Zoll und Sicherheitskontrolle, rechts neben Subway und den Toiletten",
+     "hinweis": "Auch für Qantas Frequent Flyer Gold, Platinum, Platinum One und Mitglieder des Qantas Club. Duschen.",
+     "zugang": [
+      {
+       "z": "ow_emerald",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "ow_sapphire",
+       "b": "bei Abflug mit einer oneworld-Airline"
+      },
+      {
+       "z": "first",
+       "b": "Qantas oder oneworld"
+      },
+      {
+       "z": "business",
+       "b": "Qantas oder oneworld"
+      }
+     ],
+     "url": "https://www.qantas.com/en-au/at-the-airport/lounges/locations/wellington-international",
+     "quelle": [
+      "https://www.qantas.com/en-au/at-the-airport/lounges/locations/wellington-international",
+      "https://www.qantas.com/en-au/at-the-airport/lounges/access",
+      "https://www.wellingtonairport.co.nz/services/lounges/"
      ]
     }
    ]
@@ -775867,6 +777118,90 @@
       "https://salonesvip.cl/producto/pase-diario-6-hrs-max",
       "https://salonesvip.cl/politicas",
       "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ZCO/Salones-VIP-Pacific-Club-International-Terminal-Lw4zdKwMgq/"
+     ]
+    }
+   ]
+  },
+  "ZIH": {
+   "cc": "MX",
+   "name": "Ixtapa-Zihuatanejo",
+   "quelle": "https://aeropuertozihuatanejo.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "OMA Premium Lounge",
+     "ort": "Terminal, Wartebereich an den Gates nach der Sicherheitskontrolle",
+     "zeiten": "täglich 7:00 bis 20:00",
+     "eintritt": "Eintritt kaufbar (Day Pass), 600 MXN am Empfang, 499 MXN online",
+     "hinweis": "Lounge des Flughafenbetreibers OMA, für Inlands- und Auslandsflüge. Kein Zugang über Fluggesellschaften oder Reiseklasse. Aufenthalt in der Regel 3 Stunden, mit am Empfang gekauftem Day Pass bis 5 Stunden. Kinder unter 5 Jahren frei. Höchstens 3 alkoholische Getränke je Gast. Bordkarte und amtlicher Ausweis erforderlich.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "amex",
+       "b": "Platinum Card, mit Anmeldung"
+      }
+     ],
+     "url": "https://aeropuertozihuatanejo.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+     "quelle": [
+      "https://aeropuertozihuatanejo.oma.aero/servicios-y-establecimientos/experiencia/oma-premium-lounge.html",
+      "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ZIH/OMA-Premium-Lounge-Terminal-A-HURfdBuFrp/"
+     ]
+    }
+   ]
+  },
+  "ZQN": {
+   "cc": "NZ",
+   "name": "Queenstown",
+   "quelle": "https://www.queenstownairport.co.nz/flights/airline-information",
+   "stand": "2026-12-13",
+   "lounges": [
+    {
+     "name": "Air New Zealand Koru Lounge",
+     "ort": "Ebene 1, nach der Sicherheitskontrolle für Inlandsflüge",
+     "zeiten": "täglich ab 1 Stunde vor dem ersten bis zum letzten Abflug",
+     "hinweis": "Auch Air New Zealand Regional Lounge genannt. Für Koru-Mitglieder sowie Airpoints Elite und Gold bei Abflug mit Air New Zealand, frühestens 4 Stunden vor Abflug; ein Gast und bis zu drei Kinder von 3 bis 17 Jahren frei.",
+     "zugang": [
+      {
+       "z": "sa_gold",
+       "b": "bei Abflug mit Air New Zealand"
+      },
+      {
+       "z": "business",
+       "b": "nur mit Anschluss an oder von einem internationalen Business-Premier-Flug von Air New Zealand auf demselben Ticket"
+      }
+     ],
+     "url": "https://www.queenstownairport.co.nz/shop-dine/shop/air-new-zealand-regional-lounge",
+     "quelle": [
+      "https://www.queenstownairport.co.nz/shop-dine/shop/air-new-zealand-regional-lounge",
+      "https://www.queenstownairport.co.nz/flights/airline-information",
+      "https://www.airnewzealand.com/en-nz/koru/tier-benefits/koru-lounges/domestic-lounges"
+     ]
+    },
+    {
+     "name": "Manaia Lounge",
+     "ort": "Internationales Abflugterminal, Ebene 1, nach Sicherheitskontrolle und Zoll",
+     "eintritt": "Eintritt kaufbar für internationale Fluggäste aller Airlines: 65 NZ$ je Erwachsenem, 42 NZ$ je Kind, für bis zu 3 Stunden",
+     "hinweis": "Einzige Lounge im internationalen Abflugbereich. Auch mit Plaza Lounge Mitgliedschaft.",
+     "zugang": [
+      {
+       "z": "pp"
+      },
+      {
+       "z": "lk"
+      },
+      {
+       "z": "dp"
+      }
+     ],
+     "url": "https://www.queenstownairport.co.nz/shop-dine/shop/manaia-lounge",
+     "quelle": [
+      "https://www.queenstownairport.co.nz/shop-dine/shop/manaia-lounge",
+      "https://www.queenstownairport.co.nz/flights/airline-information"
      ]
     }
    ]
