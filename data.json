@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-14 01:18",
+ "version": "2026-12-14 01:19",
  "categories": [
   {
    "id": "entry",
@@ -34686,12 +34686,22 @@
      "match": [
       "Essen"
      ],
-     "apps": [],
-     "ll": [
-      51.4508,
-      7.0131
+     "apps": [
+      {
+       "name": "ZÄPP Die Ruhrbahn App",
+       "cat": "transit",
+       "pkg": "de.ivanto.evag",
+       "note": "Fahrplan und Tickets der Ruhrbahn in Essen",
+       "src": "https://play.google.com/store/apps/details?id=de.ivanto.evag"
+      },
+      {
+       "name": "eezyZÄPP Essen",
+       "cat": "transit",
+       "pkg": "com.mentz.ruhrbahn_essen_cibo_app",
+       "note": "Ruhrbahn eTarif: einchecken, Preis nach Luftlinie",
+       "src": "https://play.google.com/store/apps/details?id=com.mentz.ruhrbahn_essen_cibo_app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Movie Park Germany",
@@ -36635,12 +36645,22 @@
      "match": [
       "Frankfurt (Oder)"
      ],
-     "apps": [],
-     "ll": [
-      52.3421,
-      14.5517
+     "apps": [
+      {
+       "name": "GO-FFO",
+       "cat": "transit",
+       "pkg": "eu.highq.mytraq.goffo",
+       "note": "Offizielle Mobilitäts-App der Stadtverkehrsgesellschaft",
+       "src": "https://play.google.com/store/apps/details?id=eu.highq.mytraq.goffo"
+      },
+      {
+       "name": "Frankfurt App",
+       "cat": "misc",
+       "pkg": "de.bb.frankfurt.smartvillage.app",
+       "note": "App der Stadt Frankfurt (Oder) mit Infos",
+       "src": "https://play.google.com/store/apps/details?id=de.bb.frankfurt.smartvillage.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lennépark",
@@ -37653,12 +37673,15 @@
      "match": [
       "Gelsenkirchen"
      ],
-     "apps": [],
-     "ll": [
-      51.5103,
-      7.0942
+     "apps": [
+      {
+       "name": "City-App Gelsenkirchen",
+       "cat": "misc",
+       "pkg": "de.gelsennet.cityapp",
+       "note": "Offizielle App der Stadt Gelsenkirchen",
+       "src": "https://play.google.com/store/apps/details?id=de.gelsennet.cityapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Movie Park Germany",
@@ -38154,12 +38177,15 @@
      "match": [
       "Goslar"
      ],
-     "apps": [],
-     "ll": [
-      51.906,
-      10.4292
+     "apps": [
+      {
+       "name": "Goslar App",
+       "cat": "tourism",
+       "pkg": "de.ni.goslar.smartvillage.app",
+       "note": "App der Stadt Goslar mit Infos und Terminen",
+       "src": "https://play.google.com/store/apps/details?id=de.ni.goslar.smartvillage.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Familienpark Sottrum",
@@ -38403,12 +38429,15 @@
      "match": [
       "Göttingen"
      ],
-     "apps": [],
-     "ll": [
-      51.5339,
-      9.9356
+     "apps": [
+      {
+       "name": "flow by GÖVB",
+       "cat": "transit",
+       "pkg": "ridewithvia.flowstadtgoettingen",
+       "note": "Rufbus der Göttinger Verkehrsbetriebe buchen",
+       "src": "https://play.google.com/store/apps/details?id=ridewithvia.flowstadtgoettingen"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Erlebnispark Ziegenhagen",
@@ -38538,12 +38567,15 @@
      "match": [
       "Hagen"
      ],
-     "apps": [],
-     "ll": [
-      51.3594,
-      7.475
+     "apps": [
+      {
+       "name": "HST App",
+       "cat": "transit",
+       "pkg": "de.vrr.hstmobileapp",
+       "note": "Fahrplan und Tickets der Hagener Straßenbahn",
+       "src": "https://play.google.com/store/apps/details?id=de.vrr.hstmobileapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alpincenter Bottrop",
@@ -38787,12 +38819,22 @@
      "match": [
       "Halle (Saale)"
      ],
-     "apps": [],
-     "ll": [
-      51.4828,
-      11.9697
+     "apps": [
+      {
+       "name": "Mein HALLE Unterwegs",
+       "cat": "transit",
+       "pkg": "com.vesputi.halleunterwegs",
+       "note": "Mobilitäts-App der Stadtwerke Halle",
+       "src": "https://play.google.com/store/apps/details?id=com.vesputi.halleunterwegs"
+      },
+      {
+       "name": "movemix",
+       "cat": "transit",
+       "pkg": "de.tafmobile.mobility.movemix",
+       "note": "HAVAG Tickets, Fahrplan, Leihrad und Shuttle",
+       "src": "https://play.google.com/store/apps/details?id=de.tafmobile.mobility.movemix"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Belantis",
@@ -40210,12 +40252,22 @@
      "match": [
       "Hamm"
      ],
-     "apps": [],
-     "ll": [
-      51.6814,
-      7.8192
+     "apps": [
+      {
+       "name": "HAMmobil",
+       "cat": "transit",
+       "pkg": "net.mentz.hammgullivrapp",
+       "note": "Bus und Mobilität der Stadtwerke Hamm",
+       "src": "https://play.google.com/store/apps/details?id=net.mentz.hammgullivrapp"
+      },
+      {
+       "name": "Heimat Hamm",
+       "cat": "tourism",
+       "pkg": "de.Hamm.HeimatHamm",
+       "note": "App der Stadt Hamm zum Entdecken der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=de.Hamm.HeimatHamm"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Maximilianpark Hamm",
@@ -41450,12 +41502,15 @@
      "match": [
       "Heilbronn"
      ],
-     "apps": [],
-     "ll": [
-      49.1404,
-      9.218
+     "apps": [
+      {
+       "name": "HNV",
+       "cat": "transit",
+       "pkg": "de.hansecom.swhn",
+       "note": "Fahrplan und Handyticket im Heilbronner Verkehrsverbund",
+       "src": "https://play.google.com/store/apps/details?id=de.hansecom.swhn"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Erlebnispark Tripsdrill",
@@ -41611,12 +41666,15 @@
      "match": [
       "Hildesheim"
      ],
-     "apps": [],
-     "ll": [
-      52.15,
-      9.95
+     "apps": [
+      {
+       "name": "hiApp",
+       "cat": "misc",
+       "pkg": "de.stadtwerkehildesheim.hildesheimapp",
+       "note": "Stadt-App der Stadtwerke Hildesheim",
+       "src": "https://play.google.com/store/apps/details?id=de.stadtwerkehildesheim.hildesheimapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Rasti-Land",
@@ -41784,12 +41842,22 @@
      "match": [
       "Husum"
      ],
-     "apps": [],
-     "ll": [
-      54.4769,
-      9.0511
+     "apps": [
+      {
+       "name": "MoinHusum",
+       "cat": "misc",
+       "pkg": "de.endios.one.stadtwerkehusum",
+       "note": "App der Stadtwerke Husum für Bürger und Gäste",
+       "src": "https://play.google.com/store/apps/details?id=de.endios.one.stadtwerkehusum"
+      },
+      {
+       "name": "Audioguide Schloss vor Husum",
+       "cat": "tourism",
+       "pkg": "com.acoustiguidemobile.am_vor_husum_new",
+       "note": "Audioguide für das Schloss vor Husum",
+       "src": "https://play.google.com/store/apps/details?id=com.acoustiguidemobile.am_vor_husum_new"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tolk-Schau",
@@ -41862,6 +41930,20 @@
        "pkg": "com.valueretail.iv",
        "note": "Outlet-Shopping in Ingolstadt Village",
        "src": "https://play.google.com/store/apps/details?id=com.valueretail.iv"
+      },
+      {
+       "name": "VGI App Ingolstadt",
+       "cat": "transit",
+       "pkg": "de.hafas.android.invg",
+       "note": "Fahrplan und Tickets der Verkehrsgesellschaft Ingolstadt",
+       "src": "https://play.google.com/store/apps/details?id=de.hafas.android.invg"
+      },
+      {
+       "name": "VGI-Flexi",
+       "cat": "transit",
+       "pkg": "io.padam.android_customer.VGIFlexi",
+       "note": "Rufbus VGI-Flexi in der Region Ingolstadt",
+       "src": "https://play.google.com/store/apps/details?id=io.padam.android_customer.VGIFlexi"
       }
      ],
      "sights": [
@@ -42021,12 +42103,15 @@
      "match": [
       "Jena"
      ],
-     "apps": [],
-     "ll": [
-      50.9272,
-      11.5864
+     "apps": [
+      {
+       "name": "MeinJena",
+       "cat": "misc",
+       "pkg": "de.meinjena.app",
+       "note": "Alltags-App der Stadtwerke Jena",
+       "src": "https://play.google.com/store/apps/details?id=de.meinjena.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bulabana",
@@ -42187,6 +42272,20 @@
        "pkg": "network.we.karlsruhe",
        "note": "Offizielle App der Stadt Karlsruhe",
        "src": "https://play.google.com/store/apps/details?id=network.we.karlsruhe"
+      },
+      {
+       "name": "KVV.regiomove",
+       "cat": "transit",
+       "pkg": "com.raumobil.smartmobilitymap.regiomove",
+       "note": "KVV Fahrplan, Tickets und Sharing in einer App",
+       "src": "https://play.google.com/store/apps/details?id=com.raumobil.smartmobilitymap.regiomove"
+      },
+      {
+       "name": "KVV.easy",
+       "cat": "transit",
+       "pkg": "com.ioki.kvv",
+       "note": "Einchecken und automatisch günstigsten Preis zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.ioki.kvv"
       }
      ],
      "sights": [
@@ -42476,12 +42575,29 @@
      "match": [
       "Kassel"
      ],
-     "apps": [],
-     "ll": [
-      51.3158,
-      9.4979
+     "apps": [
+      {
+       "name": "NVV Mobil",
+       "cat": "transit",
+       "pkg": "de.hafas.android.nvv",
+       "note": "Fahrplan und Tickets im Nordhessischen Verkehrsverbund",
+       "src": "https://play.google.com/store/apps/details?id=de.hafas.android.nvv"
+      },
+      {
+       "name": "KVG mobil",
+       "cat": "transit",
+       "pkg": "de.kvg.ticket",
+       "note": "Handytickets der KVG Kassel",
+       "src": "https://play.google.com/store/apps/details?id=de.kvg.ticket"
+      },
+      {
+       "name": "Kassel App",
+       "cat": "tourism",
+       "pkg": "de.kassel.app",
+       "note": "Offizielle Stadt-App mit Karte, Events und Parken",
+       "src": "https://play.google.com/store/apps/details?id=de.kassel.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Erlebnispark Ziegenhagen",
@@ -43143,12 +43259,15 @@
      "match": [
       "Koblenz"
      ],
-     "apps": [],
-     "ll": [
-      50.3597,
-      7.5978
+     "apps": [
+      {
+       "name": "kovApp",
+       "cat": "transit",
+       "pkg": "de.koveb.kovapp",
+       "note": "Bus-App für Koblenz mit Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.koveb.kovapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wild- und Freizeitpark Klotten",
@@ -46384,12 +46503,22 @@
      "match": [
       "Magdeburg"
      ],
-     "apps": [],
-     "ll": [
-      52.1316,
-      11.64
+     "apps": [
+      {
+       "name": "MVB App",
+       "cat": "transit",
+       "pkg": "de.tafmobile.mobility.mvbapp",
+       "note": "Tram und Bus Magdeburg, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.tafmobile.mobility.mvbapp"
+      },
+      {
+       "name": "MagdeApp",
+       "cat": "misc",
+       "pkg": "de.st.magdeburg.app",
+       "note": "Offizielle App der Landeshauptstadt Magdeburg",
+       "src": "https://play.google.com/store/apps/details?id=de.st.magdeburg.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Elbauenpark",
@@ -47202,12 +47331,22 @@
      "match": [
       "Mannheim"
      ],
-     "apps": [],
-     "ll": [
-      49.4878,
-      8.4661
+     "apps": [
+      {
+       "name": "rnv Start.Info",
+       "cat": "transit",
+       "pkg": "de.taf.rnv",
+       "note": "Fahrplan und Tickets der rnv in Mannheim",
+       "src": "https://play.google.com/store/apps/details?id=de.taf.rnv"
+      },
+      {
+       "name": "rnv/VRN Handy-Ticket",
+       "cat": "transit",
+       "pkg": "de.eos.uptrade.android.fahrinfo.rnv",
+       "note": "Handytickets für rnv und VRN",
+       "src": "https://play.google.com/store/apps/details?id=de.eos.uptrade.android.fahrinfo.rnv"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Plopsaland Deutschland",
@@ -47783,12 +47922,15 @@
      "match": [
       "Mönchengladbach"
      ],
-     "apps": [],
-     "ll": [
-      51.2,
-      6.4333
+     "apps": [
+      {
+       "name": "NEW MöBus App",
+       "cat": "transit",
+       "pkg": "de.vrr.newmmobileapp",
+       "note": "Busse in Mönchengladbach, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.vrr.newmmobileapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Toverland",
@@ -47997,12 +48139,22 @@
      "match": [
       "Mülheim an der Ruhr"
      ],
-     "apps": [],
-     "ll": [
-      51.4275,
-      6.8825
+     "apps": [
+      {
+       "name": "eezyZÄPP Mülheim",
+       "cat": "transit",
+       "pkg": "com.mentz.ruhrbahn_muehlheim_cibo_app",
+       "note": "Ruhrbahn eTarif für Mülheim an der Ruhr",
+       "src": "https://play.google.com/store/apps/details?id=com.mentz.ruhrbahn_muehlheim_cibo_app"
+      },
+      {
+       "name": "Mülheimer Ruhrperlen",
+       "cat": "tourism",
+       "pkg": "com.triboot.mstruhrperlen",
+       "note": "Ausflugsziele vom Stadtmarketing Mülheim",
+       "src": "https://play.google.com/store/apps/details?id=com.triboot.mstruhrperlen"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Movie Park Germany",
