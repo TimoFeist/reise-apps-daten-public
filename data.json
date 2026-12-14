@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-14 01:14",
+ "version": "2026-12-14 01:18",
  "categories": [
   {
    "id": "entry",
@@ -17214,6 +17214,13 @@
        "src": "https://play.google.com/store/apps/details?id=co.ponybikes.mercury",
        "ios": 1273866794,
        "ic": "72cb1Idqz24s6WEXFy0DBfW33RcjWYDULcaLwHJsN6kh8SAy3AnzL5BZdTAGs00kGjfJo6AXyCnQgWwckOuZDA"
+      },
+      {
+       "name": "Bicester Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.bv",
+       "note": "Outlet-Village in Bicester nahe Oxford",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.bv"
       }
      ],
      "ll": [
@@ -25037,6 +25044,34 @@
      "ic": "7rWe-r2wLINrakxvF5WtkGRaU5OcyNakZsCcBWF1l_vt181N-59PkSfpk9_HFpWriyf0l0jmI0Kqu7_0lKQ83g"
     },
     {
+     "name": "a&o Hostels",
+     "cat": "hotels",
+     "pkg": "com.aohostels.doors",
+     "note": "Hostels und Hotels von a&o buchen, digitaler Check-in",
+     "src": "https://www.aohostels.com"
+    },
+    {
+     "name": "Blacklane",
+     "cat": "taxi",
+     "pkg": "com.blacklane.passenger",
+     "note": "Chauffeurdienst und Flughafentransfer zum Festpreis",
+     "src": "https://www.blacklane.com"
+    },
+    {
+     "name": "HomeToGo",
+     "cat": "hotels",
+     "pkg": "com.hometogo",
+     "note": "Ferienwohnungen und Ferienhäuser vergleichen",
+     "src": "https://www.hometogo.de"
+    },
+    {
+     "name": "Tele Pizza",
+     "cat": "delivery",
+     "pkg": "de.telepizza",
+     "note": "Pizza-Lieferdienst mit Filialen in vielen Städten",
+     "src": "https://www.telepizza.de/"
+    },
+    {
      "name": "nextbike",
      "cat": "micro",
      "pkg": "de.nextbike",
@@ -25982,6 +26017,21 @@
        ],
        "p": 7,
        "wd": "Q458420"
+      }
+     ]
+    },
+    {
+     "name": "Bad Homburg vor der Höhe",
+     "match": [
+      "Bad Homburg vor der Höhe"
+     ],
+     "apps": [
+      {
+       "name": "Bad Homburg App",
+       "cat": "misc",
+       "pkg": "de.badhomburg.app",
+       "note": "Offizielle App der Stadt Bad Homburg",
+       "src": "https://play.google.com/store/apps/details?id=de.badhomburg.app"
       }
      ]
     },
@@ -41805,12 +41855,15 @@
      "match": [
       "Ingolstadt"
      ],
-     "apps": [],
-     "ll": [
-      48.7631,
-      11.425
+     "apps": [
+      {
+       "name": "Ingolstadt Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.iv",
+       "note": "Outlet-Shopping in Ingolstadt Village",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.iv"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Astronomiepark Ingolstadt",
@@ -42108,16 +42161,34 @@
      ]
     },
     {
+     "name": "Kaiserslautern",
+     "match": [
+      "Kaiserslautern"
+     ],
+     "apps": [
+      {
+       "name": "Stadt KL",
+       "cat": "misc",
+       "pkg": "de.appack.project.kaiserslautern",
+       "note": "App der Stadt Kaiserslautern mit Infos",
+       "src": "https://www.kaiserslautern.de/"
+      }
+     ]
+    },
+    {
      "name": "Karlsruhe",
      "match": [
       "Karlsruhe"
      ],
-     "apps": [],
-     "ll": [
-      49.0167,
-      8.4
+     "apps": [
+      {
+       "name": "Karlsruhe.App",
+       "cat": "misc",
+       "pkg": "network.we.karlsruhe",
+       "note": "Offizielle App der Stadt Karlsruhe",
+       "src": "https://play.google.com/store/apps/details?id=network.we.karlsruhe"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Plopsaland Deutschland",
@@ -52255,6 +52326,13 @@
        "src": "https://play.google.com/store/apps/details?id=de.droidsolutions.spsg.aggregator&hl=en&gl=DE",
        "ios": 6474663712,
        "ic": "1zQnn_KQt4X80FP1UVFwy0cvyL2Q8NdTJj0yVoP4scGpzMJJWSLOP-SGzqxGzrn3AO1m9jdOjqrN18yBQyFcvA"
+      },
+      {
+       "name": "Museum Barberini",
+       "cat": "tourism",
+       "pkg": "com.barberini.museum.barberinidigital",
+       "note": "Audioguide und Infos zum Museum Barberini",
+       "src": "https://play.google.com/store/apps/details?id=com.barberini.museum.barberinidigital"
       }
      ],
      "ll": [
@@ -53739,6 +53817,13 @@
        "src": "https://play.google.com/store/apps/details?id=de.rostock.app&hl=en&gl=DE",
        "ios": 6824870467,
        "ic": "GRF7BrQb2AIRhDU4ehy-JaN3QLyfjBXc4gbh0m64j-mfL-LnREtmMzb75L8tTgehESPEpIlwhdp43gsi3v_c6WA"
+      },
+      {
+       "name": "Schifffahrtsmuseum Rostock",
+       "cat": "tourism",
+       "pkg": "com.fluxguide.rostock",
+       "note": "Digitaler Guide für das Schifffahrtsmuseum",
+       "src": "https://play.google.com/store/apps/details?id=com.fluxguide.rostock"
       }
      ],
      "ll": [
@@ -57272,6 +57357,21 @@
        ],
        "p": 5,
        "wd": "Q2202630"
+      }
+     ]
+    },
+    {
+     "name": "Wertheim",
+     "match": [
+      "Wertheim"
+     ],
+     "apps": [
+      {
+       "name": "Wertheim Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.wv",
+       "note": "Outlet-Shopping in Wertheim Village",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.wv"
       }
      ]
     },
@@ -76256,6 +76356,13 @@
        "pkg": "ch.mobilexstudio.luzern.tour",
        "ic": "6rSxCSbxp0KRWI_Yf93thhaUMWhIGOr6lRXLveA6MHc6khuvU4co5xlEgxAxwRaChn65lSz88nhTAzqFtWT-",
        "ios": 1453316871
+      },
+      {
+       "name": "Stadt Luzern",
+       "cat": "misc",
+       "pkg": "ch.innovativeweb.icmsapp.luzern",
+       "note": "Offizielle App der Stadt Luzern mit Infos und Services",
+       "src": "https://play.google.com/store/apps/details?id=ch.innovativeweb.icmsapp.luzern"
       }
      ],
      "ll": [
@@ -84256,6 +84363,13 @@
        "src": "https://www.meteo.cat",
        "ios": 6477286914,
        "ic": "8wS-1dT3Uqn2u51wrg09EzVCvB0hc-6wu-6HmsE17pOm3w4TSbJYphNzL9luc5MsAeEkxFqa2JRFsFj1Y5mtjUQ"
+      },
+      {
+       "name": "La Roca Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.lrv",
+       "note": "Outlet-Village bei Barcelona mit Angeboten",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.lrv"
       },
       {
        "name": "Donkey Republic",
@@ -93849,6 +93963,13 @@
        "src": "https://play.google.com/store/apps/details?id=es.madrid.SGRSAMVANDCIU",
        "ios": 1309506191,
        "ic": "rUWDf2wBCpVMhhxaYvQoB2dWVjsUXffYLagI-eTFxkkZlzLEFWnIntlN_J5z0ogv9VGiykY0Tw8tPR2iEJBIRw"
+      },
+      {
+       "name": "Las Rozas Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.lzv",
+       "note": "Outlet-Village bei Madrid mit Angeboten",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.lzv"
       }
      ],
      "ll": [
@@ -156364,6 +156485,20 @@
      "ic": "I03EPB1W7ylFzlck9Ca5grydFMnpmLDtS38D4ioQjpMKZyygub2qBoDMiwdE_Yn9pRHg1ukDksRgACDJ6YZbGQ"
     },
     {
+     "name": "Trenitalia France",
+     "cat": "rail",
+     "pkg": "com.trenitalia.france.android",
+     "note": "Frecciarossa Paris, Lyon, Mailand: Tickets buchen",
+     "src": "https://www.trenitalia.com/fr.html"
+    },
+    {
+     "name": "Voyage Privé",
+     "cat": "hotels",
+     "pkg": "com.vpg",
+     "note": "Reduzierte Hotel- und Reiseangebote für Mitglieder",
+     "src": "https://www.voyage-prive.com/"
+    },
+    {
      "name": "Bird",
      "cat": "micro",
      "pkg": "co.bird.android",
@@ -169752,6 +169887,21 @@
      ]
     },
     {
+     "name": "Courchevel",
+     "match": [
+      "Courchevel"
+     ],
+     "apps": [
+      {
+       "name": "Courchevel",
+       "cat": "tourism",
+       "pkg": "fr.courchevel.android",
+       "note": "Offizielle App des Skiorts Courchevel",
+       "src": "https://courchevel.com/"
+      }
+     ]
+    },
+    {
      "name": "Deauville",
      "match": [
       "Deauville"
@@ -178983,6 +179133,20 @@
        "note": "Wartezeiten, Tickets und Parkplan",
        "src": "https://play.google.com/store/apps/details?id=fr.disneylandparis.android&hl=en&gl=FR",
        "ic": "QRptNpKxaAyOTFzguF3bA1vweq9tq8mUoc-zUpkCIyY-cCKcEJd0qgLaO1pT5Q0eJG5xL8gLvkOunD8cGQ6g"
+      },
+      {
+       "name": "Roland-Garros Official",
+       "cat": "tourism",
+       "pkg": "com.netcosports.androlandgarros",
+       "note": "Offizielle App der French Open mit Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.netcosports.androlandgarros"
+      },
+      {
+       "name": "La Vallée Village",
+       "cat": "shopping",
+       "pkg": "com.valueretail.lvv",
+       "note": "Outlet-Village bei Paris nahe Disneyland",
+       "src": "https://play.google.com/store/apps/details?id=com.valueretail.lvv"
       }
      ],
      "ll": [
@@ -184971,6 +185135,13 @@
        "src": "https://play.google.com/store/apps/details?id=fr.kalkin.sainttropez&hl=en&gl=FR",
        "ios": 6505000819,
        "ic": "oH3DxS9_Z1QKLhLcrImDN8jWBz142WTDXw_lQaF_pe678e6dgwwIUiPNgIqbjNqi_fGltn1oPKPQ9pppB7dj"
+      },
+      {
+       "name": "Golfe de Saint-Tropez",
+       "cat": "misc",
+       "pkg": "fr.ccgst.mobile",
+       "note": "Infos und Neuigkeiten des Golfs von Saint-Tropez",
+       "src": "https://play.google.com/store/apps/details?id=fr.ccgst.mobile"
       }
      ],
      "ll": [
@@ -329862,6 +330033,13 @@
        "src": "https://play.google.com/store/apps/details?id=gov.ae.fujmun.smartfujairah",
        "ios": 1373129135,
        "ic": "2jm6n5NHvWZ5ombrKh4loEcYJvSzD8-GVEBzTgzGpDZLgokbdJgNTZmmI7ClEFBLo93Gsdr0htxHO5PELNmd"
+      },
+      {
+       "name": "Fujairah Calendar",
+       "cat": "tourism",
+       "pkg": "com.calender.fuj",
+       "note": "Veranstaltungskalender der Kulturbehörde Fujairah",
+       "src": "https://play.google.com/store/apps/details?id=com.calender.fuj"
       }
      ],
      "ll": [
@@ -330390,7 +330568,7 @@
    "src": "https://www.bento.travel/united-arab-emirates",
    "lgbtq_note": "Homosexuelle Handlungen sind verboten und werden bei Anzeige strafrechtlich verfolgt, auch Cross-Dressing und Zärtlichkeiten in der Öffentlichkeit sind untersagt.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/vae-node/vaesicherheit-202332",
-   "checked": "2026-11-17",
+   "checked": "2026-12-14",
    "cont": "AS",
    "info": {
     "emergency": [
@@ -356365,6 +356543,13 @@
        "url": "https://visit-gem.com",
        "nostore": true,
        "src": "https://visit-gem.com"
+      },
+      {
+       "name": "Mall of Egypt",
+       "cat": "shopping",
+       "pkg": "com.belongi.mallofegypt",
+       "note": "Einkaufszentrum mit Ski Egypt, Läden und Angebote",
+       "src": "https://www.mallofegypt.com/"
       }
      ],
      "ll": [
@@ -449777,7 +449962,7 @@
    "src": "https://www.auswaertiges-amt.de/de/service/laender/angola-node/angolasicherheit-208118",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind nicht strafbar, offen gezeigte Zärtlichkeiten unter gleichgeschlechtlichen Paaren sind aber unüblich.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/angola-node/angolasicherheit-208118",
-   "checked": "2026-11-17",
+   "checked": "2026-12-14",
    "cont": "AF",
    "info": {
     "emergency": [
