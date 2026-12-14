@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-13",
+"checked": "2026-12-14",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -1164,28 +1164,6 @@
 ]
 },
 {
-"id": "nextbike_tk",
-"cc": "CZ",
-"loc": "Kladno",
-"name": "nextbike Kladno",
-"url": "https://www.nextbikeczech.com/",
-"pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
-},
-{
-"id": "nextbike_ni",
-"cc": "CZ",
-"loc": "Kolin",
-"name": "nextbike Kolín",
-"url": "https://www.nextbikeczech.com/",
-"pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
-},
-{
 "id": "nextbike_tw",
 "cc": "CZ",
 "loc": "Krnov",
@@ -1230,15 +1208,6 @@
 ]
 },
 {
-"id": "nextbike_ti",
-"cc": "CZ",
-"loc": "Olomouc",
-"name": "nextbike Olomouc",
-"url": "https://www.nextbikeczech.com/",
-"pkg": "de.nextbike",
-"ff": []
-},
-{
 "id": "nextbike_ot",
 "cc": "CZ",
 "loc": "Otrokovice",
@@ -1259,15 +1228,6 @@
 "ff": [
 "bicycle"
 ]
-},
-{
-"id": "nextbike_rl",
-"cc": "CZ",
-"loc": "Roudnice nad Labem",
-"name": "nextbike Roudnice nad Labem",
-"url": "https://www.nextbikeczech.com/",
-"pkg": "de.nextbike",
-"ff": []
 },
 {
 "id": "nextbike_tu",
@@ -2322,8 +2282,7 @@
 "url": "https://www.nextbike.de/leipzig/",
 "pkg": "de.nextbike",
 "ff": [
-"bicycle",
-"cargo_bicycle"
+"bicycle"
 ]
 },
 {
@@ -2436,8 +2395,7 @@
 "url": "https://mv-rad.de/",
 "pkg": "net.nextbike.mvrad",
 "ff": [
-"bicycle",
-"cargo_bicycle"
+"bicycle"
 ]
 },
 {
@@ -3824,9 +3782,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/sevilla",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "seville",
@@ -3858,9 +3814,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/torremolinos",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "getaround_torrent",
@@ -5405,18 +5359,6 @@
 "pkg": "com.jcdecaux.vls.lyon",
 "ff": [
 "bicycle"
-]
-},
-{
-"id": "voi_Lyon",
-"cc": "FR",
-"loc": "Lyon",
-"name": "Voi Technology AB",
-"url": "https://www.voi.com/",
-"pkg": "io.voiapp.voi",
-"ff": [
-"bicycle",
-"scooter"
 ]
 },
 {
@@ -8010,15 +7952,6 @@
 "ff": [
 "car"
 ]
-},
-{
-"id": "rydeasker",
-"cc": "NO",
-"loc": "Asker",
-"name": "Ryde Asker",
-"url": "https://www.ryde-technology.com/",
-"pkg": "com.ryde_android",
-"ff": []
 },
 {
 "id": "getaround_baerum",
@@ -10800,10 +10733,6 @@
 "com.ridedott.rider": {
 "t": "Dott (previously TIER)",
 "checked": "2026-11-26"
-},
-"com.ryde_android": {
-"t": "Ryde - Always nearby",
-"checked": "2026-12-13"
 },
 "com.tam_way.mobiletickets": {
 "t": "M'Ticket - TaM mobile ticket",
