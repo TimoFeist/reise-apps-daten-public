@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-14 01:19",
+ "version": "2026-12-14 01:20",
  "categories": [
   {
    "id": "entry",
@@ -50576,12 +50576,15 @@
      "match": [
       "Münster"
      ],
-     "apps": [],
-     "ll": [
-      51.9625,
-      7.6256
+     "apps": [
+      {
+       "name": "münster:mobil",
+       "cat": "transit",
+       "pkg": "at.jaha.MuensterMobil",
+       "note": "Busse der Stadtwerke Münster, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=at.jaha.MuensterMobil"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Maximilianpark Hamm",
@@ -51894,12 +51897,29 @@
      "match": [
       "Osnabrück"
      ],
-     "apps": [],
-     "ll": [
-      52.2789,
-      8.0431
+     "apps": [
+      {
+       "name": "VOSpilot",
+       "cat": "transit",
+       "pkg": "de.hafas.android.vos",
+       "note": "Fahrplan und Tickets im Verkehrsverbund Osnabrück",
+       "src": "https://play.google.com/store/apps/details?id=de.hafas.android.vos"
+      },
+      {
+       "name": "Osnabrück",
+       "cat": "misc",
+       "pkg": "de.osnabrueck.osnaapp",
+       "note": "Offizielle App der Stadt Osnabrück",
+       "src": "https://play.google.com/store/apps/details?id=de.osnabrueck.osnaapp"
+      },
+      {
+       "name": "Entdecke Osnabrück",
+       "cat": "tourism",
+       "pkg": "de.dieetagen.OsnabrueckEntdecken",
+       "note": "Touren und Ausflugstipps der Tourismusgesellschaft",
+       "src": "https://play.google.com/store/apps/details?id=de.dieetagen.OsnabrueckEntdecken"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aaseebad Ibbenbüren",
@@ -52060,12 +52080,15 @@
      "match": [
       "Paderborn"
      ],
-     "apps": [],
-     "ll": [
-      51.7167,
-      8.7667
+     "apps": [
+      {
+       "name": "PaderSprinter Mobil",
+       "cat": "transit",
+       "pkg": "de.ivanto.padersprinter",
+       "note": "Stadtbusse Paderborn, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.ivanto.padersprinter"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Safariland Stukenbrock",
@@ -52174,12 +52197,15 @@
      "match": [
       "Passau"
      ],
-     "apps": [],
-     "ll": [
-      48.5748,
-      13.461
+     "apps": [
+      {
+       "name": "Meine SWPassau",
+       "cat": "misc",
+       "pkg": "de.endios.one.stadtwerkepassau",
+       "note": "App der Stadtwerke Passau mit Stadtinfos",
+       "src": "https://play.google.com/store/apps/details?id=de.endios.one.stadtwerkepassau"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Baumkronenweg Kopfing",
@@ -53443,12 +53469,15 @@
      "match": [
       "Recklinghausen"
      ],
-     "apps": [],
-     "ll": [
-      51.6167,
-      7.2
+     "apps": [
+      {
+       "name": "Vestische App",
+       "cat": "transit",
+       "pkg": "de.vrr.vestmobileapp",
+       "note": "Busse der Vestischen, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.vrr.vestmobileapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Movie Park Germany",
@@ -53680,12 +53709,15 @@
      "match": [
       "Regensburg"
      ],
-     "apps": [],
-     "ll": [
-      49.0167,
-      12.0833
+     "apps": [
+      {
+       "name": "RVV",
+       "cat": "transit",
+       "pkg": "com.mdv.RVVCompanion",
+       "note": "Fahrplan und Tickets im Regensburger Verkehrsverbund",
+       "src": "https://play.google.com/store/apps/details?id=com.mdv.RVVCompanion"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tiergarten Straubing",
@@ -53805,12 +53837,15 @@
      "match": [
       "Reutlingen"
      ],
-     "apps": [],
-     "ll": [
-      48.4833,
-      9.2167
+     "apps": [
+      {
+       "name": "naldo Bus&Bahn",
+       "cat": "transit",
+       "pkg": "com.mentz.naldo_bw_app",
+       "note": "Fahrplan und Tickets im Verbund naldo",
+       "src": "https://play.google.com/store/apps/details?id=com.mentz.naldo_bw_app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "SchwabenQuellen",
@@ -54129,12 +54164,15 @@
      "match": [
       "Rothenburg ob der Tauber"
      ],
-     "apps": [],
-     "ll": [
-      49.3772,
-      10.1789
+     "apps": [
+      {
+       "name": "StadtGeschichteRothenburg",
+       "cat": "tourism",
+       "pkg": "com.fabulapp.museumrothenburg",
+       "note": "Museumsguide zur Stadtgeschichte Rothenburgs",
+       "src": "https://play.google.com/store/apps/details?id=com.fabulapp.museumrothenburg"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bad Mergentheim Wildlife Park",
@@ -54704,12 +54742,22 @@
      "match": [
       "Saarbrücken"
      ],
-     "apps": [],
-     "ll": [
-      49.2333,
-      7.0
+     "apps": [
+      {
+       "name": "Saarfahrplan",
+       "cat": "transit",
+       "pkg": "de.hafas.android.vgs",
+       "note": "Fahrplan und Tickets für Bus und Bahn im Saarland",
+       "src": "https://play.google.com/store/apps/details?id=de.hafas.android.vgs"
+      },
+      {
+       "name": "Saarbrücken",
+       "cat": "misc",
+       "pkg": "de.saarbruecken.app",
+       "note": "Offizielle App der Landeshauptstadt Saarbrücken",
+       "src": "https://play.google.com/store/apps/details?id=de.saarbruecken.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Saarbrücker Zoo",
@@ -54874,12 +54922,15 @@
      "match": [
       "Schwerin"
      ],
-     "apps": [],
-     "ll": [
-      53.6289,
-      11.415
+     "apps": [
+      {
+       "name": "NVS",
+       "cat": "transit",
+       "pkg": "de.nvs.app",
+       "note": "Tram und Bus Schwerin, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.nvs.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alpincenter Hamburg-Wittenburg",
@@ -54989,12 +55040,15 @@
      "match": [
       "Siegen"
      ],
-     "apps": [],
-     "ll": [
-      50.8756,
-      8.0167
+     "apps": [
+      {
+       "name": "VWAppS",
+       "cat": "transit",
+       "pkg": "de.amcon.ticketingapp.prod.vws",
+       "note": "Handytickets der Verkehrsbetriebe Westfalen-Süd",
+       "src": "https://play.google.com/store/apps/details?id=de.amcon.ticketingapp.prod.vws"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Panarbora Park",
@@ -55071,12 +55125,15 @@
      "match": [
       "Speyer"
      ],
-     "apps": [],
-     "ll": [
-      49.3166,
-      8.4336
+     "apps": [
+      {
+       "name": "Mein Speyer",
+       "cat": "misc",
+       "pkg": "de.endios.stappy.speyer",
+       "note": "Stadt-App der Stadtwerke Speyer",
+       "src": "https://play.google.com/store/apps/details?id=de.endios.stappy.speyer"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Plopsaland Deutschland",
@@ -55376,12 +55433,15 @@
      "match": [
       "Stralsund"
      ],
-     "apps": [],
-     "ll": [
-      54.3092,
-      13.0819
+     "apps": [
+      {
+       "name": "VVR-Surfer",
+       "cat": "transit",
+       "pkg": "esm.ansat.vvrsurfer",
+       "note": "Rufbus der VVR in Vorpommern-Rügen buchen",
+       "src": "https://play.google.com/store/apps/details?id=esm.ansat.vvrsurfer"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Freizeitbad Greifswald",
@@ -56495,12 +56555,15 @@
      "match": [
       "Trier"
      ],
-     "apps": [],
-     "ll": [
-      49.7557,
-      6.6394
+     "apps": [
+      {
+       "name": "VRT mobil",
+       "cat": "transit",
+       "pkg": "com.mdv.VRTCompanion",
+       "note": "Fahrplan und Tickets im Verkehrsverbund Region Trier",
+       "src": "https://play.google.com/store/apps/details?id=com.mdv.VRTCompanion"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Eifelpark",
@@ -56968,12 +57031,15 @@
      "match": [
       "Ulm"
      ],
-     "apps": [],
-     "ll": [
-      48.3986,
-      9.9911
+     "apps": [
+      {
+       "name": "SWU",
+       "cat": "transit",
+       "pkg": "de.hansecom.swuapp",
+       "note": "Tram und Bus Ulm/Neu-Ulm, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.hansecom.swuapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Legoland Deutschland",
@@ -57083,12 +57149,15 @@
      "match": [
       "Weimar"
      ],
-     "apps": [],
-     "ll": [
-      50.9811,
-      11.3294
+     "apps": [
+      {
+       "name": "Weimar+",
+       "cat": "tourism",
+       "pkg": "de.klassikStiftung.medienguide",
+       "note": "Medienguide der Klassik Stiftung Weimar",
+       "src": "https://play.google.com/store/apps/details?id=de.klassikStiftung.medienguide"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bulabana",
@@ -57532,12 +57601,22 @@
      "match": [
       "Wiesbaden"
      ],
-     "apps": [],
-     "ll": [
-      50.0825,
-      8.24
+     "apps": [
+      {
+       "name": "ESWE Verkehr Tickets",
+       "cat": "transit",
+       "pkg": "com.esweTickets",
+       "note": "Handytickets für die Busse in Wiesbaden",
+       "src": "https://play.google.com/store/apps/details?id=com.esweTickets"
+      },
+      {
+       "name": "Museum Wiesbaden",
+       "cat": "tourism",
+       "pkg": "de.droidsolutions.kuldig.mmwiesbaden",
+       "note": "Digitaler Guide für das Museum Wiesbaden",
+       "src": "https://play.google.com/store/apps/details?id=de.droidsolutions.kuldig.mmwiesbaden"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Taunus Wunderland",
@@ -58580,12 +58659,29 @@
      "match": [
       "Wolfsburg"
      ],
-     "apps": [],
-     "ll": [
-      52.4231,
-      10.7872
+     "apps": [
+      {
+       "name": "WVG App",
+       "cat": "transit",
+       "pkg": "de.projektionisten.wvg.app",
+       "note": "Busse Wolfsburg, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=de.projektionisten.wvg.app"
+      },
+      {
+       "name": "Wolfsburg-App",
+       "cat": "misc",
+       "pkg": "de.wolfsburg.wolfsburgapp",
+       "note": "Offizielle App der Stadt Wolfsburg",
+       "src": "https://play.google.com/store/apps/details?id=de.wolfsburg.wolfsburgapp"
+      },
+      {
+       "name": "Designer Outlets Wolfsburg",
+       "cat": "shopping",
+       "pkg": "com.coniq.wolfsburg",
+       "note": "Outlet-Center Wolfsburg mit Angeboten",
+       "src": "https://play.google.com/store/apps/details?id=com.coniq.wolfsburg"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Erse Park",
@@ -58967,12 +59063,29 @@
      "match": [
       "Wuppertal"
      ],
-     "apps": [],
-     "ll": [
-      51.2667,
-      7.1833
+     "apps": [
+      {
+       "name": "WSW move",
+       "cat": "transit",
+       "pkg": "com.mdv.WSWCompanion",
+       "note": "Schwebebahn und Busse, Fahrplan der WSW",
+       "src": "https://play.google.com/store/apps/details?id=com.mdv.WSWCompanion"
+      },
+      {
+       "name": "WSW Ticket",
+       "cat": "transit",
+       "pkg": "com.qickets",
+       "note": "Handytickets der Wuppertaler Stadtwerke",
+       "src": "https://play.google.com/store/apps/details?id=com.qickets"
+      },
+      {
+       "name": "Wuppertal-App",
+       "cat": "misc",
+       "pkg": "de.wuppertal.cityapp.wuppertal_city_app",
+       "note": "Offizielle App der Stadt Wuppertal",
+       "src": "https://play.google.com/store/apps/details?id=de.wuppertal.cityapp.wuppertal_city_app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alpincenter Bottrop",
@@ -59303,12 +59416,22 @@
      "match": [
       "Würzburg"
      ],
-     "apps": [],
-     "ll": [
-      49.7944,
-      9.9294
+     "apps": [
+      {
+       "name": "WVVmobil",
+       "cat": "transit",
+       "pkg": "com.mdv.wvvgullivr",
+       "note": "Straba und Bus Würzburg, Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.mdv.wvvgullivr"
+      },
+      {
+       "name": "Meine WVV",
+       "cat": "misc",
+       "pkg": "de.endios.meinfrankenapp.wuerzburg",
+       "note": "Stadt-App der Würzburger Versorgungsbetriebe",
+       "src": "https://play.google.com/store/apps/details?id=de.endios.meinfrankenapp.wuerzburg"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Freizeit-Land Geiselwind",
