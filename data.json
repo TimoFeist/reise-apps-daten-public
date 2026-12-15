@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-15 01:15",
+ "version": "2026-12-15 01:18",
  "categories": [
   {
    "id": "entry",
@@ -19685,12 +19685,15 @@
      "match": [
       "Southampton"
      ],
-     "apps": [],
-     "ll": [
-      50.9067,
-      -1.4044
+     "apps": [
+      {
+       "name": "Radio Taxis Southampton",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.Radio.Southampton",
+       "note": "Taxi in Southampton bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.Radio.Southampton&hl=en&gl=GB"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Blackgang Chine",
@@ -20179,12 +20182,15 @@
      "match": [
       "Swansea"
      ],
-     "apps": [],
-     "ll": [
-      51.6167,
-      -3.95
+     "apps": [
+      {
+       "name": "Yellow Cabs Swansea",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.yellowcabs.swansea",
+       "note": "Taxi in Swansea per App",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.yellowcabs.swansea&hl=en&gl=GB"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "LC",
@@ -20877,12 +20883,15 @@
      "match": [
       "Wimbledon"
      ],
-     "apps": [],
-     "ll": [
-      51.4235,
-      -0.2171
+     "apps": [
+      {
+       "name": "Wimbledon",
+       "cat": "tourism",
+       "pkg": "com.ibm.events.android.wimbledon",
+       "note": "Offizielle App des Tennisturniers",
+       "src": "https://play.google.com/store/apps/details?id=com.ibm.events.android.wimbledon&hl=en&gl=GB"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Thorpe Park",
@@ -22634,12 +22643,22 @@
      "match": [
       "Worcester"
      ],
-     "apps": [],
-     "ll": [
-      52.1911,
-      -2.2206
+     "apps": [
+      {
+       "name": "A1 Ryder Taxi",
+       "cat": "taxi",
+       "pkg": "com.a1ryder.worcester",
+       "note": "Taxi in Worcester bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.a1ryder.worcester&hl=en&gl=GB"
+      },
+      {
+       "name": "Worcestershire On Demand",
+       "cat": "transit",
+       "pkg": "worcestershire.rider",
+       "note": "Rufbus in Worcestershire",
+       "src": "https://play.google.com/store/apps/details?id=worcestershire.rider&hl=en&gl=GB"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dudley Zoo",
@@ -82541,12 +82560,15 @@
      "match": [
       "A Coruña"
      ],
-     "apps": [],
-     "ll": [
-      43.3711,
-      -8.3961
+     "apps": [
+      {
+       "name": "App Coruña",
+       "cat": "tourism",
+       "pkg": "org.coruna.appcoruna",
+       "note": "Offizielle App der Stadt A Coruña",
+       "src": "https://play.google.com/store/apps/details?id=org.coruna.appcoruna&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium Finisterrae",
@@ -82972,12 +82994,22 @@
      "match": [
       "Albacete"
      ],
-     "apps": [],
-     "ll": [
-      38.9956,
-      -1.8558
+     "apps": [
+      {
+       "name": "Albacete Bus",
+       "cat": "transit",
+       "pkg": "com.cuatroochenta.subusalbacete",
+       "note": "Offizielle App der Stadtbusse Albacete",
+       "src": "https://play.google.com/store/apps/details?id=com.cuatroochenta.subusalbacete&hl=en&gl=ES"
+      },
+      {
+       "name": "Radio Taxi Albacete",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.radiotaxialbacete.albacete",
+       "note": "Taxi in Albacete bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.radiotaxialbacete.albacete&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Albacete Museum",
@@ -83029,12 +83061,15 @@
      "match": [
       "Alcalá de Henares"
      ],
-     "apps": [],
-     "ll": [
-      40.4818,
-      -3.3643
+     "apps": [
+      {
+       "name": "Alcalá de Henares Turismo",
+       "cat": "tourism",
+       "pkg": "cinnia.alcala.app",
+       "note": "Routen und Sehenswürdigkeiten der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=cinnia.alcala.app&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque de Atracciones de Madrid",
@@ -83155,12 +83190,15 @@
       "Alcúdia",
       "l'Alcúdia"
      ],
-     "apps": [],
-     "ll": [
-      39.8525,
-      3.1192
+     "apps": [
+      {
+       "name": "Alcúdia Gandules",
+       "cat": "tourism",
+       "pkg": "es.limit.emsareserves",
+       "note": "Strandliegen in Alcúdia vorab reservieren",
+       "src": "https://play.google.com/store/apps/details?id=es.limit.emsareserves&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Fundación Yannick i Ben Jakober",
@@ -83262,12 +83300,22 @@
      "match": [
       "Algeciras"
      ],
-     "apps": [],
-     "ll": [
-      36.1275,
-      -5.4539
+     "apps": [
+      {
+       "name": "BuskBus Algeciras",
+       "cat": "transit",
+       "pkg": "com.algesa.buskbusalgeciras",
+       "note": "Stadtbusse Algeciras mit Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=com.algesa.buskbusalgeciras&hl=en&gl=ES"
+      },
+      {
+       "name": "Passajero",
+       "cat": "rail",
+       "pkg": "com.apba.pasajero",
+       "note": "Infos für Fährpassagiere im Hafen Algeciras",
+       "src": "https://play.google.com/store/apps/details?id=com.apba.pasajero&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castellar Zoo",
@@ -84471,12 +84519,22 @@
      "match": [
       "Aranjuez"
      ],
-     "apps": [],
-     "ll": [
-      40.0333,
-      -3.6028
+     "apps": [
+      {
+       "name": "Bus Aranjuez",
+       "cat": "transit",
+       "pkg": "com.ayto.aranjuez.transporteurbano",
+       "note": "Stadtbus Aranjuez, Fahrplan und Haltestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.ayto.aranjuez.transporteurbano&hl=en&gl=ES"
+      },
+      {
+       "name": "Palacio Real de Aranjuez",
+       "cat": "tourism",
+       "pkg": "com.gvam.aranjuez",
+       "note": "Offizieller Führer durch den Königspalast",
+       "src": "https://play.google.com/store/apps/details?id=com.gvam.aranjuez&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque Warner Madrid",
@@ -84734,12 +84792,22 @@
      "match": [
       "Badajoz"
      ],
-     "apps": [],
-     "ll": [
-      38.8779,
-      -6.9706
+     "apps": [
+      {
+       "name": "AppTubasa",
+       "cat": "transit",
+       "pkg": "com.xone.android.buskmejson.qjtgjphv",
+       "note": "Stadtbusse Badajoz, Ankunft und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.xone.android.buskmejson.qjtgjphv&hl=en&gl=ES"
+      },
+      {
+       "name": "Prov. de Badajoz Mi destino",
+       "cat": "tourism",
+       "pkg": "com.turismo.badajoz",
+       "note": "Tourismus-App der Provinz Badajoz",
+       "src": "https://play.google.com/store/apps/details?id=com.turismo.badajoz&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museo Extremeño e Iberoamericano de Arte Contemporáneo",
@@ -87800,12 +87868,22 @@
      "match": [
       "Burgos"
      ],
-     "apps": [],
-     "ll": [
-      42.3408,
-      -3.6997
+     "apps": [
+      {
+       "name": "BonoBur",
+       "cat": "transit",
+       "pkg": "com.itcl.bonobur",
+       "note": "Stadtbusse Burgos, App der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=com.itcl.bonobur&hl=en&gl=ES"
+      },
+      {
+       "name": "Visit Burgos Cathedral",
+       "cat": "tourism",
+       "pkg": "com.jgdelval.rutando.catedralBurgos",
+       "note": "Offizieller Führer durch die Kathedrale",
+       "src": "https://play.google.com/store/apps/details?id=com.jgdelval.rutando.catedralBurgos&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Human Evolution",
@@ -88214,12 +88292,15 @@
      "match": [
       "Cartagena"
      ],
-     "apps": [],
-     "ll": [
-      37.6019,
-      -0.9842
+     "apps": [
+      {
+       "name": "Cartagena Viva",
+       "cat": "tourism",
+       "pkg": "com.aytoct.ctviva",
+       "note": "Stadt-App für Besucher und Einwohner",
+       "src": "https://play.google.com/store/apps/details?id=com.aytoct.ctviva&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Molinete",
@@ -88612,12 +88693,15 @@
      "match": [
       "Ceuta"
      ],
-     "apps": [],
-     "ll": [
-      35.8867,
-      -5.3
+     "apps": [
+      {
+       "name": "Taxi Ceuta",
+       "cat": "taxi",
+       "pkg": "com.sjaceuta.cliente",
+       "note": "Taxi in Ceuta mit Live-Ortung bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.sjaceuta.cliente&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ceuta border fence",
@@ -256204,6 +256288,13 @@
      "ic": "jLyqnevTKlMlUI73l6yYXoSyEhtKaYcoQjaLrtYSWW-tMD4AhBR-Twe2u9hXE7YInFsZhD3Eh3CyEzpaUOMLArk"
     },
     {
+     "name": "Kildare Village",
+     "cat": "shopping",
+     "pkg": "com.valueretail.kv",
+     "note": "Outlet-Dorf bei Dublin, Läden und Angebote",
+     "src": "https://www.thebicestercollection.com/kildare-village/en/"
+    },
+    {
      "name": "Beryl Bikes",
      "cat": "micro",
      "pkg": "cc.beryl.basis",
@@ -393021,7 +393112,7 @@
    "cities": [],
    "note": "Bei Pauschalreisen holt der Veranstalter die Genehmigung ein, Individualreisende beantragen sie selbst beim Umweltbundesamt.",
    "src": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
-   "checked": "2026-11-17",
+   "checked": "2026-12-15",
    "cont": "OC",
    "info": {
     "calling": [
@@ -393203,7 +393294,7 @@
    "src": "https://www.legalaffairs.as.gov/copy-of-entry-permit-waiver-program",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind seit 1980 legal, Ehen werden vor Ort nicht geschlossen, die Gesellschaft ist religiös und eher konservativ.",
    "lgbtq_src": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_American_Samoa",
-   "checked": "2026-11-17",
+   "checked": "2026-12-15",
    "cont": "OC",
    "info": {
     "emergency": [
@@ -516916,6 +517007,24 @@
      "src": "https://play.google.com/store/apps/details?id=aero.aai.airsewa&hl=en&gl=IN",
      "ios": 1434399044,
      "ic": "R0xH_1MIpCR3Qo44RekJcBVHLc9yeJxljejKZmRMo4yYI-06r0b7I0RbmuSMOtS5j9Od6MF5NW3k93K2lhTP"
+    },
+    {
+     "name": "GoWheelo",
+     "cat": "carshare",
+     "pkg": "com.gobikes.customer",
+     "note": "Roller, Motorräder und Autos mieten in über 55 Städten",
+     "use": "limited",
+     "req": "Führerschein mit Internationalem Führerschein, Ausweisprüfung",
+     "src": "https://gowheelo.com"
+    },
+    {
+     "name": "Zymo",
+     "cat": "carshare",
+     "pkg": "com.letzrent.letzrentnew",
+     "note": "Mietwagen zum Selbstfahren, Preisvergleich in 60 Städten",
+     "use": "limited",
+     "req": "Führerschein mit Internationalem Führerschein, Ausweisprüfung",
+     "src": "https://zymo.app"
     }
    ],
    "cities": [
@@ -545090,6 +545199,13 @@
      "req": "Führerscheinprüfung in der App, Kreditkarte",
      "src": "https://www.citycar.co.il/",
      "ic": "V1OmkQzxzFzdBZw9QySVDicsNZq4tE-rmNMFNHd0xWK73l3rfETtAPnPKOfboRWGUt9BPs_yuDCagOpkO_ZzjWo"
+    },
+    {
+     "name": "ParkWise",
+     "cat": "parking",
+     "pkg": "com.parkwise.mobile",
+     "note": "Parkhauspreise und Rabatte in über 300 Anlagen",
+     "src": "https://parkwise.co.il"
     }
    ],
    "cities": [
