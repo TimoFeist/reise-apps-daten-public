@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-14",
+"checked": "2026-12-15",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -1192,9 +1192,7 @@
 "name": "nextbike Lipník nad Bečvou",
 "url": "https://www.nextbikeczech.com/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "nextbike_nl",
@@ -3488,7 +3486,8 @@
 "url": "https://www.bizkaibizi.eus/",
 "pkg": "net.nextbike.bizkaibizi",
 "ff": [
-"bicycle"
+"bicycle",
+"other"
 ]
 },
 {
@@ -8150,7 +8149,9 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/narvik",
 "pkg": "com.c4mprod.voiturelib",
-"ff": []
+"ff": [
+"car"
+]
 },
 {
 "id": "getaround_nesodden",
