@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-15 01:18",
+ "version": "2026-12-15 01:19",
  "categories": [
   {
    "id": "entry",
@@ -89544,12 +89544,22 @@
      "match": [
       "Cáceres"
      ],
-     "apps": [],
-     "ll": [
-      39.4731,
-      -6.3711
+     "apps": [
+      {
+       "name": "Cáceres Bus",
+       "cat": "transit",
+       "pkg": "com.cuatroochenta.subuscaceres",
+       "note": "Offizielle App der Stadtbusse Cáceres",
+       "src": "https://play.google.com/store/apps/details?id=com.cuatroochenta.subuscaceres&hl=en&gl=ES"
+      },
+      {
+       "name": "Cáceres Turismo Oficial",
+       "cat": "tourism",
+       "pkg": "com.ayto.caceresturismo",
+       "note": "Tourismus-App der Stadt Cáceres",
+       "src": "https://play.google.com/store/apps/details?id=com.ayto.caceresturismo&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Contemporary Art Helga de Alvear",
@@ -89950,12 +89960,15 @@
      "match": [
       "Elche"
      ],
-     "apps": [],
-     "ll": [
-      38.2669,
-      -0.6983
+     "apps": [
+      {
+       "name": "Movilidad Elche",
+       "cat": "transit",
+       "pkg": "com.auesa.auesapay",
+       "note": "Stadtbusse Elche, Tickets per Handy",
+       "src": "https://play.google.com/store/apps/details?id=com.auesa.auesapay&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Acuario Municipal (Santa Pola)",
@@ -90465,12 +90478,22 @@
      "match": [
       "Fuengirola"
      ],
-     "apps": [],
-     "ll": [
-      36.5417,
-      -4.625
+     "apps": [
+      {
+       "name": "Fuengirola Transporte Urbano",
+       "cat": "transit",
+       "pkg": "es.interbus.fuengirola",
+       "note": "Stadtbus Fuengirola, Linien und Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=es.interbus.fuengirola&hl=en&gl=ES"
+      },
+      {
+       "name": "Bioparc Fuengirola",
+       "cat": "tourism",
+       "pkg": "es.bioparcfuengirola",
+       "note": "App des Zoos Bioparc mit Plan und Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=es.bioparcfuengirola&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bioparc Fuengirola",
@@ -90804,12 +90827,29 @@
      "match": [
       "Gijón"
      ],
-     "apps": [],
-     "ll": [
-      43.5293,
-      -5.6773
+     "apps": [
+      {
+       "name": "Gijón EMTUSA",
+       "cat": "transit",
+       "pkg": "es.gijon.emtusa",
+       "note": "Stadtbusse Gijón, Abfahrten und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=es.gijon.emtusa&hl=en&gl=ES"
+      },
+      {
+       "name": "Visit Gijón Card",
+       "cat": "tourism",
+       "pkg": "com.mrplan.visitcardgijon",
+       "note": "Gästekarte mit Eintritten, Rabatten und Bus",
+       "src": "https://play.google.com/store/apps/details?id=com.mrplan.visitcardgijon&hl=en&gl=ES"
+      },
+      {
+       "name": "Gijón Bici",
+       "cat": "micro",
+       "pkg": "io.birota.gijon",
+       "note": "E-Leihräder in Gijón",
+       "src": "https://play.google.com/store/apps/details?id=io.birota.gijon&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium of Gijón",
@@ -91911,12 +91951,15 @@
      "match": [
       "Huelva"
      ],
-     "apps": [],
-     "ll": [
-      37.25,
-      -6.95
+     "apps": [
+      {
+       "name": "EMTUSA Huelva",
+       "cat": "transit",
+       "pkg": "net.tecnosis.emtusahuelva",
+       "note": "Stadtbusse Huelva mit Karte und Haltestellen",
+       "src": "https://play.google.com/store/apps/details?id=net.tecnosis.emtusahuelva&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wharf of the Caravels",
@@ -92258,12 +92301,15 @@
      "match": [
       "Jaén"
      ],
-     "apps": [],
-     "ll": [
-      37.7697,
-      -3.7889
+     "apps": [
+      {
+       "name": "Radio Taxi Jaén",
+       "cat": "taxi",
+       "pkg": "com.radiotaxijaen.jaen",
+       "note": "Taxi in Jaén bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.radiotaxijaen.jaen&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Jaén",
@@ -93789,12 +93835,15 @@
      "match": [
       "Lleida"
      ],
-     "apps": [],
-     "ll": [
-      41.6167,
-      0.6333
+     "apps": [
+      {
+       "name": "LOTEUTAXI Lleida",
+       "cat": "taxi",
+       "pkg": "es.nitax.LRDsidustaxi4you",
+       "note": "Taxi in Lleida per App",
+       "src": "https://play.google.com/store/apps/details?id=es.nitax.LRDsidustaxi4you&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lleida Museum",
@@ -94296,12 +94345,22 @@
      "match": [
       "Logroño"
      ],
-     "apps": [],
-     "ll": [
-      42.47,
-      -2.4456
+     "apps": [
+      {
+       "name": "Logroño Bus",
+       "cat": "transit",
+       "pkg": "com.logrono.logronioapp",
+       "note": "Stadtbusse Logroño, App der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=com.logrono.logronioapp&hl=en&gl=ES"
+      },
+      {
+       "name": "Metropolitano Logroño",
+       "cat": "transit",
+       "pkg": "com.geoactio.logrono",
+       "note": "Regionalbusse rund um Logroño",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.logrono&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque de la Ribera, Logroño",
@@ -94403,12 +94462,15 @@
      "match": [
       "Lorca"
      ],
-     "apps": [],
-     "ll": [
-      37.6833,
-      -1.7
+     "apps": [
+      {
+       "name": "Taxi Lorca",
+       "cat": "taxi",
+       "pkg": "com.teletaxilorca.lorca",
+       "note": "Taxi in Lorca bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.teletaxilorca.lorca&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Palacio de Guevara",
@@ -96769,12 +96831,15 @@
       "Mahón",
       "Maó"
      ],
-     "apps": [],
-     "ll": [
-      39.8894,
-      4.2642
+     "apps": [
+      {
+       "name": "Taxis Menorca",
+       "cat": "taxi",
+       "pkg": "com.taxismenorca",
+       "note": "Taxi auf Menorca bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxismenorca&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museu de Menorca",
@@ -97662,12 +97727,15 @@
      "match": [
       "Mataró"
      ],
-     "apps": [],
-     "ll": [
-      41.5333,
-      2.45
+     "apps": [
+      {
+       "name": "Mataró Bus",
+       "cat": "transit",
+       "pkg": "com.geoactio.matarobus",
+       "note": "Offizielle App der Stadtbusse Mataró",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.matarobus&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tibidabo Amusement Park",
@@ -98065,12 +98133,15 @@
      "match": [
       "Melilla"
      ],
-     "apps": [],
-     "ll": [
-      35.2825,
-      -2.9475
+     "apps": [
+      {
+       "name": "MelillaTaxi",
+       "cat": "taxi",
+       "pkg": "com.taximelilla.vr",
+       "note": "Taxi in Melilla bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.taximelilla.vr&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Melilla Museum",
@@ -98448,12 +98519,15 @@
      "match": [
       "Murcia"
      ],
-     "apps": [],
-     "ll": [
-      37.9833,
-      -1.1303
+     "apps": [
+      {
+       "name": "TMurciaBus",
+       "cat": "transit",
+       "pkg": "com.geoactio.tmurcia",
+       "note": "Offizielle App der Stadtbusse Murcia",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.tmurcia&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Terra Natura Murcia",
@@ -98602,12 +98676,15 @@
      "match": [
       "Mérida"
      ],
-     "apps": [],
-     "ll": [
-      38.9158,
-      -6.3333
+     "apps": [
+      {
+       "name": "Visit Mérida",
+       "cat": "tourism",
+       "pkg": "ayt.merida.turismo",
+       "note": "Tourismus-App für Mérida und die Römerstätten",
+       "src": "https://play.google.com/store/apps/details?id=ayt.merida.turismo&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Museum of Roman Art",
@@ -98982,12 +99059,15 @@
      "match": [
       "Nerja"
      ],
-     "apps": [],
-     "ll": [
-      36.7469,
-      -3.879
+     "apps": [
+      {
+       "name": "Cueva de Nerja",
+       "cat": "tourism",
+       "pkg": "com.audioguiame.cuevasdenerja",
+       "note": "Offizieller Audioguide der Höhle von Nerja",
+       "src": "https://play.google.com/store/apps/details?id=com.audioguiame.cuevasdenerja&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Menace",
@@ -99028,12 +99108,15 @@
      "match": [
       "Ourense"
      ],
-     "apps": [],
-     "ll": [
-      42.3356,
-      -7.8641
+     "apps": [
+      {
+       "name": "Ourense Concello",
+       "cat": "tourism",
+       "pkg": "com.dit.moubil",
+       "note": "Offizielle App der Stadt Ourense",
+       "src": "https://play.google.com/store/apps/details?id=com.dit.moubil&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque de San Lázaro",
@@ -99084,12 +99167,15 @@
      "match": [
       "Oviedo"
      ],
-     "apps": [],
-     "ll": [
-      43.3625,
-      -5.8503
+     "apps": [
+      {
+       "name": "Catedral de Oviedo Audioguía",
+       "cat": "tourism",
+       "pkg": "com.enrede.catedraldeoviedoaudioguia",
+       "note": "Audioguide für die Kathedrale von Oviedo",
+       "src": "https://play.google.com/store/apps/details?id=com.enrede.catedraldeoviedoaudioguia&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium of Gijón",
@@ -99969,12 +100055,15 @@
      "match": [
       "Pamplona"
      ],
-     "apps": [],
-     "ll": [
-      42.8167,
-      -1.65
+     "apps": [
+      {
+       "name": "Tu Villavesa",
+       "cat": "transit",
+       "pkg": "com.geoactio.buspamplona",
+       "note": "Stadtbusse Pamplona, offizielle App",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.buspamplona&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pamplona Cathedral",
@@ -100245,12 +100334,15 @@
      "match": [
       "Plasencia"
      ],
-     "apps": [],
-     "ll": [
-      40.0275,
-      -6.0908
+     "apps": [
+      {
+       "name": "Destino Plasencia",
+       "cat": "tourism",
+       "pkg": "es.plasencia.destinoplasencia",
+       "note": "Tourismus-App der Stadt Plasencia",
+       "src": "https://play.google.com/store/apps/details?id=es.plasencia.destinoplasencia&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque de Los Pinos",
