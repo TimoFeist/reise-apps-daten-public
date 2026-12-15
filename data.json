@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-15 01:19",
+ "version": "2026-12-15 01:21",
  "categories": [
   {
    "id": "entry",
@@ -101540,12 +101540,15 @@
      "match": [
       "Roquetas de Mar"
      ],
-     "apps": [],
-     "ll": [
-      36.7814,
-      -2.6147
+     "apps": [
+      {
+       "name": "Roquetas de Mar",
+       "cat": "tourism",
+       "pkg": "es.turismoroquetasdemar.app",
+       "note": "Tourismus-App der Stadt Roquetas de Mar",
+       "src": "https://play.google.com/store/apps/details?id=es.turismoroquetasdemar.app&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Texas Hollywood",
@@ -101938,12 +101941,15 @@
      "match": [
       "Salamanca"
      ],
-     "apps": [],
-     "ll": [
-      40.965,
-      -5.6642
+     "apps": [
+      {
+       "name": "Salamanca Turismo",
+       "cat": "tourism",
+       "pkg": "com.gvam.salamanca2",
+       "note": "Offizielle Tourismus-App von Salamanca",
+       "src": "https://play.google.com/store/apps/details?id=com.gvam.salamanca2&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museo de Art Nouveau y Art Déco",
@@ -102541,12 +102547,15 @@
      "match": [
       "San Lorenzo de El Escorial"
      ],
-     "apps": [],
-     "ll": [
-      40.5936,
-      -4.1428
+     "apps": [
+      {
+       "name": "Monasterio de El Escorial",
+       "cat": "tourism",
+       "pkg": "com.gvam.escorial",
+       "note": "Offizieller Führer durch das Kloster",
+       "src": "https://play.google.com/store/apps/details?id=com.gvam.escorial&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque de Atracciones de Madrid",
@@ -103111,12 +103120,15 @@
      "match": [
       "Santa Cruz de Tenerife"
      ],
-     "apps": [],
-     "ll": [
-      28.4667,
-      -16.25
+     "apps": [
+      {
+       "name": "Parkings Santa Cruz Tenerife",
+       "cat": "parking",
+       "pkg": "es.santacruzdetenerife.parkings",
+       "note": "Freie Parkplätze in Echtzeit, App der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=es.santacruzdetenerife.parkings&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Piscinas Naturales de Bajamar",
@@ -103486,12 +103498,15 @@
      "match": [
       "Santander"
      ],
-     "apps": [],
-     "ll": [
-      43.4667,
-      -3.8
+     "apps": [
+      {
+       "name": "TUSantander",
+       "cat": "transit",
+       "pkg": "es.santander.tusantander",
+       "note": "Stadtbusse Santander, App der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=es.santander.tusantander&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cabarceno Natural Park",
@@ -104080,12 +104095,36 @@
       "Saragossa",
       "Zaragoza"
      ],
-     "apps": [],
-     "ll": [
-      41.65,
-      -0.8833
+     "apps": [
+      {
+       "name": "Avanza Zaragoza",
+       "cat": "transit",
+       "pkg": "com.geoactio.tuzsa",
+       "note": "Stadtbusse Saragossa, Abfahrten und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.tuzsa&hl=en&gl=ES"
+      },
+      {
+       "name": "Zaragoza ApParca",
+       "cat": "parking",
+       "pkg": "es.zaragoza.apparca",
+       "note": "Parkschein in Saragossa per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=es.zaragoza.apparca&hl=en&gl=ES"
+      },
+      {
+       "name": "Zaragoza Routes",
+       "cat": "transit",
+       "pkg": "es.zaragoza.rutometromultimodal",
+       "note": "Routenplaner für Tram und Bus der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=es.zaragoza.rutometromultimodal&hl=en&gl=ES"
+      },
+      {
+       "name": "Coope Taxi Zaragoza",
+       "cat": "taxi",
+       "pkg": "com.netymedia.coopetaxizgz",
+       "note": "Taxi in Saragossa bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.netymedia.coopetaxizgz&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zaragoza amusement park",
@@ -104391,12 +104430,15 @@
      "match": [
       "Segovia"
      ],
-     "apps": [],
-     "ll": [
-      40.9481,
-      -4.1183
+     "apps": [
+      {
+       "name": "Autobuses Urbanos de Segovia",
+       "cat": "transit",
+       "pkg": "com.geoactio.segovia",
+       "note": "Stadtbusse Segovia, Linien und Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.segovia&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Royal Palace of Riofrío",
@@ -105536,12 +105578,15 @@
      "match": [
       "Soria"
      ],
-     "apps": [],
-     "ll": [
-      41.7667,
-      -2.4667
+     "apps": [
+      {
+       "name": "Avanza Soria",
+       "cat": "transit",
+       "pkg": "com.geoactio.urbanosoria",
+       "note": "Stadtbusse Soria, Linien und Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.urbanosoria&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Numantine Museum of Soria",
@@ -105739,12 +105784,15 @@
      "match": [
       "Tarragona"
      ],
-     "apps": [],
-     "ll": [
-      41.1175,
-      1.2528
+     "apps": [
+      {
+       "name": "EMT Tarragona",
+       "cat": "transit",
+       "pkg": "com.innovation.emt",
+       "note": "Stadtbusse Tarragona, Abfahrten und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.innovation.emt&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "PortAventura Park",
@@ -106779,12 +106827,15 @@
      "match": [
       "Toledo"
      ],
-     "apps": [],
-     "ll": [
-      39.8667,
-      -4.0333
+     "apps": [
+      {
+       "name": "Visit Toledo Cathedral",
+       "cat": "tourism",
+       "pkg": "com.jgdelval.rutando.catedralToledo",
+       "note": "Offizieller Führer durch die Kathedrale",
+       "src": "https://play.google.com/store/apps/details?id=com.jgdelval.rutando.catedralToledo&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Puy du Fou España",
@@ -108260,12 +108311,22 @@
      "match": [
       "Valladolid"
      ],
-     "apps": [],
-     "ll": [
-      41.652,
-      -4.7286
+     "apps": [
+      {
+       "name": "Auvasa Pay",
+       "cat": "transit",
+       "pkg": "es.auvasapay.auvasapay",
+       "note": "Stadtbusse Valladolid, Tickets per Handy",
+       "src": "https://play.google.com/store/apps/details?id=es.auvasapay.auvasapay&hl=en&gl=ES"
+      },
+      {
+       "name": "BIKI Valladolid",
+       "cat": "micro",
+       "pkg": "com.publicbikesystem.biki",
+       "note": "Öffentliche Leihräder in Valladolid",
+       "src": "https://play.google.com/store/apps/details?id=com.publicbikesystem.biki&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Museum of Sculpture",
@@ -108471,12 +108532,15 @@
      "match": [
       "Vigo"
      ],
-     "apps": [],
-     "ll": [
-      42.2358,
-      -8.7267
+     "apps": [
+      {
+       "name": "Vigo app",
+       "cat": "tourism",
+       "pkg": "org.vigo.apps.vigoplus",
+       "note": "Offizielle Stadt- und Tourismus-App von Vigo",
+       "src": "https://play.google.com/store/apps/details?id=org.vigo.apps.vigoplus&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquapark of Cerceda",
@@ -108730,12 +108794,15 @@
      "match": [
       "Vitoria-Gasteiz"
      ],
-     "apps": [],
-     "ll": [
-      42.8467,
-      -2.6731
+     "apps": [
+      {
+       "name": "VGBus",
+       "cat": "transit",
+       "pkg": "org.vitoria_gasteiz.www.twa",
+       "note": "Bus und Tram in Echtzeit, App der Stadt",
+       "src": "https://play.google.com/store/apps/details?id=org.vitoria_gasteiz.www.twa&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Artium Museum",
@@ -109170,12 +109237,15 @@
      "match": [
       "Ávila"
      ],
-     "apps": [],
-     "ll": [
-      40.6543,
-      -4.6962
+     "apps": [
+      {
+       "name": "AVILABUS",
+       "cat": "transit",
+       "pkg": "com.geoactio.avilabus",
+       "note": "Stadtbusse Ávila, Linien und Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.geoactio.avilabus&hl=en&gl=ES"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museo de Ávila",
@@ -110941,12 +111011,22 @@
       "Agrigent",
       "Agrigento"
      ],
-     "apps": [],
-     "ll": [
-      37.3123,
-      13.5747
+     "apps": [
+      {
+       "name": "TAG Bus Agrigento",
+       "cat": "transit",
+       "pkg": "it.saistrasporti.otptag",
+       "note": "Stadtbusse Agrigent, Fahrplan und Routen",
+       "src": "https://play.google.com/store/apps/details?id=it.saistrasporti.otptag&hl=en&gl=IT"
+      },
+      {
+       "name": "Agrigento",
+       "cat": "tourism",
+       "pkg": "digital.comune.agrigento",
+       "note": "Stadt-App mit Sehenswürdigkeiten von Agrigent",
+       "src": "https://play.google.com/store/apps/details?id=digital.comune.agrigento&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Valle dei Templi",
@@ -111227,12 +111307,15 @@
      "match": [
       "Alessandria"
      ],
-     "apps": [],
-     "ll": [
-      44.9133,
-      8.62
+     "apps": [
+      {
+       "name": "Alessandria Bus Sapiens",
+       "cat": "transit",
+       "pkg": "ch.teq.line_alessandria_bs",
+       "note": "Stadtbusse Alessandria vom Betreiber STAR",
+       "src": "https://play.google.com/store/apps/details?id=ch.teq.line_alessandria_bs&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cowboyland",
