@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-15 22:43",
+ "version": "2026-12-16 01:17",
  "categories": [
   {
    "id": "entry",
@@ -111168,6 +111168,20 @@
      ]
     },
     {
+     "name": "Fidenza Village",
+     "cat": "shopping",
+     "pkg": "com.valueretail.fv",
+     "note": "Outlet-Dorf bei Parma: Plan, Marken und Angebote",
+     "src": "https://www.fidenzavillage.com/en/home/"
+    },
+    {
+     "name": "Radical Storage",
+     "cat": "misc",
+     "pkg": "com.bagbnb",
+     "note": "Gepäck in Läden und Hotels zur Aufbewahrung buchen",
+     "src": "https://radicalstorage.com"
+    },
+    {
      "name": "felyx",
      "cat": "micro",
      "pkg": "com.felyx.android",
@@ -111213,6 +111227,13 @@
        "src": "https://play.google.com/store/apps/details?id=digital.comune.agrigento&hl=en&gl=IT",
        "ios": 6754873700,
        "ic": "fAF3uvTenG9VCwf6WBSUTzZ2hU-WBEd1_ZeE36VXrInvF97Uk4zQ2349M6SykjOY4P_wKOeSKaiEDO7vet-INr4"
+      },
+      {
+       "name": "Valle dei Templi",
+       "cat": "tourism",
+       "pkg": "it.coopcultureitalia.app.valledeitempli",
+       "note": "Tickets und Infos zum Tal der Tempel",
+       "src": "https://www.coopculture.it/it/articoli/app-valle-dei-templi/"
       }
      ],
      "sights": [
@@ -111656,12 +111677,22 @@
      "match": [
       "Amalfi"
      ],
-     "apps": [],
-     "ll": [
-      40.6333,
-      14.6028
+     "apps": [
+      {
+       "name": "InfoParking Amalfi",
+       "cat": "parking",
+       "pkg": "sadev.smart.infoparkingamalfi",
+       "note": "Freie Plätze in den Parkhäusern von Amalfi live",
+       "src": "https://play.google.com/store/apps/details?id=sadev.smart.infoparkingamalfi&hl=en&gl=IT"
+      },
+      {
+       "name": "Sistema Amalfi",
+       "cat": "transit",
+       "pkg": "it.autoroute.amalfimobilita",
+       "note": "Ortsbusse der Gemeinde Amalfi mit Live-Position",
+       "src": "https://play.google.com/store/apps/details?id=it.autoroute.amalfimobilita&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Villa Rufolo",
@@ -111801,12 +111832,29 @@
      "match": [
       "Ancona"
      ],
-     "apps": [],
-     "ll": [
-      43.6167,
-      13.5167
+     "apps": [
+      {
+       "name": "ATMA",
+       "cat": "transit",
+       "pkg": "net.pluservice.atma",
+       "note": "Busfahrpläne und Tickets für Ancona und Provinz",
+       "src": "http://www.atmaancona.it"
+      },
+      {
+       "name": "Ancona Mobilità",
+       "cat": "parking",
+       "pkg": "net.pluservice.anconamob",
+       "note": "Parken in Ancona zahlen, dazu Bus- und Zugtickets",
+       "src": "https://anconaservizi.it/"
+      },
+      {
+       "name": "Ancona Tourism",
+       "cat": "tourism",
+       "pkg": "it.ancona.comune.anconatourism",
+       "note": "Offizieller Stadtrundgang mit Audiotexten",
+       "src": "https://anconatourism.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Acquaparco Verde Azzurro",
@@ -112324,12 +112372,15 @@
      "match": [
       "Aquileia"
      ],
-     "apps": [],
-     "ll": [
-      45.7667,
-      13.3667
+     "apps": [
+      {
+       "name": "Aquileia",
+       "cat": "tourism",
+       "pkg": "com.FondazioneAquileia.Aquileia",
+       "note": "Römische Ausgrabungen von Aquileia entdecken",
+       "src": "https://www.fondazioneaquileia.it/it"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium Piran",
@@ -112418,12 +112469,15 @@
      "match": [
       "Arezzo"
      ],
-     "apps": [],
-     "ll": [
-      43.4631,
-      11.8781
+     "apps": [
+      {
+       "name": "ATAM Parking",
+       "cat": "parking",
+       "pkg": "it.phoops.muv.atam",
+       "note": "Parkgebühren in Arezzo per Handy zahlen",
+       "src": "https://www.atamarezzo.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "San Francesco, Arezzo",
@@ -112542,12 +112596,15 @@
      "match": [
       "Assisi"
      ],
-     "apps": [],
-     "ll": [
-      43.0708,
-      12.615
+     "apps": [
+      {
+       "name": "SALGO",
+       "cat": "transit",
+       "pkg": "net.pluservice.busitaumbria",
+       "note": "Busitalia Umbria: Busse und Bahn, Tickets per App",
+       "src": "https://www.fsbusitalia.it/content/fsbusitalia/it/umbria.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Città della Domenica",
@@ -112779,12 +112836,22 @@
      "match": [
       "Asti"
      ],
-     "apps": [],
-     "ll": [
-      44.9,
-      8.2069
+     "apps": [
+      {
+       "name": "Asti SmartBus",
+       "cat": "transit",
+       "pkg": "it.greenshare.asti",
+       "note": "Offizielle Bus-App von ASP Asti mit Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=it.greenshare.asti&hl=en&gl=IT"
+      },
+      {
+       "name": "Asti Parcheggi",
+       "cat": "parking",
+       "pkg": "com.brav.astip",
+       "note": "Parken in Asti (ASP) per App bezahlen",
+       "src": "http://www.astiparcheggi.it"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Torre Troyana",
@@ -112902,12 +112969,15 @@
      "match": [
       "Avezzano"
      ],
-     "apps": [],
-     "ll": [
-      42.031,
-      13.4264
+     "apps": [
+      {
+       "name": "TuaGO",
+       "cat": "transit",
+       "pkg": "com.tuabruzzo.app",
+       "note": "Tickets für TUA-Busse und Züge in den Abruzzen",
+       "src": "https://www.tuabruzzo.it"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Orsini-Colonna Castle",
@@ -113530,12 +113600,15 @@
      "match": [
       "Belluno"
      ],
-     "apps": [],
-     "ll": [
-      46.1408,
-      12.2156
+     "apps": [
+      {
+       "name": "Trillo DolomitiBus",
+       "cat": "transit",
+       "pkg": "ridewithvia.dol.dolomitibelluno",
+       "note": "Rufbus von DolomitiBus per App buchen",
+       "src": "https://dolomitibus.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Palazzo dei Rettori",
@@ -114085,12 +114158,15 @@
      "match": [
       "Biella"
      ],
-     "apps": [],
-     "ll": [
-      45.5664,
-      8.0533
+     "apps": [
+      {
+       "name": "Vivi Biella",
+       "cat": "tourism",
+       "pkg": "it.viviBiella.smartapp",
+       "note": "Stadt-App von Biella mit Ausflugstipps",
+       "src": "https://play.google.com/store/apps/details?id=it.viviBiella.smartapp&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ondaland",
@@ -115363,12 +115439,15 @@
      "match": [
       "Brescia"
      ],
-     "apps": [],
-     "ll": [
-      45.5389,
-      10.2203
+     "apps": [
+      {
+       "name": "Bresciapp!",
+       "cat": "transit",
+       "pkg": "com.mobc3.bresciamobilita.bsm",
+       "note": "Metro, Bus und Parken in Brescia, mit Tickets",
+       "src": "http://www.bresciamobilita.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gardaland",
@@ -115621,12 +115700,15 @@
      "match": [
       "Brindisi"
      ],
-     "apps": [],
-     "ll": [
-      40.6383,
-      17.9458
+     "apps": [
+      {
+       "name": "Call Bus STP",
+       "cat": "transit",
+       "pkg": "com.ioki.brindisi",
+       "note": "Rufbus der STP Brindisi mit Ticketkauf",
+       "src": "https://www.stpbrindisi.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castello Svevo",
@@ -116176,12 +116258,15 @@
      "match": [
       "Caltanissetta"
      ],
-     "apps": [],
-     "ll": [
-      37.4915,
-      14.0624
+     "apps": [
+      {
+       "name": "Città di Caltanissetta",
+       "cat": "tourism",
+       "pkg": "org.cmslabs.caltanissetta",
+       "note": "Stadt-App mit Nachrichten und Veranstaltungen",
+       "src": "https://play.google.com/store/apps/details?id=org.cmslabs.caltanissetta&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sabucina",
@@ -116222,12 +116307,15 @@
      "match": [
       "Camerino"
      ],
-     "apps": [],
-     "ll": [
-      43.1333,
-      13.0667
+     "apps": [
+      {
+       "name": "Contram Mobilità",
+       "cat": "transit",
+       "pkg": "it.contrammobilita.android",
+       "note": "Busse in den Marken: Fahrplan, Live und Tickets",
+       "src": "http://www.contrammobilita.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Acquaparco Verde Azzurro",
@@ -116288,12 +116376,15 @@
      "match": [
       "Cannobio"
      ],
-     "apps": [],
-     "ll": [
-      46.0667,
-      8.7
+     "apps": [
+      {
+       "name": "Cannobio",
+       "cat": "tourism",
+       "pkg": "net.cannobio.app",
+       "note": "Ortsinfos, Wege, Parkplätze und Termine",
+       "src": "https://play.google.com/store/apps/details?id=net.cannobio.app&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Splash & Spa Tamaro",
@@ -116598,12 +116689,15 @@
      "match": [
       "Caserta"
      ],
-     "apps": [],
-     "ll": [
-      41.0667,
-      14.3333
+     "apps": [
+      {
+       "name": "AIR Campania",
+       "cat": "transit",
+       "pkg": "net.pluservice.airc",
+       "note": "Regionalbusse ab Caserta, Tickets per App",
+       "src": "https://aircampania.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Royal Palace of Caserta",
@@ -117348,12 +117442,15 @@
      "match": [
       "Catanzaro"
      ],
-     "apps": [],
-     "ll": [
-      38.91,
-      16.5875
+     "apps": [
+      {
+       "name": "MOGO",
+       "cat": "transit",
+       "pkg": "it.amcspa.mogo",
+       "note": "Stadtbusse Catanzaro mit Echtzeit und Tickets",
+       "src": "https://www.amcspa.info/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parco della biodiversità mediterranea",
@@ -117395,12 +117492,15 @@
      "match": [
       "Cefalù"
      ],
-     "apps": [],
-     "ll": [
-      38.0383,
-      14.0264
+     "apps": [
+      {
+       "name": "Città di Cefalù",
+       "cat": "tourism",
+       "pkg": "com.goodbarber.cefalu",
+       "note": "Stadt-App mit Veranstaltungen und Hinweisen",
+       "src": "https://play.google.com/store/apps/details?id=com.goodbarber.cefalu&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museo Mandralisca",
@@ -118429,12 +118529,29 @@
      "match": [
       "Courmayeur"
      ],
-     "apps": [],
-     "ll": [
-      45.7833,
-      6.9667
+     "apps": [
+      {
+       "name": "Courmayeur",
+       "cat": "tourism",
+       "pkg": "com.skitude.Courmayeur",
+       "note": "Pisten, Liftstatus, Schnee und Orte in Courmayeur",
+       "src": "https://www.courmayeur-montblanc.com/"
+      },
+      {
+       "name": "Courmayeur e-Bike Sharing",
+       "cat": "micro",
+       "pkg": "it.emoby.courmayeur.app",
+       "note": "E-Bikes und Räder des Ortes leihen",
+       "src": "https://play.google.com/store/apps/details?id=it.emoby.courmayeur.app&hl=en&gl=IT"
+      },
+      {
+       "name": "TMB Mobility",
+       "cat": "maps",
+       "pkg": "execute.tunnelmontblanc",
+       "note": "Verkehr und Wartezeit am Mont-Blanc-Tunnel",
+       "src": "https://www.tunnelmb.net/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parc animalier de Merlet",
@@ -118692,12 +118809,15 @@
       "Cuneo",
       "Cúneo"
      ],
-     "apps": [],
-     "ll": [
-      44.3833,
-      7.55
+     "apps": [
+      {
+       "name": "Moeves Bus",
+       "cat": "transit",
+       "pkg": "net.pluservice.grandabus",
+       "note": "Busse Cuneo, Asti, Alessandria: Echtzeit und Tickets",
+       "src": "http://www.grandabus.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Synagogue of Cuneo",
@@ -118727,12 +118847,15 @@
      "match": [
       "Domodossola"
      ],
-     "apps": [],
-     "ll": [
-      46.1161,
-      8.2911
+     "apps": [
+      {
+       "name": "DomodossolaParking",
+       "cat": "parking",
+       "pkg": "com.smartparking.domodossolapark",
+       "note": "Offizielle Park-App von Domodossola",
+       "src": "https://domodossolaparking.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sacred Mount Calvary of Domodossola",
@@ -118765,12 +118888,15 @@
      "match": [
       "Enna"
      ],
-     "apps": [],
-     "ll": [
-      37.5667,
-      14.2667
+     "apps": [
+      {
+       "name": "Enna",
+       "cat": "tourism",
+       "pkg": "digital.comune.enna",
+       "note": "Stadt-App mit Sehenswürdigkeiten und Routen",
+       "src": "https://play.google.com/store/apps/details?id=digital.comune.enna&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Enna",
@@ -118801,12 +118927,22 @@
      "match": [
       "Ferrara"
      ],
-     "apps": [],
-     "ll": [
-      44.8392,
-      11.6175
+     "apps": [
+      {
+       "name": "TaxiFe",
+       "cat": "taxi",
+       "pkg": "it.ud.microtek.ferrara",
+       "note": "Offizielle App der Taxigenossenschaft Ferrara",
+       "src": "https://taxiferrara.it"
+      },
+      {
+       "name": "FerraraTua",
+       "cat": "parking",
+       "pkg": "com.brav.ferraratua",
+       "note": "Parkgebühren in Ferrara per App zahlen",
+       "src": "https://www.ferraratua.it/parcheggi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castello Estense",
@@ -119263,12 +119399,15 @@
      "match": [
       "Finale Ligure"
      ],
-     "apps": [],
-     "ll": [
-      44.1691,
-      8.3435
+     "apps": [
+      {
+       "name": "Easy Bus TPL",
+       "cat": "transit",
+       "pkg": "com.ioki.tpllinea",
+       "note": "Rufbus von TPL Linea in der Provinz Savona",
+       "src": "https://www.tpllinea.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castel Gavone",
@@ -120864,12 +121003,15 @@
      "match": [
       "Foggia"
      ],
-     "apps": [],
-     "ll": [
-      41.4584,
-      15.5519
+     "apps": [
+      {
+       "name": "ATAF Foggia",
+       "cat": "transit",
+       "pkg": "it.autoroute.ataf",
+       "note": "Stadtbusse Foggia mit Live-Ankunftszeiten",
+       "src": "https://play.google.com/store/apps/details?id=it.autoroute.ataf&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Foggia Cathedral",
@@ -122242,12 +122384,15 @@
      "match": [
       "Grado"
      ],
-     "apps": [],
-     "ll": [
-      45.6833,
-      13.4
+     "apps": [
+      {
+       "name": "GIT Grado",
+       "cat": "tourism",
+       "pkg": "com.Eilosrl.gitgrado",
+       "note": "Strand von Grado: am Schirm bestellen, Termine",
+       "src": "https://grado.it"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium Piran",
@@ -122772,12 +122917,15 @@
      "match": [
       "Ivrea"
      ],
-     "apps": [],
-     "ll": [
-      45.4674,
-      7.8748
+     "apps": [
+      {
+       "name": "Ivrea Parcheggi",
+       "cat": "parking",
+       "pkg": "com.brav.ivreap",
+       "note": "Parken in Ivrea per App bezahlen",
+       "src": "https://www.ivreaparcheggi.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ivrea Castle",
@@ -123272,12 +123420,15 @@
      "match": [
       "La Spezia"
      ],
-     "apps": [],
-     "ll": [
-      44.108,
-      9.8289
+     "apps": [
+      {
+       "name": "Città della Spezia",
+       "cat": "tourism",
+       "pkg": "digital.comune.cittadellaspezia",
+       "note": "Stadt-App mit Veranstaltungen und Routen",
+       "src": "https://play.google.com/store/apps/details?id=digital.comune.cittadellaspezia&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Technical Naval Museum at La Spezia",
@@ -123385,6 +123536,13 @@
        "src": "https://www.funiviedelbaldo.it/it/app-funivie-del-baldo",
        "ios": 1520570512,
        "ic": "8S19BAenAtr9xxCVisawUp5uRqVsKqfJV5VP-ZwTbrC9KTeZvzodlYoJ5rQFRhYjcF0nb45ybHSSPISUOkmasA"
+      },
+      {
+       "name": "HelloBus",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.tplbrescia",
+       "note": "Rufbus zwischen Limone und Tremosine",
+       "src": "https://www.agenziatplbrescia.eu/hellobus/"
       }
      ]
     },
@@ -123439,12 +123597,22 @@
      "match": [
       "Lecce"
      ],
-     "apps": [],
-     "ll": [
-      40.352,
-      18.1691
+     "apps": [
+      {
+       "name": "SGM Lecce",
+       "cat": "transit",
+       "pkg": "com.sgmlecce.app",
+       "note": "Busse und Parken in Lecce mit Tickets",
+       "src": "https://www.sgmlecce.it/"
+      },
+      {
+       "name": "LeccEcclesiae",
+       "cat": "tourism",
+       "pkg": "fr.orpheo.LeccEcclesiae",
+       "note": "Audioguide zu den Barockkirchen von Lecce",
+       "src": "https://play.google.com/store/apps/details?id=fr.orpheo.LeccEcclesiae&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Roman amphitheatre of Lecce",
@@ -124160,12 +124328,15 @@
      "match": [
       "Lodi"
      ],
-     "apps": [],
-     "ll": [
-      45.3167,
-      9.5
+     "apps": [
+      {
+       "name": "STAR Mobility Bus Sapiens",
+       "cat": "transit",
+       "pkg": "ch.teq.line_lodi_bs",
+       "note": "Busse von STAR Mobility in Lodi in Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=ch.teq.line_lodi_bs&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Leolandia",
@@ -124572,12 +124743,15 @@
       "L'Aquila",
       "L’Aquila"
      ],
-     "apps": [],
-     "ll": [
-      42.354,
-      13.392
+     "apps": [
+      {
+       "name": "Parcheggi AQ",
+       "cat": "parking",
+       "pkg": "com.cleverbit.parcheggilaquila",
+       "note": "Parken in L'Aquila finden und bezahlen",
+       "src": "https://www.parcheggilaquila.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Basilica of San Bernardino",
@@ -126623,12 +126797,15 @@
       "Mantova",
       "Mantua"
      ],
-     "apps": [],
-     "ll": [
-      45.1564,
-      10.7911
+     "apps": [
+      {
+       "name": "APAM mobile+",
+       "cat": "transit",
+       "pkg": "it.convergence1.apam",
+       "note": "Busse Mantua: Fahrpläne, Routen, Stadttickets",
+       "src": "https://www.apam.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gardaland",
@@ -272619,11 +272796,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-13",
-      "n": "Jum ir-Repubblika",
-      "e": "Republic Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "Il-Milied",
       "e": "Christmas Day"
@@ -414400,6 +414572,15 @@
      ]
     },
     {
+     "name": "Gurunavi",
+     "cat": "delivery",
+     "pkg": "jp.co.gnavi.activity",
+     "note": "Restaurants finden und Tische reservieren",
+     "use": "limited",
+     "req": "App nur auf Japanisch",
+     "src": "https://www.gnavi.co.jp/"
+    },
+    {
      "name": "HELLO CYCLING",
      "cat": "micro",
      "pkg": "jp.hellocycling.hellocycling",
@@ -452052,6 +452233,34 @@
       "SI",
       "SK"
      ]
+    },
+    {
+     "name": "KFC Botswana",
+     "cat": "delivery",
+     "pkg": "com.kfc.botswana",
+     "note": "KFC liefern lassen oder abholen, Zahlung bar oder Karte",
+     "src": "https://kfcbotswana.com"
+    },
+    {
+     "name": "Nando's Botswana",
+     "cat": "delivery",
+     "pkg": "co.bw.nandos.nandosordering",
+     "note": "Nando's bestellen zur Lieferung oder Abholung",
+     "src": "https://nandos.co.bw/"
+    },
+    {
+     "name": "Debonairs Pizza Botswana",
+     "cat": "delivery",
+     "pkg": "bw.co.debonairs.android",
+     "note": "Pizza bei Debonairs bestellen und bezahlen",
+     "src": "https://www.debonairspizza.co.bw"
+    },
+    {
+     "name": "Steers Botswana",
+     "cat": "delivery",
+     "pkg": "bw.co.steers.android",
+     "note": "Burger von Steers bestellen",
+     "src": "https://play.google.com/store/apps/details?id=bw.co.steers.android&hl=en&gl=BW"
     }
    ],
    "cities": [
@@ -452258,7 +452467,7 @@
    "src": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522",
    "lgbtq_note": "Homosexuelle Handlungen sind nicht mehr strafbar, die Gesetzesänderung gilt seit April 2026; in der Gesellschaft gibt es weiterhin Vorbehalte.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522",
-   "checked": "2026-11-17",
+   "checked": "2026-12-16",
    "cont": "AF",
    "info": {
     "emergency": [
@@ -453696,6 +453905,7 @@
      "req": "Orange-Money-Konto mit burkinischer Nummer nötig",
      "src": "https://burkina24.com/2026/09/21/orange-burkina-faso-lance-la-nouvelle-version-de-son-application-max-it/",
      "ios": 1061120855,
+     "pkg": "com.orange.myorange.ocm",
      "an": [
       "AL",
       "AT",
@@ -453980,7 +454190,7 @@
        "ess": true,
        "use": "limited",
        "req": "Konto nötig, Zahlungswege laut Quelle unklar, Bargeld bereithalten",
-       "src": "https://apps.apple.com/dk/app/letsgo-bf/id6741215667",
+       "src": "https://letsgo-app.com/",
        "ios": 6741215667,
        "pkg": "com.bazarsoftech.letsgo",
        "ic": "kX5X-oPumhwNv87GcS6Li6SMAXIa9J0qRHsQMzqBdj-CNU85vFhxMWsbzotKQl2dTEmWsH6wlxx94MpKR2ShEtg"
@@ -454207,7 +454417,7 @@
    "src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/burkinafasosicherheit-212336",
    "lgbtq_note": "Homosexuelle Handlungen sind seit Oktober 2025 strafbar und mit mehrjähriger Haft bedroht, Ausländer werden ausgewiesen.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/burkinafasosicherheit-212336",
-   "checked": "2026-11-17",
+   "checked": "2026-12-16",
    "cont": "AF",
    "info": {
     "emergency": [
@@ -558815,10 +559025,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-13",
-      "n": "National day"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -682646,23 +682852,6 @@
    "lc": "Stuttgart"
   },
   {
-   "name": "LGBT Film Festival Ljubljana",
-   "city": "Ljubljana",
-   "cc": "SI",
-   "lat": 46.056,
-   "lon": 14.506,
-   "start": "2026-12-07",
-   "end": "2026-12-14",
-   "month": 12,
-   "url": "https://www.lgbtfilmfest.si/en/",
-   "last": "2026-12-08",
-   "alt": [
-    "Laibach"
-   ],
-   "type": "fest",
-   "lc": "Ljubljana"
-  },
-  {
    "name": "Fiesta de Navidad de Arena",
    "city": "Barcelona",
    "cc": "ES",
@@ -728952,36 +729141,6 @@
    "cat": "xmas",
    "place": "Place de la Fusterie",
    "lc": "Genf"
-  },
-  {
-   "name": "Weihnachtsmarkt Haßfurt",
-   "city": "Haßfurt",
-   "cc": "DE",
-   "lat": 50.035,
-   "lon": 10.516,
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "month": 12,
-   "url": "https://www.hassberge-tourismus.de/detail/id=61c4383ce43fa63030b17f61",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Marktplatz"
-  },
-  {
-   "name": "Weihnachtsmarkt (Jahrmarkt)",
-   "city": "Obergünzburg",
-   "cc": "DE",
-   "lat": 47.845,
-   "lon": 10.418,
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "month": 12,
-   "url": "https://www.oberguenzburg.de/freizeit/maerkte",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Marktplatz"
   },
   {
    "name": "Kalter Markt in Rheine",
