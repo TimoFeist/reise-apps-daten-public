@@ -1,6 +1,6 @@
 {
  "src": "https://www.auswaertiges-amt.de/de/service/laender/botsuana-node/botsuanasicherheit-219522",
- "fetched": "2026-11-17",
+ "fetched": "2026-12-16",
  "updated": "",
  "note": "Zum Monatsende sind Geldautomaten oft leer, daher etwas Bargeld in Euro oder US-Dollar mitnehmen.",
  "lgbtq_note": "Homosexuelle Handlungen sind nicht mehr strafbar, die Gesetzesänderung gilt seit April 2026; in der Gesellschaft gibt es weiterhin Vorbehalte.",
@@ -75,7 +75,7 @@
   {
    "name": "Max it",
    "cat": "payment",
-   "pkg": "",
+   "pkg": "com.orange.myorange.obw",
    "ess": false,
    "note": "Orange-App mit Orange Money und QR-Zahlung",
    "city": "",
@@ -181,6 +181,38 @@
    "note": "Angebote und Prospekte der Supermarktkette Sefalana",
    "use": "ok",
    "src": "https://play.google.com/store/apps/details?id=bw.co.sefalana.sefalana"
+  },
+  {
+   "name": "KFC Botswana",
+   "cat": "delivery",
+   "pkg": "com.kfc.botswana",
+   "note": "KFC liefern lassen oder abholen, Zahlung bar oder Karte",
+   "use": "ok",
+   "src": "https://kfcbotswana.com"
+  },
+  {
+   "name": "Nando's Botswana",
+   "cat": "delivery",
+   "pkg": "co.bw.nandos.nandosordering",
+   "note": "Nando's bestellen zur Lieferung oder Abholung",
+   "use": "ok",
+   "src": "https://nandos.co.bw/"
+  },
+  {
+   "name": "Debonairs Pizza Botswana",
+   "cat": "delivery",
+   "pkg": "bw.co.debonairs.android",
+   "note": "Pizza bei Debonairs bestellen und bezahlen",
+   "use": "ok",
+   "src": "https://www.debonairspizza.co.bw"
+  },
+  {
+   "name": "Steers Botswana",
+   "cat": "delivery",
+   "pkg": "bw.co.steers.android",
+   "note": "Burger von Steers bestellen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=bw.co.steers.android&hl=en&gl=BW"
   }
  ]
 }
