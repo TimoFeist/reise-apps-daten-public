@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 11:03",
+ "version": "2026-12-17 11:04",
  "categories": [
   {
    "id": "entry",
@@ -46262,6 +46262,20 @@
        "src": "https://www.stadtwerke-konstanz.de/fahrrad/fahrradmietsystem/",
        "ios": 6480057702,
        "ic": "JyKGS_6dq6ch-luF7OFrVGYypViP_K3ipL17P4ghKdwxSp69X8t-3aQ00OazjGw_zq6BREjfxQP8vhF0lW8cGPg"
+      },
+      {
+       "name": "ZeppGuide",
+       "cat": "tourism",
+       "pkg": "de.museum.zeppelin.mediaguide",
+       "note": "Mediaguide des Zeppelin Museums Friedrichshafen",
+       "src": "https://play.google.com/store/apps/details?id=de.museum.zeppelin.mediaguide&hl=en&gl=DE"
+      },
+      {
+       "name": "stadtbus lindau",
+       "cat": "transit",
+       "pkg": "stadtbus.lindau",
+       "note": "Stadtbus Lindau mit Fahrplan und Busposition live",
+       "src": "https://www.sw-lindau.de/de/privatkunden/stadtbus/"
       }
      ]
     },
@@ -56138,6 +56152,15 @@
         "CA",
         "US"
        ]
+      },
+      {
+       "name": "Kap Arkona Card",
+       "cat": "tourism",
+       "pkg": "de.radioapp.fewokaparkona",
+       "note": "Digitale Gästekarte Kap Arkona mit Rabatten und Eintritt",
+       "use": "limited",
+       "req": "Nur für Gäste am Kap Arkona",
+       "src": "https://play.google.com/store/apps/details?id=de.radioapp.fewokaparkona&hl=en&gl=DE"
       }
      ],
      "ll": [
@@ -113674,6 +113697,13 @@
        "src": "https://play.google.com/store/apps/details?id=it.vda.turismo.vdaevents",
        "ios": 1472489198,
        "ic": "xg3FXJ-5kx4PcGBjAtGO1tfT5d3oTwPHsshHPdEei0kyRQJoIHsh5m408Oo4EHYeZS4S1N_C6s32bWNKsztYsg"
+      },
+      {
+       "name": "SkiLife",
+       "cat": "tourism",
+       "pkg": "ski.skilife.skilifeapp",
+       "note": "Pisten, Lifte und Schnee aller Skigebiete im Aostatal",
+       "src": "https://play.google.com/store/apps/details?id=ski.skilife.skilifeapp&hl=en&gl=IT"
       }
      ],
      "ll": [
@@ -119527,6 +119557,13 @@
        "src": "https://play.google.com/store/apps/details?id=it.navigazionegolfodeipoeti.audioguida",
        "ios": 6447209052,
        "ic": "VNcxOiYf7XKel-0vDfDvuC9Yn_am05yyr5yxbhzsqeDHi7gvfCEu91ZYPFZvcfD_kEX8Ecd81jfeOHtHHhNz"
+      },
+      {
+       "name": "Cinque Terre Card",
+       "cat": "tourism",
+       "pkg": "com.app5terrecard",
+       "note": "Cinque Terre Card für Wanderwege des Nationalparks kaufen",
+       "src": "https://play.google.com/store/apps/details?id=com.app5terrecard&hl=en&gl=IT"
       }
      ]
     },
@@ -120125,6 +120162,13 @@
        "src": "https://play.google.com/store/apps/details?id=net.pluservice.dolomiti",
        "ios": 1245773760,
        "ic": "2Ck0Pl-BEed_QzH5NV1UfJT3dpkCT4h7R64bGfWnam5dBSTBRolupUydcqWggrkDWgmMdU9KyKs0JSD6uzdhmCA"
+      },
+      {
+       "name": "Taxi Cortina Dolomiti",
+       "cat": "taxi",
+       "pkg": "it.ud.microtek.cortina",
+       "note": "Taxi in Cortina d'Ampezzo per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=it.ud.microtek.cortina&hl=en&gl=IT"
       }
      ],
      "ll": [
@@ -121371,6 +121415,41 @@
        "ios": 1276107302,
        "pkg": "org.lineacomune.firenzecard",
        "ic": "NyQv3H7Hzp6Zkx-2h4GJmJv_62AlL4htidpv_wne4jZx0Jmf7Ap8nOWvwTcP8JM_OvwDUth_siIGpJncAYEs"
+      },
+      {
+       "name": "IF Infomobilità Firenze",
+       "cat": "transit",
+       "pkg": "it.fi.comune.ifmobilita",
+       "note": "Verkehrslage, Baustellen und Abfahrten von Bus und Tram",
+       "src": "https://play.google.com/store/apps/details?id=it.fi.comune.ifmobilita&hl=en&gl=IT"
+      },
+      {
+       "name": "FiPark",
+       "cat": "parking",
+       "pkg": "com.fipark",
+       "note": "Freie Plätze in den Parkhäusern von Firenze Parcheggi",
+       "src": "https://www.firenzeparcheggi.it/"
+      },
+      {
+       "name": "Destination Florence",
+       "cat": "tourism",
+       "pkg": "it.silfi.feelflorence",
+       "note": "Offizielle Tourismus App mit Routen und Veranstaltungen",
+       "src": "https://www.feelflorence.it/"
+      },
+      {
+       "name": "OperaGuide",
+       "cat": "tourism",
+       "pkg": "it.firenze.duomo.opa",
+       "note": "Offizieller Guide für Dom, Kuppel und Baptisterium",
+       "src": "https://play.google.com/store/apps/details?id=it.firenze.duomo.opa&hl=en&gl=IT"
+      },
+      {
+       "name": "Taxi Move",
+       "cat": "taxi",
+       "pkg": "it.ud.microtek.taximove",
+       "note": "Taxi 4390 Florenz rufen, Preis vorab, Zahlung in App",
+       "src": "https://www.4390.it/"
       }
      ],
      "ll": [
@@ -123197,6 +123276,13 @@
        "src": "https://play.google.com/store/apps/details?id=it.fabbricadigitale.android.lamialiguria",
        "ios": 1399644797,
        "ic": "NHJ1ARIsnDXsTeN25Z3uceV21s14HxRSjv1hlQqQvUAUW2rNAoa0OERGGinwYFLm68PeeO8uLv-KhpBdrdBShTY"
+      },
+      {
+       "name": "Musei Civici di Genova",
+       "cat": "tourism",
+       "pkg": "it.fabbricadigitale.museicivicigenova",
+       "note": "Infos und Führungen zu den städtischen Museen Genuas",
+       "src": "https://play.google.com/store/apps/details?id=it.fabbricadigitale.museicivicigenova&hl=en&gl=IT"
       }
      ],
      "ll": [
@@ -145071,6 +145157,20 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Grotta Gigante",
+       "cat": "tourism",
+       "pkg": "com.divulgando.grottagigante",
+       "note": "Infos und Guide zur Riesenhöhle Grotta Gigante",
+       "src": "https://www.grottagigante.it/"
+      },
+      {
+       "name": "TS on Demand",
+       "cat": "transit",
+       "pkg": "trieste.ridewithvia",
+       "note": "Rufbus von Tpl Fvg in der Provinz Triest buchen",
+       "src": "https://play.google.com/store/apps/details?id=trieste.ridewithvia&hl=en&gl=IT"
       }
      ],
      "ll": [
@@ -206335,6 +206435,20 @@
      ],
      "apps": [
       {
+       "name": "Visit Lund",
+       "cat": "tourism",
+       "pkg": "com.onspotstory.visitlund",
+       "note": "Offizieller Stadtguide mit Rundgängen und Tipps",
+       "src": "https://www.visitlund.se/uppleva-och-gora/aktiviteter-och-natur/visit-lund-appen"
+      },
+      {
+       "name": "Taxi Grand Skåne",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.TaxiGrandSkanelund.app",
+       "note": "Örtliche Taxizentrale in Lund, Festpreis per App",
+       "src": "https://www.taxilund.se/"
+      },
+      {
        "name": "Lundahoj Official",
        "cat": "micro",
        "pkg": "com.jcdecaux.vls.lund",
@@ -214361,6 +214475,13 @@
        "src": "https://www.levi.fi",
        "ios": 1460787758,
        "ic": "oByBeP1gXwgkRlyG7xKXZQm_gToRtKi03uBhGoMKqlsuZOoBqaHH7z-oW6rQfKsQbUsnICA9v7Fu0RFRWiPZRw"
+      },
+      {
+       "name": "Taxi Jessica",
+       "cat": "taxi",
+       "pkg": "fi.rxenterprise.taxijessica",
+       "note": "Örtliches Taxi in Levi und Kittilä bestellen",
+       "src": "https://www.taxijessica.fi/"
       }
      ],
      "kunde": [
@@ -215159,6 +215280,13 @@
       "Rauma"
      ],
      "apps": [
+      {
+       "name": "PayiQ Tickets",
+       "cat": "transit",
+       "pkg": "net.payiq.tickets",
+       "note": "Handytickets für die Stadtbusse Rauma Gyyt",
+       "src": "https://www.rauma.fi/en/housing-and-construction/streets-and-traffic/public-transport/tickets-and-prices/"
+      },
       {
        "name": "Joe Scooter",
        "cat": "micro",
@@ -336314,6 +336442,20 @@
        "src": "https://play.google.com/store/apps/details?id=ae.abudhabiairport.welcome",
        "ios": 6468561918,
        "ic": "uugmfvCeuSTe120RnoRLMk8KoCIueiygqQlIA1KTzSLQOtLeKT9HzrDMgg_64S3nqlszxoCdbMMI-Zy97t9dKeE"
+      },
+      {
+       "name": "Sheikh Zayed Grand Mosque (SZGMC)",
+       "cat": "tourism",
+       "pkg": "com.szgmc.app",
+       "note": "Offizielle Moschee-App: Besuchszeiten, Führungen buchen",
+       "src": "https://www.szgmc.gov.ae/en"
+      },
+      {
+       "name": "Zayed National Museum",
+       "cat": "tourism",
+       "pkg": "ae.zayednationalmuseum.android",
+       "note": "Offizielle Museums-App der Kulturbehörde Abu Dhabi",
+       "src": "https://play.google.com/store/apps/details?id=ae.zayednationalmuseum.android&hl=en&gl=AE"
       }
      ],
      "ll": [
@@ -502435,6 +502577,16 @@
        "url": "https://www.dpm.org.cn/Creative.html",
        "src": "https://www.dpm.org.cn/Creative.html",
        "nostore": true
+      },
+      {
+       "name": "Universal Beijing Resort (北京环球度假区)",
+       "cat": "tourism",
+       "note": "Offizielle Park-App mit Tickets, Wartezeiten und Karte",
+       "url": "https://www.universalbeijingresort.com/zh_CN/app-miniprogram-download",
+       "nostore": true,
+       "use": "limited",
+       "req": "Nicht bei Google Play, APK oder chinesischer App-Store",
+       "src": "https://www.universalbeijingresort.com/zh_CN/app-miniprogram-download"
       }
      ],
      "ll": [
@@ -526338,6 +526490,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Sabarmati Ashram Digital Guide",
+       "cat": "tourism",
+       "pkg": "org.info.gandhiashram",
+       "note": "Offizieller digitaler Rundgang durch Gandhis Ashram",
+       "src": "https://play.google.com/store/apps/details?id=org.info.gandhiashram&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -540624,6 +540783,13 @@
        "url": "https://play.google.com/store/apps/details?id=tw.gov.taipei.eoc&hl=en&gl=TW",
        "src": "https://play.google.com/store/apps/details?id=tw.gov.taipei.eoc&hl=en&gl=TW",
        "ic": "7oXXAJPy4ZXS4UZhJJ6_SQoI8CMwcx0HWASZqknL7zn1MPZRsCj0YTZUvkz7cll_MHN9b2IqVQ_FQqLK4tvT"
+      },
+      {
+       "name": "National Palace Museum Guide (故宮導覽)",
+       "cat": "tourism",
+       "pkg": "com.emct.npm",
+       "note": "Offizieller Audioguide des Nationalen Palastmuseums",
+       "src": "https://play.google.com/store/apps/details?id=com.emct.npm&hl=en&gl=TW"
       }
      ],
      "ll": [
@@ -660248,6 +660414,15 @@
        "src": "https://play.google.com/store/apps/details?id=net.payiq.ekarta&hl=en&gl=RU",
        "ios": 1569780685,
        "ic": "1LrZaRjeRTXOoAazGOpidOecm16mUyw0Lgjb0ashNnyRwgxjiRkz1azffic__c9IFUxchTs4jr4fcjeJt8h4sA"
+      },
+      {
+       "name": "Свердловский транспорт",
+       "cat": "transit",
+       "pkg": "com.ultrastar.svobltransport",
+       "note": "Fahrpläne und Ankunftszeiten der Busse im Gebiet Swerdlowsk",
+       "use": "limited",
+       "req": "Nur Russisch",
+       "src": "https://play.google.com/store/apps/details?id=com.ultrastar.svobltransport"
       }
      ],
      "ll": [
