@@ -986,6 +986,85 @@
    "use": "limited",
    "req": "Russische Telefonnummer nötig",
    "src": "https://taxibeloe.ru/"
+  },
+  {
+   "name": "Транспортная карта Якутии АСОП",
+   "cat": "transit",
+   "pkg": "ru.albank.tk.app",
+   "note": "Transportkarte Jakutsk, Fahrt per Handy zahlen",
+   "city": "Jakutsk",
+   "use": "no",
+   "req": "Russische Bankkarte nötig",
+   "src": "https://tk.albank.ru"
+  },
+  {
+   "name": "EdaYkt",
+   "cat": "delivery",
+   "pkg": "ru.ykt.eda",
+   "note": "Essenslieferung aus über 100 Lokalen in Jakutsk",
+   "city": "Jakutsk",
+   "use": "limited",
+   "req": "russische Karte oder bar zahlen",
+   "src": "https://eda.ykt.ru"
+  },
+  {
+   "name": "Ярославская область транспорт",
+   "cat": "transit",
+   "pkg": "ru.datapax.yaroslavl",
+   "note": "Busse live, Fahrplan und Ticket per QR im Raum Jaroslawl",
+   "city": "Jaroslawl",
+   "use": "limited",
+   "req": "Fahrplan ok, Zahlen nur mit russischer Karte",
+   "src": "https://www.yarobltrans.ru/transport/voprosy-i-otvety/"
+  },
+  {
+   "name": "ПроТранспорт+",
+   "cat": "rail",
+   "pkg": "team.nineone.openloop_app.stage",
+   "note": "Vorortzüge Lastotschka per Standort bezahlen",
+   "city": "Kaliningrad",
+   "use": "no",
+   "req": "Russische Bankkarte nötig",
+   "src": "https://www.comnews.ru/content/238714/2025-04-09/2025-w15/1011/kaliningradskaya-zheleznaya-doroga-vnedryaet-oplatu-biletov-geolokacii"
+  },
+  {
+   "name": "Кострома транспорт",
+   "cat": "transit",
+   "pkg": "ru.datapax.kostroma",
+   "note": "Stadtbusse live auf der Karte, Fahrplan, Routen",
+   "city": "Kostroma",
+   "use": "ok",
+   "src": "https://www.comnews.ru/content/232327/2024-03-28/2024-w13/1011/kostrome-modernizirovana-sistema-raboty-obschestvennogo-transporta-pomoschyu-cifry"
+  },
+  {
+   "name": "Парковки Краснодара",
+   "cat": "parking",
+   "pkg": "ru.parkingkrd",
+   "note": "Städtische Parkplätze in Krasnodar bezahlen",
+   "city": "Krasnodar",
+   "use": "no",
+   "req": "Russische Bankkarte nötig",
+   "src": "https://play.google.com/store/apps/details?id=ru.parkingkrd&hl=ru&gl=RU"
+  },
+  {
+   "name": "Бобровый лог",
+   "cat": "tourism",
+   "pkg": "today.traveler.bobrovylog",
+   "note": "Skigebiet und Funpark in Krasnojarsk, Skipass",
+   "city": "Krasnojarsk",
+   "use": "limited",
+   "req": "Skipass online nur mit russischer Karte",
+   "src": "https://bobrovylog.ru"
+  },
+  {
+   "name": "Курск транспорт",
+   "cat": "transit",
+   "pkg": "ru.datapax.kursk",
+   "note": "Busse live, Fahrplan, Ticket per App in Kursk",
+   "city": "Kursk",
+   "use": "limited",
+   "req": "Fahrplan ok, Zahlen nur mit russischer Karte",
+   "src": "https://newskursk.ru/fn_1118405.html"
   }
  ],
  "replace": [
