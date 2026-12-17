@@ -1164,6 +1164,310 @@
    "use": "limited",
    "req": "Nur auf Japanisch, Registrierung nötig",
    "src": "https://www.kmq-supporters.club/"
+  },
+  {
+   "name": "Akita's Navi",
+   "cat": "transit",
+   "pkg": "jp.lg.akita.pref.akitanavi",
+   "note": "Routensuche für Bus und Bahn in Akita, auch Englisch",
+   "city": "Akita",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.lg.akita.pref.akitanavi"
+  },
+  {
+   "name": "Keisei App",
+   "cat": "rail",
+   "pkg": "jp.KeiseiApp",
+   "note": "Zuglage, Störungen und Skyliner-Reservierung bei Keisei",
+   "city": "Chiba",
+   "use": "limited",
+   "req": "App nur auf Japanisch",
+   "src": "https://www.keisei.co.jp/keisei/keisei_app/"
+  },
+  {
+   "name": "FPDM Exhibition Commentary",
+   "cat": "tourism",
+   "pkg": "jp.co.pscsrv.musenavi.fpdm",
+   "note": "Ausstellungsführer des Dinosauriermuseums in Katsuyama",
+   "city": "Fukui",
+   "use": "ok",
+   "src": "https://www.dinosaur.pref.fukui.jp/museum/commentary_app.html"
+  },
+  {
+   "name": "nimoca Charge App",
+   "cat": "transit",
+   "pkg": "com.nimocaApp.nimoca",
+   "note": "Aufladen der nimoca Karte für Hakodate Bus per NFC",
+   "city": "Hakodate",
+   "use": "limited",
+   "req": "Nur mit nimoca Karte und NFC Handy, App japanisch",
+   "src": "https://www.hakobus.co.jp/"
+  },
+  {
+   "name": "PINA Bus Location",
+   "cat": "transit",
+   "pkg": "jp.co.bitis.pina",
+   "note": "Echtzeitposition von Straßenbahn und Stadtbus",
+   "city": "Kagoshima",
+   "use": "ok",
+   "src": "https://www.kotsu-city-kagoshima.jp/location/"
+  },
+  {
+   "name": "Kagoshima Fan App Wakuwaku",
+   "cat": "tourism",
+   "pkg": "jp.co.symons.kagoshima.app",
+   "note": "Offizielle Stadt App mit Spots und Ticket CUTE",
+   "city": "Kagoshima",
+   "use": "limited",
+   "req": "App japanisch, Registrierung nötig",
+   "src": "https://www.city.kagoshima.lg.jp/kan-senryaku/appli_wakuwaku.html"
+  },
+  {
+   "name": "Kagoshima TAXI",
+   "cat": "taxi",
+   "pkg": "com.kagotaxi.TA2300025",
+   "note": "Taxiruf der Kagoshima Taxi Gruppe im Stadtgebiet",
+   "city": "Kagoshima",
+   "use": "limited",
+   "req": "App japanisch, japanische Nummer meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.kagotaxi.TA2300025"
+  },
+  {
+   "name": "Tsuru Taku (Tsurumaru Kotsu)",
+   "cat": "taxi",
+   "pkg": "jp.system_origin.yubitaku.tsurumaru",
+   "note": "Taxi von Tsurumaru Kotsu in ganz Kagoshima rufen",
+   "city": "Kagoshima",
+   "use": "limited",
+   "req": "App japanisch, japanische Nummer meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=jp.system_origin.yubitaku.tsurumaru"
+  },
+  {
+   "name": "Gifu Taku",
+   "cat": "taxi",
+   "pkg": "com.GifuTaxi.TA2200022",
+   "note": "Offizielle Taxi App von Gifu Kotsu Taxi",
+   "city": "Gifu",
+   "use": "limited",
+   "req": "App japanisch, japanische Nummer meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.GifuTaxi.TA2200022"
+  },
+  {
+   "name": "Entetsu Taxi E-Taku Plus",
+   "cat": "taxi",
+   "pkg": "com.etaku.TA2400037",
+   "note": "Größte Taxiflotte der Region Hamamatsu rufen",
+   "city": "Hamamatsu",
+   "use": "limited",
+   "req": "App japanisch, japanische Nummer meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.etaku.TA2400037"
+  },
+  {
+   "name": "Mie Kotsu Group App",
+   "cat": "transit",
+   "pkg": "jp.co.sanco.lpsanco",
+   "note": "Busfahrplan, Echtzeit und digitale Bustickets in Ise",
+   "city": "Ise",
+   "use": "limited",
+   "req": "App japanisch, Registrierung für Tickets",
+   "src": "https://play.google.com/store/apps/details?id=jp.co.sanco.lpsanco"
+  },
+  {
+   "name": "EMot",
+   "cat": "transit",
+   "pkg": "jp.odakyu.emot",
+   "note": "Enoden Tageskarte Noriorikun digital kaufen",
+   "city": "Kamakura",
+   "use": "ok",
+   "src": "https://www.enoden.co.jp/tourism/ticket/noriorikun/"
+  },
+  {
+   "name": "Keio App",
+   "cat": "transit",
+   "pkg": "jp.co.keio.app.android",
+   "note": "Fahrplan und Störungen der Keio Bahn bis Takao",
+   "city": "Hachiōji",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.co.keio.app.android"
+  },
+  {
+   "name": "Hachioji Takaosan Japan Heritage Guide",
+   "cat": "tourism",
+   "pkg": "jp.app.japanheritagesoto.hachiojitakaosan",
+   "note": "Offizieller Audioguide zu Takao und Hachioji, mehrsprachig",
+   "city": "Hachiōji",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.app.japanheritagesoto.hachiojitakaosan"
+  },
+  {
+   "name": "Seibu Line App",
+   "cat": "transit",
+   "pkg": "jp.seibugroup.seiburailway.seibuapp.client",
+   "note": "Fahrplan und Zugposition der Seibu Bahn nach Hon Kawagoe",
+   "city": "Kawagoe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.seibugroup.seiburailway.seibuapp.client"
+  },
+  {
+   "name": "WOW! HIMEJI Castle Town Tourism",
+   "cat": "tourism",
+   "pkg": "jp.lgt.android.wowhimeji",
+   "note": "Rundgänge um Burg Himeji mit GPS Führung",
+   "city": "Himeji",
+   "use": "ok",
+   "src": "https://www.kobe-np.co.jp/news/himeji/202403/0017393174.shtml"
+  },
+  {
+   "name": "Himeji Central Park",
+   "cat": "tourism",
+   "pkg": "com.tenpoapp2.android.ta01309",
+   "note": "Safaripark und Freizeitpark mit Infos und Tickets",
+   "city": "Himeji",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.tenpoapp2.android.ta01309"
+  },
+  {
+   "name": "Himeji Taxi Shikama",
+   "cat": "taxi",
+   "pkg": "com.shikamak",
+   "note": "Taxi von Shikama Kotsu in Himeji rufen",
+   "city": "Himeji",
+   "use": "limited",
+   "req": "App japanisch, japanische Nummer meist nötig",
+   "src": "https://play.google.com/store/apps/details?id=com.shikamak"
+  },
+  {
+   "name": "Keikyu App",
+   "cat": "transit",
+   "pkg": "keikyu.kq_app",
+   "note": "Fahrplan und Störungen der Keikyu Bahn, Daishi Linie",
+   "city": "Kawasaki",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=keikyu.kq_app"
+  },
+  {
+   "name": "Tokyu Lines App",
+   "cat": "transit",
+   "pkg": "jp.co.tokyu.tokyulinesapplication",
+   "note": "Fahrplan und Betriebslage von Tokyu Bahn und Bus",
+   "city": "Kawasaki",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.co.tokyu.tokyulinesapplication"
+  },
+  {
+   "name": "Katsuyama Taxi",
+   "cat": "taxi",
+   "pkg": "jp.system_origin.yubitaku.katsuyama",
+   "note": "Taxi von Katsuyama in Kokura per Karte rufen",
+   "city": "Kitakyūshū",
+   "use": "limited",
+   "req": "Japanisch, Barzahlung im Taxi",
+   "src": "https://data-max.co.jp/article/35759"
+  },
+  {
+   "name": "Bus Kitakumasan",
+   "cat": "transit",
+   "pkg": "jp.busvision.app.kumamoto.release",
+   "note": "Busposition der fünf Busfirmen in Kumamoto",
+   "city": "Kumamoto",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.busvision.app.kumamoto.release"
+  },
+  {
+   "name": "Kumamoto Kotsu Taxi",
+   "cat": "taxi",
+   "pkg": "jp.system_origin.yubitaku.kumakou",
+   "note": "Taxi von Kumamoto Kotsu im Zentrum rufen",
+   "city": "Kumamoto",
+   "use": "limited",
+   "req": "Japanisch, Zahlung im Taxi",
+   "src": "https://kumamoto-kotsu.co.jp/373/"
+  },
+  {
+   "name": "Kumamoto Castle Official App",
+   "cat": "tourism",
+   "pkg": "com.evixar.kumamotocastle",
+   "note": "Mehrsprachiger Audioguide und AR in der Burg",
+   "city": "Kumamoto",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.evixar.kumamotocastle"
+  },
+  {
+   "name": "Hanshin App",
+   "cat": "transit",
+   "pkg": "com.hanshinapplication",
+   "note": "Betriebslage und Zugposition der Hanshin Bahn",
+   "city": "Kōbe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.hanshinapplication"
+  },
+  {
+   "name": "Hankyu Ensen App",
+   "cat": "transit",
+   "pkg": "jp.co.hankyu.tokkapp",
+   "note": "App der Hankyu Bahn mit Fahrplan und Infos",
+   "city": "Kōbe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=jp.co.hankyu.tokkapp"
+  },
+  {
+   "name": "Sanyo App",
+   "cat": "transit",
+   "pkg": "com.sanyoapplication",
+   "note": "Betriebslage und Zugposition der Sanyo Bahn",
+   "city": "Kōbe",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=com.sanyoapplication"
+  },
+  {
+   "name": "Kobe Sogo Taxi",
+   "cat": "taxi",
+   "pkg": "com.KOBESOGO.TA2200016",
+   "note": "Taxi von Kobe Sogo per App bestellen",
+   "city": "Kōbe",
+   "use": "limited",
+   "req": "Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=com.KOBESOGO.TA2200016"
+  },
+  {
+   "name": "Kochitaku",
+   "cat": "taxi",
+   "pkg": "jp.noruuu.ride.kochitaxi",
+   "note": "Taxis der Kochi Taxivereinigung rufen",
+   "city": "Kōchi",
+   "use": "limited",
+   "req": "Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=jp.noruuu.ride.kochitaxi"
+  },
+  {
+   "name": "Alpico Taxi",
+   "cat": "taxi",
+   "pkg": "com.ALPICO.TA2200019",
+   "note": "Taxi von Alpico in Matsumoto und Umgebung",
+   "city": "Matsumoto",
+   "use": "limited",
+   "req": "Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=com.ALPICO.TA2200019"
+  },
+  {
+   "name": "Miyako GP",
+   "cat": "transit",
+   "pkg": "jp.moaplax.miyakoh",
+   "note": "App von Miyazaki Kotsu mit Bus und Coupons",
+   "city": "Miyazaki",
+   "use": "limited",
+   "req": "Japanisch",
+   "src": "https://play.google.com/store/apps/details?id=jp.moaplax.miyakoh"
+  },
+  {
+   "name": "IBR My Airport Club",
+   "cat": "flights",
+   "pkg": "jp.ajg.ibarakiairport",
+   "note": "Infos und Punkte am Flughafen Ibaraki",
+   "city": "Mito",
+   "use": "limited",
+   "req": "Japanisch, Registrierung",
+   "src": "https://play.google.com/store/apps/details?id=jp.ajg.ibarakiairport"
   }
  ],
  "replace": [
