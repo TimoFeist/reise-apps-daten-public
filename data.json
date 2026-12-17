@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:13",
+ "version": "2026-12-17 10:14",
  "categories": [
   {
    "id": "entry",
@@ -62602,12 +62602,17 @@
      "match": [
       "Amstetten"
      ],
-     "apps": [],
-     "ll": [
-      48.1167,
-      14.8667
+     "apps": [
+      {
+       "name": "Parkster",
+       "cat": "parking",
+       "pkg": "se.parkster.client.android",
+       "note": "Digitaler Parkschein in Amstetten, auch per SMS",
+       "src": "https://www.amstetten.at/serviceleistung/parken/",
+       "ios": 533140250,
+       "ic": "NXvdQltvwxh-DdQT-jjPeNo2mhSuVV1o31GTYFXnwRkuv9HGDs1gV6upNYOrM0cHY3MsLbug0wqh_UjmVXSluw"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tierpark Haag",
@@ -62970,12 +62975,15 @@
      "match": [
       "Dornbirn"
      ],
-     "apps": [],
-     "ll": [
-      47.4167,
-      9.75
+     "apps": [
+      {
+       "name": "VMOBIL On",
+       "cat": "transit",
+       "pkg": "com.ioki.anrufbus",
+       "note": "Rufbus und Nachtbus in Vorarlberg per App buchen",
+       "src": "https://www.vmobil.at/de/bus-bahn/unsere-vmobil-apps/on"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ravensburger Spieleland",
@@ -63219,12 +63227,24 @@
      "match": [
       "Feldkirch"
      ],
-     "apps": [],
-     "ll": [
-      47.2381,
-      9.5983
+     "apps": [
+      {
+       "name": "Feldkirch leben",
+       "cat": "tourism",
+       "pkg": "at.helloagain.feldkirch",
+       "note": "Stadt-App mit Events, Ausflugstipps und Bonuspunkten",
+       "src": "https://www.feldkirch.travel/service/leistungen/feldkirch-app"
+      },
+      {
+       "name": "caruso carsharing",
+       "cat": "carshare",
+       "pkg": "com.zemtu.caruso",
+       "note": "Carsharing in Vorarlberg, auch am Bahnhof Feldkirch",
+       "use": "limited",
+       "req": "Registrierung mit Führerscheinprüfung",
+       "src": "https://www.feldkirch.at/leben-in-feldkirch/mobilitaet/car-sharing"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Heididorf",
@@ -63357,12 +63377,15 @@
      "match": [
       "Flachau"
      ],
-     "apps": [],
-     "ll": [
-      47.3428,
-      13.3922
+     "apps": [
+      {
+       "name": "Salzburg Verkehr Shuttle",
+       "cat": "transit",
+       "pkg": "com.ioki.sbgshuttle",
+       "note": "Rufbus EFA Shuttle in Flachau, Eben und Altenmarkt buchen",
+       "src": "https://www.salzburg-verkehr.at/shuttle/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Erlebnismuseum Anzenaumühle",
@@ -64272,12 +64295,15 @@
      "match": [
       "Innere Stadt"
      ],
-     "apps": [],
-     "ll": [
-      48.2097,
-      16.37
+     "apps": [
+      {
+       "name": "easymobil",
+       "cat": "transit",
+       "pkg": "at.upstream.easymobil",
+       "note": "Tickets für die Badner Bahn ab Wien Oper und den VOR",
+       "src": "https://www.wlb.at/easymobil"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wurstelprater",
@@ -67076,12 +67102,24 @@
      "match": [
       "Lienz"
      ],
-     "apps": [],
-     "ll": [
-      46.8297,
-      12.7697
+     "apps": [
+      {
+       "name": "VVT SmartRide",
+       "cat": "transit",
+       "pkg": "de.hafas.android.vvt",
+       "note": "Fahrplanauskunft des Verkehrsverbunds Tirol",
+       "src": "https://www.osttirol.com/mobilitaet"
+      },
+      {
+       "name": "Parkster",
+       "cat": "parking",
+       "pkg": "se.parkster.client.android",
+       "note": "Parkgebühren auf städtischen Plätzen per Handy zahlen",
+       "src": "https://www.lienz.gv.at/de/stadtverwaltung/zustaendigkeiten/finanzen-abgaben/parkraum",
+       "ios": 533140250,
+       "ic": "NXvdQltvwxh-DdQT-jjPeNo2mhSuVV1o31GTYFXnwRkuv9HGDs1gV6upNYOrM0cHY3MsLbug0wqh_UjmVXSluw"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wild- und Erlebnispark Ferleiten",
@@ -67613,12 +67651,17 @@
      "match": [
       "Mödling"
      ],
-     "apps": [],
-     "ll": [
-      48.0856,
-      16.2831
+     "apps": [
+      {
+       "name": "Parkster",
+       "cat": "parking",
+       "pkg": "se.parkster.client.android",
+       "note": "Kurzparkzone in Mödling per Handy bezahlen",
+       "src": "https://www.moedling.at/Parken_in_Moedling_-_die_Kurzparkzonen_1",
+       "ios": 533140250,
+       "ic": "NXvdQltvwxh-DdQT-jjPeNo2mhSuVV1o31GTYFXnwRkuv9HGDs1gV6upNYOrM0cHY3MsLbug0wqh_UjmVXSluw"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wurstelprater",
@@ -69521,12 +69564,15 @@
      "match": [
       "Spielberg"
      ],
-     "apps": [],
-     "ll": [
-      47.2167,
-      14.7833
+     "apps": [
+      {
+       "name": "Red Bull Ring",
+       "cat": "tourism",
+       "pkg": "at.projektspielberg.android",
+       "note": "Tickets, Lageplan und Infos zu Rennen am Red Bull Ring",
+       "src": "https://www.redbullring.com/en/red-bull-ring/red-bull-ring-app/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Seckau Abbey",
@@ -74726,12 +74772,18 @@
      "match": [
       "Bellinzona"
      ],
-     "apps": [],
-     "ll": [
-      46.1956,
-      9.0238
+     "apps": [
+      {
+       "name": "MyTicino",
+       "cat": "tourism",
+       "note": "Web-App zum Ticino Ticket mit Rabatten und Routen",
+       "url": "https://my.ticino.ch",
+       "nostore": true,
+       "use": "limited",
+       "req": "Ticino Ticket nur mit Übernachtung im Tessin",
+       "src": "https://www.ticino.ch/en/ticino-ticket"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Miniere Turistiche del Lago di Como",
@@ -76003,12 +76055,29 @@
       "Freiburg im Üechtland",
       "Fribourg"
      ],
-     "apps": [],
-     "ll": [
-      46.8,
-      7.15
+     "apps": [
+      {
+       "name": "allPark",
+       "cat": "parking",
+       "pkg": "com.novaconcept_sa.sbadge",
+       "note": "Parkgebühren in der Stadt Freiburg per Handy zahlen",
+       "src": "https://www.ville-fribourg.ch/transport-mobilite/stationnement"
+      },
+      {
+       "name": "Fribourg City Card",
+       "cat": "tourism",
+       "pkg": "com.otipass.fribourg",
+       "note": "Stadtpass mit Museen und Nahverkehr für 1 oder 2 Tage",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.fribourg&hl=en&gl=CH"
+      },
+      {
+       "name": "Fribourg Tourisme AR",
+       "cat": "tourism",
+       "pkg": "ch.fribourgtourisme.app",
+       "note": "Stadtrundgang mit Augmented Reality von Fribourg Tourisme",
+       "src": "https://play.google.com/store/apps/details?id=ch.fribourgtourisme.app&hl=en&gl=CH"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Papiliorama",
@@ -78037,12 +78106,18 @@
      "match": [
       "Locarno"
      ],
-     "apps": [],
-     "ll": [
-      46.1664,
-      8.7997
+     "apps": [
+      {
+       "name": "MyTicino",
+       "cat": "tourism",
+       "note": "Web-App zum Ticino Ticket mit Rabatten und Routen",
+       "url": "https://my.ticino.ch",
+       "nostore": true,
+       "use": "limited",
+       "req": "Ticino Ticket nur mit Übernachtung im Tessin",
+       "src": "https://www.ticino.ch/en/ticino-ticket"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Splash & Spa Tamaro",
@@ -78698,12 +78773,15 @@
      "match": [
       "Montreux"
      ],
-     "apps": [],
-     "ll": [
-      46.435,
-      6.9125
+     "apps": [
+      {
+       "name": "Chillon",
+       "cat": "tourism",
+       "pkg": "ch.texetera.chillon_castle",
+       "note": "Audioguide Schloss Chillon mit Bildern, acht Sprachen",
+       "src": "https://play.google.com/store/apps/details?id=ch.texetera.chillon_castle"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquaparc",
@@ -78929,12 +79007,22 @@
       "Neuchâtel",
       "Neuenburg"
      ],
-     "apps": [],
-     "ll": [
-      46.9903,
-      6.9306
+     "apps": [
+      {
+       "name": "transN",
+       "cat": "transit",
+       "pkg": "ch.transn.app.android",
+       "note": "Fahrplan und Echtzeit für Bus und Bahn im Kanton Neuenburg",
+       "src": "https://www.transn.ch"
+      },
+      {
+       "name": "Fête des Vendanges Neuchâtel",
+       "cat": "tourism",
+       "pkg": "com.feteVendanges",
+       "note": "Offizielle App zum Winzerfest mit Programm und Karte",
+       "src": "https://play.google.com/store/apps/details?id=com.feteVendanges"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Papiliorama",
@@ -79411,12 +79499,22 @@
      "match": [
       "Schaffhausen"
      ],
-     "apps": [],
-     "ll": [
-      47.6965,
-      8.6339
+     "apps": [
+      {
+       "name": "vbsh",
+       "cat": "transit",
+       "pkg": "vbsh.app",
+       "note": "Tickets und Fahrplan der Stadtbusse Schaffhausen",
+       "src": "https://play.google.com/store/apps/details?id=vbsh.app"
+      },
+      {
+       "name": "Rheinfall Audioguide",
+       "cat": "tourism",
+       "pkg": "ch.texetera.rfm",
+       "note": "Offizieller Audioguide zur Bootsfahrt am Rheinfall",
+       "src": "https://play.google.com/store/apps/details?id=ch.texetera.rfm"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Conny-Land",
@@ -79611,12 +79709,15 @@
       "Sion",
       "Sitten"
      ],
-     "apps": [],
-     "ll": [
-      46.2304,
-      7.3661
+     "apps": [
+      {
+       "name": "Ville de Sion",
+       "cat": "tourism",
+       "pkg": "ch.ultrastark.sion",
+       "note": "Offizielle Stadt-App mit Events und praktischen Infos",
+       "src": "https://play.google.com/store/apps/details?id=ch.ultrastark.sion"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Happyland",
@@ -79725,12 +79826,15 @@
      "match": [
       "Solothurn"
      ],
-     "apps": [],
-     "ll": [
-      47.2081,
-      7.5375
+     "apps": [
+      {
+       "name": "Solothurner Musiktage",
+       "cat": "tourism",
+       "pkg": "ch.musiktagesolothurn.festivalapp",
+       "note": "Festival-App der Musiktage mit Programm",
+       "src": "https://play.google.com/store/apps/details?id=ch.musiktagesolothurn.festivalapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Basel Zoo",
@@ -80780,12 +80884,15 @@
      "match": [
       "Zug"
      ],
-     "apps": [],
-     "ll": [
-      47.1681,
-      8.5169
+     "apps": [
+      {
+       "name": "Stadt Zug",
+       "cat": "tourism",
+       "pkg": "ch.innovativeweb.icmsapp.zug",
+       "note": "Offizielle Stadt-App mit Agenda, Museen und Gastronomie",
+       "src": "https://play.google.com/store/apps/details?id=ch.innovativeweb.icmsapp.zug"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alpamare",
@@ -143698,12 +143805,15 @@
      "match": [
       "Termoli"
      ],
-     "apps": [],
-     "ll": [
-      42.0028,
-      14.9947
+     "apps": [
+      {
+       "name": "ATM Molise",
+       "cat": "transit",
+       "pkg": "com.sitrap.atm",
+       "note": "Busse ab Termoli in Molise, Tickets per QR-Code",
+       "src": "https://play.google.com/store/apps/details?id=com.sitrap.atm&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aqualand del Vasto",
@@ -143745,12 +143855,15 @@
      "match": [
       "Terni"
      ],
-     "apps": [],
-     "ll": [
-      42.5608,
-      12.6468
+     "apps": [
+      {
+       "name": "Vivi Terni",
+       "cat": "tourism",
+       "pkg": "com.euromedia.viviterni",
+       "note": "Offizielle Tourismus-App der Stadt Terni",
+       "src": "https://play.google.com/store/apps/details?id=com.euromedia.viviterni&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museo archeologico di Terni",
@@ -144014,12 +144127,36 @@
      "match": [
       "Trapani"
      ],
-     "apps": [],
-     "ll": [
-      38.0175,
-      12.515
+     "apps": [
+      {
+       "name": "ATM Trapani Bus",
+       "cat": "transit",
+       "pkg": "com.bs.otpatmtrapani",
+       "note": "Stadtbusse Trapani: Echtzeit, Routen, Tickets",
+       "src": "https://atmtrapani.it/it/news/mobilita-smart-a-trapani-nasce-atm-trapani-bus-la-nuova-app-ufficiale-per-il-trasporto-pubblico-locale"
+      },
+      {
+       "name": "DropTicket",
+       "cat": "transit",
+       "pkg": "com.atono.dropticket",
+       "note": "Bustickets für ATM Trapani per Handy kaufen",
+       "src": "https://atmtrapani.it/it"
+      },
+      {
+       "name": "Trapani Airport",
+       "cat": "flights",
+       "pkg": "it.airgest.trapaniairport",
+       "note": "Flughafen Trapani Birgi: Flüge, Infos, Services",
+       "src": "https://play.google.com/store/apps/details?id=it.airgest.trapaniairport&hl=en&gl=IT"
+      },
+      {
+       "name": "Cableway Trapani Erice",
+       "cat": "rail",
+       "pkg": "trapaniwelcome.funiviaerice",
+       "note": "Seilbahn Trapani nach Erice: Zeiten und Infos",
+       "src": "https://play.google.com/store/apps/details?id=trapaniwelcome.funiviaerice&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Mother Church of Erice",
@@ -144419,12 +144556,22 @@
      "match": [
       "Treviso"
      ],
-     "apps": [],
-     "ll": [
-      45.6658,
-      12.2456
+     "apps": [
+      {
+       "name": "MoMUp",
+       "cat": "transit",
+       "pkg": "net.pluservice.momup",
+       "note": "Bustickets für MOM in Treviso und Umgebung",
+       "src": "https://play.google.com/store/apps/details?id=net.pluservice.momup&hl=en&gl=IT"
+      },
+      {
+       "name": "TrevisoApp",
+       "cat": "parking",
+       "pkg": "com.bbsitalia.trevisoapp",
+       "note": "Offizielle Stadt-App mit Bezahlung von Parkplätzen",
+       "src": "https://play.google.com/store/apps/details?id=com.bbsitalia.trevisoapp&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Caribe Bay",
@@ -146215,12 +146362,15 @@
      "match": [
       "Udine"
      ],
-     "apps": [],
-     "ll": [
-      46.0667,
-      13.2333
+     "apps": [
+      {
+       "name": "inPark",
+       "cat": "parking",
+       "pkg": "it.ssm.inpark",
+       "note": "Blaue Zonen und Parkhäuser in Udine per App zahlen",
+       "src": "https://www.ssm.it/applicazione-inpark-e-easypark-per-la-sosta-a-raso"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Butterfly house of Bordano",
@@ -146326,12 +146476,15 @@
      "match": [
       "Urbino"
      ],
-     "apps": [],
-     "ll": [
-      43.7252,
-      12.6372
+     "apps": [
+      {
+       "name": "ADRIABUS",
+       "cat": "transit",
+       "pkg": "net.pluservice.adriabus",
+       "note": "Bustickets für Urbino und die Provinz Pesaro-Urbino",
+       "src": "https://www.adriabus.eu/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquafan",
@@ -146495,12 +146648,22 @@
      "match": [
       "Varese"
      ],
-     "apps": [],
-     "ll": [
-      45.8167,
-      8.8333
+     "apps": [
+      {
+       "name": "CTPI",
+       "cat": "transit",
+       "pkg": "it.ctpi.AppCtpi",
+       "note": "Stadt- und Regionalbusse Varese: Fahrplan, Tickets",
+       "src": "https://www.ctpi.it"
+      },
+      {
+       "name": "Sacri Monti sito UNESCO",
+       "cat": "tourism",
+       "pkg": "eu.suggesto.appsacrimonti",
+       "note": "Offizieller Guide zum Sacro Monte di Varese",
+       "src": "https://app.sacrimonti.org/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pombia Safari Park",
@@ -148090,12 +148253,15 @@
      "match": [
       "Ventimiglia"
      ],
-     "apps": [],
-     "ll": [
-      43.7903,
-      7.6083
+     "apps": [
+      {
+       "name": "Città di Ventimiglia",
+       "cat": "tourism",
+       "pkg": "it.comune.ventimiglia.app",
+       "note": "Offizielle Stadt-App: Events, Strände, Rundgänge",
+       "src": "https://play.google.com/store/apps/details?id=it.comune.ventimiglia.app&hl=en&gl=IT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parc Phœnix",
@@ -149137,12 +149303,29 @@
      "match": [
       "Vicenza"
      ],
-     "apps": [],
-     "ll": [
-      45.55,
-      11.55
+     "apps": [
+      {
+       "name": "SVT Vicenza",
+       "cat": "transit",
+       "pkg": "net.pluservice.svtvi",
+       "note": "Busse in Vicenza: Fahrplan, Routen und Handytickets",
+       "src": "https://www.svt.vi.it/it/biglietti-abbonamenti/app"
+      },
+      {
+       "name": "SVT ChiamaBus",
+       "cat": "transit",
+       "pkg": "ridewithvia.vcn.svtondemandvicenza",
+       "note": "Abendlicher Rufbus in Vicenza per App buchen",
+       "src": "https://www.svt.vi.it/it/biglietti-abbonamenti/app"
+      },
+      {
+       "name": "Sosta Vicenza",
+       "cat": "parking",
+       "pkg": "it.eng.municipia.sostavicenza",
+       "note": "Parkgebühren auf blauen Streifen in Vicenza zahlen",
+       "src": "https://mobilita.sostavicenza.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Faunistic Park Cappeller",
@@ -149539,12 +149722,22 @@
      "match": [
       "Vigevano"
      ],
-     "apps": [],
-     "ll": [
-      45.3167,
-      8.8667
+     "apps": [
+      {
+       "name": "Vigevano Bus Sapiens",
+       "cat": "transit",
+       "pkg": "ch.teq.line_vigevano_bs",
+       "note": "Stadtbusse Vigevano: Abfahrten in Echtzeit und Linien",
+       "src": "https://play.google.com/store/apps/details?id=ch.teq.line_vigevano_bs&hl=en&gl=IT"
+      },
+      {
+       "name": "My STAR Mobility",
+       "cat": "transit",
+       "pkg": "com.mercurio.mercurio_ecm.starmobility",
+       "note": "Tickets und Abos für die STAR Busse in Vigevano",
+       "src": "https://starmobility.it/guida-all-acquisto"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ondaland",
@@ -235139,12 +235332,15 @@
      "match": [
       "Arlon"
      ],
-     "apps": [],
-     "ll": [
-      49.6836,
-      5.8167
+     "apps": [
+      {
+       "name": "Arlon en Poche",
+       "cat": "tourism",
+       "pkg": "be.lgc.wep.arlon",
+       "note": "Offizielle Stadt-App mit Infos für Besucher und Termine",
+       "src": "https://play.google.com/store/apps/details?id=be.lgc.wep.arlon"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Escher Déierepark",
@@ -321263,12 +321459,15 @@
      "match": [
       "Guanajuato"
      ],
-     "apps": [],
-     "ll": [
-      21.0178,
-      -101.2567
+     "apps": [
+      {
+       "name": "SIGO GTO",
+       "cat": "taxi",
+       "pkg": "mx.hts.TaxiGtoUsuario",
+       "note": "Staatliche Taxi App von Guanajuato mit Notrufknopf",
+       "src": "https://sigogto.guanajuato.gob.mx"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alhóndiga de Granaditas",
@@ -321298,12 +321497,15 @@
      "match": [
       "Hermosillo"
      ],
-     "apps": [],
-     "ll": [
-      29.075,
-      -110.9583
+     "apps": [
+      {
+       "name": "UNE Transporte Sonora",
+       "cat": "transit",
+       "pkg": "com.bigbangdev.bussonora",
+       "note": "Stadtbusse in Hermosillo live verfolgen, Linieninfos",
+       "src": "https://www.unotv.com/estados/sonora/nueva-ruta-para-linea-electrica-expres-en-hermosillo-checa-por-donde-circulara/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Catedral de Hermosillo",
@@ -321359,12 +321561,15 @@
      "match": [
       "Mazatlán"
      ],
-     "apps": [],
-     "ll": [
-      23.2167,
-      -106.4083
+     "apps": [
+      {
+       "name": "Amamos Mazatlán",
+       "cat": "tourism",
+       "pkg": "mx.gob.mazatlan.mztourist",
+       "note": "Touristen App der Stadt mit Notfallhilfe und Events",
+       "src": "https://play.google.com/store/apps/details?id=mx.gob.mazatlan.mztourist"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Observatorio 1873",
@@ -323207,12 +323412,15 @@
      "match": [
       "Puebla"
      ],
-     "apps": [],
-     "ll": [
-      19.0514,
-      -98.2178
+     "apps": [
+      {
+       "name": "La Ciudad Como Museo",
+       "cat": "tourism",
+       "pkg": "com.ptspublicidad.ciudadcomomuseo",
+       "note": "Audioguide der Stadt für die Altstadt von Puebla",
+       "src": "https://www.nmas.com.mx/puebla/app-la-ciudad-como-museo-ofrece-un-recorrido-por-100-edificios-del-centro-historico-de-puebla/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Africam Safari",
@@ -323328,12 +323536,15 @@
      "match": [
       "Puerto Vallarta"
      ],
-     "apps": [],
-     "ll": [
-      20.6413,
-      -105.2233
+     "apps": [
+      {
+       "name": "Vallarta Plus",
+       "cat": "rail",
+       "pkg": "com.vallartaplus.vallartaplus",
+       "note": "Fernbustickets ab Puerto Vallarta nach Jalisco und Nayarit",
+       "src": "https://www.vallartaplus.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lázaro Cárdenas Park",
@@ -323803,12 +324014,22 @@
      "match": [
       "San Luis Potosí"
      ],
-     "apps": [],
-     "ll": [
-      22.1497,
-      -100.975
+     "apps": [
+      {
+       "name": "Mi Taxi",
+       "cat": "taxi",
+       "pkg": "com.sctapptaxi.mitaxi_pasajero",
+       "note": "Staatliche Taxi App für San Luis Potosí, feste Tarife",
+       "src": "https://planoinformativo.com/1161830/lanzan-la-app-estatal-mi-taxi-"
+      },
+      {
+       "name": "Mi SLP",
+       "cat": "tourism",
+       "pkg": "mx.gob.slp.mislp",
+       "note": "Staats App mit Events, Ausflugszielen und Diensten",
+       "src": "https://play.google.com/store/apps/details?id=mx.gob.slp.mislp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque Tangamanga I",
@@ -323838,12 +324059,22 @@
      "match": [
       "Tijuana"
      ],
-     "apps": [],
-     "ll": [
-      32.5364,
-      -117.0372
+     "apps": [
+      {
+       "name": "Cross Border Xpress",
+       "cat": "flights",
+       "pkg": "com.crossborderxpress.app",
+       "note": "Ticket für die Fußgängerbrücke zum Flughafen Tijuana",
+       "src": "https://www.crossborderxpress.com/en/"
+      },
+      {
+       "name": "StopBus Tijuana",
+       "cat": "transit",
+       "pkg": "com.stopbus_tijuana.stopbus_tijuana",
+       "note": "Busrouten und Ankunftszeiten in Tijuana, Zahlung per QR",
+       "src": "https://www.elimparcial.com/tij/tijuana/2025/01/03/tijuana-impulsa-el-pago-electronico-en-transporte-publico-con-nuevas-medidas-y-tarifas-diferenciadas/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "SeaWorld San Diego",
@@ -324119,12 +324350,15 @@
      "match": [
       "Tuxtla Gutiérrez"
      ],
-     "apps": [],
-     "ll": [
-      16.7531,
-      -93.1156
+     "apps": [
+      {
+       "name": "ParkiTuxtla",
+       "cat": "parking",
+       "pkg": "mx.gob.tuxtla.parkituxtla",
+       "note": "Städtische Parkuhr App für Tuxtla Gutiérrez",
+       "src": "https://play.google.com/store/apps/details?id=mx.gob.tuxtla.parkituxtla&hl=en&gl=MX"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Faustino Miranda Botanical Garden",
@@ -324271,12 +324505,15 @@
      "match": [
       "Villahermosa"
      ],
-     "apps": [],
-     "ll": [
-      17.9878,
-      -92.9194
+     "apps": [
+      {
+       "name": "Movi",
+       "cat": "taxi",
+       "pkg": "com.tabasco.movitab.pasajero",
+       "note": "Offizielle Taxi App des Staates Tabasco",
+       "src": "https://play.google.com/store/apps/details?id=com.tabasco.movitab.pasajero&hl=en&gl=MX"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cathedral of the Lord, Villahermosa",
@@ -336555,12 +336792,15 @@
      "match": [
       "Bloemfontein"
      ],
-     "apps": [],
-     "ll": [
-      -29.1,
-      26.2167
+     "apps": [
+      {
+       "name": "Interstate Bus Lines",
+       "cat": "transit",
+       "pkg": "com.interstate.ibl",
+       "note": "Fahrpläne der Pendlerbusse in Bloemfontein und Umgebung",
+       "src": "https://www.interstate.co.za/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Anglo-Boer War Museum",
@@ -411471,12 +411711,15 @@
      "match": [
       "Barranquilla"
      ],
-     "apps": [],
-     "ll": [
-      10.9833,
-      -74.8019
+     "apps": [
+      {
+       "name": "3732222",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.taximas.gps",
+       "note": "Taxi der Cooperativa Villa Andalucía in Barranquilla rufen",
+       "src": "https://play.google.com/store/apps/details?id=com.autocab.taxibooker.taximas.gps"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "zoologico de barranquilla",
@@ -412381,12 +412624,22 @@
      "match": [
       "Cúcuta"
      ],
-     "apps": [],
-     "ll": [
-      7.9075,
-      -72.5047
+     "apps": [
+      {
+       "name": "RTR Cúcuta",
+       "cat": "taxi",
+       "pkg": "com.radiotaxiradio.cucuta",
+       "note": "Taxi von Radio Taxi Radio in Cúcuta per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.radiotaxiradio.cucuta"
+      },
+      {
+       "name": "Taxi Cootranscúcuta",
+       "cat": "taxi",
+       "pkg": "com.cootranscucuta.cucuta",
+       "note": "Taxi der Kooperative Cootranscúcuta in Cúcuta bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.cootranscucuta.cucuta"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Park of the Greater Colombia",
@@ -412844,12 +413097,22 @@
      "match": [
       "Pereira"
      ],
-     "apps": [],
-     "ll": [
-      4.8144,
-      -75.6947
+     "apps": [
+      {
+       "name": "Busae Pasajeros Pereira",
+       "cat": "transit",
+       "pkg": "com.busae.pasajero.pereira",
+       "note": "Haltestellen, Linien und Ladestellen des Megabús Pereira",
+       "src": "https://megabus.gov.co/images/boletines/MegaBoletin_Abril_Mayo.pdf"
+      },
+      {
+       "name": "Taxis Luxor",
+       "cat": "taxi",
+       "pkg": "com.taxisluxor.pereira",
+       "note": "Taxi der Cooperativa Luxor in Pereira bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxisluxor.pereira"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "PANACA",
