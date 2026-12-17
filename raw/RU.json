@@ -938,6 +938,54 @@
    "use": "limited",
    "req": "Russische Nummer empfohlen, nur bar zahlen",
    "src": "https://taxi-anji.ru"
+  },
+  {
+   "name": "ОМКА",
+   "cat": "transit",
+   "pkg": "ru.ps55.omka",
+   "note": "Omka Verkehrskarte in Omsk aufladen und prüfen",
+   "city": "Omsk",
+   "use": "limited",
+   "req": "Omka-Karte, NFC, Zahlung nur russische Karte/SBP",
+   "src": "http://ps55.ru/"
+  },
+  {
+   "name": "Ключ Севера",
+   "cat": "transit",
+   "pkg": "ru.kgilc.northkey",
+   "note": "Verkehrskarten der Region Murmansk aufladen",
+   "city": "Murmansk",
+   "use": "limited",
+   "req": "Russische Verkehrskarte, Zahlung per SBP/russische Bank",
+   "src": "https://play.google.com/store/apps/details?id=ru.kgilc.northkey&hl=en&gl=RU"
+  },
+  {
+   "name": "Безопасный Новороссийск",
+   "cat": "safety",
+   "pkg": "ru.digitalnvrsk.bn",
+   "note": "Städtische App: Schutzräume, Warnungen, WLAN, ÖPNV",
+   "city": "Noworossijsk",
+   "use": "ok",
+   "src": "https://digitalnvrsk.ru"
+  },
+  {
+   "name": "Виртуальный Новороссийск",
+   "cat": "tourism",
+   "pkg": "ru.digitalnvrsk.vn",
+   "note": "Offizieller Stadtführer mit Karte und Routen",
+   "city": "Noworossijsk",
+   "use": "ok",
+   "src": "https://digitalnvrsk.ru"
+  },
+  {
+   "name": "Такси Белое",
+   "cat": "taxi",
+   "pkg": "ru.taximaster.tmtaxicaller.id3224",
+   "note": "Örtliches Taxi in Orenburg und Umgebung",
+   "city": "Orenburg",
+   "use": "limited",
+   "req": "Russische Telefonnummer nötig",
+   "src": "https://taxibeloe.ru/"
   }
  ],
  "replace": [
