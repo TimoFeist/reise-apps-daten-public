@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-16 14:59",
+ "version": "2026-12-17 01:20",
  "categories": [
   {
    "id": "entry",
@@ -112363,6 +112363,13 @@
      "ic": "lOYdQ0CRvcOY_wXPmEvEnBSYTvJIxTwy_y9zw1MhJcfrwu1hU08Y4swVFKK4Ytp3JKI1lynsfy8jHJEfRxd3DT8"
     },
     {
+     "name": "Calabria Straordinaria",
+     "cat": "tourism",
+     "pkg": "it.turiscalabria.app",
+     "note": "Tourismus-App der Region Kalabrien mit Events",
+     "src": "https://play.google.com/store/apps/details?id=it.turiscalabria.app"
+    },
+    {
      "name": "felyx",
      "cat": "micro",
      "pkg": "com.felyx.android",
@@ -118233,6 +118240,13 @@
        "note": "Flughafen Catania: Flüge und Parken",
        "src": "https://play.google.com/store/apps/details?id=it.aeroporto.catania",
        "ic": "Bt92F9W6lMrJ8w-M8Gvj2cGEU1YPoNyArbgn4X26TaS9__a9R-wqf-UL5egi7BpyYlMWK0hkbGD-KNasi4LarwA"
+      },
+      {
+       "name": "AMTS Smart Parking",
+       "cat": "parking",
+       "pkg": "it.cloud4business.sostare",
+       "note": "Parken, Leihräder und Busse in Catania",
+       "src": "https://play.google.com/store/apps/details?id=it.cloud4business.sostare"
       }
      ],
      "ll": [
@@ -126532,6 +126546,13 @@
        "url": "https://www.milanomalpensa-airport.com",
        "src": "https://www.milanomalpensa-airport.com",
        "ic": "3VwI8zbv_zpSrXWPUo6OhDHdDdU68LcXgqFmlxYEMPpf2eTY8m5Lgg8y5iY78n8gLO9d4r-y7mPfi-LnELKelw"
+      },
+      {
+       "name": "YesMilano Pass",
+       "cat": "tourism",
+       "pkg": "com.voxtours.milanopassapp",
+       "note": "Offizieller Stadtpass mit ÖPNV und Museen",
+       "src": "https://play.google.com/store/apps/details?id=com.voxtours.milanopassapp"
       }
      ],
      "ll": [
@@ -128736,12 +128757,15 @@
      "match": [
       "Matera"
      ],
-     "apps": [],
-     "ll": [
-      40.6667,
-      16.6
+     "apps": [
+      {
+       "name": "My Bus Matera",
+       "cat": "transit",
+       "pkg": "com.miccolis.appotp",
+       "note": "Stadtbusse Matera: Linien, Haltestellen, Zeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.miccolis.appotp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Park of the Rupestrian Churches of Matera",
@@ -128842,12 +128866,15 @@
       "Meran",
       "Merano"
      ],
-     "apps": [],
-     "ll": [
-      46.6696,
-      11.1594
+     "apps": [
+      {
+       "name": "MeranO",
+       "cat": "tourism",
+       "pkg": "com.keepinmind.meran.app",
+       "note": "Offizieller Reiseführer der Kurverwaltung Meran",
+       "src": "https://play.google.com/store/apps/details?id=com.keepinmind.meran.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Women's Museum Meran",
@@ -129120,12 +129147,15 @@
      "match": [
       "Messina"
      ],
-     "apps": [],
-     "ll": [
-      38.1936,
-      15.5542
+     "apps": [
+      {
+       "name": "ATM MovUp",
+       "cat": "transit",
+       "pkg": "net.pluservice.atmmessina",
+       "note": "Bus und Tram in Messina: Tickets und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=net.pluservice.atmmessina"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Regional museum of Messina",
@@ -129284,12 +129314,22 @@
      "match": [
       "Milazzo"
      ],
-     "apps": [],
-     "ll": [
-      38.217,
-      15.237
+     "apps": [
+      {
+       "name": "Giuntabus",
+       "cat": "transit",
+       "pkg": "com.sitrap.giunta2",
+       "note": "Bustickets Milazzo, Messina und Flughafen Catania",
+       "src": "https://play.google.com/store/apps/details?id=com.sitrap.giunta2"
+      },
+      {
+       "name": "AMP Capo Milazzo",
+       "cat": "tourism",
+       "pkg": "it.ampcapomilazzo.app",
+       "note": "Infos zum Meeresschutzgebiet Capo Milazzo",
+       "src": "https://play.google.com/store/apps/details?id=it.ampcapomilazzo.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Nello Cassata Ethnohistory Museum",
@@ -129330,12 +129370,22 @@
      "match": [
       "Modena"
      ],
-     "apps": [],
-     "ll": [
-      44.6458,
-      10.9257
+     "apps": [
+      {
+       "name": "SETA",
+       "cat": "transit",
+       "pkg": "it.setaweb.app.mbe",
+       "note": "Busse in Modena: Fahrpläne und Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=it.setaweb.app.mbe"
+      },
+      {
+       "name": "Prontobus Modena",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.prontobus",
+       "note": "Rufbus in Modena und Provinz buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.ridewithvia.prontobus"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Galleria Estense",
@@ -129952,12 +130002,29 @@
      "match": [
       "Monza"
      ],
-     "apps": [],
-     "ll": [
-      45.5836,
-      9.2736
+     "apps": [
+      {
+       "name": "Autoguidovie",
+       "cat": "transit",
+       "pkg": "net.pluservice.Autoguidovie",
+       "note": "Stadt- und Regionalbusse Monza: Tickets",
+       "src": "https://autoguidovie.it/"
+      },
+      {
+       "name": "Monza Mobilità",
+       "cat": "parking",
+       "pkg": "it.parkit.monzamobilita",
+       "note": "Parkplätze in Monza finden und bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=it.parkit.monzamobilita"
+      },
+      {
+       "name": "Monza Circuit",
+       "cat": "tourism",
+       "pkg": "it.aci.informatica.AutodromoMonza",
+       "note": "Rennstrecke Monza: Events, Tickets, Infos",
+       "src": "https://play.google.com/store/apps/details?id=it.aci.informatica.AutodromoMonza"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Leolandia",
@@ -131961,12 +132028,15 @@
      "match": [
       "Nuoro"
      ],
-     "apps": [],
-     "ll": [
-      40.3201,
-      9.3281
+     "apps": [
+      {
+       "name": "Teseo Nuoro",
+       "cat": "transit",
+       "pkg": "it.greenshare.atpnuoro",
+       "note": "Offizielle App von ATP Nuoro: Route und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=it.greenshare.atpnuoro"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cala Gonone aquarium",
@@ -132339,12 +132409,22 @@
      "match": [
       "Padua"
      ],
-     "apps": [],
-     "ll": [
-      45.4078,
-      11.8733
+     "apps": [
+      {
+       "name": "Busitalia Veneto",
+       "cat": "transit",
+       "pkg": "net.pluservice.busitaliaveneto",
+       "note": "Bus und Tram Padua: Tickets und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=net.pluservice.busitaliaveneto"
+      },
+      {
+       "name": "easyPadova",
+       "cat": "parking",
+       "pkg": "it.parkit.easyPad",
+       "note": "Parken in Padua per App bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=it.parkit.easyPad"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Faunistic Park Cappeller",
@@ -133885,12 +133965,15 @@
      "match": [
       "Pantelleria"
      ],
-     "apps": [],
-     "ll": [
-      36.7875,
-      11.9925
+     "apps": [
+      {
+       "name": "Pantelleria",
+       "cat": "tourism",
+       "pkg": "digital.comune.pantelleria",
+       "note": "Infos und Tipps der Gemeinde zur Insel",
+       "src": "https://play.google.com/store/apps/details?id=digital.comune.pantelleria"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pantelleria National Park",
@@ -133911,12 +133994,22 @@
      "match": [
       "Parma"
      ],
-     "apps": [],
-     "ll": [
-      44.8015,
-      10.328
+     "apps": [
+      {
+       "name": "Teseo TEP",
+       "cat": "transit",
+       "pkg": "it.greenshare.tep",
+       "note": "Offizielle App der TEP: Busse in Parma",
+       "src": "https://play.google.com/store/apps/details?id=it.greenshare.tep"
+      },
+      {
+       "name": "Parma Welcome",
+       "cat": "tourism",
+       "pkg": "it.fabbricadigitale.android.parma2020",
+       "note": "Offizielle Tourismus-App von Parma",
+       "src": "https://www.parmawelcome.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Teatro Farnese",
@@ -134420,12 +134513,15 @@
      "match": [
       "Pavia"
      ],
-     "apps": [],
-     "ll": [
-      45.1853,
-      9.155
+     "apps": [
+      {
+       "name": "Autoguidovie",
+       "cat": "transit",
+       "pkg": "net.pluservice.Autoguidovie",
+       "note": "Stadtbusse Pavia: Tickets und Fahrplan",
+       "src": "https://autoguidovie.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cowboyland",
@@ -134858,12 +134954,22 @@
      "match": [
       "Perugia"
      ],
-     "apps": [],
-     "ll": [
-      43.1119,
-      12.3885
+     "apps": [
+      {
+       "name": "Perugia InApp",
+       "cat": "tourism",
+       "pkg": "com.byway.Perugia",
+       "note": "Rundgänge durch Perugia mit erweiterter Realität",
+       "src": "https://play.google.com/store/apps/details?id=com.byway.Perugia"
+      },
+      {
+       "name": "QuiBUS Umbria",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.quibusumbria",
+       "note": "Rufbus von Busitalia in Umbrien buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.ridewithvia.quibusumbria"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Città della Domenica",
@@ -135128,12 +135234,15 @@
      "match": [
       "Pescara"
      ],
-     "apps": [],
-     "ll": [
-      42.4643,
-      14.2142
+     "apps": [
+      {
+       "name": "Tuabruzzo",
+       "cat": "transit",
+       "pkg": "net.pluservice.tua",
+       "note": "Busse der TUA in Pescara und Abruzzen",
+       "src": "https://play.google.com/store/apps/details?id=net.pluservice.tua"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Abruzzo Zoo",
@@ -135207,12 +135316,15 @@
      "match": [
       "Piacenza"
      ],
-     "apps": [],
-     "ll": [
-      45.05,
-      9.7
+     "apps": [
+      {
+       "name": "SETA",
+       "cat": "transit",
+       "pkg": "it.setaweb.app.mbe",
+       "note": "Busse in Piacenza: Fahrpläne und Echtzeit",
+       "src": "https://www.setaweb.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Galleria d'arte moderna Ricci Oddi",
@@ -135548,12 +135660,22 @@
      "match": [
       "Pisa"
      ],
-     "apps": [],
-     "ll": [
-      43.7167,
-      10.4
+     "apps": [
+      {
+       "name": "ApPisaMobilità",
+       "cat": "parking",
+       "pkg": "com.brav.pisamo",
+       "note": "Parken in Pisa per App bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.brav.pisamo"
+      },
+      {
+       "name": "PisaMo",
+       "cat": "parking",
+       "pkg": "com.app.p9859JE",
+       "note": "App von Pisamo für Mobilitätsdienste in Pisa",
+       "src": "https://www.pisamo.it/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Municipal Aquarium (Livorno)",
@@ -136234,12 +136356,15 @@
       "Pompeii",
       "Pompeji"
      ],
-     "apps": [],
-     "ll": [
-      40.7506,
-      14.4897
+     "apps": [
+      {
+       "name": "SmartLand@Pompei",
+       "cat": "tourism",
+       "pkg": "it.smartlandpompei.prod",
+       "note": "Infoportal des Archäologischen Parks Pompeji",
+       "src": "https://play.google.com/store/apps/details?id=it.smartlandpompei.prod"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Antiquarium in Pompeii",
@@ -136541,12 +136666,15 @@
      "match": [
       "Portofino"
      ],
-     "apps": [],
-     "ll": [
-      44.3042,
-      9.2072
+     "apps": [
+      {
+       "name": "Portofino Official App",
+       "cat": "tourism",
+       "pkg": "com.engitel.portofino",
+       "note": "Offizielle Ortsführung mit Karte und Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.engitel.portofino"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium of Genoa",
@@ -136760,12 +136888,15 @@
      "match": [
       "Prato"
      ],
-     "apps": [],
-     "ll": [
-      43.8808,
-      11.0966
+     "apps": [
+      {
+       "name": "Parking CSC",
+       "cat": "parking",
+       "pkg": "it.parkit.parkingcsc",
+       "note": "Parkhäuser und blaue Zonen in Prato bezahlen",
+       "src": "https://play.google.com/store/apps/details?id=it.parkit.parkingcsc"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zoo di Pistoia",
@@ -137161,12 +137292,15 @@
      "match": [
       "Ravenna"
      ],
-     "apps": [],
-     "ll": [
-      44.4161,
-      12.2017
+     "apps": [
+      {
+       "name": "MyRavenna",
+       "cat": "tourism",
+       "pkg": "com.ravenna.myravenna",
+       "note": "App der Stadt zu Mosaiken und Denkmälern",
+       "src": "https://play.google.com/store/apps/details?id=com.ravenna.myravenna"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Mirabilandia",
@@ -137483,12 +137617,15 @@
      "match": [
       "Reggio Calabria"
      ],
-     "apps": [],
-     "ll": [
-      38.1144,
-      15.65
+     "apps": [
+      {
+       "name": "ATAM",
+       "cat": "transit",
+       "pkg": "com.posytron.atam",
+       "note": "Busse und Parken in Reggio Calabria",
+       "src": "https://play.google.com/store/apps/details?id=com.posytron.atam"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Museum of Magna Græcia",
@@ -137613,12 +137750,22 @@
       "Reggio Emilia",
       "Reggio nell'Emilia"
      ],
-     "apps": [],
-     "ll": [
-      44.7,
-      10.6333
+     "apps": [
+      {
+       "name": "SETA",
+       "cat": "transit",
+       "pkg": "it.setaweb.app.mbe",
+       "note": "Busse in Reggio Emilia: Fahrpläne und Echtzeit",
+       "src": "https://www.setaweb.it/"
+      },
+      {
+       "name": "SostaRE",
+       "cat": "parking",
+       "pkg": "it.til.sostare",
+       "note": "Parken per App in Reggio Emilia, Abrechnung minutengenau",
+       "src": "https://play.google.com/store/apps/details?id=it.til.sostare"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Collezione Maramotti",
@@ -138271,6 +138418,13 @@
        "src": "https://www.museivaticani.va",
        "ios": 6782777760,
        "ic": "YumBM8UKWV7ExhxHZ6fxDFu9S0soUsD0eDyGOA4UGLDcFqwvuJqDFHA0dbNyXyfGavaq6cUUJL0NCYHtbXh5Nw"
+      },
+      {
+       "name": "Cotral",
+       "cat": "transit",
+       "pkg": "it.cotralspa.app",
+       "note": "Regionalbusse in Latium ab Rom, Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=it.cotralspa.app"
       }
      ],
      "ll": [
@@ -141176,12 +141330,15 @@
      "match": [
       "Sciacca"
      ],
-     "apps": [],
-     "ll": [
-      37.5092,
-      13.0889
+     "apps": [
+      {
+       "name": "Sciacca",
+       "cat": "tourism",
+       "pkg": "digital.comune.sciacca",
+       "note": "Veranstaltungen und Routen, von der Gemeinde genehmigt",
+       "src": "https://play.google.com/store/apps/details?id=digital.comune.sciacca"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Monte Kronio",
@@ -141247,12 +141404,15 @@
       "Selinunt",
       "Selinunte"
      ],
-     "apps": [],
-     "ll": [
-      37.5836,
-      12.8247
+     "apps": [
+      {
+       "name": "Selinunte Archaeological Park",
+       "cat": "tourism",
+       "pkg": "com.ettsolutions.selinunte",
+       "note": "Rundwege und Service im Archäologiepark Selinunt",
+       "src": "https://play.google.com/store/apps/details?id=com.ettsolutions.selinunte"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Temple E at Selinunte",
@@ -141481,12 +141641,15 @@
      "match": [
       "Siena"
      ],
-     "apps": [],
-     "ll": [
-      43.3183,
-      11.3314
+     "apps": [
+      {
+       "name": "SìPark",
+       "cat": "parking",
+       "pkg": "com.questit.sipark.android",
+       "note": "Freie Plätze in den Parkhäusern von Siena",
+       "src": "https://play.google.com/store/apps/details?id=com.questit.sipark.android"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Torre del Mangia",
@@ -143153,12 +143316,22 @@
       "Taranto",
       "Tarent"
      ],
-     "apps": [],
-     "ll": [
-      40.4711,
-      17.2431
+     "apps": [
+      {
+       "name": "KYMA Mobilità",
+       "cat": "transit",
+       "pkg": "net.pluservice.amatta",
+       "note": "Bustickets, Parken und Boote in Tarent",
+       "src": "https://play.google.com/store/apps/details?id=net.pluservice.amatta"
+      },
+      {
+       "name": "TarantoGO",
+       "cat": "tourism",
+       "pkg": "it.destinationtaranto.TarantoGO",
+       "note": "Stadtführer mit Routen und Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=it.destinationtaranto.TarantoGO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Archaeological Museum of Taranto",
@@ -143335,12 +143508,15 @@
      "match": [
       "Teramo"
      ],
-     "apps": [],
-     "ll": [
-      42.6589,
-      13.7039
+     "apps": [
+      {
+       "name": "Scopri Teramo",
+       "cat": "tourism",
+       "pkg": "com.comuneteramo.scopriteramo",
+       "note": "Offizieller Stadtrundgang der Gemeinde Teramo",
+       "src": "https://play.google.com/store/apps/details?id=com.comuneteramo.scopriteramo"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Acquapark Onda Blu",
@@ -219763,6 +219939,13 @@
        "pkg": "com.flutter.rspassenger",
        "ic": "mEf5x89VE_O6DkTA9BPCoaoiAyQ_XCVZclnzmqYFhq6wpCRZDECfBarKn_K5crRGpu1TWJsasT65u2XTyPslkQ",
        "ios": 1584070455
+      },
+      {
+       "name": "Latvian National Museum of Art",
+       "cat": "tourism",
+       "pkg": "lv.lnmm",
+       "note": "Audioguide und Rundgänge im Nationalen Kunstmuseum",
+       "src": "https://play.google.com/store/apps/details?id=lv.lnmm"
       },
       {
        "name": "nextbike",
@@ -415465,7 +415648,7 @@
    "src": "https://www.bento.travel/fiji",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind entkriminalisiert, die Akzeptanz in der ländlichen Bevölkerung ist laut Auswärtigem Amt aber gering.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/fidschi-node/fidschisicherheit-226626",
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "cont": "OC",
    "info": {
     "emergency": [
@@ -456749,6 +456932,13 @@
      "src": "https://nayda.app/",
      "ios": 6736912556,
      "ic": "In0_VYO_4mpD3mleIxitMNuY7vJHDZfsn8TqoGlS-SKukXPMt5HrKeFGJC_XcAmNuQK7CRJl6KwHX1toLS8I2c8"
+    },
+    {
+     "name": "Tahwissa",
+     "cat": "tourism",
+     "pkg": "com.tahwissa.tahwissa",
+     "note": "Ausflüge, Unterkünfte und Orte in ganz Algerien",
+     "src": "https://play.google.com/store/apps/details?id=com.tahwissa.tahwissa"
     }
    ],
    "cities": [
@@ -457632,7 +457822,7 @@
    "src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/algeriensicherheit/219044",
    "lgbtq_note": "Homosexuelle Handlungen sind in Algerien gesetzlich verboten und stehen unter Strafe.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/algeriensicherheit/219044",
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "cont": "AF",
    "info": {
     "emergency": [
@@ -526714,6 +526904,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Cochin Airport",
+       "cat": "flights",
+       "pkg": "com.insuide.cochin",
+       "note": "Offizielle App des Flughafens Kochi: Flüge, Infos",
+       "src": "https://play.google.com/store/apps/details?id=com.insuide.cochin"
       }
      ],
      "ll": [
@@ -733396,21 +733593,6 @@
    "cat": "xmas",
    "place": "Place de la Fusterie",
    "lc": "Genf"
-  },
-  {
-   "name": "Kalter Markt in Rheine",
-   "city": "Rheine",
-   "cc": "DE",
-   "lat": 52.282,
-   "lon": 7.441,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "month": 12,
-   "url": "https://www.rheine.de/rathaus-service/dienstleistungen/41.Dienstleistungen-von-A---Z.html?detID=2300",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Innenstadt"
   },
   {
    "name": "Vanhan Joulutori",
