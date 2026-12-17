@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:28",
+ "version": "2026-12-17 10:29",
  "categories": [
   {
    "id": "entry",
@@ -170023,6 +170023,13 @@
      "apps": [
       {
        "name": "Rubis",
+       "cat": "transit",
+       "pkg": "fr.grandbourg.rubis",
+       "note": "Busnetz Rubis: Fahrplan, Echtzeit und Tickets",
+       "src": "https://www.rubis.grandbourg.fr/"
+      },
+      {
+       "name": "Rubis",
        "cat": "micro",
        "pkg": "com.ecovelo.rubis",
        "auto": "gbfs",
@@ -170363,6 +170370,13 @@
       "Brive-la-Gaillarde"
      ],
      "apps": [
+      {
+       "name": "Libéo",
+       "cat": "transit",
+       "pkg": "com.ratp.libeo",
+       "note": "Busnetz Libéo: Routen, Fahrpläne, Störungen",
+       "src": "https://play.google.com/store/apps/details?id=com.ratp.libeo&hl=en&gl=FR"
+      },
       {
        "name": "Vélibéo",
        "cat": "micro",
@@ -171281,6 +171295,38 @@
      ],
      "apps": [
       {
+       "name": "Imag'in",
+       "cat": "transit",
+       "pkg": "com.transdev.sitac",
+       "note": "Stadtbusse Calais: Fahrplan und Verkehrsinfos",
+       "src": "https://play.google.com/store/apps/details?id=com.transdev.sitac&hl=en&gl=FR"
+      },
+      {
+       "name": "LeShuttle",
+       "cat": "rail",
+       "pkg": "com.eurotunnel.myeurotunnel",
+       "note": "Autozug durch den Kanaltunnel buchen",
+       "src": "https://www.leshuttle.com/fr-fr",
+       "ios": 1538605304,
+       "ic": "Yl9uXFdUJZRfFeiyPBIA8LSjnVxhNwnQMd1OA0YrNkqHmrkfKSCgPGI74bqF7l_d0nrXXTSuCE1uwBit00M31Q",
+       "pn": [
+        "AL",
+        "AU",
+        "BR",
+        "CA",
+        "UA",
+        "US"
+       ],
+       "an": [
+        "AL",
+        "AU",
+        "BR",
+        "CA",
+        "UA",
+        "US"
+       ]
+      },
+      {
        "name": "VELECT'IN",
        "cat": "micro",
        "pkg": "com.ecovelo.velectin",
@@ -171813,6 +171859,13 @@
       "Carcassonne"
      ],
      "apps": [
+      {
+       "name": "RTCA",
+       "cat": "transit",
+       "pkg": "fr.airweb.carcassone",
+       "note": "Busse Carcassonne Agglo: Tickets und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=fr.airweb.carcassone&hl=en&gl=FR"
+      },
       {
        "name": "Cyclolibre",
        "cat": "micro",
@@ -173445,6 +173498,20 @@
        "src": "https://courchevel.com/",
        "ios": 1585976129,
        "ic": "Esy26HpBhuqrk7qlDldWpspqcDAKNTlpIn6tiY3nHTpEQUKGV1P9-eOiplkSGJcLQ3-YJbOgW2VBnijGDIwPOTA"
+      },
+      {
+       "name": "Mobilité Courchevel",
+       "cat": "transit",
+       "pkg": "fr.viatransit.courchevel",
+       "note": "Skibusse und Seilbahnen: Echtzeit und Routen",
+       "src": "https://play.google.com/store/apps/details?id=fr.viatransit.courchevel&hl=en&gl=FR"
+      },
+      {
+       "name": "Aquamotion Courchevel",
+       "cat": "tourism",
+       "pkg": "app.aquamotion.courchevel",
+       "note": "Erlebnisbad: Zeitfenster und Tickets buchen",
+       "src": "https://play.google.com/store/apps/details?id=app.aquamotion.courchevel&hl=en&gl=FR"
       }
      ]
     },
@@ -175400,6 +175467,20 @@
      "apps": [
       {
        "name": "impulsyon",
+       "cat": "transit",
+       "pkg": "com.is.android.larochesuryon2",
+       "note": "Busnetz impulsyon: Routen und Echtzeit",
+       "src": "https://play.google.com/store/apps/details?id=com.is.android.larochesuryon2&hl=en&gl=FR"
+      },
+      {
+       "name": "Tickizz impulsyon",
+       "cat": "transit",
+       "pkg": "fr.airweb.larochesuryon",
+       "note": "Bustickets impulsyon aufs Handy kaufen",
+       "src": "https://play.google.com/store/apps/details?id=fr.airweb.larochesuryon&hl=en&gl=FR"
+      },
+      {
+       "name": "impulsyon",
        "cat": "micro",
        "pkg": "com.ecovelo.impulsyon",
        "auto": "gbfs",
@@ -175645,6 +175726,13 @@
       "Laon"
      ],
      "apps": [
+      {
+       "name": "TUL•M",
+       "cat": "transit",
+       "pkg": "fr.airweb.laon",
+       "note": "Bustickets für das Stadtnetz Laon kaufen",
+       "src": "https://play.google.com/store/apps/details?id=fr.airweb.laon&hl=en&gl=FR"
+      },
       {
        "name": "Vélo'Cité",
        "cat": "micro",
@@ -180674,6 +180762,27 @@
      ],
      "apps": [
       {
+       "name": "STAN",
+       "cat": "transit",
+       "pkg": "fr.cityway.android.stan",
+       "note": "Busse und Tram Nancy: Routen, Echtzeit, Störungen",
+       "src": "https://www.reseau-stan.com/"
+      },
+      {
+       "name": "Nancy City Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.nancycitypass",
+       "note": "Stadtpass Nancy mit Partnerorten und Offline-Karte",
+       "src": "https://www.destination-nancy.com/tourisme/quoi-faire-a-nancy/nancy-citypass/"
+      },
+      {
+       "name": "G-Ny Stationnement",
+       "cat": "parking",
+       "pkg": "eu.g_ny.park",
+       "note": "Freie Plätze und Preise der Parkhäuser in Echtzeit",
+       "src": "https://www.destination-nancy.com/tourisme/quoi-faire-a-nancy/infos-pratiques/applis-mobiles/"
+      },
+      {
        "name": "Vélostan'lib officiel",
        "cat": "micro",
        "pkg": "com.jcdecaux.vls.nancy",
@@ -182148,6 +182257,13 @@
      ],
      "apps": [
       {
+       "name": "TanLib",
+       "cat": "transit",
+       "pkg": "fr.profilweb.tanlib.niort",
+       "note": "Kostenlose Busse Niort: Fahrpläne und Echtzeit",
+       "src": "https://www.tanlib.com/"
+      },
+      {
        "name": "Vélo Tanlib",
        "cat": "micro",
        "pkg": "com.ecovelo.tanlib",
@@ -182268,6 +182384,27 @@
       "Nîmes"
      ],
      "apps": [
+      {
+       "name": "TangoBus",
+       "cat": "transit",
+       "pkg": "fr.cityway.maas.tango",
+       "note": "Busnetz Tango: Routen, Fahrpläne, Störungen",
+       "src": "https://www.tangobus.fr/"
+      },
+      {
+       "name": "Nîmes CITYPASS",
+       "cat": "tourism",
+       "pkg": "com.otipass.nimes",
+       "note": "Stadtpass Nîmes mit Partnerorten und Karte",
+       "src": "https://nimescitypass.com/lang/fr"
+      },
+      {
+       "name": "Nîmes",
+       "cat": "parking",
+       "pkg": "com.lumiplan.nimes",
+       "note": "Stadt-App: Parken bezahlen, freie Parkhausplätze",
+       "src": "https://play.google.com/store/apps/details?id=com.lumiplan.nimes&hl=en&gl=FR"
+      },
       {
        "name": "Nemovélo",
        "cat": "micro",
