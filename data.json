@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:21",
+ "version": "2026-12-17 10:22",
  "categories": [
   {
    "id": "entry",
@@ -25803,6 +25803,20 @@
      "an": [
       "*"
      ]
+    },
+    {
+     "name": "VisitFRA",
+     "cat": "flights",
+     "pkg": "com.fraport.visitfra.ios",
+     "note": "Offizieller Guide fürs Besucherzentrum am Flughafen FRA",
+     "src": "https://play.google.com/store/apps/details?id=com.fraport.visitfra.ios&hl=en&gl=DE"
+    },
+    {
+     "name": "SmartDepart",
+     "cat": "flights",
+     "pkg": "com.smartdepart.app",
+     "note": "Zeitfenster für Sicherheitskontrolle (HAJway) buchen",
+     "src": "https://www.hannover-airport.de/rund-ums-fliegen/hajway/"
     },
     {
      "name": "nextbike",
@@ -150790,12 +150804,15 @@
      "match": [
       "Albufeira"
      ],
-     "apps": [],
-     "ll": [
-      37.0897,
-      -8.2458
+     "apps": [
+      {
+       "name": "Zoomarine Algarve",
+       "cat": "tourism",
+       "pkg": "pt.zoomarine.app",
+       "note": "Meerespark bei Albufeira: Showzeiten, Plan, Tickets",
+       "src": "https://www.zoomarine.pt/pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zoomarine",
@@ -151029,12 +151046,22 @@
      "match": [
       "Alcobaça"
      ],
-     "apps": [],
-     "ll": [
-      39.55,
-      -8.975
+     "apps": [
+      {
+       "name": "APP Alcobaça",
+       "cat": "tourism",
+       "pkg": "pt.airc.ourcity.teste.cm.alcobaca",
+       "note": "Offizielle App der Stadt: Infos, Sehenswürdigkeiten, Wege",
+       "src": "https://cm-alcobaca.pt/51729/app"
+      },
+      {
+       "name": "Visit Oeste Portugal",
+       "cat": "tourism",
+       "pkg": "pt.oestecim.oesteapp",
+       "note": "Reiseführer der Region Oeste mit Routen und Sehenswertem",
+       "src": "https://play.google.com/store/apps/details?id=pt.oestecim.oesteapp&hl=en&gl=PT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of Alcobaça",
@@ -151236,12 +151263,15 @@
      "match": [
       "Angra do Heroísmo"
      ],
-     "apps": [],
-     "ll": [
-      38.6558,
-      -27.2153
+     "apps": [
+      {
+       "name": "MyAngra",
+       "cat": "tourism",
+       "pkg": "pt.airc.ourcity.teste.cm.angradoheroismo",
+       "note": "Offizielle Stadt-App: News, Sehenswertes, Wanderwege",
+       "src": "https://angradoheroismo.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museu de Angra do Heroísmo",
@@ -151323,12 +151353,36 @@
      "match": [
       "Aveiro"
      ],
-     "apps": [],
-     "ll": [
-      40.6389,
-      -8.6553
+     "apps": [
+      {
+       "name": "Aveiro Tourism",
+       "cat": "tourism",
+       "pkg": "pt.aveiro.turismo",
+       "note": "Offizielle Touristen-App der Stadt: Sehenswertes, Events",
+       "src": "https://www.cm-aveiro.pt/inovacao/app-aveiro"
+      },
+      {
+       "name": "Aveiro",
+       "cat": "transit",
+       "pkg": "pt.aveiro.cityfy",
+       "note": "Stadt-App mit AveiroBus-Fahrplänen, News und Warnungen",
+       "src": "https://www.cm-aveiro.pt/inovacao/app-aveiro"
+      },
+      {
+       "name": "BUGA",
+       "cat": "micro",
+       "pkg": "pt.multiverso.bikesharing.bikesharing",
+       "note": "Städtisches Leihradsystem BUGA per App ausleihen",
+       "src": "https://rotadabairrada.pt/en/where-to-go/buga"
+      },
+      {
+       "name": "BusWay",
+       "cat": "transit",
+       "pkg": "pt.cira.move_me3",
+       "note": "Regionalbusse rund um Aveiro: Haltestellen, Fahrpläne",
+       "src": "https://www.busway.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Vista Alegre",
@@ -261440,12 +261494,29 @@
      "match": [
       "Kilkenny"
      ],
-     "apps": [],
-     "ll": [
-      52.6506,
-      -7.2514
+     "apps": [
+      {
+       "name": "Kilkenny Taxis",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.KILKENNYTAXIS.app",
+       "note": "Taxi in Kilkenny bestellen und Anfahrt live verfolgen",
+       "src": "https://www.kilkennytaxis.ie/"
+      },
+      {
+       "name": "The Kilkenny App",
+       "cat": "tourism",
+       "pkg": "com.thekilkennyapp.flutter_dev",
+       "note": "Von Visit Kilkenny empfohlen: Events, Orte, Stadtinfos",
+       "src": "https://visitkilkenny.ie/"
+      },
+      {
+       "name": "Kilkenny Eats",
+       "cat": "delivery",
+       "pkg": "com.kilkennyeats",
+       "note": "Essen bestellen bei Lieferdiensten in Kilkenny",
+       "src": "https://www.kilkennyeats.ie/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kilkenny Castle",
@@ -261696,12 +261767,15 @@
      "match": [
       "Sligo"
      ],
-     "apps": [],
-     "ll": [
-      54.2667,
-      -8.4833
+     "apps": [
+      {
+       "name": "Yeats Unwrapped in Sligo",
+       "cat": "tourism",
+       "pkg": "uk.co.audiotrails.yeats",
+       "note": "Sechs Yeats-Routen rund um Sligo mit Gedichten und Fotos",
+       "src": "https://sligo.ie/get-close-to-wb-yeats-in-sligo/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parke's Castle",
@@ -261774,12 +261848,29 @@
      "match": [
       "Waterford"
      ],
-     "apps": [],
-     "ll": [
-      52.2583,
-      -7.119
+     "apps": [
+      {
+       "name": "Waterford eParking",
+       "cat": "parking",
+       "pkg": "com.parkmagic.waterford",
+       "note": "Offizielle Park-App der Stadt, auch Dungarvan und Tramore",
+       "src": "https://waterfordcouncil.ie/services/roads-transport/parking/"
+      },
+      {
+       "name": "Rapid Cabs",
+       "cat": "taxi",
+       "pkg": "com.autocab.taxibooker.rapidcabs.waterford",
+       "note": "Taxi in Waterford buchen, verfolgen und bezahlen",
+       "src": "https://www.rapidcabs.com/"
+      },
+      {
+       "name": "Waterford Eats",
+       "cat": "delivery",
+       "pkg": "com.waterfordeats",
+       "note": "Essen bestellen bei Lieferdiensten in Waterford",
+       "src": "https://www.waterford-eats.ie/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Reginald's Tower",
@@ -262013,12 +262104,22 @@
      "match": [
       "Wexford"
      ],
-     "apps": [],
-     "ll": [
-      52.3383,
-      -6.4617
+     "apps": [
+      {
+       "name": "Wexford eParking",
+       "cat": "parking",
+       "pkg": "com.parkmagic.wexford",
+       "note": "Offizielle Park-App des Wexford County Council",
+       "src": "https://www.wexfordcoco.ie/roads-travel-and-parking/parking-and-parking-fines/eparking"
+      },
+      {
+       "name": "Wexford Bus",
+       "cat": "rail",
+       "pkg": "com.tm.wexfordbuses",
+       "note": "Fernbus nach Dublin und Flughafen, Tickets und Live-Ortung",
+       "src": "https://play.google.com/store/apps/details?id=com.tm.wexfordbuses&hl=en&gl=IE"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Rathmacknee Castle",
@@ -365064,12 +365165,15 @@
      "match": [
       "Agadir"
      ],
-     "apps": [],
-     "ll": [
-      30.4214,
-      -9.5831
+     "apps": [
+      {
+       "name": "Agadir Oufella",
+       "cat": "tourism",
+       "pkg": "com.picaxel.agof2025",
+       "note": "Tickets, Zeitfenster und Audioguide für die Kasbah",
+       "src": "https://www.agadir-oufella.ma/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Olhão Garden",
@@ -365656,12 +365760,15 @@
       "Fez",
       "Fès"
      ],
-     "apps": [],
-     "ll": [
-      34.0433,
-      -5.0033
+     "apps": [
+      {
+       "name": "Visit Fes Meknes Region",
+       "cat": "tourism",
+       "pkg": "com.visitfesmeknes.application",
+       "note": "Offizieller Regionalführer Fès Meknès, auch offline",
+       "src": "https://play.google.com/store/apps/details?id=com.visitfesmeknes.application"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dar Batha",
@@ -398000,12 +398107,29 @@
      "match": [
       "Trujillo"
      ],
-     "apps": [],
-     "ll": [
-      -8.1119,
-      -79.0289
+     "apps": [
+      {
+       "name": "Trujillo Mi Ruta",
+       "cat": "transit",
+       "pkg": "dev.trufi.trujillo",
+       "note": "Städtischer Routenplaner für Busse und Haltestellen",
+       "src": "https://www.gob.pe/institucion/munitrujillo/noticias/1371063-implementan-aplicativos-para-ordenar-el-transporte-y-mejorar-el-servicio-al-ciudadano"
+      },
+      {
+       "name": "Taxi Trujillo",
+       "cat": "taxi",
+       "pkg": "com.gerenciasistemas.mpt.taximpt",
+       "note": "Taxi-App der Stadt mit registrierten Taxis",
+       "src": "https://www.gob.pe/institucion/munitrujillo/noticias/1222662-la-mpt-lanza-este-lunes-11-el-aplicativo-taxi-trujillo"
+      },
+      {
+       "name": "Taxi Sonrisas",
+       "cat": "taxi",
+       "pkg": "pe.taxisonrisas.app",
+       "note": "Taxi der Zentrale Taxi Sonrisas in Trujillo bestellen",
+       "src": "https://taxisonrisas.pe"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Trujillo Cathedral",
@@ -403880,12 +404004,16 @@
      "match": [
       "Hammamet"
      ],
-     "apps": [],
-     "ll": [
-      36.4167,
-      10.6
+     "apps": [
+      {
+       "name": "TAV Mobile",
+       "cat": "flights",
+       "pkg": "aero.tav.mobile",
+       "note": "Fluginfos und Service am Flughafen Enfidha-Hammamet",
+       "src": "https://www.enfidhahammametairport.com",
+       "ios": 460329938
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pupput",
@@ -406096,12 +406224,15 @@
      "match": [
       "Arusha"
      ],
-     "apps": [],
-     "ll": [
-      -3.3667,
-      36.6833
+     "apps": [
+      {
+       "name": "Kilimanjaro Express",
+       "cat": "rail",
+       "pkg": "com.kilimanjaroexpress.app",
+       "note": "Fernbus-Tickets ab Arusha nach Dar es Salaam und mehr",
+       "src": "https://kilimanjaroexpress.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Arusha Declaration Monument",
@@ -414820,12 +414951,15 @@
      "match": [
       "Otavalo"
      ],
-     "apps": [],
-     "ll": [
-      0.2333,
-      -78.2667
+     "apps": [
+      {
+       "name": "Pasaporte Imbabura",
+       "cat": "tourism",
+       "pkg": "com.imbabura.pasaporte",
+       "note": "Sehenswertes und Gastronomie der Provinz Imbabura",
+       "src": "https://pasaporte.imbabura.gob.ec/pdp.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Wiwa Quito",
@@ -466381,12 +466515,15 @@
      "match": [
       "Encarnación"
      ],
-     "apps": [],
-     "ll": [
-      -27.3333,
-      -55.8667
+     "apps": [
+      {
+       "name": "SEM Encarnación",
+       "cat": "parking",
+       "pkg": "ar.com.setmobile.encarnacion",
+       "note": "Parkguthaben fürs städtische Parksystem per Karte kaufen",
+       "src": "https://www.abc.com.py/economia/2025/02/03/servicio-de-estacionamiento-medido-esta-vigente-desde-hoy-en-encarnacion/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Joseph's Cathedral, Posadas",
@@ -644530,12 +644667,26 @@
       "Jakutsk",
       "Yakutsk"
      ],
-     "apps": [],
-     "ll": [
-      62.0272,
-      129.7319
+     "apps": [
+      {
+       "name": "Транспортная карта Якутии АСОП",
+       "cat": "transit",
+       "pkg": "ru.albank.tk.app",
+       "note": "Transportkarte Jakutsk, Fahrt per Handy zahlen",
+       "use": "no",
+       "req": "Russische Bankkarte nötig",
+       "src": "https://tk.albank.ru"
+      },
+      {
+       "name": "EdaYkt",
+       "cat": "delivery",
+       "pkg": "ru.ykt.eda",
+       "note": "Essenslieferung aus über 100 Lokalen in Jakutsk",
+       "use": "limited",
+       "req": "russische Karte oder bar zahlen",
+       "src": "https://eda.ykt.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Komuz Museum",
@@ -644645,12 +644796,17 @@
       "Jaroslawl",
       "Yaroslavl"
      ],
-     "apps": [],
-     "ll": [
-      57.6264,
-      39.8933
+     "apps": [
+      {
+       "name": "Ярославская область транспорт",
+       "cat": "transit",
+       "pkg": "ru.datapax.yaroslavl",
+       "note": "Busse live, Fahrplan und Ticket per QR im Raum Jaroslawl",
+       "use": "limited",
+       "req": "Fahrplan ok, Zahlen nur mit russischer Karte",
+       "src": "https://www.yarobltrans.ru/transport/voprosy-i-otvety/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Yaroslavl Zoo",
@@ -644779,12 +644935,17 @@
      "match": [
       "Kaliningrad"
      ],
-     "apps": [],
-     "ll": [
-      54.7167,
-      20.5
+     "apps": [
+      {
+       "name": "ПроТранспорт+",
+       "cat": "rail",
+       "pkg": "team.nineone.openloop_app.stage",
+       "note": "Vorortzüge Lastotschka per Standort bezahlen",
+       "use": "no",
+       "req": "Russische Bankkarte nötig",
+       "src": "https://www.comnews.ru/content/238714/2025-04-09/2025-w15/1011/kaliningradskaya-zheleznaya-doroga-vnedryaet-oplatu-biletov-geolokacii"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kaliningrad Zoo",
@@ -646136,12 +646297,15 @@
      "match": [
       "Kostroma"
      ],
-     "apps": [],
-     "ll": [
-      57.7681,
-      40.9269
+     "apps": [
+      {
+       "name": "Кострома транспорт",
+       "cat": "transit",
+       "pkg": "ru.datapax.kostroma",
+       "note": "Stadtbusse live auf der Karte, Fahrplan, Routen",
+       "src": "https://www.comnews.ru/content/232327/2024-03-28/2024-w13/1011/kostrome-modernizirovana-sistema-raboty-obschestvennogo-transporta-pomoschyu-cifry"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ipatiev Monastery",
@@ -646172,12 +646336,17 @@
      "match": [
       "Krasnodar"
      ],
-     "apps": [],
-     "ll": [
-      45.0333,
-      38.9833
+     "apps": [
+      {
+       "name": "Парковки Краснодара",
+       "cat": "parking",
+       "pkg": "ru.parkingkrd",
+       "note": "Städtische Parkplätze in Krasnodar bezahlen",
+       "use": "no",
+       "req": "Russische Bankkarte nötig",
+       "src": "https://play.google.com/store/apps/details?id=ru.parkingkrd&hl=ru&gl=RU"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ocean Park, Krasnodar",
@@ -646315,12 +646484,17 @@
       "Krasnojarsk",
       "Krasnoyarsk"
      ],
-     "apps": [],
-     "ll": [
-      56.0089,
-      92.8719
+     "apps": [
+      {
+       "name": "Бобровый лог",
+       "cat": "tourism",
+       "pkg": "today.traveler.bobrovylog",
+       "note": "Skigebiet und Funpark in Krasnojarsk, Skipass",
+       "use": "limited",
+       "req": "Skipass online nur mit russischer Karte",
+       "src": "https://bobrovylog.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Royev Ruchey Zoo",
@@ -646413,12 +646587,17 @@
      "match": [
       "Kursk"
      ],
-     "apps": [],
-     "ll": [
-      51.7372,
-      36.1872
+     "apps": [
+      {
+       "name": "Курск транспорт",
+       "cat": "transit",
+       "pkg": "ru.datapax.kursk",
+       "note": "Busse live, Fahrplan, Ticket per App in Kursk",
+       "use": "limited",
+       "req": "Fahrplan ok, Zahlen nur mit russischer Karte",
+       "src": "https://newskursk.ru/fn_1118405.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Church of Our Lady of the Assumption, Kursk",
