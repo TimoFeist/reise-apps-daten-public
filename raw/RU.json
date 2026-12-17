@@ -1144,6 +1144,56 @@
    "city": "Rjasan",
    "use": "ok",
    "src": "https://ryazantourism.ru/"
+  },
+  {
+   "name": "KASSABUS",
+   "cat": "rail",
+   "pkg": "ru.kassabus.app",
+   "note": "Busfahrpläne und Tickets der Gruppe Noi 64 ab Saratow",
+   "city": "Saratow",
+   "use": "limited",
+   "req": "Russische Nummer, Zahlung nur mit russischer Karte",
+   "src": "https://kassabus.ru/"
+  },
+  {
+   "name": "Автовокзал Смоленска",
+   "cat": "rail",
+   "pkg": "ru.smolensk.app",
+   "note": "Fahrplan und Tickets des Busbahnhofs Smolensk",
+   "city": "Smolensk",
+   "use": "limited",
+   "req": "Russische Nummer, Zahlung nur mit russischer Karte",
+   "src": "https://smolavtovokzal.ru/"
+  },
+  {
+   "name": "Ставрополье",
+   "cat": "transit",
+   "pkg": "ru.stavtransport.stavropolye",
+   "note": "Verkehrskarte Stawropolje aufladen und Guthaben prüfen",
+   "city": "Stawropol",
+   "use": "limited",
+   "req": "Stawropolje-Karte, Zahlung nur mit russischer Karte",
+   "src": "https://stavtransport.ru"
+  },
+  {
+   "name": "Такси Минутка Таганрог",
+   "cat": "taxi",
+   "pkg": "ru.taximaster.tmtaxicaller.id3246",
+   "note": "Örtliches Taxi in Taganrog per App bestellen",
+   "city": "Taganrog",
+   "use": "limited",
+   "req": "Russische Nummer für SMS, sonst Barzahlung",
+   "src": "https://www.minutka-tgn.ru"
+  },
+  {
+   "name": "Такси 703-703",
+   "cat": "taxi",
+   "pkg": "lime.taxi.key.id77_2",
+   "note": "Örtliche Taxizentrale in Tambow und Umgebung",
+   "city": "Tambow",
+   "use": "limited",
+   "req": "Russische Nummer für SMS, sonst Barzahlung",
+   "src": "https://www.taxi703703.com/"
   }
  ],
  "replace": [
