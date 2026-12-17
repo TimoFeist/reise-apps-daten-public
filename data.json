@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:41",
+ "version": "2026-12-17 10:42",
  "categories": [
   {
    "id": "entry",
@@ -233253,6 +233253,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Kröller-Müller Geo Route",
+       "cat": "tourism",
+       "pkg": "com.krollermuller",
+       "note": "Schatzsuche im Skulpturengarten des Kröller-Müller Museums",
+       "src": "https://play.google.com/store/apps/details?id=com.krollermuller&hl=en&gl=NL"
       }
      ],
      "kunde": [
@@ -279082,6 +279089,41 @@
      "pkg": "gbis.gbandroid",
      "note": "Günstige Tankstellen und aktuelle Spritpreise finden",
      "src": "https://play.google.com/store/apps/details?id=gbis.gbandroid&hl=en&gl=US"
+    },
+    {
+     "name": "Cincinnati Airport (CVG) Info",
+     "cat": "flights",
+     "pkg": "com.frugalflyer.airport.cvg",
+     "note": "Abflüge, Ankünfte und Infos zum Flughafen CVG",
+     "src": "https://www.cvgairport.com/"
+    },
+    {
+     "name": "Gerald R. Ford Airport",
+     "cat": "flights",
+     "pkg": "com.prodigiq.grrairport",
+     "note": "Flughafen Grand Rapids: Flüge, Parken, Wartezeiten",
+     "src": "https://www.grr.org/amenities"
+    },
+    {
+     "name": "KOA Airport",
+     "cat": "flights",
+     "pkg": "com.hawaiidotairports.koa",
+     "note": "Flughafen Kona (Big Island): Flüge, Karten, Infos",
+     "src": "https://play.google.com/store/apps/details?id=com.hawaiidotairports.koa&hl=en&gl=US"
+    },
+    {
+     "name": "LIH Airport",
+     "cat": "flights",
+     "pkg": "com.hawaiidotairports.lih",
+     "note": "Flughafen Lihue (Kauai): Flüge, Karten, Infos",
+     "src": "https://play.google.com/store/apps/details?id=com.hawaiidotairports.lih&hl=en&gl=US"
+    },
+    {
+     "name": "OGG Airport",
+     "cat": "flights",
+     "pkg": "com.hawaiidotairports.ogg",
+     "note": "Flughafen Kahului (Maui): Flüge, Karten, Infos",
+     "src": "https://play.google.com/store/apps/details?id=com.hawaiidotairports.ogg&hl=en&gl=US"
     },
     {
      "name": "Bird",
@@ -425833,6 +425875,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Hinanjo e Go!",
+       "cat": "safety",
+       "pkg": "jp.lg.hiroshima.city.bousai",
+       "note": "Evakuierungs App der Stadt mit Route zur Notunterkunft",
+       "src": "https://www.city.hiroshima.lg.jp/saigaiinfo/bousai_machi/1039069/1039073.html"
       }
      ],
      "ll": [
@@ -446285,6 +446334,49 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Sotetsu Line App",
+       "cat": "transit",
+       "pkg": "jp.co.sotetsu.sotetsulineapplication",
+       "note": "Fahrplan, Störungen und Zugpositionen der Sotetsu Linie",
+       "src": "https://www.sotetsu.co.jp/train/sotetsuline-app/"
+      },
+      {
+       "name": "Sanwa Kotsu Taxi",
+       "cat": "taxi",
+       "pkg": "screen.taxidispatch.com.taxidispatch",
+       "note": "Taxi von Sanwa Kotsu im Raum Yokohama per App bestellen",
+       "use": "limited",
+       "req": "Nur Japanisch",
+       "src": "https://www.sanwakoutsu.co.jp/sanwa_app/"
+      },
+      {
+       "name": "Yokohama Hakkeijima Sea Paradise",
+       "cat": "tourism",
+       "pkg": "tokyo.eventos.seaparadise",
+       "note": "Offizielle App mit Lageplan und Gutscheinen für Sea Paradise",
+       "use": "limited",
+       "req": "Überwiegend Japanisch",
+       "src": "https://www.seaparadise.co.jp/news/seapara_app/"
+      },
+      {
+       "name": "Yokohama Red Brick Warehouse Events",
+       "cat": "tourism",
+       "pkg": "jp.co.mcud.eventapp",
+       "note": "Veranstaltungen und Vorteile im Roten Backsteinlagerhaus",
+       "use": "limited",
+       "req": "Nur Japanisch",
+       "src": "https://www.yokohama-akarenga.jp/app/"
+      },
+      {
+       "name": "Yokohama Hinan Navi",
+       "cat": "safety",
+       "pkg": "jp.lg.yokohama.city.bousai",
+       "note": "Offizielle Katastrophenschutz App mit Notunterkünften",
+       "use": "limited",
+       "req": "Überwiegend Japanisch",
+       "src": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/bousai-saigai/moshimo/wagaya/20220215102136089.html"
       }
      ],
      "ll": [
@@ -661522,6 +661614,13 @@
        "src": "https://www.nasyar.co/",
        "ic": "g_yyZzwXCjjnsLmJYddcMSodd8vy-1IXZ-fEAPbKSx8MO5xITMo2oClnigFhubrN3DF5iXm1nUq9oMRNQiBU",
        "ios": 6445918494
+      },
+      {
+       "name": "JTIA",
+       "cat": "flights",
+       "pkg": "net.avestagroup.suliairport",
+       "note": "App des Flughafens Sulaimaniyya: Flüge, Infos, Wetter",
+       "src": "https://play.google.com/store/apps/details?id=net.avestagroup.suliairport&hl=en"
       }
      ],
      "kunde": [
