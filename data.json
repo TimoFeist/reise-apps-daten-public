@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:45",
+ "version": "2026-12-17 10:46",
  "categories": [
   {
    "id": "entry",
@@ -36811,6 +36811,20 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Städel Museum",
+       "cat": "tourism",
+       "pkg": "de.linon.ida.stdl.da",
+       "note": "Offizielle App zur Sammlung des Städel Museums",
+       "src": "https://www.staedelmuseum.de/de/digital/app-zur-staedel-sammlung"
+      },
+      {
+       "name": "Palmengarten Frankfurt",
+       "cat": "tourism",
+       "pkg": "com.tagxter.palmengarten",
+       "note": "Rundgänge und Infos zum Palmengarten",
+       "src": "https://www.palmengarten.de/de/gaerten/app-rundgaenge.html"
       }
      ],
      "ll": [
@@ -41510,6 +41524,13 @@
        "src": "https://play.google.com/store/apps/details?id=de.zoo_hannover.app&hl=en&gl=DE",
        "ios": 1573572153,
        "ic": "HxJhvjM7GRk2RY8QRVFmb9fW1S_1qmXhW9xwCBoM7Guo-_XKEMFjGb1Hvmj8_77ZJylQs-7hZqDT1Zr7sIu8"
+      },
+      {
+       "name": "ÜSTRA easy",
+       "cat": "transit",
+       "pkg": "net.mentz.gvhcibo",
+       "note": "Einchecken, fahren, Preis nach Luftlinie zahlen",
+       "src": "https://www.uestra.de/fahrkarten-preise/wo-gibt-es-fahrkarten/uestra-easy-app/"
       }
      ],
      "ll": [
@@ -41973,6 +41994,20 @@
        "src": "https://www.harzinfo.de/service/harz-app",
        "ios": 573529806,
        "ic": "P43e72YgzisA9XTXUQ6SA2QcznFGiNdawwIFjBhfG9K1eMQcGFDXmLnVvnF5eQtk-6S3_UKvtV9dYkkEU6OsaQ"
+      },
+      {
+       "name": "Welterbe im Harz",
+       "cat": "tourism",
+       "pkg": "com.outdooractive.welterbeharz",
+       "note": "Touren zu den Welterbestätten im Harz",
+       "src": "https://www.welterbeimharz.de/unterwegs-im-welterbe/mit-der-app-durch-das-welterbe"
+      },
+      {
+       "name": "Harzer Wandernadel",
+       "cat": "tourism",
+       "pkg": "de.hwn.community",
+       "note": "Stempelstellen der Harzer Wandernadel digital sammeln",
+       "src": "https://www.harzer-wandernadel.de/die-wandernadel/harzer-wandernadel-community-app/"
       }
      ],
      "ll": [
@@ -42185,6 +42220,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.sovanta.cities&hl=en&gl=DE",
        "ios": 525396199,
        "ic": "6WcGuf9yZnEBMYfbRomqKE2rYr7zQesoA11R7vKutzNbJNcqj1V7lNP0e3sMA5f_TfJbVWRtJ3DkOW6vqozNiyE"
+      },
+      {
+       "name": "Monument BW",
+       "cat": "tourism",
+       "pkg": "com.points.monumentappandroid.ssg",
+       "note": "Erlebnistour durch Schloss Heidelberg und weitere Schlösser",
+       "src": "https://www.schloss-heidelberg.de/besuchsinformation/app-monument-bw"
       }
      ],
      "ll": [
@@ -52352,6 +52394,13 @@
        "src": "https://www.vgn.de",
        "ios": 932422485,
        "ic": "fF97MlCKpGE0uj358_1gMajS37YcizUHbT2Dh9nGXVfxS-pcsoBEMMIu1hC4-1mSxEi3_qvYh9FFI5rB_s-zBA"
+      },
+      {
+       "name": "Memorium Nuremberg Trials",
+       "cat": "tourism",
+       "pkg": "com.PlayingHistory.MemoriumNuernberg",
+       "note": "Mediaguide zum Memorium Nürnberger Prozesse",
+       "src": "https://museums.nuernberg.de/memorium-nuremberg-trials/educational-services/services-individual-visitors"
       }
      ],
      "ll": [
@@ -280457,6 +280506,13 @@
        "note": "Größte Taxi-Zentrale Atlantas, Taxi per App rufen",
        "src": "https://www.atlantacheckercab.com",
        "ic": "crgTOJjgw3ZXQIrO4s3QKZjM9vrz5urBs3IcDtf-mHM90ae0SLBXhlHjK9oulvsvKcZ1baA1N1msEf2EmOMSVWs"
+      },
+      {
+       "name": "Georgia Aquarium",
+       "cat": "tourism",
+       "pkg": "com.georgiaaquariumapp",
+       "note": "Besucherführer mit Plan und Programm des Georgia Aquarium",
+       "src": "https://play.google.com/store/apps/details?id=com.georgiaaquariumapp&hl=en&gl=US"
       }
      ],
      "ll": [
@@ -281107,6 +281163,22 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Park ATX",
+       "cat": "parking",
+       "pkg": "com.parkgenius.ParkGenius",
+       "note": "Städtische App für Parkscheine am Straßenrand",
+       "src": "https://www.austintexas.gov/transportation-public-works/park-atx"
+      },
+      {
+       "name": "CapMetro Access & Pickup",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.capitalmetro",
+       "note": "Rufbus Pickup von CapMetro in einzelnen Zonen buchen",
+       "use": "limited",
+       "req": "Nur in bestimmten Zonen",
+       "src": "https://www.capmetro.org/pickup"
       }
      ],
      "ll": [
@@ -290588,6 +290660,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.justride.rtddenver",
        "ios": 1302195466,
        "ic": "v7IqWkySxviKeACZ07L6q_4wR3Qkvy81wkH-mydOcrkidtSAQ_OxR1IqofTuAw-4fuleya-Z8zyplwZDgJti5Q"
+      },
+      {
+       "name": "Red Rocks",
+       "cat": "tourism",
+       "pkg": "com.denvervenues.redrocks",
+       "note": "Konzertkalender und Besucherinfos zum Red Rocks Amphitheatre",
+       "src": "https://www.redrocksonline.com/app/"
       }
      ],
      "ll": [
@@ -296604,6 +296683,43 @@
        "src": "https://disneyland.disney.go.com",
        "ios": 1022164656,
        "ic": "Lvq6O35MKKn_L7d8eJFw4pMIlYtoMtkGsX78Ue7-NDTz29jiS3zarZTY8Irrx3XQ7LFbeUTrl0aRo0D4cZQI9Q"
+      },
+      {
+       "name": "LA Metro",
+       "cat": "transit",
+       "pkg": "com.lacmta.lametro",
+       "note": "Offizielle Metro App mit Routen und Echtzeitdaten",
+       "src": "https://www.metro.net/riding/la-metro-app/"
+      },
+      {
+       "name": "LA Metro Micro",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.lametromicro",
+       "note": "Rufbus Metro Micro in ausgewählten Zonen buchen",
+       "use": "limited",
+       "req": "Nur in bestimmten Zonen",
+       "src": "https://www.metro.net/riding/micro/"
+      },
+      {
+       "name": "LA Mobile",
+       "cat": "transit",
+       "pkg": "org.los.angeles.ladot.mobiletickets",
+       "note": "Handytickets für DASH und Commuter Express von LADOT",
+       "src": "https://play.google.com/store/apps/details?id=org.los.angeles.ladot.mobiletickets&hl=en&gl=US"
+      },
+      {
+       "name": "LA Metro Transit Watch",
+       "cat": "safety",
+       "pkg": "net.metro.lametrowatch.production",
+       "note": "Sicherheitsvorfälle in Metro Bus und Bahn melden",
+       "src": "https://www.metro.net/riding/la-metro-transit-watch-app/"
+      },
+      {
+       "name": "GettyGuide",
+       "cat": "tourism",
+       "pkg": "net.artprocessors.gettyguideandroid",
+       "note": "Audioguide für Getty Center und Getty Villa",
+       "src": "https://www.getty.edu/visit/app/"
       }
      ],
      "ll": [
@@ -304288,6 +304404,27 @@
        "src": "https://flymco.com",
        "ios": 939593688,
        "ic": "G2xwZ0yDu9pF-pj8oHVqLQCqaCyZ5cxYFhxp2f45TlgTT54pOLHO8UpBFnNrh3QtlC5Ho0wOJekOX2M2Y5x0lg"
+      },
+      {
+       "name": "LYNX Paw Pass",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.golynx",
+       "note": "Handytickets für die LYNX Busse in Orlando",
+       "src": "https://www.golynx.com/tripapps/"
+      },
+      {
+       "name": "SunRail Mobile",
+       "cat": "transit",
+       "pkg": "com.fdot.sunrail.mobiletickets",
+       "note": "Handytickets für den Pendlerzug SunRail",
+       "src": "https://play.google.com/store/apps/details?id=com.fdot.sunrail.mobiletickets&hl=en&gl=US"
+      },
+      {
+       "name": "Visit Orlando",
+       "cat": "tourism",
+       "pkg": "com.visitorlando.destinationapp",
+       "note": "Offizielle Tourismus App für Orlando",
+       "src": "https://play.google.com/store/apps/details?id=com.visitorlando.destinationapp&hl=en&gl=US"
       }
      ],
      "ll": [
@@ -309724,6 +309861,13 @@
        "src": "https://www.sanantonio.gov/Parking",
        "ios": 1455670375,
        "ic": "xG57ueBJBhbDwvmEMUCKRfXN3UzvyPezwShuTAQvPS8tXtFtrz1VGcSWqvvxSirZ0mSNry2MzXGqXSAx6O4qnPQ"
+      },
+      {
+       "name": "Six Flags",
+       "cat": "tourism",
+       "pkg": "com.sixflags.android",
+       "note": "Parkplan, Tickets und Infos für Six Flags Fiesta Texas",
+       "src": "https://www.sixflags.com/fiestatexas"
       }
      ],
      "ll": [
@@ -310813,6 +310957,27 @@
        "src": "https://www.lyft.com/bikes/bay-wheels",
        "ios": 1233398899,
        "ic": "AV2XL6fZnYIS1dHq5gQ4CFevjbw76XCH3lqqaFed_5Uuxd1UzejPtRHacFRteUL6doNWsKOlMBJhrE4ZWzAVULE"
+      },
+      {
+       "name": "BART",
+       "cat": "transit",
+       "pkg": "com.app.bart",
+       "note": "Offizielle BART App mit Abfahrten und Routenplaner",
+       "src": "https://www.bart.gov/guide/apps"
+      },
+      {
+       "name": "BART Watch",
+       "cat": "safety",
+       "pkg": "com.elerts.bart",
+       "note": "Sicherheitsvorfälle bei BART an die Polizei melden",
+       "src": "https://www.bart.gov/guide/apps"
+      },
+      {
+       "name": "San Francisco Zoo",
+       "cat": "tourism",
+       "pkg": "org.sfzoo.aio",
+       "note": "Zooplan und Besucherinfos für den San Francisco Zoo",
+       "src": "https://play.google.com/store/apps/details?id=org.sfzoo.aio&hl=en&gl=US"
       }
      ],
      "ll": [
@@ -322937,6 +323102,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Turibus",
+       "cat": "tourism",
+       "pkg": "com.mobilityado.turibus",
+       "note": "Hop-on-Hop-off-Stadtrundfahrt, Tickets in der App",
+       "src": "https://turibus.com.mx/"
       }
      ],
      "ll": [
@@ -338079,6 +338251,13 @@
        "src": "https://www.tablemountain.net",
        "ios": 6453761170,
        "ic": "-Hou-1Y0xdJN6cuGcApjRlbdiIQyR7URpxCUUi23ope5MKw1jf7IvKtDU-be7gyaOwnhr_FbT_gliHCkAfFO"
+      },
+      {
+       "name": "City of Cape Town",
+       "cat": "safety",
+       "pkg": "com.esri.app9002d9bd7ea24a89ac679830537afe82",
+       "note": "Stadt-App mit Stromabschaltplan und Störungsmeldungen",
+       "src": "https://play.google.com/store/apps/details?id=com.esri.app9002d9bd7ea24a89ac679830537afe82&hl=en&gl=ZA"
       }
      ],
      "ll": [
@@ -385863,6 +386042,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.blabsolutions.CerroCastor&hl=en&gl=AR",
        "ios": 653820129,
        "ic": "rklRqNtm1ddUYDa0DXE2CoQTfs8-njKAyTQlGX_LYzCGVpkYo3BH8IIYszQVKjUppWIPpbZA_AddQn6m5klg5w"
+      },
+      {
+       "name": "Taxis Clientes Ushuaia",
+       "cat": "taxi",
+       "pkg": "com.nomade.aptu.app",
+       "note": "Offizielle App der Taxis in Ushuaia, auch Vorbestellung",
+       "src": "https://www.taxisushuaia.com.ar/"
+      },
+      {
+       "name": "Cooperativa Clientes Ushuaia",
+       "cat": "taxi",
+       "pkg": "com.nomade.coope.app",
+       "note": "Remis der Kooperative in Ushuaia per App rufen",
+       "src": "https://www.cooperativaremis.com.ar/"
       }
      ],
      "kunde": [
@@ -422477,6 +422670,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Kamenoi Taxi",
+       "cat": "taxi",
+       "pkg": "jp.co.kamenoi.taxi",
+       "note": "Taxi von Kamenoi in Beppu per App rufen",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://www.kamenoi.co.jp/taxi/"
       }
      ],
      "ll": [
@@ -429127,6 +429329,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Kyoto SGH Official App",
+       "cat": "tourism",
+       "pkg": "jp.go.cao.kyotogeihinkan",
+       "note": "Offizieller Audioguide des Staatsgästehauses Kyoto",
+       "src": "https://www.geihinkan.go.jp/kyoto/visit/"
       }
      ],
      "ll": [
@@ -434430,6 +434639,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "OTOPa",
+       "cat": "transit",
+       "pkg": "com.okinawapass",
+       "note": "Digitaler Pass für Busse und Yui Rail auf Okinawa",
+       "src": "https://www.okinawapass.com/jp/"
       }
      ],
      "ll": [
@@ -491316,6 +491532,13 @@
        "src": "https://play.google.com/store/apps/details?id=woyo.taxi.abidjan.passenger",
        "ios": 6504282792,
        "ic": "65rswRxQGxRcgFOH1IRKz_g47rX99oM2Nus98M5tGEOA9jBNp9ns9G-3CTuZnOEkUwAfhhAeo_Rk87Ylow6DZqk"
+      },
+      {
+       "name": "STL Go",
+       "cat": "rail",
+       "pkg": "com.snedai.stlgo",
+       "note": "Bateaux-bus auf der Lagune: Fahrplan, Karte, Tickets",
+       "src": "https://stl.ci/"
       }
      ],
      "ll": [
@@ -626761,6 +626984,13 @@
        "pkg": "com.clanmo.europcar",
        "ic": "9rJRiA1bqOMhRRwKha_0HVxATK7l3MNsJkRfm1myYWE5yZYnHl9_Te376VPEpUxu8wsd9pm_A7rGXD2BbNoU6A",
        "ios": 6476929609
+      },
+      {
+       "name": "BKG Speed",
+       "cat": "taxi",
+       "pkg": "com.klic.client",
+       "note": "Fahrdienst, Essen und Einkauf in Lomé per App",
+       "src": "https://bkgspeed.com/"
       }
      ],
      "ll": [
