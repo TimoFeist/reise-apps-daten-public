@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:16",
+ "version": "2026-12-17 10:17",
  "categories": [
   {
    "id": "entry",
@@ -439484,12 +439484,24 @@
      "match": [
       "Shizuoka"
      ],
-     "apps": [],
-     "ll": [
-      34.9756,
-      138.3825
+     "apps": [
+      {
+       "name": "Shizuoka Disaster Prevention",
+       "cat": "safety",
+       "pkg": "jp.shizuoka.pref.bousai",
+       "note": "Warnungen und Notunterkünfte der Präfektur Shizuoka",
+       "src": "https://www.pref.shizuoka.jp/bosaikinkyu/bosaijoho/bosaiapli/index.html"
+      },
+      {
+       "name": "Yobura",
+       "cat": "taxi",
+       "pkg": "com.yobura.TA2600057",
+       "note": "Gemeinsame Taxi App dreier Firmen in Shizuoka",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://yobura.jp/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Shizuoka Municipal Nihondaira Zoo",
@@ -439589,12 +439601,15 @@
       "Taitō-ku",
       "台東区"
      ],
-     "apps": [],
-     "ll": [
-      35.7125,
-      139.78
+     "apps": [
+      {
+       "name": "TNM Art Guide",
+       "cat": "tourism",
+       "pkg": "jp.tnm.newtohakunavi",
+       "note": "Offizieller Führer Nationalmuseum Tokio in Ueno",
+       "src": "https://play.google.com/store/apps/details?id=jp.tnm.newtohakunavi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tokyo Disneyland",
@@ -443852,12 +443867,22 @@
      "match": [
       "Tottori"
      ],
-     "apps": [],
-     "ll": [
-      35.4944,
-      134.2216
+     "apps": [
+      {
+       "name": "Anshin Toripy Navi",
+       "cat": "safety",
+       "pkg": "jp.ne.litcity.portal.pref.tottori",
+       "note": "Mehrsprachige Katastrophenwarnungen der Präfektur",
+       "src": "https://www.pref.tottori.lg.jp/toripynavi/"
+      },
+      {
+       "name": "Discover Another Japan Pass",
+       "cat": "tourism",
+       "pkg": "com.sanin.japan.dajp",
+       "note": "Sightseeingpass für San'in mit vielen Eintritten",
+       "src": "https://play.google.com/store/apps/details?id=com.sanin.japan.dajp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Enchō-en",
@@ -444516,12 +444541,17 @@
      "match": [
       "Yamagata"
      ],
-     "apps": [],
-     "ll": [
-      38.2554,
-      140.3396
+     "apps": [
+      {
+       "name": "Kitekero Taxi",
+       "cat": "taxi",
+       "pkg": "com.kitekero.TA2500048",
+       "note": "Taxi rufen in Yamagata, Tendo und Kaminoyama",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=com.kitekero.TA2500048"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Miyagi Zao Fox Village",
@@ -444617,12 +444647,17 @@
      "match": [
       "Yamanashi"
      ],
-     "apps": [],
-     "ll": [
-      35.6934,
-      138.6869
+     "apps": [
+      {
+       "name": "Yamanashi City Demand Transit",
+       "cat": "transit",
+       "pkg": "ridewithvia.yan.yamanashicity",
+       "note": "Rufbus der Stadt Yamanashi, Buchung per App",
+       "use": "limited",
+       "req": "Registrierung nötig, nur Japanisch",
+       "src": "https://www.city.yamanashi.yamanashi.jp/site/city-bus/7404.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Fuji-Q Highland",
@@ -446252,12 +446287,24 @@
       "Ōita",
       "Ōita-shi"
      ],
-     "apps": [],
-     "ll": [
-      33.2396,
-      131.6094
+     "apps": [
+      {
+       "name": "Hoverdrive",
+       "cat": "rail",
+       "pkg": "jp.mcinc.hoverdrive",
+       "note": "Tickets für das Hovercraft Flughafen Oita zur Stadt",
+       "src": "https://play.google.com/store/apps/details?id=jp.mcinc.hoverdrive"
+      },
+      {
+       "name": "Oita Disaster Prevention",
+       "cat": "safety",
+       "pkg": "jp.oita.pref.bousai",
+       "note": "Warnungen und Notunterkünfte der Präfektur Oita",
+       "use": "limited",
+       "req": "Inhalte teils nur auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.oita.pref.bousai"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Harmonyland",
