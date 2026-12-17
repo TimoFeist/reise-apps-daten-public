@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:43",
+ "version": "2026-12-17 10:45",
  "categories": [
   {
    "id": "entry",
@@ -155558,6 +155558,22 @@
        "src": "https://play.google.com/store/apps/details?id=com.ciimarmadeira.madeiraweather",
        "ios": 778610321,
        "ic": "IfAaNjGVG3pn9qDWLQsJRSbmPF-jvrscjpDs1lT0-HqcifixfVc2UKmLmXKo9B0W2mt_R4rzQ7GPM_s2LVa0IQ"
+      },
+      {
+       "name": "TAXIIN",
+       "cat": "taxi",
+       "pkg": "com.taxiin.user",
+       "note": "Örtliche Taxi-App für Madeira, auch Inseltouren",
+       "src": "https://taxiin.pt/"
+      },
+      {
+       "name": "WalkMe Levadas Madeira",
+       "cat": "tourism",
+       "pkg": "com.walkme",
+       "note": "Wanderführer für Levadas mit Offline-GPS",
+       "use": "limited",
+       "req": "Volle Wegeliste nur im Abo",
+       "src": "https://walkmeguide.com/"
       }
      ],
      "kunde": [
@@ -160344,6 +160360,13 @@
        "note": "Taxis Radio Aixois bestellen, offizielle Taxis der Stadt",
        "src": "https://www.taxiaix.fr/",
        "ic": "sO0XUJxQsPqSWOFY6_fRyfTGCxKouMUS4i2eb4jRA7IvzhnGXiYEVCYOdqBmlmcjSaWu8fZHrd24hGKhmSai"
+      },
+      {
+       "name": "Aix ma ville",
+       "cat": "tourism",
+       "pkg": "fr.archriss.aixmobile.app",
+       "note": "Stadt-App mit Veranstaltungen und freien Parkplätzen live",
+       "src": "https://play.google.com/store/apps/details?id=fr.archriss.aixmobile.app&hl=en&gl=FR"
       }
      ],
      "ll": [
@@ -614064,12 +614087,15 @@
       "Poltava",
       "Poltawa"
      ],
-     "apps": [],
-     "ll": [
-      49.5894,
-      34.5514
+     "apps": [
+      {
+       "name": "Бджілка Таксі 6699",
+       "cat": "taxi",
+       "pkg": "sss.taxi.taxi6699",
+       "note": "Taxizentrale mit eigener Flotte in Poltawa und Sumy",
+       "src": "https://www.6699.com.ua/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Poltava Art Museum",
@@ -614848,12 +614874,15 @@
       "Ternopil",
       "Тернопіль"
      ],
-     "apps": [],
-     "ll": [
-      49.5667,
-      25.6
+     "apps": [
+      {
+       "name": "е-Тернопіль",
+       "cat": "transit",
+       "pkg": "com.navisoft.city.e_ternopil.e_ternopil_city",
+       "note": "Stadt-App: Busse live, Fayna-Karte aufladen, Parken zahlen",
+       "src": "https://ternopilcity.gov.ua/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ternopil Regional Art Museum",
@@ -615280,12 +615309,15 @@
       "Uzhhorod",
       "Ужгород"
      ],
-     "apps": [],
-     "ll": [
-      48.6239,
-      22.295
+     "apps": [
+      {
+       "name": "Ужгород",
+       "cat": "tourism",
+       "pkg": "com.komkor.uzhtour",
+       "note": "Offizielle Stadt-App mit Karte, Audioguides und Events",
+       "src": "https://rada-uzhgorod.gov.ua/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Folk Architecture and Life",
@@ -627672,6 +627704,13 @@
        "pkg": "es.studiogenesis.innpark.innpark",
        "ic": "QNkUhljhsBduf55rV87EQI-U7mfPpDSqlhI4gQopJ31iOnqv02Dl_1Osx4w8KUT-UG1YzJi-NfLJ3vAkrRsB",
        "ios": 6738283256
+      },
+      {
+       "name": "La Massana +",
+       "cat": "tourism",
+       "pkg": "app.wetown.lamassana",
+       "note": "Gemeinde-App mit Busfahrplan, Events und Tipps",
+       "src": "https://play.google.com/store/apps/details?id=app.wetown.lamassana&hl=en&gl=AD"
       }
      ],
      "ll": [
