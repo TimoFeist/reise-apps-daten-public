@@ -161335,6 +161335,20 @@
      ],
      "apps": [
       {
+       "name": "Ametis",
+       "cat": "transit",
+       "pkg": "com.canaltp.ametis",
+       "note": "Busnetz Amiens: Fahrplan, Echtzeit und Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.canaltp.ametis&hl=en&gl=FR"
+      },
+      {
+       "name": "Pass Amiens",
+       "cat": "tourism",
+       "pkg": "com.otipass.amiens",
+       "note": "Stadtpass Amiens Cœur de Somme für 24, 48 oder 72 Stunden",
+       "src": "https://pass.amiens-tourisme.com/"
+      },
+      {
        "name": "Vélam",
        "cat": "micro",
        "pkg": "com.jcdecaux.vls.amiens",
@@ -163166,6 +163180,20 @@
      ],
      "apps": [
       {
+       "name": "Réseau Alliance-Grand Auch",
+       "cat": "transit",
+       "pkg": "fr.keolis.alliance.kwp",
+       "note": "Stadtbusse Auch: Fahrpläne, Routen und Verkehrsmeldungen",
+       "src": "https://play.google.com/store/apps/details?id=fr.keolis.alliance.kwp&hl=en&gl=FR"
+      },
+      {
+       "name": "Play and visit Auch",
+       "cat": "tourism",
+       "pkg": "com.auch.wezit",
+       "note": "Spielerischer Stadtrundgang durch Auch",
+       "src": "https://play.google.com/store/apps/details?id=com.auch.wezit&hl=en&gl=FR"
+      },
+      {
        "name": "Auch velo'c",
        "cat": "micro",
        "pkg": "com.ecovelo.auchveloc",
@@ -164511,6 +164539,20 @@
       "Besançon"
      ],
      "apps": [
+      {
+       "name": "Ginko Mobilités",
+       "cat": "transit",
+       "pkg": "voyage.ginko.app",
+       "note": "Bus und Tram in Besançon: Fahrplan, Echtzeit, Routen",
+       "src": "https://www.ginko.voyage"
+      },
+      {
+       "name": "Taxi Radio Besançon",
+       "cat": "taxi",
+       "pkg": "com.lanoosphere.tessa.besancon_taxi",
+       "note": "Taxi in Besançon rund um die Uhr bestellen oder vorbuchen",
+       "src": "https://taxibesancon.enozis.com/"
+      },
       {
        "name": "Ginko VéloCité",
        "cat": "micro",
@@ -417358,6 +417400,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Cab Connect",
+       "cat": "taxi",
+       "pkg": "com.cabconnect.passenger",
+       "note": "Taxi-App für Suva und Nadi, Fahrpreis vorab sichtbar",
+       "src": "https://fijicabconnect.com"
       }
      ],
      "ll": [
@@ -639508,12 +639557,15 @@
      "match": [
       "Saint Helier"
      ],
-     "apps": [],
-     "ll": [
-      49.1858,
-      -2.11
+     "apps": [
+      {
+       "name": "Jersey Taxi Bookings",
+       "cat": "taxi",
+       "pkg": "com.Jersey.taxibooking",
+       "note": "Taxi auf Jersey buchen, auch vorab und zum Flughafen",
+       "src": "https://www.jerseytaxibookings.je"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Jersey Zoo",
@@ -686338,12 +686390,15 @@
       "Vatican City",
       "Vatikanstadt"
      ],
-     "apps": [],
-     "ll": [
-      41.904,
-      12.453
+     "apps": [
+      {
+       "name": "Omnia Vatican Rome",
+       "cat": "tourism",
+       "pkg": "org.orp.vaticanandrome",
+       "note": "Omnia Card, Tickets und Führungen für Vatikan und Rom",
+       "src": "https://www.omniavaticanrome.org/en"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cinecittà World",
