@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:18",
+ "version": "2026-12-17 10:19",
  "categories": [
   {
    "id": "entry",
@@ -239260,12 +239260,15 @@
      "match": [
       "Kortrijk"
      ],
-     "apps": [],
-     "ll": [
-      50.8275,
-      3.2658
+     "apps": [
+      {
+       "name": "Hoppy",
+       "cat": "micro",
+       "pkg": "eu.behoppy.spain",
+       "note": "E-Scooter und E-Bikes zum Mieten in Kortrijk",
+       "src": "https://behoppy.eu/partners/cities/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Boudewijn Seapark",
@@ -240387,12 +240390,15 @@
       "Leuven",
       "Löwen"
      ],
-     "apps": [],
-     "ll": [
-      50.8775,
-      4.7044
+     "apps": [
+      {
+       "name": "KU Leuven Walking Tours",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app2672",
+       "note": "Rundgänge der Universität durch die Altstadt von Löwen",
+       "src": "https://visitleuven.be/en/ku-leuven-university-tours-app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Walibi Belgium",
@@ -240981,12 +240987,15 @@
      "match": [
       "Mons"
      ],
-     "apps": [],
-     "ll": [
-      50.4547,
-      3.9525
+     "apps": [
+      {
+       "name": "Pairi Daiza",
+       "cat": "tourism",
+       "pkg": "eu.pairidaiza.app",
+       "note": "Zoo Pairi Daiza in Brugelette, 25 km von Mons: Plan, Zeiten",
+       "src": "https://www.pairidaiza.eu"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pairi Daiza",
@@ -241889,12 +241898,15 @@
      "match": [
       "Spa"
      ],
-     "apps": [],
-     "ll": [
-      50.4923,
-      5.8622
+     "apps": [
+      {
+       "name": "Formula 1 Belgian Grand Prix",
+       "cat": "tourism",
+       "pkg": "be.deuse.spagp",
+       "note": "Offizielle App zum F1 Grand Prix in Spa-Francorchamps",
+       "src": "https://www.spagrandprix.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Plopsaland Ardennes",
@@ -242036,12 +242048,15 @@
      "match": [
       "Tournai"
      ],
-     "apps": [],
-     "ll": [
-      50.6056,
-      3.3881
+     "apps": [
+      {
+       "name": "Ville de Tournai",
+       "cat": "tourism",
+       "pkg": "fr.mgdis.tournai",
+       "note": "Offizielle Stadt-App mit Verkehrsinfos und Meldungen",
+       "src": "https://www.tournai.be"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Le Fleury",
