@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 09:22",
+ "version": "2026-12-17 10:03",
  "categories": [
   {
    "id": "entry",
@@ -277527,6 +277527,13 @@
      ]
     },
     {
+     "name": "GasBuddy",
+     "cat": "misc",
+     "pkg": "gbis.gbandroid",
+     "note": "Günstige Tankstellen und aktuelle Spritpreise finden",
+     "src": "https://play.google.com/store/apps/details?id=gbis.gbandroid&hl=en&gl=US"
+    },
+    {
      "name": "Bird",
      "cat": "micro",
      "pkg": "co.bird.android",
@@ -534491,6 +534498,15 @@
      "pn": [
       "*"
      ]
+    },
+    {
+     "name": "和欣客運 (Ho-Hsin Bus)",
+     "cat": "rail",
+     "pkg": "hoshin.location01",
+     "note": "Fernbus Ho-Hsin, Fahrplan, Sitzplatzwahl und Ticketkauf",
+     "use": "limited",
+     "req": "Nur auf Chinesisch",
+     "src": "https://play.google.com/store/apps/details?id=hoshin.location01&hl=en&gl=TW"
     }
    ],
    "cities": [
@@ -622356,6 +622372,15 @@
        "note": "Essenslieferung von Restaurants in Somalia",
        "src": "https://play.google.com/store/apps/details?id=com.ramaas.gaarsii",
        "ic": "ZyGyrhQ5KeriL3B8V0-Uc3EX5Zia2o4tliN1fRM3UBzo3mt_XzgLNJkWjjDGmWnnbdR9xbzuzx6PCSdaTKFT"
+      },
+      {
+       "name": "Bajaajle",
+       "cat": "taxi",
+       "pkg": "com.bajaajle.customer_app",
+       "note": "Bajaj und Motorradtaxi in Mogadischu bestellen",
+       "use": "limited",
+       "req": "App nur auf Somali",
+       "src": "https://play.google.com/store/apps/details?id=com.bajaajle.customer_app&hl=en&gl=SO"
       }
      ],
      "ll": [
