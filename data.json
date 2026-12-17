@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:20",
+ "version": "2026-12-17 10:21",
  "categories": [
   {
    "id": "entry",
@@ -151919,12 +151919,15 @@
      "match": [
       "Bragança"
      ],
-     "apps": [],
-     "ll": [
-      41.8,
-      -6.75
+     "apps": [
+      {
+       "name": "Bragança + Perto",
+       "cat": "tourism",
+       "pkg": "pt.cmbraganca.municipe",
+       "note": "App der Stadt: Agenda, Sehenswürdigkeiten, Kontakte",
+       "src": "https://www.cm-braganca.pt/app-braganca-perto"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museu Ibérico da Máscara e do Traje",
@@ -152009,12 +152012,15 @@
      "match": [
       "Cascais"
      ],
-     "apps": [],
-     "ll": [
-      38.6969,
-      -9.4206
+     "apps": [
+      {
+       "name": "MobiCascais",
+       "cat": "transit",
+       "pkg": "com.ceiia.ayrcascais",
+       "note": "Mobilitäts-App der Stadt: Busse, Leihräder, Parken",
+       "src": "https://mobi.cascais.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lisbon Oceanarium",
@@ -152549,12 +152555,15 @@
      "match": [
       "Elvas"
      ],
-     "apps": [],
-     "ll": [
-      38.88,
-      -7.1628
+     "apps": [
+      {
+       "name": "Município de Elvas",
+       "cat": "tourism",
+       "pkg": "com.edubox.appelvas",
+       "note": "Stadt-App: Kulturerbe, Agenda, Unterkünfte, Restaurants",
+       "src": "https://play.google.com/store/apps/details?id=com.edubox.appelvas&hl=en&gl=PT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of Elvas",
@@ -153066,12 +153075,15 @@
      "match": [
       "Lagos"
      ],
-     "apps": [],
-     "ll": [
-      37.1028,
-      -8.6728
+     "apps": [
+      {
+       "name": "Lagos: Boa Esperança Caravel",
+       "cat": "tourism",
+       "pkg": "com.Unloop.LagosAlgarve",
+       "note": "AR-Begleiter zur Karavelle und Entdeckerorten in Lagos",
+       "src": "https://www.essential-algarve.com/algarve/experience-an-authentic-16th-century-caravel-at-lagos-new-museum"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zoomarine",
@@ -153285,12 +153297,15 @@
      "match": [
       "Lamego"
      ],
-     "apps": [],
-     "ll": [
-      41.0983,
-      -7.81
+     "apps": [
+      {
+       "name": "Discover Douro",
+       "cat": "tourism",
+       "pkg": "com.douro.discover_douro",
+       "note": "Regionaler Douro-Guide: Sehenswertes, Wein, Bootsfahrten",
+       "src": "https://discoverdouro.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque Aquático de Amarante",
@@ -153342,12 +153357,15 @@
      "match": [
       "Leiria"
      ],
-     "apps": [],
-     "ll": [
-      39.7431,
-      -8.8069
+     "apps": [
+      {
+       "name": "mobis leiria",
+       "cat": "transit",
+       "pkg": "com.urban.leiria",
+       "note": "Stadt-App: Buslinien in Echtzeit, Parken, Leihräder",
+       "src": "https://www.cm-leiria.pt/areas-de-atividade/mobilidade/leiria-smart-city"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of Leiria",
@@ -155770,12 +155788,15 @@
      "match": [
       "Nazaré"
      ],
-     "apps": [],
-     "ll": [
-      39.6,
-      -9.0667
+     "apps": [
+      {
+       "name": "Nazaré",
+       "cat": "tourism",
+       "pkg": "pt.cmnazare.municipe",
+       "note": "App der Gemeinde: Sehenswertes, Veranstaltungen, Infos",
+       "src": "https://www.cm-nazare.pt/download-da-app-mobile"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of Alcobaça",
@@ -155986,12 +156007,15 @@
      "match": [
       "Portimão"
      ],
-     "apps": [],
-     "ll": [
-      37.1333,
-      -8.5333
+     "apps": [
+      {
+       "name": "Visit Portimão",
+       "cat": "tourism",
+       "pkg": "pt.worldit.visitportimao",
+       "note": "Tourismus-App von Portimão: Strände, Sehenswertes, Tipps",
+       "src": "https://visitportimao.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zoomarine",
@@ -156925,12 +156949,17 @@
      "match": [
       "Porto Santo"
      ],
-     "apps": [],
-     "ll": [
-      33.0619,
-      -16.3564
+     "apps": [
+      {
+       "name": "Binter",
+       "cat": "flights",
+       "pkg": "com.bintercanarias.binterApp",
+       "note": "Fluglinie der Inselflüge zwischen Funchal und Porto Santo",
+       "src": "https://play.google.com/store/apps/details?id=com.bintercanarias.binterApp&hl=en&gl=PT",
+       "ios": 929074339,
+       "ic": "lSBc9MnhHyUoo60BIYFqG-09Ybgc0kubWWBJjaXnGZBjF8K3gcVFa-XOBAG7HcvoLOK_I5JbrNZZssTfHlyDVw"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ilheu Ferro Lighthouse",
@@ -648953,12 +648982,17 @@
      "match": [
       "Murmansk"
      ],
-     "apps": [],
-     "ll": [
-      68.9667,
-      33.0833
+     "apps": [
+      {
+       "name": "Ключ Севера",
+       "cat": "transit",
+       "pkg": "ru.kgilc.northkey",
+       "note": "Verkehrskarten der Region Murmansk aufladen",
+       "use": "limited",
+       "req": "Russische Verkehrskarte, Zahlung per SBP/russische Bank",
+       "src": "https://play.google.com/store/apps/details?id=ru.kgilc.northkey&hl=en&gl=RU"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "The Naval Museum of the Northern Fleet",
@@ -649582,12 +649616,22 @@
       "Novorossiysk",
       "Noworossijsk"
      ],
-     "apps": [],
-     "ll": [
-      44.7167,
-      37.7667
+     "apps": [
+      {
+       "name": "Безопасный Новороссийск",
+       "cat": "safety",
+       "pkg": "ru.digitalnvrsk.bn",
+       "note": "Städtische App: Schutzräume, Warnungen, WLAN, ÖPNV",
+       "src": "https://digitalnvrsk.ru"
+      },
+      {
+       "name": "Виртуальный Новороссийск",
+       "cat": "tourism",
+       "pkg": "ru.digitalnvrsk.vn",
+       "note": "Offizieller Stadtführer mit Karte und Routen",
+       "src": "https://digitalnvrsk.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Utrish Dolphinarium",
@@ -649617,12 +649661,17 @@
      "match": [
       "Omsk"
      ],
-     "apps": [],
-     "ll": [
-      54.9667,
-      73.3833
+     "apps": [
+      {
+       "name": "ОМКА",
+       "cat": "transit",
+       "pkg": "ru.ps55.omka",
+       "note": "Omka Verkehrskarte in Omsk aufladen und prüfen",
+       "use": "limited",
+       "req": "Omka-Karte, NFC, Zahlung nur russische Karte/SBP",
+       "src": "http://ps55.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Omsk District Museum of Visual Arts",
@@ -649653,12 +649702,17 @@
      "match": [
       "Orenburg"
      ],
-     "apps": [],
-     "ll": [
-      51.7667,
-      55.1
+     "apps": [
+      {
+       "name": "Такси Белое",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id3224",
+       "note": "Örtliches Taxi in Orenburg und Umgebung",
+       "use": "limited",
+       "req": "Russische Telefonnummer nötig",
+       "src": "https://taxibeloe.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Memorial Museum of Taras Shevchenko",
