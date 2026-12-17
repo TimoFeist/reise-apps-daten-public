@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:10",
+ "version": "2026-12-17 10:13",
  "categories": [
   {
    "id": "entry",
@@ -203047,12 +203047,15 @@
      "match": [
       "Falun"
      ],
-     "apps": [],
-     "ll": [
-      60.6027,
-      15.6561
+     "apps": [
+      {
+       "name": "Faluappen",
+       "cat": "parking",
+       "pkg": "se.falup",
+       "note": "Parken in Falun per App bezahlen und verlängern",
+       "src": "https://falup.se/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Carl Larsson-gården",
@@ -203084,12 +203087,29 @@
      "match": [
       "Gävle"
      ],
-     "apps": [],
-     "ll": [
-      60.6748,
-      17.1444
+     "apps": [
+      {
+       "name": "X-trafik",
+       "cat": "transit",
+       "pkg": "se.regiongavleborg.xtrafik.app",
+       "note": "Tickets und Fahrplan für Busse und Züge in Gävleborg",
+       "src": "https://www.xtrafik.se/"
+      },
+      {
+       "name": "Gävle Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxibokning.gavletaxi",
+       "note": "Taxi in Gävle per App buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxibokning.gavletaxi&hl=en&gl=SE"
+      },
+      {
+       "name": "Gävle P",
+       "cat": "parking",
+       "pkg": "se.parkeraisverige.gavle",
+       "note": "Parkgebühren der Stadt Gävle per App zahlen",
+       "src": "https://gavleparkering.se/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Furuviksparken",
@@ -245842,12 +245862,15 @@
      "match": [
       "Białystok"
      ],
-     "apps": [],
-     "ll": [
-      53.1324,
-      23.1687
+     "apps": [
+      {
+       "name": "Cooltura Taxi Białystok",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.coolturataxibialystok",
+       "note": "Taxi-Zentrale in Białystok mit App-Bestellung",
+       "src": "https://coolturataxi.pl/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "The Ludwik Zamenhof Centre",
@@ -246095,12 +246118,29 @@
       "Bielitz-Biala",
       "Bielsko-Biała"
      ],
-     "apps": [],
-     "ll": [
-      49.8225,
-      19.0444
+     "apps": [
+      {
+       "name": "KiedyPrzyjedzie",
+       "cat": "transit",
+       "pkg": "pl.kiedyprzyjedzie.mobile.TravellerDroid",
+       "note": "Live-Abfahrten der Stadtbusse MZK Bielsko-Biała",
+       "src": "https://mzk.bielsko.pl/"
+      },
+      {
+       "name": "itsBB",
+       "cat": "transit",
+       "pkg": "its.bielsko",
+       "note": "Busabfahrten und Verkehrslage der Stadt",
+       "src": "https://its.bielsko.pl/"
+      },
+      {
+       "name": "Taxi Jedynka",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.taxijedynkabielskobiala",
+       "note": "Örtliche Taxi-Zentrale in Bielsko-Biała",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.taxijedynkabielskobiala&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Energylandia",
@@ -246209,12 +246249,36 @@
      "match": [
       "Bydgoszcz"
      ],
-     "apps": [],
-     "ll": [
-      53.1167,
-      18.0
+     "apps": [
+      {
+       "name": "Mint Mobile Bydgoszcz",
+       "cat": "transit",
+       "pkg": "pl.mpsa.mintmobile.bydgoszcz",
+       "note": "Fahrkarten für Bus und Tram in Bydgoszcz",
+       "src": "https://en.mennica.com.pl/about-us/news/news-details/a-new-app-and-a-chosen-card-two-alternative-ways-to-provide-proof-of-season-ticket-purchase-thanks-to-another-joint-implementation-of-the-mint-of-poland-and-mastercard-in-bydgoszcz"
+      },
+      {
+       "name": "Official Bydgoszcz App",
+       "cat": "tourism",
+       "pkg": "pl.amistad.treespot.bydgoszcz",
+       "note": "Offizieller Stadtführer mit Offline-Karten",
+       "src": "http://www.visitbydgoszcz.pl/index.php/pl/poznaj/23-do-pobrania/1250-app"
+      },
+      {
+       "name": "Karta Turysty Bydgoszcz",
+       "cat": "tourism",
+       "pkg": "com.qbmobile.karty.visitbydgoszcz",
+       "note": "Touristenkarte der Stadt mit ÖPNV und Museen",
+       "src": "https://play.google.com/store/apps/details?id=com.qbmobile.karty.visitbydgoszcz&hl=en&gl=PL"
+      },
+      {
+       "name": "Express Taxi Bydgoszcz",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.bydgoszczexpress",
+       "note": "Taxi-Zentrale in Bydgoszcz mit App-Bestellung",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.bydgoszczexpress&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "The Zoological Garden of Polish Fauna",
@@ -246459,12 +246523,22 @@
      "match": [
       "Częstochowa"
      ],
-     "apps": [],
-     "ll": [
-      50.8096,
-      19.1222
+     "apps": [
+      {
+       "name": "Tele Taxi Częstochowa",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.teletaxiczestochowa",
+       "note": "Örtliche Taxi-Zentrale in Częstochowa",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.teletaxiczestochowa&hl=en&gl=PL"
+      },
+      {
+       "name": "Inter Taxi Częstochowa",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.intertaxiczestochowa",
+       "note": "Weitere Taxi-Zentrale in Częstochowa",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.intertaxiczestochowa&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Water Park Częstochowa",
@@ -246528,12 +246602,29 @@
      "match": [
       "Elbląg"
      ],
-     "apps": [],
-     "ll": [
-      54.1522,
-      19.4089
+     "apps": [
+      {
+       "name": "mybus 3.0",
+       "cat": "transit",
+       "pkg": "pl.rg.mybus",
+       "note": "Live-Abfahrten und Fahrplan für Bus und Tram",
+       "src": "https://www.rg.com.pl/oferta/oprogramowanie/mybus/"
+      },
+      {
+       "name": "Axel Taxi Elbląg",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.axeltaxielblag",
+       "note": "Örtliche Taxi-Zentrale in Elbląg",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.axeltaxielblag&hl=en&gl=PL"
+      },
+      {
+       "name": "Rabat Taxi Elbląg",
+       "cat": "taxi",
+       "pkg": "com.taxity.rabattaxi",
+       "note": "Weitere Taxi-Zentrale in Elbląg",
+       "src": "https://play.google.com/store/apps/details?id=com.taxity.rabattaxi&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Nicholas Cathedral, Elbląg",
@@ -247676,12 +247767,22 @@
      "match": [
       "Gorzów Wielkopolski"
      ],
-     "apps": [],
-     "ll": [
-      52.7333,
-      15.25
+     "apps": [
+      {
+       "name": "Joker Taxi Gorzów",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.jokertaxigorzow",
+       "note": "Örtliche Taxi-Zentrale in Gorzów",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.jokertaxigorzow&hl=en&gl=PL"
+      },
+      {
+       "name": "Taxi Askana Gorzów",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.gorzowaskana",
+       "note": "Weitere Taxi-Zentrale in Gorzów",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.gorzowaskana&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Mary's Cathedral",
@@ -247713,12 +247814,23 @@
       "Auschwitz",
       "KZ Auschwitz"
      ],
-     "apps": [],
-     "ll": [
-      50.0358,
-      19.1783
+     "apps": [
+      {
+       "name": "KiedyPrzyjedzie",
+       "cat": "transit",
+       "pkg": "pl.kiedyprzyjedzie.mobile.TravellerDroid",
+       "note": "Live-Abfahrten der MZK-Busse in Oświęcim",
+       "src": "https://oswiecim.kiedyprzyjedzie.pl/"
+      },
+      {
+       "name": "Auschwitz Besuchsreservierung",
+       "cat": "tourism",
+       "note": "Eintrittskarten der Gedenkstätte nur online",
+       "url": "https://visit.auschwitz.org/",
+       "nostore": true,
+       "src": "https://www.auschwitz.org/en/visiting/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Energylandia",
@@ -247884,12 +247996,22 @@
      "match": [
       "Kalisz"
      ],
-     "apps": [],
-     "ll": [
-      51.757,
-      18.083
+     "apps": [
+      {
+       "name": "KiedyPrzyjedzie",
+       "cat": "transit",
+       "pkg": "pl.kiedyprzyjedzie.mobile.TravellerDroid",
+       "note": "Live-Abfahrten der Stadtbusse KLA Kalisz",
+       "src": "https://kalisz.kiedyprzyjedzie.pl/"
+      },
+      {
+       "name": "Halo Taxi Kalisz",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.halotaxikalisz",
+       "note": "Örtliche Taxi-Zentrale in Kalisz",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.halotaxikalisz&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquapark Kalisz",
@@ -251272,12 +251394,15 @@
      "match": [
       "Malbork"
      ],
-     "apps": [],
-     "ll": [
-      54.0285,
-      19.0444
+     "apps": [
+      {
+       "name": "KiedyPrzyjedzie",
+       "cat": "transit",
+       "pkg": "pl.kiedyprzyjedzie.mobile.TravellerDroid",
+       "note": "Live-Abfahrten der Stadtbusse MZK Malbork",
+       "src": "https://www.mzk.malbork.pl/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Malbork Castle",
@@ -251309,12 +251434,15 @@
      "match": [
       "Olsztyn"
      ],
-     "apps": [],
-     "ll": [
-      53.78,
-      20.4942
+     "apps": [
+      {
+       "name": "Elf Taxi Olsztyn",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.elftaxiolsztyn",
+       "note": "Örtliche Taxi-Zentrale in Olsztyn",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.elftaxiolsztyn&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of Warmian Bishops in Olsztyn",
@@ -251367,12 +251495,15 @@
      "match": [
       "Ostróda"
      ],
-     "apps": [],
-     "ll": [
-      53.6967,
-      19.9647
+     "apps": [
+      {
+       "name": "KiedyPrzyjedzie",
+       "cat": "transit",
+       "pkg": "pl.kiedyprzyjedzie.mobile.TravellerDroid",
+       "note": "Live-Abfahrten der Stadtbusse in Ostróda",
+       "src": "https://ostroda.kiedyprzyjedzie.pl/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ostróda Castle",
@@ -251995,12 +252126,29 @@
      "match": [
       "Przemyśl"
      ],
-     "apps": [],
-     "ll": [
-      49.7835,
-      22.7842
+     "apps": [
+      {
+       "name": "mybus 3.0",
+       "cat": "transit",
+       "pkg": "pl.rg.mybus",
+       "note": "Live-Abfahrten der Stadtbusse MZK Przemyśl",
+       "src": "https://mzk.przemysl.pl/573/wylaczenie-starszej-wersji-aplikacji-mybus.html"
+      },
+      {
+       "name": "Mobilny Przemyśl",
+       "cat": "tourism",
+       "pkg": "pl.treespot.przemysl",
+       "note": "Touristenführer der Stadt mit Planer",
+       "src": "https://play.google.com/store/apps/details?id=pl.treespot.przemysl&hl=en&gl=PL"
+      },
+      {
+       "name": "Super Radio Taxi Przemyśl",
+       "cat": "taxi",
+       "pkg": "pl.systemtaxi.client.przemysl.supertaxi",
+       "note": "Örtliche Taxi-Zentrale in Przemyśl",
+       "src": "https://play.google.com/store/apps/details?id=pl.systemtaxi.client.przemysl.supertaxi&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Muzeum Narodowe Ziemi Przemyskiej w Przemyślu",
@@ -252140,12 +252288,22 @@
      "match": [
       "Płock"
      ],
-     "apps": [],
-     "ll": [
-      52.55,
-      19.7
+     "apps": [
+      {
+       "name": "Taxi Szóstki Płock",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.plockszostki",
+       "note": "Taxi in Płock per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.plockszostki&hl=en&gl=PL"
+      },
+      {
+       "name": "Radio Taxi Płock",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.plockmercury",
+       "note": "Taxizentrale MPT Mercury Eska in Płock",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.plockmercury&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castle of the Masovian Dukes in Płock",
@@ -252175,12 +252333,22 @@
      "match": [
       "Rzeszów"
      ],
-     "apps": [],
-     "ll": [
-      50.0411,
-      21.9989
+     "apps": [
+      {
+       "name": "Jadę Rzeszów",
+       "cat": "transit",
+       "pkg": "com.norbsoft.mera.go.rzeszow",
+       "note": "Offizielle ZTM App für Bustickets in Rzeszów",
+       "src": "https://play.google.com/store/apps/details?id=com.norbsoft.mera.go.rzeszow&hl=en&gl=PL"
+      },
+      {
+       "name": "Super Taxi Rzeszów",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.supertaxirzeszow",
+       "note": "Taxizentrale in Rzeszów per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.supertaxirzeszow&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Rzeszów Regional Museum",
@@ -252580,12 +252748,22 @@
      "match": [
       "Sosnowiec"
      ],
-     "apps": [],
-     "ll": [
-      50.2711,
-      19.1946
+     "apps": [
+      {
+       "name": "Seven Taxi Sosnowiec",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.taxisevensosnowiec",
+       "note": "Taxizentrale in Sosnowiec per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.taxisevensosnowiec&hl=en&gl=PL"
+      },
+      {
+       "name": "Super Taxi Sosnowiec",
+       "cat": "taxi",
+       "pkg": "pl.gda.infonet.supertaxisosnowiec",
+       "note": "Weitere Taxizentrale in Sosnowiec mit App",
+       "src": "https://play.google.com/store/apps/details?id=pl.gda.infonet.supertaxisosnowiec&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Energylandia",
@@ -253416,12 +253594,29 @@
      "match": [
       "Tarnów"
      ],
-     "apps": [],
-     "ll": [
-      50.0125,
-      20.9883
+     "apps": [
+      {
+       "name": "ITS Tarnów",
+       "cat": "transit",
+       "pkg": "pl.sprint.itstarnow",
+       "note": "Echtzeit Abfahrten der Stadtbusse in Tarnów",
+       "src": "https://play.google.com/store/apps/details?id=pl.sprint.itstarnow&hl=en&gl=PL"
+      },
+      {
+       "name": "Tarnowski Rower Miejski",
+       "cat": "micro",
+       "pkg": "com.nextbike.tarnow",
+       "note": "Städtisches Leihradsystem von Tarnów",
+       "src": "https://play.google.com/store/apps/details?id=com.nextbike.tarnow&hl=en&gl=PL"
+      },
+      {
+       "name": "VIVA TAXI Tarnów",
+       "cat": "taxi",
+       "pkg": "pl.wizar.vivataxi",
+       "note": "Taxi VIVA in Tarnów per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=pl.wizar.vivataxi&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Muzeum Diecezjalne w Tarnowie",
@@ -256960,12 +257155,22 @@
      "match": [
       "Zielona Góra"
      ],
-     "apps": [],
-     "ll": [
-      51.9397,
-      15.505
+     "apps": [
+      {
+       "name": "Visit Zielona Góra",
+       "cat": "tourism",
+       "pkg": "pl.amistad.treespot.zielonagora",
+       "note": "Offizieller Stadtführer mit Sehenswürdigkeiten und Radwegen",
+       "src": "https://visitzielonagora.pl/aplikacja-visit-zielona-gora/"
+      },
+      {
+       "name": "Hallo Taxi Zielona Góra",
+       "cat": "taxi",
+       "pkg": "com.tiskel.tma.zielonagorahallotaxi",
+       "note": "Taxi bei Hallo Taxi in Zielona Góra bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.tiskel.tma.zielonagorahallotaxi&hl=en&gl=PL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Park Fizyki",
@@ -293127,6 +293332,13 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Houston Airports – Official",
+       "cat": "flights",
+       "pkg": "org.houston.airports",
+       "note": "IAH und Hobby: Flüge live, Terminalkarte, Parken, Wartezeit",
+       "src": "https://play.google.com/store/apps/details?id=org.houston.airports&hl=en&gl=US"
       }
      ],
      "ll": [
@@ -302602,6 +302814,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "flyOMA",
+       "cat": "flights",
+       "pkg": "com.centsol.flyoma",
+       "note": "Flughafen Omaha: Flugstatus, Parken, Wartezeiten, Shuttlebus",
+       "src": "https://play.google.com/store/apps/details?id=com.centsol.flyoma&hl=en&gl=US"
       }
      ],
      "sights": [
@@ -430982,12 +431201,17 @@
      "match": [
       "Nagano"
      ],
-     "apps": [],
-     "ll": [
-      36.6487,
-      138.1947
+     "apps": [
+      {
+       "name": "長野市防災ナビ (Nagano Bousai Navi)",
+       "cat": "safety",
+       "pkg": "jp.nagano.nagano.city.bousai",
+       "note": "Katastrophenschutz App der Stadt Nagano",
+       "use": "limited",
+       "req": "Überwiegend auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.nagano.nagano.city.bousai"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Chausuyama Dinasour Park",
@@ -431129,12 +431353,22 @@
      "match": [
       "Nagasaki"
      ],
-     "apps": [],
-     "ll": [
-      32.7495,
-      129.8796
+     "apps": [
+      {
+       "name": "県営バスナビ (Kenei Bus Navi)",
+       "cat": "transit",
+       "pkg": "jp.keneibus.KeneiBusnaviApp",
+       "note": "Fahrplan und Echtzeit der Präfekturbusse Nagasaki",
+       "src": "https://www.keneibus.jp/kenei-busNav/"
+      },
+      {
+       "name": "Nagasaki Stadium City",
+       "cat": "tourism",
+       "pkg": "jp.co.japanet.stadiumcityapp",
+       "note": "Offizielle App der Stadium City mit Infos und Vorteilen",
+       "src": "https://www.nagasakistadiumcity.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Huis Ten Bosch",
@@ -431378,12 +431612,15 @@
      "match": [
       "Nago"
      ],
-     "apps": [],
-     "ll": [
-      26.5916,
-      127.9776
+     "apps": [
+      {
+       "name": "JUNGLIA OKINAWA",
+       "cat": "tourism",
+       "pkg": "jp.junglia.app",
+       "note": "Offizielle App des Freizeitparks Junglia bei Nago",
+       "src": "https://www.junglia.jp/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "JUNGLIA OKINAWA",
@@ -433648,12 +433885,17 @@
      "match": [
       "Niigata"
      ],
-     "apps": [],
-     "ll": [
-      37.9162,
-      139.0364
+     "apps": [
+      {
+       "name": "りゅーとLink (Ryuto Link)",
+       "cat": "transit",
+       "pkg": "com.biprogy.nigata24",
+       "note": "App von Niigata Kotsu mit digitalen Bustickets",
+       "use": "limited",
+       "req": "App auf Japanisch",
+       "src": "https://ryuto-link.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Suntopia World",
@@ -433731,12 +433973,18 @@
       "Nikkō-shi",
       "日光市"
      ],
-     "apps": [],
-     "ll": [
-      36.7198,
-      139.6982
+     "apps": [
+      {
+       "name": "NIKKO MaaS",
+       "cat": "transit",
+       "note": "Digitale Freifahrtscheine von Tobu für Bahn und Bus in Nikko",
+       "url": "https://www.tobu-maas.jp/lp/nikko-maas",
+       "nostore": true,
+       "use": "limited",
+       "req": "Webseite, Registrierung nötig",
+       "src": "https://www.tobu-maas.jp/lp/nikko-maas"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Edo Wonderland Nikko Edomura",
@@ -433951,12 +434199,31 @@
      "match": [
       "Okayama"
      ],
-     "apps": [],
-     "ll": [
-      34.6551,
-      133.9196
+     "apps": [
+      {
+       "name": "MOMO navi",
+       "cat": "transit",
+       "pkg": "jp.co.okayama_kido.jds_okaden",
+       "note": "Straßenbahn Okayama: Fahrplan und Echtzeitposition",
+       "src": "https://www.okayama-kido.co.jp/tram/"
+      },
+      {
+       "name": "Bus-Vision for Okayama v2",
+       "cat": "transit",
+       "pkg": "jp.busvision.app.ryobi.release",
+       "note": "Echtzeit der Ryobi Busse in Okayama",
+       "src": "https://loc.bus-vision.jp/ryobi/"
+      },
+      {
+       "name": "TAXI.come",
+       "cat": "taxi",
+       "pkg": "com.come.taxi",
+       "note": "Taxi Bestell App der Ryobi Gruppe in Okayama",
+       "use": "limited",
+       "req": "App auf Japanisch",
+       "src": "https://taxi-come.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Shikoku Mura",
@@ -435618,12 +435885,24 @@
       "Saitama",
       "Saitama-shi"
      ],
-     "apps": [],
-     "ll": [
-      35.8614,
-      139.6456
+     "apps": [
+      {
+       "name": "The Railway Museum App",
+       "cat": "tourism",
+       "pkg": "jp.railwayMuseum",
+       "note": "Offizielle App des Eisenbahnmuseums in Omiya",
+       "src": "https://www.railway-museum.jp/app/"
+      },
+      {
+       "name": "さいたま市防災アプリ (Saitama Bousai)",
+       "cat": "safety",
+       "pkg": "jp.saitama.city.SaitamaBousai",
+       "note": "Katastrophenschutz App der Stadt Saitama",
+       "use": "limited",
+       "req": "Überwiegend auf Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.saitama.city.SaitamaBousai"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tokyo Disneyland",
