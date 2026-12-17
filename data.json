@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:14",
+ "version": "2026-12-17 10:16",
  "categories": [
   {
    "id": "entry",
@@ -446422,12 +446422,22 @@
       "Ōtsu",
       "Ōtsu-shi"
      ],
-     "apps": [],
-     "ll": [
-      35.0178,
-      135.8548
+     "apps": [
+      {
+       "name": "BIWAICHI Cycling Navi",
+       "cat": "tourism",
+       "pkg": "com.navitime.local.cycle.shiga",
+       "note": "Radrouten rund um den Biwa See mit Navigation und Stopps",
+       "src": "https://www.pref.shiga.lg.jp/ippan/shigotosangyou/kanko/350096.html"
+      },
+      {
+       "name": "Ōtsu Bōsai Navi",
+       "cat": "safety",
+       "pkg": "jp.hinanjyo.disaster.otsu",
+       "note": "Katastrophenschutz App der Stadt mit Notunterkünften",
+       "src": "https://www.city.otsu.lg.jp/bousai/39533.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Nara Dreamland",
@@ -448313,12 +448323,15 @@
      "match": [
       "Adana"
      ],
-     "apps": [],
-     "ll": [
-      36.9864,
-      35.3253
+     "apps": [
+      {
+       "name": "Adana Akıllı Kent",
+       "cat": "transit",
+       "pkg": "abbbilgiislem.abbakllkentuygulamas",
+       "note": "Stadt App mit Bus, Metro, Kartguthaben und Stadtführer",
+       "src": "https://play.google.com/store/apps/details?id=abbbilgiislem.abbakllkentuygulamas"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Adana Archaeology Museum",
@@ -448445,12 +448458,24 @@
      "match": [
       "Aksaray"
      ],
-     "apps": [],
-     "ll": [
-      38.3686,
-      34.0297
+     "apps": [
+      {
+       "name": "AKULAŞ",
+       "cat": "transit",
+       "pkg": "com.ekent.aksaray.akillikent",
+       "note": "Stadtbusse in Aksaray: Fahrplan und Kart68 Guthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "https://www.kart68.com/"
+      },
+      {
+       "name": "Keşfet Aksaray",
+       "cat": "tourism",
+       "pkg": "com.tcaksarayvaliligi.kesfetaksaray",
+       "note": "Reiseführer des Gouverneursamts mit Routen und Events",
+       "src": "https://play.google.com/store/apps/details?id=com.tcaksarayvaliligi.kesfetaksaray"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aksaray Museum",
@@ -449514,12 +449539,24 @@
      "match": [
       "Antakya"
      ],
-     "apps": [],
-     "ll": [
-      36.2025,
-      36.1606
+     "apps": [
+      {
+       "name": "Hatay Kart Mobil",
+       "cat": "transit",
+       "pkg": "com.asis.hatayulasim",
+       "note": "Busse in Hatay: Linien, Abfahrten und Kartguthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "https://play.google.com/store/apps/details?id=com.asis.hatayulasim"
+      },
+      {
+       "name": "Hatay Kent Rehberi",
+       "cat": "tourism",
+       "pkg": "com.ankageo.hataykentrehberi",
+       "note": "Stadtplan und Stadtführer der Großstadtgemeinde Hatay",
+       "src": "https://hatay.bel.tr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Church of Saint Peter",
@@ -450722,12 +450759,24 @@
      "match": [
       "Diyarbakır"
      ],
-     "apps": [],
-     "ll": [
-      37.9108,
-      40.2367
+     "apps": [
+      {
+       "name": "Diyarbakır Ulaşım",
+       "cat": "transit",
+       "pkg": "com.asis.diyarbakirakillibiletim2",
+       "note": "Stadtbusse Diyarbakır: Haltestellen, Abfahrten, Guthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "https://play.google.com/store/apps/details?id=com.asis.diyarbakirakillibiletim2"
+      },
+      {
+       "name": "Diyarbakır Gezi Rehberi",
+       "cat": "tourism",
+       "pkg": "tr.bel.diyarbakir.gezirehberi",
+       "note": "Offizieller Reiseführer der Stadt Diyarbakır",
+       "src": "https://play.google.com/store/apps/details?id=tr.bel.diyarbakir.gezirehberi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Diyarbakır Archeology Museum",
@@ -451180,12 +451229,24 @@
      "match": [
       "Erzurum"
      ],
-     "apps": [],
-     "ll": [
-      39.9097,
-      41.2756
+     "apps": [
+      {
+       "name": "Erzurum Kart",
+       "cat": "transit",
+       "pkg": "com.kentkart.erzurumkart",
+       "note": "Stadtbusse Erzurum: Abfahrten und Erzurum Kart Guthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "https://ulasim.erzurum.bel.tr"
+      },
+      {
+       "name": "Palandöken",
+       "cat": "tourism",
+       "pkg": "com.ejder3200.palandoken",
+       "note": "Infos zu den Skigebieten Palandöken und Konaklı",
+       "src": "https://play.google.com/store/apps/details?id=com.ejder3200.palandoken"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Nene Hatun Historical National Park",
@@ -451245,12 +451306,24 @@
      "match": [
       "Eskişehir"
      ],
-     "apps": [],
-     "ll": [
-      39.7767,
-      30.5206
+     "apps": [
+      {
+       "name": "Estram Mobil",
+       "cat": "transit",
+       "pkg": "com.asis.estramulasim",
+       "note": "Tram und Busse in Eskişehir: Abfahrten und Kartguthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "https://play.google.com/store/apps/details?id=com.asis.estramulasim"
+      },
+      {
+       "name": "Visit Eskişehir",
+       "cat": "tourism",
+       "pkg": "org.visiteskisehir.app",
+       "note": "Offizieller Reiseführer der Stadt Eskişehir",
+       "src": "https://play.google.com/store/apps/details?id=org.visiteskisehir.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Eskişehir Eti Archaeology Museum",
@@ -451485,12 +451558,17 @@
      "match": [
       "Gaziantep"
      ],
-     "apps": [],
-     "ll": [
-      37.0628,
-      37.3792
+     "apps": [
+      {
+       "name": "Gaziantep Kart",
+       "cat": "transit",
+       "pkg": "kentkart.mobile.gaziantepkart",
+       "note": "Busse und Tram in Gaziantep: Abfahrten und Kartguthaben",
+       "use": "limited",
+       "req": "Aufladen mit ausländischer Karte nicht sicher",
+       "src": "http://www.gaziantepkart.com.tr"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gaziantep Zoo",
@@ -643256,12 +643334,17 @@
       "Archangelsk",
       "Arkhangelsk"
      ],
-     "apps": [],
-     "ll": [
-      64.5431,
-      40.5375
+     "apps": [
+      {
+       "name": "Русское Такси",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id1454",
+       "note": "Örtliche Taxizentrale in Archangelsk und Sewerodwinsk",
+       "use": "limited",
+       "req": "Kartenzahlung nur mit russischer Karte (Mir), sonst bar",
+       "src": "http://rustaxi.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Petrovskiy Park",
