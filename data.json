@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 11:07",
+ "version": "2026-12-17 11:10",
  "categories": [
   {
    "id": "entry",
@@ -215906,6 +215906,13 @@
        "src": "https://visittampere.fi",
        "ios": 1451052639,
        "ic": "hha2pwQPAPXcgZ59MKC-XtyLAUZJ0TvsYEiMJ_V0wTyulOrWcUvEbz_hRtG7G4n46pszqxv7_xLdjKEl9C_EDw"
+      },
+      {
+       "name": "Tampere Bike Sharing",
+       "cat": "micro",
+       "pkg": "com.urbansharing.tampere",
+       "note": "Stadträder in Tampere ausleihen und bezahlen",
+       "src": "https://www.nysse.fi/en/city-bikes.html"
       }
      ],
      "ll": [
@@ -216585,6 +216592,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Finferries",
+       "cat": "rail",
+       "pkg": "com.suomenlauttaliikenne.finferries",
+       "note": "Fahrpläne und Meldungen der Schärenfähren bei Turku",
+       "src": "https://www.finferries.fi/finferries/yhteystiedot/mobiilisovellus-tietojenkasittely.html"
       }
      ],
      "ll": [
@@ -342186,6 +342200,34 @@
        "note": "Stadtführer der Touristeninfo Brno",
        "src": "https://www.gotobrno.cz",
        "ic": "OCipNmP2XZTCTMEin13CCTJcfvuh4WkNjxb6JAxOJvGZEukHfK-G18m6urYfJmNXuQUkgSJHCf8sS6iNZ0ZjpPQ"
+      },
+      {
+       "name": "IDS JMK Poseidon",
+       "cat": "transit",
+       "pkg": "cz.devsoft.poseidon",
+       "note": "Tickets und Fahrpläne für Brno und Südmähren",
+       "src": "https://www.idsjmk.cz/a/poseidon.html"
+      },
+      {
+       "name": "iRIS",
+       "cat": "transit",
+       "pkg": "cz.zolex.iris",
+       "note": "Live Karte und Abfahrten aller Busse und Bahnen in Brno",
+       "src": "https://www.idsjmk.cz/a/poseidon.html"
+      },
+      {
+       "name": "Brno Taxi - City App",
+       "cat": "taxi",
+       "pkg": "city.taxi.brno.passenger",
+       "note": "Taxi bestellen bei City Taxi Brno mit Preis vorab",
+       "src": "https://www.citytaxibrno.cz/en"
+      },
+      {
+       "name": "Impuls Taxi Brno",
+       "cat": "taxi",
+       "pkg": "cz.esol.impuls",
+       "note": "Taxi bestellen bei Impuls Taxi in Brno",
+       "src": "https://www.impulstaxi.cz"
       }
      ],
      "ll": [
@@ -342752,6 +342794,13 @@
        "src": "https://www.c-budejovice.cz/budejce-v-mobilu",
        "ios": 1622360002,
        "ic": "JfA6bYZqPngjMTC71rR5DpUBNz5df5k07jv5i9fM7Wgc8_IF4uUZENtJQivkaY9DgHHXXSATQyx3jZeygrEx"
+      },
+      {
+       "name": "TáGo",
+       "cat": "taxi",
+       "pkg": "tago.taxi.czechia.passenger",
+       "note": "Taxi bestellen in Ceske Budejovice mit Preis vorab",
+       "src": "https://www.tagocb.cz"
       }
      ],
      "kunde": [
@@ -344621,6 +344670,20 @@
        "src": "https://tuta.plzen.eu/",
        "ios": 6505142609,
        "ic": "XxL2-0eorsARAbPIULnQuouvlFuhSpbsrZAQK0sk9YUmB7InIlBGNJRPUiylvb6MoYaNpmhlkgUZLJ_rC1jsFg"
+      },
+      {
+       "name": "Autoslužba TAXI Plzeň",
+       "cat": "taxi",
+       "pkg": "sk.autoslubataxiplzen.customerapp",
+       "note": "Taxi bestellen bei der ältesten Taxizentrale in Plzen",
+       "src": "https://www.autosluzba-taxi.cz/"
+      },
+      {
+       "name": "taago Plzeň a okolí",
+       "cat": "taxi",
+       "pkg": "cz.esol.taago",
+       "note": "Taxi bestellen in Plzen und Umgebung",
+       "src": "https://www.taago.cz"
       }
      ],
      "ll": [
@@ -359561,6 +359624,13 @@
        "note": "Taxi in Debrecen bestellen und Anfahrt verfolgen",
        "src": "https://play.google.com/store/apps/details?id=com.nerddevelopments.taxidriver.fonixtaxi.orderapp",
        "ic": "pbEwvzrae28KilBKMA6paabEGpxJvPvvZu-fgP2ko8xua7bSaf1JcRdXNpEAUGrIjoLxRW_aSmiR3tgCeFT4SKs"
+      },
+      {
+       "name": "Events in Debrecen",
+       "cat": "tourism",
+       "pkg": "hu.pwstudio.debrecen.debreceni_programok",
+       "note": "Stadt-App mit Veranstaltungen, Unterkünften und Tipps",
+       "src": "https://www.debrecen.hu/debreceni-programok/privacy-policy"
       }
      ],
      "ll": [
@@ -578484,6 +578554,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.constantaparking",
        "ic": "JxOyOYrdMRUqZU7PHDUkD8lKGmRMEVv28jSc0ZF_c25yxefPaIN3OeGapxQ3XXqR4MenXZyXVxFm_ifngFdDtg",
        "ios": 6471258849
+      },
+      {
+       "name": "Romaris Taxi",
+       "cat": "taxi",
+       "pkg": "ro.inteo.flux.mobile.client.romaris",
+       "note": "Taxi bestellen bei der Zentrale Romaris in Constanta",
+       "src": "https://www.romaristaxi.ro/"
       }
      ],
      "kunde": [
