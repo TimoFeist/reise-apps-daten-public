@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:37",
+ "version": "2026-12-17 10:38",
  "categories": [
   {
    "id": "entry",
@@ -348114,12 +348114,15 @@
      "match": [
       "Herning"
      ],
-     "apps": [],
-     "ll": [
-      56.1361,
-      8.9767
+     "apps": [
+      {
+       "name": "VisitHerning Explore",
+       "cat": "tourism",
+       "pkg": "dk.visitherning.app",
+       "note": "Offizieller Reiseführer für Herning und Umgebung",
+       "src": "https://www.visitherning.com/herning/various/visitherning-explore"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Jyllands Park Zoo",
@@ -350408,12 +350411,29 @@
      "match": [
       "Odense"
      ],
-     "apps": [],
-     "ll": [
-      55.4,
-      10.3833
+     "apps": [
+      {
+       "name": "Odense ZOO",
+       "cat": "tourism",
+       "pkg": "dk.ecreo.odensezoo",
+       "note": "Offizielle Zoo App mit Lageplan und Tierinfos",
+       "src": "https://www.odensezoo.dk/"
+      },
+      {
+       "name": "TaxaSyd",
+       "cat": "taxi",
+       "pkg": "com.insilico.FrongeTaxi.Taxafyn",
+       "note": "Taxi auf ganz Fünen, in Kolding und Fredericia bestellen",
+       "src": "https://taxasyd.dk/app-til-bestilling/"
+      },
+      {
+       "name": "VisitFyn",
+       "cat": "tourism",
+       "pkg": "dk.firstcoffee.VisitFyn",
+       "note": "Offizielle Fünen App mit Natur, Cafés und Ausflugszielen",
+       "src": "https://www.visitfyn.dk/visitfynapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Odense Zoo",
@@ -351243,12 +351263,15 @@
       "Sonderburg",
       "Sønderborg"
      ],
-     "apps": [],
-     "ll": [
-      54.9114,
-      9.7867
+     "apps": [
+      {
+       "name": "Alsie Express",
+       "cat": "flights",
+       "pkg": "com.x6i.mobileapp",
+       "note": "Flüge Sønderborg nach Kopenhagen buchen und verwalten",
+       "src": "https://play.google.com/store/apps/details?id=com.x6i.mobileapp&hl=en&gl=DK"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Universe",
