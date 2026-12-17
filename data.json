@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:40",
+ "version": "2026-12-17 10:41",
  "categories": [
   {
    "id": "entry",
@@ -213840,12 +213840,22 @@
      "match": [
       "Lahti"
      ],
-     "apps": [],
-     "ll": [
-      60.9804,
-      25.655
+     "apps": [
+      {
+       "name": "Lahden Aluetaksi",
+       "cat": "taxi",
+       "pkg": "fi.semel.lahdenaluetaksi",
+       "note": "Taxi in Lahti und Umgebung per App bestellen",
+       "src": "https://lahdenaluetaksi.fi/"
+      },
+      {
+       "name": "Freebike 3.0",
+       "cat": "micro",
+       "pkg": "com.freebike30.app",
+       "note": "App für die Stadträder Mankeli in Lahti",
+       "src": "https://www.lahti.fi/en/housing-and-environment/transportation-and-streets/city-bikes/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "The Radio and TV Museum",
@@ -213908,12 +213918,15 @@
      "match": [
       "Lappeenranta"
      ],
-     "apps": [],
-     "ll": [
-      61.0583,
-      28.1861
+     "apps": [
+      {
+       "name": "Taksi Saimaa",
+       "cat": "taxi",
+       "pkg": "fi.semel.taksisaimaa",
+       "note": "Taxi in Lappeenranta und Südkarelien bestellen",
+       "src": "https://taksisaimaa.fi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Vanhapuisto",
@@ -214076,12 +214089,17 @@
      "match": [
       "Mariehamn"
      ],
-     "apps": [],
-     "ll": [
-      60.0986,
-      19.9444
+     "apps": [
+      {
+       "name": "Ålands museum",
+       "cat": "tourism",
+       "pkg": "com.onspotstory.aland",
+       "note": "Audioguides und Termine der Museen auf Åland",
+       "src": "https://www.museum.ax/",
+       "ios": 6478486553,
+       "ic": "y9VGXkdgQdbr0WUtiqlNIHmPAix2lwI4wDSD0b0mivSSMKqwp9NzRcbU8vKtX-GV6Hjt9DTIYbcDx7uiZPb3uA"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Åland Museum",
@@ -214642,12 +214660,15 @@
      "match": [
       "Pori"
      ],
-     "apps": [],
-     "ll": [
-      61.4867,
-      21.7975
+     "apps": [
+      {
+       "name": "Aitotaksi",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.Satakunnan",
+       "note": "Taxi in Pori und Satakunta per App bestellen",
+       "src": "https://satakunnanaluetaksi.fi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pori Art Museum",
@@ -214712,12 +214733,17 @@
      "match": [
       "Porvoo"
      ],
-     "apps": [],
-     "ll": [
-      60.3931,
-      25.6639
+     "apps": [
+      {
+       "name": "Aimo",
+       "cat": "parking",
+       "pkg": "com.aimoone.app",
+       "note": "Parkgebühr in Porvoo per App zahlen, von der Stadt genannt",
+       "src": "https://www.porvoo.fi/asuminen-ymparisto/kadut-ja-liikenne/pysakointi/",
+       "ios": 1378831726,
+       "ic": "odrCVe6GawvAzGooVxuTd3LfWEi5X4MDuaXnwq4AOovv7i8ozEyasySToV3460cen42YP1zE9yAyrdgA4vKkVQ"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Flamingo Spa",
@@ -215175,12 +215201,15 @@
      "match": [
       "Seinäjoki"
      ],
-     "apps": [],
-     "ll": [
-      62.7903,
-      22.8403
+     "apps": [
+      {
+       "name": "Keskustaksi",
+       "cat": "taxi",
+       "pkg": "fi.intoit.keskustaksi",
+       "note": "Taxi in Seinäjoki und Südösterbotten bestellen",
+       "src": "https://keskustaksi.fi/tilaa-taksi/lataa-sovellus/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Mannerheim Park",
@@ -215857,12 +215886,15 @@
      "match": [
       "Tornio"
      ],
-     "apps": [],
-     "ll": [
-      65.8497,
-      24.1441
+     "apps": [
+      {
+       "name": "Meri-Lapin Taksit",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.MeriLapinTaksit",
+       "note": "Taxi in Tornio, Kemi und Keminmaa bestellen",
+       "src": "https://merilapintaksit.fi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alatornio Church",
@@ -216589,12 +216621,22 @@
      "match": [
       "Vaasa"
      ],
-     "apps": [],
-     "ll": [
-      63.0958,
-      21.6153
+     "apps": [
+      {
+       "name": "Taksi Vaasa",
+       "cat": "taxi",
+       "pkg": "com.frogne.infinity.vaasa",
+       "note": "Taxi in Vaasa per App bestellen",
+       "src": "https://www.taksivaasa.fi/fi/"
+      },
+      {
+       "name": "Wasaline",
+       "cat": "rail",
+       "pkg": "com.wasaline.mobile",
+       "note": "Fähre Vaasa nach Umeå buchen, Bordkarte in der App",
+       "src": "https://www.wasaline.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ostrobothnian Museum",
@@ -216763,12 +216805,15 @@
      "match": [
       "Vantaa"
      ],
-     "apps": [],
-     "ll": [
-      60.2944,
-      25.0403
+     "apps": [
+      {
+       "name": "Vantaan Taksi",
+       "cat": "taxi",
+       "pkg": "fi.intoit.vantaantaksi",
+       "note": "Örtliches Taxi in Vantaa mit Festpreisen bestellen",
+       "src": "https://vantaantaksi.fi/palvelut/taksiappi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Linnanmäki",
@@ -587087,6 +587132,14 @@
        "req": "Bankkarte nötig, während der Fahrt werden 5 GEL reserviert",
        "src": "https://madloba.info/en/blog/transport-in-georgia/guide-to-scooter-and-e-scooter-rentals-in-tbilisi-and-batumi-prices-tips-and-more",
        "ios": 1536118601
+      },
+      {
+       "name": "TAV Mobile",
+       "cat": "flights",
+       "pkg": "aero.tav.mobile",
+       "note": "Flughafen Batumi: Fluginfos, Parken, Anreise, Läden",
+       "src": "https://www.batumiairport.com/",
+       "ios": 460329938
       }
      ],
      "ll": [
@@ -587578,6 +587631,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.azry.pts.pis.kutaisi&hl=en&gl=ge",
        "ic": "-SWfz_FwT0LPAEh9Z_8CJu9qkQYZz9x4uGlarbQmQu2DOvi9TmaB8HVzGzapcMdlxhz5vbIFsyzNejcX7E-UHA",
        "ios": 6553993165
+      },
+      {
+       "name": "Kutaisi Travel",
+       "cat": "tourism",
+       "pkg": "com.rerodev.kutaisi_travel_app",
+       "note": "Offizieller Stadtführer: Sehenswürdigkeiten, Events, Karte",
+       "src": "https://kutaisi.travel/"
       }
      ],
      "kunde": [
@@ -621297,6 +621357,20 @@
        "src": "https://play.google.com/store/apps/details?id=gr.noveltech.cityzen.limassol",
        "ios": 1510321525,
        "ic": "0_BaN6ir-QRA9i5A1GnfAhkKygWXv6iQvT7HGiAvt-1Fx-kS4727n25X39L0wCQQB__gF_rC4FF8ZjPxrSUq-Q"
+      },
+      {
+       "name": "Diving Limassol",
+       "cat": "tourism",
+       "pkg": "com.limassol.diving",
+       "note": "Tauchplätze und Tauchbasen in Limassol, vom Tourismusamt",
+       "src": "https://www.limassoltourism.com/"
+      },
+      {
+       "name": "Limassol Activities",
+       "cat": "tourism",
+       "pkg": "com.goodbarber.limassoltouris1",
+       "note": "Aktivitäten und Ausflüge in Limassol, vom Tourismusamt",
+       "src": "https://www.limassoltourism.com/"
       }
      ],
      "ll": [
