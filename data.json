@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:46",
+ "version": "2026-12-17 10:48",
  "categories": [
   {
    "id": "entry",
@@ -353472,12 +353472,17 @@
      "match": [
       "Opatija"
      ],
-     "apps": [],
-     "ll": [
-      45.3347,
-      14.3069
+     "apps": [
+      {
+       "name": "Grad Opatija",
+       "cat": "tourism",
+       "pkg": "hrappopatija.wpapp",
+       "note": "App der Stadt: Nachrichten, Hinweise und Mängelmeldung",
+       "use": "limited",
+       "req": "Inhalte überwiegend Kroatisch",
+       "src": "https://opatija.hr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Modern and Contemporary Art",
@@ -353508,12 +353513,15 @@
      "match": [
       "Osijek"
      ],
-     "apps": [],
-     "ll": [
-      45.5603,
-      18.6703
+     "apps": [
+      {
+       "name": "Osječki taxi",
+       "cat": "taxi",
+       "pkg": "com.netinformatika.osijektaxi",
+       "note": "Taxi in Osijek per App bestellen",
+       "src": "https://www.osjecki-taxi.hr"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Osijek Zoo and Aquarium",
@@ -355383,12 +355391,15 @@
      "match": [
       "Varaždin"
      ],
-     "apps": [],
-     "ll": [
-      46.3081,
-      16.3378
+     "apps": [
+      {
+       "name": "Barok Taxi Varaždin",
+       "cat": "taxi",
+       "pkg": "taxi.barok.varazdin.croatia.passenger",
+       "note": "Taxi Barok in Varaždin per App rufen, rund um die Uhr",
+       "src": "https://taxibarok.hr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Old Town, Varaždin",
@@ -355573,12 +355584,15 @@
      "match": [
       "Zadar"
      ],
-     "apps": [],
-     "ll": [
-      44.1142,
-      15.2275
+     "apps": [
+      {
+       "name": "SmartCity Zadar",
+       "cat": "transit",
+       "pkg": "co.mediatorium.zadarcityapp",
+       "note": "Busse von Liburnija live, Tickets kaufen, freie Parkplätze",
+       "src": "https://zadar.travel/useful-information/useful-services-and-apps"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dalmaland",
@@ -451799,6 +451813,15 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "Ferryhopper",
+       "cat": "rail",
+       "pkg": "com.mobileferryhopperapp",
+       "note": "Fährtickets Bodrum nach Kos und zu weiteren Inseln",
+       "src": "https://www.ferryhopper.com/en/ferry-routes/direct/bodrum-kos",
+       "ios": 1523054442,
+       "ic": "TjzaYfKn8176qMRiijPbrgmmdGymsEPts7z1lxvLdNKcK6-DP3VLlfKzh-OOijTOmi-YJFoMCHK1N8avzAgj"
       }
      ],
      "ll": [
@@ -452300,6 +452323,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Ferryhopper",
+       "cat": "rail",
+       "pkg": "com.mobileferryhopperapp",
+       "note": "Fährtickets Çeşme nach Chios buchen",
+       "src": "https://www.ferryhopper.com/en/ferry-routes/direct/cesme-chios",
+       "ios": 1523054442,
+       "ic": "TjzaYfKn8176qMRiijPbrgmmdGymsEPts7z1lxvLdNKcK6-DP3VLlfKzh-OOijTOmi-YJFoMCHK1N8avzAgj"
       }
      ],
      "ll": [
@@ -456200,6 +456232,15 @@
        "src": "https://play.google.com/store/apps/details?id=com.dijitalkusadasimobile",
        "ios": 6476983822,
        "ic": "Jyo2rkFhUfv1TXp9KIM9XeGUeHJQIpPhGA3ECmvIIk0W1c_TF6UCojkJSonq5pqrKkpvtCE_xEX-L6gqMvwM-g"
+      },
+      {
+       "name": "Ferryhopper",
+       "cat": "rail",
+       "pkg": "com.mobileferryhopperapp",
+       "note": "Fährtickets Kuşadası nach Samos buchen",
+       "src": "https://www.ferryhopper.com/en/ferry-routes/direct/kusadasi-samos",
+       "ios": 1523054442,
+       "ic": "TjzaYfKn8176qMRiijPbrgmmdGymsEPts7z1lxvLdNKcK6-DP3VLlfKzh-OOijTOmi-YJFoMCHK1N8avzAgj"
       }
      ],
      "ll": [
@@ -474826,6 +474867,15 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Tashila (타실라)",
+       "cat": "micro",
+       "pkg": "com.ncs.tashila",
+       "note": "Städtische Leihräder Gyeongju, Ausleihe per QR Code",
+       "use": "limited",
+       "req": "Koreanisch, Zahlung per Handy, ausländische Nummer unsicher",
+       "src": "https://tasilla.gyeongju.go.kr"
       }
      ],
      "ll": [
@@ -583508,12 +583558,15 @@
      "match": [
       "Banská Bystrica"
      ],
-     "apps": [],
-     "ll": [
-      48.7353,
-      19.1453
+     "apps": [
+      {
+       "name": "One TAXI",
+       "cat": "taxi",
+       "pkg": "sk.banskabystrica.onetaxi",
+       "note": "Taxi in Banská Bystrica bestellen, Auto live verfolgen",
+       "src": "https://onetaxi.sk/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Holidaypark Kováčová",
@@ -615684,12 +615737,24 @@
       "Vinnytsia",
       "Winnyzja"
      ],
-     "apps": [],
-     "ll": [
-      49.2372,
-      28.4672
+     "apps": [
+      {
+       "name": "Vinnytsia Transport",
+       "cat": "transit",
+       "pkg": "ua.com.navisoft.vinnycia",
+       "note": "Städtische App: Ankunftszeiten von Tram und Bus live",
+       "src": "https://et.vn.ua/"
+      },
+      {
+       "name": "Е-квиток Вінниці",
+       "cat": "transit",
+       "pkg": "ua.vn.et",
+       "note": "Konto zur Transportkarte: Guthaben laden, Fahrten sehen",
+       "use": "limited",
+       "req": "Nur mit Vinnytsia Transportkarte und NFC Handy",
+       "src": "https://et.vn.ua/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Podilskyi Zoo",
