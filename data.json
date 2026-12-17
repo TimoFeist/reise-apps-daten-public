@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:31",
+ "version": "2026-12-17 10:32",
  "categories": [
   {
    "id": "entry",
@@ -299831,6 +299831,20 @@
        "src": "https://bluebikesnola.com/",
        "ios": 1543280534,
        "ic": "5GvLXrT6BXhhLIQ_gi0aRHrn5jpKT7Fwv_oPRqo8fTZtqw0omvPuirrlOvhKi--p1TLV12SFBXldgZuGi-4UxQ"
+      },
+      {
+       "name": "Audubon Zoo",
+       "cat": "tourism",
+       "pkg": "org.audubonnatureinstitute.aioapp",
+       "note": "Wegweiser und Karte für den Audubon Zoo",
+       "src": "https://audubonnatureinstitute.org/app"
+      },
+      {
+       "name": "WDSU Parade Tracker",
+       "cat": "tourism",
+       "pkg": "com.wdsu.parades",
+       "note": "Live-Ortung der Mardi-Gras-Umzüge mit Zeitplan",
+       "src": "https://www.wdsu.com/article/get-wdsu-news-on-the-go-download/44043643"
       }
      ],
      "ll": [
@@ -305329,6 +305343,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.visitwidget.phoenixaz&hl=en",
        "ios": 1661182254,
        "ic": "S8njPlZy6lcD9feMl1-Sql1K64spgkGjMfzpExaTGVEs9i_94Lie_uJspzfuf1Zqlpc-bQkNA6BvLlMBLgbvwA"
+      },
+      {
+       "name": "Heard Museum",
+       "cat": "tourism",
+       "pkg": "com.cuseum.heardmuseum",
+       "note": "Offizielle Museums-App mit Audiotouren und Karten",
+       "src": "https://play.google.com/store/apps/details?id=com.cuseum.heardmuseum"
       }
      ],
      "ll": [
@@ -327942,6 +327963,20 @@
        "src": "https://play.google.com/store/apps/details?id=au.gov.gbrmpa.eotr_app.twa&hl=en&gl=AU",
        "ios": 6474228327,
        "ic": "3huOYFROTUxRCNPz5la1LCVVpAWR_EauVBnAO7yPvYx2oJIcQa25tWBKuCNiuoOAaoEvfVUMSoJhjEDGyrBX"
+      },
+      {
+       "name": "Kuranda Scenic Railway",
+       "cat": "rail",
+       "pkg": "com.hrd.ksr.english",
+       "note": "Audio- und Bildkommentar zur Kuranda-Bahn",
+       "src": "https://www.ksr.com.au/ksr-app"
+      },
+      {
+       "name": "My Cairns",
+       "cat": "tourism",
+       "pkg": "au.gov.cairns.MyCairns",
+       "note": "App der Stadt mit Veranstaltungen und Ausflugszielen",
+       "src": "https://play.google.com/store/apps/details?id=au.gov.cairns.MyCairns"
       }
      ],
      "ll": [
@@ -328158,6 +328193,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "Questacon Walks of Wonder",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app662",
+       "note": "Wissenschafts-Spaziergänge von Questacon",
+       "src": "https://play.google.com/store/apps/details?id=com.mytoursapp.android.app662"
       }
      ],
      "ll": [
@@ -374902,6 +374944,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "West-Way Taxi",
+       "cat": "taxi",
+       "pkg": "com.apcurium.MK.WestWay",
+       "note": "Offizielle App von WestWay Taxi Ottawa",
+       "src": "https://play.google.com/store/apps/details?id=com.apcurium.MK.WestWay"
       }
      ],
      "ll": [
@@ -483428,6 +483477,15 @@
        "req": "Nur N'Djamena, Anmeldung ungeprüft",
        "src": "https://play.google.com/store/apps/details?id=allonsy.passenger",
        "ic": "J4t9D6Gee3XxnA9Y05iNXyMG55KEbBKZFnhL7RhAvE88gv05g5X6OckfMln-0xFTX3--2E7DFXbR7JNFGvv7pO4"
+      },
+      {
+       "name": "JibaLey",
+       "cat": "delivery",
+       "pkg": "com.jibaley.app",
+       "note": "Essenslieferung aus Restaurants in N'Djamena",
+       "use": "limited",
+       "req": "Zahlungsarten je Bestellung, nur N'Djamena",
+       "src": "https://jibaley.com"
       }
      ],
      "ll": [
@@ -615362,12 +615420,17 @@
       "Gjumri",
       "Gyumri"
      ],
-     "apps": [],
-     "ll": [
-      40.7833,
-      43.8333
+     "apps": [
+      {
+       "name": "Yev Yev",
+       "cat": "taxi",
+       "pkg": "com.yevyev",
+       "note": "Taxi und Sammelfahrten zwischen Gjumri und Jerewan",
+       "use": "limited",
+       "req": "Registrierung per Telefonnummer, teils Probleme gemeldet",
+       "src": "https://yevyev.am"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dzitoghtsyan Museum of National Architecture",
@@ -615559,12 +615622,17 @@
      "match": [
       "Kapan"
      ],
-     "apps": [],
-     "ll": [
-      39.2011,
-      46.415
+     "apps": [
+      {
+       "name": "Taxi Kapan",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id2510",
+       "note": "Örtliche Taxizentrale in Kapan, Bestellung per App",
+       "use": "limited",
+       "req": "Anmeldung per SMS, ausländische Nummer unsicher",
+       "src": "https://kapan.tvoe.taxi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Halidzor Fortress",
@@ -619355,12 +619423,17 @@
       "Ganja",
       "Gəncə"
      ],
-     "apps": [],
-     "ll": [
-      40.6828,
-      46.3606
+     "apps": [
+      {
+       "name": "CityCard Azerbaijan",
+       "cat": "transit",
+       "pkg": "com.payriff.citycard",
+       "note": "BakuBus Gəncə: QR Tickets, Guthaben und Fahrtenverlauf",
+       "use": "limited",
+       "req": "Registrierung per SMS, Busse auch mit Bankkarte zahlbar",
+       "src": "https://tech.az/en/posts/bakubus-payments-in-ganja-will-be-made-with-citycard-with-the-support-of-payriff-5534"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Nizami Ganjavi Ganja State History-Ethnography Museum",
@@ -655666,12 +655739,31 @@
       "Tjumen",
       "Tyumen"
      ],
-     "apps": [],
-     "ll": [
-      57.15,
-      65.5333
+     "apps": [
+      {
+       "name": "Транспорт 72",
+       "cat": "transit",
+       "pkg": "ru.its.citytransport",
+       "note": "Busse der Region Tjumen live, Haltestellen und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=ru.its.citytransport&hl=en&gl=RU"
+      },
+      {
+       "name": "ТТС",
+       "cat": "transit",
+       "pkg": "ru.oao_tts.tts",
+       "note": "Verkehrskarten TTS in Tjumen und Region aufladen",
+       "use": "limited",
+       "req": "TTS-Karte, Aufladen nur per SBP mit russischer Bank",
+       "src": "https://oao-tts.ru/"
+      },
+      {
+       "name": "Visit Tyumen",
+       "cat": "tourism",
+       "pkg": "com.keyfactor.tyumentourizm",
+       "note": "Reiseführer der Region Tjumen mit Touren und Routen",
+       "src": "https://visittyumen.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Historical park",
@@ -655734,12 +655826,17 @@
      "match": [
       "Tomsk"
      ],
-     "apps": [],
-     "ll": [
-      56.4886,
-      84.9522
+     "apps": [
+      {
+       "name": "Автовокзалы Томска и области",
+       "cat": "rail",
+       "pkg": "ru.tomskavkdp.app",
+       "note": "Busfahrplan und Tickets ab Busbahnhof Tomsk",
+       "use": "limited",
+       "req": "Online zahlen nur mit russischer Karte",
+       "src": "https://tomskavtovokzal.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Seversk Zoo",
@@ -655845,12 +655942,17 @@
       "Cheboksary",
       "Tscheboksary"
      ],
-     "apps": [],
-     "ll": [
-      56.1333,
-      47.25
+     "apps": [
+      {
+       "name": "ЕТК",
+       "cat": "transit",
+       "pkg": "com.advaitaunicorn.etk",
+       "note": "Verkehrskarten in Tscheboksary und Tschuwaschien aufladen",
+       "use": "limited",
+       "req": "Russische Verkehrskarte, Zahlung nur russische Karte",
+       "src": "https://etk21.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Chuvash National Museum",
@@ -655949,12 +656051,17 @@
       "Tscheljabinsk",
       "Челябинск"
      ],
-     "apps": [],
-     "ll": [
-      55.15,
-      61.4
+     "apps": [
+      {
+       "name": "Двойки (Челябинск)",
+       "cat": "taxi",
+       "pkg": "ru.waptaxi.taxi2222222",
+       "note": "Große örtliche Taxizentrale Dwoiki in Tscheljabinsk",
+       "use": "limited",
+       "req": "Russische Nummer empfohlen, nur bar zahlen",
+       "src": "http://www.222-2-222.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Chelyabinsk State Art Museum",
@@ -656177,12 +656284,24 @@
      "match": [
       "Ufa"
      ],
-     "apps": [],
-     "ll": [
-      54.7261,
-      55.9475
+     "apps": [
+      {
+       "name": "Транспортная карта АЛҒА",
+       "cat": "transit",
+       "pkg": "ru.brsk.alga",
+       "note": "Verkehrskarte Alga in Ufa und Baschkortostan verwalten",
+       "use": "limited",
+       "req": "Alga-Karte nötig, Aufladen nur russische Karte",
+       "src": "https://play.google.com/store/apps/details?id=ru.brsk.alga&hl=en&gl=RU"
+      },
+      {
+       "name": "Уфа. Путеводитель",
+       "cat": "tourism",
+       "pkg": "com.ufa_gorod.ufa_gorod_guide",
+       "note": "Stadtführer Ufa mit Sehenswürdigkeiten und Lokalen",
+       "src": "https://ufa.gorod.guide/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bashkir State Art Museum (Nesterov Museum)",
@@ -656657,12 +656776,33 @@
       "Veliky Novgorod",
       "Weliki Nowgorod"
      ],
-     "apps": [],
-     "ll": [
-      58.521,
-      31.2758
+     "apps": [
+      {
+       "name": "Русь Новгородская",
+       "cat": "tourism",
+       "pkg": "ru.novgorod.travel",
+       "note": "Audioguide und Routen für Weliki Nowgorod und Region",
+       "src": "https://novgorod.travel/"
+      },
+      {
+       "name": "Такси Шесть Пятерок",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id2511",
+       "note": "Örtliche Taxizentrale 555555 in Weliki Nowgorod",
+       "use": "limited",
+       "req": "Russische Nummer empfohlen, nur bar zahlen",
+       "src": "http://taxivn555555.ru/"
+      },
+      {
+       "name": "Taxiti 777666",
+       "cat": "taxi",
+       "pkg": "com.hivetaxi.client.taxiti",
+       "note": "Örtlicher Taxidienst Taxiti in Weliki Nowgorod",
+       "use": "limited",
+       "req": "Russische Nummer empfohlen, nur bar zahlen",
+       "src": "https://taxivn.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Vitoslavlicy",
