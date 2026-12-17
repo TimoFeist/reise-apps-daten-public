@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 11:10",
+ "version": "2026-12-17 11:11",
  "categories": [
   {
    "id": "entry",
@@ -5864,6 +5864,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "BTN BikeShare (Social Bicycles)",
+       "cat": "micro",
+       "pkg": "com.socialbicycles.app",
+       "note": "Leihräder und E-Bikes von BTN BikeShare in Brighton",
+       "src": "https://www.btnbikeshare.com/"
       }
      ],
      "ll": [
@@ -9013,6 +9020,20 @@
        "src": "https://play.google.com/store/apps/details?id=com.embertech",
        "ios": 1147470931,
        "ic": "gnD5K5Ppd9S0vUkKkcaghWxp4_X9qmW8zOItqM0-DrWWGADQ7xjykUMOBuKgFnGA3FYfL6EX-BIXucUq-SPgEg"
+      },
+      {
+       "name": "ET App",
+       "cat": "transit",
+       "pkg": "com.edinburghtrams",
+       "note": "Handytickets der Edinburgh Trams, auch zum Flughafen",
+       "src": "https://edinburghtrams.com/tickets"
+      },
+      {
+       "name": "Edfringe",
+       "cat": "tourism",
+       "pkg": "com.tikketr.edfringe.prod",
+       "note": "Offizielle Fringe App mit Programm und Tickets",
+       "src": "https://www.edfringe.com/app"
       }
      ],
      "ll": [
@@ -40352,6 +40373,27 @@
        "note": "Hamburger Leihradsystem",
        "src": "https://stadtrad.hamburg.de",
        "ic": "w0OoXg3UxStm4NUgTg1XSJmi1IT5iCG0SIXbylgkXswiCSPT6wTJwV8k_VL3nHK0DKdmzwC-1xabWTu9EqKG"
+      },
+      {
+       "name": "MOIA",
+       "cat": "taxi",
+       "pkg": "io.moia.neptune",
+       "note": "Elektrischer Sammelfahrdienst per App in Hamburg",
+       "src": "https://www.moia.io/de-DE/hamburg"
+      },
+      {
+       "name": "Taxiruf 441011",
+       "cat": "taxi",
+       "pkg": "at.austrosoft.t4me.MB_Autoruf",
+       "note": "Taxi bestellen bei Autoruf 441011 und 6x6",
+       "src": "https://www.autoruf.de/taxi-app/download-taxi-app"
+      },
+      {
+       "name": "Hamburger Kunsthalle",
+       "cat": "tourism",
+       "pkg": "de.hamburgerKunsthalle.mediaguide",
+       "note": "Offizieller Mediaguide der Hamburger Kunsthalle",
+       "src": "https://www.hamburger-kunsthalle.de/app"
       }
      ],
      "ll": [
@@ -50153,6 +50195,27 @@
        "src": "https://play.google.com/store/apps/details?id=de.cantamen.stattauto.muenchen",
        "ios": 1064977111,
        "ic": "_T3lOh0Eg_0C0y5_G2_FxF9DTvBt-AuXh4JrnlkU9H3vxVbhsfvjxd36JUP8K42Ov1kAQ-4QIAfwLqblZshV7Q"
+      },
+      {
+       "name": "Deutsches Museum",
+       "cat": "tourism",
+       "pkg": "com.fluxguide.deutschesmuseum",
+       "note": "Offizielle App mit Audioguide und Touren durchs Museum",
+       "src": "https://www.deutsches-museum.de/museumsinsel/besuch/app"
+      },
+      {
+       "name": "BMW Welt",
+       "cat": "tourism",
+       "pkg": "com.bmwgroup.BMWWeltApp",
+       "note": "Offizieller Begleiter für Besuche der BMW Welt",
+       "src": "https://www.bmw-welt.com/de/"
+      },
+      {
+       "name": "Allianz Arena",
+       "cat": "tourism",
+       "pkg": "de.fcbayern.arenaapp.android",
+       "note": "Stadion-App des FC Bayern mit Tickets und Touren",
+       "src": "https://play.google.com/store/apps/details?id=de.fcbayern.arenaapp.android&hl=de&gl=DE"
       }
      ],
      "ll": [
@@ -66475,6 +66538,13 @@
         "CA",
         "US"
        ]
+      },
+      {
+       "name": "Alpenzoo Care",
+       "cat": "tourism",
+       "pkg": "at.artfabrik.alpenzoo",
+       "note": "Digitaler Tierführer des Alpenzoos mit Videos",
+       "src": "https://www.alpenzoo.at/"
       }
      ],
      "ll": [
@@ -76680,6 +76750,13 @@
        "note": "Offizielle App des Flughafens Genf",
        "src": "https://www.gva.ch",
        "ic": "WKFZOfWeSEmMMnmmqJyC2c2SWFUIrVOt7uiBxMKdhA_9fc200T6nw6_yQbkeg1_2_v4iOHEbW1ukeX7wqDQGeA"
+      },
+      {
+       "name": "Genève en poche",
+       "cat": "tourism",
+       "pkg": "fr.neocity.geneve",
+       "note": "Stadt-App mit Veranstaltungen, Karten und Wetter",
+       "src": "https://play.google.com/store/apps/details?id=fr.neocity.geneve&hl=en&gl=CH"
       }
      ],
      "ll": [
@@ -89193,6 +89270,27 @@
        "ic": "F0sHytoSyA_xPx9E-_uEYCL1p9SLlTKRn8LR1zhj3joqNDeSWsGYZNi4NId-DHFYDW8StdPS1QErhTDYPoLu8jg"
       },
       {
+       "name": "Bizkaibus",
+       "cat": "transit",
+       "pkg": "com.lantik.bizkaibusapp",
+       "note": "Überlandbusse in Bizkaia, auch Flughafenbus nach Bilbao",
+       "src": "https://play.google.com/store/apps/details?id=com.lantik.bizkaibusapp&hl=es&gl=ES"
+      },
+      {
+       "name": "BilbaoPark",
+       "cat": "parking",
+       "pkg": "eus.bilbao.bilbaopark",
+       "note": "Städtische App für Parkscheine in der OTA-Zone",
+       "src": "https://play.google.com/store/apps/details?id=eus.bilbao.bilbaopark&hl=es&gl=ES"
+      },
+      {
+       "name": "TaxiBilbao",
+       "cat": "taxi",
+       "pkg": "eus.bilbao.taxi",
+       "note": "Städtische App für Taxis in Bilbao",
+       "src": "https://play.google.com/store/apps/details?id=eus.bilbao.taxi&hl=es&gl=ES"
+      },
+      {
        "name": "Bizkaibizi",
        "cat": "micro",
        "pkg": "net.nextbike.bizkaibizi",
@@ -101411,6 +101509,13 @@
        "ic": "mpCwYXVvjq37ciMF-dU7Dga3yUN6pYlHvspbs9lNm7mI9QyYvIsRLXSloZwUkgHMIgvCHUB70Qd98CnMgnXPaA"
       },
       {
+       "name": "mobiAPParc",
+       "cat": "parking",
+       "pkg": "com.aparcarapp.mallorca",
+       "note": "Parkscheine für die blaue Zone ORA in Palma zahlen",
+       "src": "https://play.google.com/store/apps/details?id=com.aparcarapp.mallorca&hl=en&gl=ES"
+      },
+      {
        "name": "Bicipalma",
        "cat": "micro",
        "pkg": "net.nextbike.bicipalma",
@@ -109405,6 +109510,20 @@
        "an": [
         "*"
        ]
+      },
+      {
+       "name": "Oceanogràfic Valencia",
+       "cat": "tourism",
+       "pkg": "com.oceanografic.app",
+       "note": "Offizielle App des Aquariums mit Plan und Besuchsinfos",
+       "src": "https://play.google.com/store/apps/details?id=com.oceanografic.app&hl=es&gl=ES"
+      },
+      {
+       "name": "BIOPARC Valencia",
+       "cat": "tourism",
+       "pkg": "es.bioparcvalencia",
+       "note": "Offizielle Zoo-App mit Karte und Tierinfos",
+       "src": "https://play.google.com/store/apps/details?id=es.bioparcvalencia&hl=es&gl=ES"
       },
       {
        "name": "VALENBISI",
@@ -127229,6 +127348,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.voxtours.milanopassapp",
        "ios": 6466405317,
        "ic": "q6sPBYhDvbfrxh_DJgxiUTre3SGAo7Y_vQy6Optq62xuwCErY0ixUezXvTWHkTTMJFx58YF5oeDLIgjzYu7N5g"
+      },
+      {
+       "name": "Duomo Milano",
+       "cat": "tourism",
+       "pkg": "fr.orpheo.duomo.milano",
+       "note": "Offizielle Besuchs-App des Mailänder Doms",
+       "src": "https://play.google.com/store/apps/details?id=fr.orpheo.duomo.milano&hl=it&gl=IT"
       }
      ],
      "ll": [
@@ -178252,6 +178378,20 @@
        "ic": "yoXtHgNLAH5H1o-f0R7NyoLbReydC6n3zC8TB2MdG-ZJiY80tNjYZFyhkG19ShZaswS7YdG2R8-9UvbaMRCmbA"
       },
       {
+       "name": "LPA Parking",
+       "cat": "parking",
+       "pkg": "com.lpa.lyonparcauto",
+       "note": "Parkhäuser von Lyon Parc Auto finden und buchen",
+       "src": "https://www.lpa.fr/"
+      },
+      {
+       "name": "Rhônexpress",
+       "cat": "transit",
+       "pkg": "com.appsolute.rhonexpress",
+       "note": "Tickets für die Schnellbahn zum Flughafen Saint-Exupéry",
+       "src": "https://www.rhonexpress.fr/"
+      },
+      {
        "name": "Vélo'v officiel",
        "cat": "micro",
        "pkg": "com.jcdecaux.vls.lyon",
@@ -183736,6 +183876,76 @@
        "src": "https://play.google.com/store/apps/details?id=com.valueretail.lvv",
        "ios": 1334692066,
        "ic": "H95BtxZ86e2PsYD8_5ovi5IG6K25SC8hDi3PByBL8vwoM0XKU1iYGji_VJE2oLZ70pTrPkcm8kEbIf-L82i3Cw"
+      },
+      {
+       "name": "Tootbus Paris",
+       "cat": "tourism",
+       "pkg": "com.ratpdev.esight",
+       "note": "Hop-on-hop-off Busse der RATP mit Tickets und Audioguide",
+       "src": "https://www.tootbus.com/fr/paris/accueil"
+      },
+      {
+       "name": "Alpha Taxis",
+       "cat": "taxi",
+       "pkg": "com.alphataxis.android",
+       "note": "Pariser Taxi-Genossenschaft, Taxi per App bestellen",
+       "src": "https://www.alphataxis.fr/"
+      },
+      {
+       "name": "Parc Astérix",
+       "cat": "tourism",
+       "pkg": "fr.parcasterix.appli.android",
+       "note": "Freizeitpark nördlich von Paris mit Plan und Wartezeiten",
+       "src": "https://play.google.com/store/apps/details?id=fr.parcasterix.appli.android&hl=en&gl=FR"
+      },
+      {
+       "name": "Fondation Louis Vuitton",
+       "cat": "tourism",
+       "pkg": "com.flv",
+       "note": "Kunstmuseum im Bois de Boulogne mit Tickets und Infos",
+       "src": "https://play.google.com/store/apps/details?id=com.flv&hl=en&gl=FR"
+      },
+      {
+       "name": "Grand Palais",
+       "cat": "tourism",
+       "pkg": "fr.rmn.android.RMNGP.fr",
+       "note": "Ausstellungen im Grand Palais mit Tickets und Infos",
+       "src": "https://play.google.com/store/apps/details?id=fr.rmn.android.RMNGP.fr&hl=en&gl=FR"
+      },
+      {
+       "name": "Musée Carnavalet",
+       "cat": "tourism",
+       "pkg": "fr.parismusees.carnavalet",
+       "note": "Museum zur Stadtgeschichte von Paris mit Rundgängen",
+       "src": "https://play.google.com/store/apps/details?id=fr.parismusees.carnavalet&hl=en&gl=FR"
+      },
+      {
+       "name": "Musée d'Art moderne de Paris",
+       "cat": "tourism",
+       "pkg": "fr.parismusees.mam",
+       "note": "Städtisches Museum für moderne Kunst mit Audioguide",
+       "src": "https://play.google.com/store/apps/details?id=fr.parismusees.mam&hl=en&gl=FR"
+      },
+      {
+       "name": "Palais Galliera",
+       "cat": "tourism",
+       "pkg": "fr.parismusees.galliera",
+       "note": "Modemuseum der Stadt Paris mit Besucherguide",
+       "src": "https://www.palaisgalliera.paris.fr/"
+      },
+      {
+       "name": "STADEFRANCE Tickets",
+       "cat": "tourism",
+       "pkg": "io.tixngo.app.sdf",
+       "note": "Digitale Tickets für Spiele und Konzerte im Stade de France",
+       "src": "https://www.stadefrance.com/en/information-stadefrance-tickets-application"
+      },
+      {
+       "name": "SYTADIN",
+       "cat": "safety",
+       "pkg": "com.appspanel.sytadin",
+       "note": "Live-Verkehrslage auf Straßen im Großraum Paris",
+       "src": "https://www.sytadin.fr/"
       }
      ],
      "ll": [
@@ -191043,6 +191253,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.otipass.passalsace&hl=en&gl=FR",
        "ios": 1127251728,
        "ic": "RjSrU65ADOAUKDwTAbl9G6mxJEYgnOt2ICVGZsNIEXcQy2QHKEO6QtzdK7uaqi6uyEnWvcVyY6TBxzsa0g1CUPI"
+      },
+      {
+       "name": "EP visit, Strasbourg",
+       "cat": "tourism",
+       "pkg": "fr.orpheo.european.parliament.strasbourg",
+       "note": "Offizieller Besuchsguide für das Europaparlament",
+       "src": "https://visiting.europarl.europa.eu/en/visitor-offer/strasbourg/hemicycle-outside-plenary-session"
       },
       {
        "name": "Vélhop libre-service",
@@ -235937,6 +236154,20 @@
        "src": "https://www.slimnaarantwerpen.be",
        "ios": 1343247830,
        "ic": "SLW1-axQMu3mvz23dtnDDI3KWD3x3Vz2gHBoJqgWCMr_HEloLzjlprgBalFtMoqNhdWOxQWLP638cJx_QOskxSg"
+      },
+      {
+       "name": "DeWaterbus",
+       "cat": "rail",
+       "pkg": "be.dewaterbus.app",
+       "note": "Schnellboote auf der Schelde zwischen Antwerpen und Umland",
+       "src": "https://www.dewaterbus.be/blogs/news/ontdek-de-nieuwe-dewaterbus-app-jouw-slimme-reisgezel-op-het-water"
+      },
+      {
+       "name": "KMSKA",
+       "cat": "tourism",
+       "pkg": "be.kmska.app",
+       "note": "Offizieller Museumsführer des Kunstmuseums KMSKA",
+       "src": "https://kmska.be/en/kmska-app"
       },
       {
        "name": "Bird",
