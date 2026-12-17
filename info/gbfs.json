@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-16",
+"checked": "2026-12-17",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -316,6 +316,18 @@
 ]
 },
 {
+"id": "voiscooters.com",
+"cc": "BE",
+"loc": "Belgium",
+"name": "Voi Technology AB",
+"url": "https://www.voi.com/",
+"pkg": "io.voiapp.voi",
+"ff": [
+"bicycle",
+"scooter"
+]
+},
+{
 "id": "BoltEU_Brussels",
 "cc": "BE",
 "loc": "Brussels",
@@ -357,6 +369,18 @@
 "name": "Dott brussels",
 "url": "https://ridedott.com",
 "pkg": "com.ridedott.rider",
+"ff": [
+"bicycle",
+"scooter"
+]
+},
+{
+"id": "voi_Brussels",
+"cc": "BE",
+"loc": "Brussels",
+"name": "Voi Technology AB",
+"url": "https://www.voi.com/",
+"pkg": "io.voiapp.voi",
 "ff": [
 "bicycle",
 "scooter"
@@ -1252,9 +1276,7 @@
 "name": "nextbike Uničov",
 "url": "https://www.nextbikeczech.com/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "nextbike_tv",
@@ -3556,9 +3578,7 @@
 "name": "Getaround",
 "url": "https://getaround.com/car-rental/getafe",
 "pkg": "com.c4mprod.voiturelib",
-"ff": [
-"car"
-]
+"ff": []
 },
 {
 "id": "bird-gijón",
@@ -5494,6 +5514,17 @@
 ]
 },
 {
+"id": "graoulib_metz",
+"cc": "FR",
+"loc": "Metz",
+"name": "GraouLib' (Metz)",
+"url": "https://www.eurometropolemetz.eu/a-la-une/une/graoulib-la-location-de-velos-electriques-en-libre-service",
+"pkg": "io.birota.graoulib",
+"ff": [
+"bicycle"
+]
+},
+{
 "id": "bird-millau",
 "cc": "FR",
 "loc": "Millau",
@@ -7357,9 +7388,7 @@
 "name": "Grad Velika Gorica (Croatia)",
 "url": "https://www.nextbike.hr/hr/velikagorica/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "nextbike_vu",
@@ -7388,9 +7417,7 @@
 "name": "Grad Zaprešić (Croatia)",
 "url": "https://www.nextbike.hr/hr/zapresic/",
 "pkg": "de.nextbike",
-"ff": [
-"bicycle"
-]
+"ff": []
 },
 {
 "id": "nextbike_bc",
@@ -10849,6 +10876,10 @@
 "io.birota.brennus": {
 "t": "Brennus à vélo",
 "checked": "2026-11-26"
+},
+"io.birota.graoulib": {
+"t": "GraouLib'",
+"checked": "2026-12-17"
 },
 "io.birota.levelo": {
 "t": "levélo - La Métropole Mobilité",
