@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:09",
+ "version": "2026-12-17 10:10",
  "categories": [
   {
    "id": "entry",
@@ -419117,12 +419117,15 @@
      "match": [
       "Akita"
      ],
-     "apps": [],
-     "ll": [
-      39.7199,
-      140.1026
+     "apps": [
+      {
+       "name": "Akita's Navi",
+       "cat": "transit",
+       "pkg": "jp.lg.akita.pref.akitanavi",
+       "note": "Routensuche für Bus und Bahn in Akita, auch Englisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.lg.akita.pref.akitanavi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Akita City Ōmoriyama Zoo",
@@ -420531,12 +420534,17 @@
      "match": [
       "Chiba"
      ],
-     "apps": [],
-     "ll": [
-      35.6073,
-      140.1064
+     "apps": [
+      {
+       "name": "Keisei App",
+       "cat": "rail",
+       "pkg": "jp.KeiseiApp",
+       "note": "Zuglage, Störungen und Skyliner-Reservierung bei Keisei",
+       "use": "limited",
+       "req": "App nur auf Japanisch",
+       "src": "https://www.keisei.co.jp/keisei/keisei_app/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tokyo Disneyland",
@@ -421213,12 +421221,15 @@
      "match": [
       "Fukui"
      ],
-     "apps": [],
-     "ll": [
-      36.0641,
-      136.2196
+     "apps": [
+      {
+       "name": "FPDM Exhibition Commentary",
+       "cat": "tourism",
+       "pkg": "jp.co.pscsrv.musenavi.fpdm",
+       "note": "Ausstellungsführer des Dinosauriermuseums in Katsuyama",
+       "src": "https://www.dinosaur.pref.fukui.jp/museum/commentary_app.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Katsuyama Dinosaur Forest Park",
@@ -421994,12 +422005,17 @@
      "match": [
       "Gifu"
      ],
-     "apps": [],
-     "ll": [
-      35.4263,
-      136.7594
+     "apps": [
+      {
+       "name": "Gifu Taku",
+       "cat": "taxi",
+       "pkg": "com.GifuTaxi.TA2200022",
+       "note": "Offizielle Taxi App von Gifu Kotsu Taxi",
+       "use": "limited",
+       "req": "App japanisch, japanische Nummer meist nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.GifuTaxi.TA2200022"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Japan Monkey Park",
@@ -422287,12 +422303,22 @@
       "Hachiōji-shi",
       "八王子市"
      ],
-     "apps": [],
-     "ll": [
-      35.6664,
-      139.316
+     "apps": [
+      {
+       "name": "Keio App",
+       "cat": "transit",
+       "pkg": "jp.co.keio.app.android",
+       "note": "Fahrplan und Störungen der Keio Bahn bis Takao",
+       "src": "https://play.google.com/store/apps/details?id=jp.co.keio.app.android"
+      },
+      {
+       "name": "Hachioji Takaosan Japan Heritage Guide",
+       "cat": "tourism",
+       "pkg": "jp.app.japanheritagesoto.hachiojitakaosan",
+       "note": "Offizieller Audioguide zu Takao und Hachioji, mehrsprachig",
+       "src": "https://play.google.com/store/apps/details?id=jp.app.japanheritagesoto.hachiojitakaosan"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Shin-Yokohama Raumen Museum",
@@ -422696,12 +422722,17 @@
      "match": [
       "Hakodate"
      ],
-     "apps": [],
-     "ll": [
-      41.7687,
-      140.7289
+     "apps": [
+      {
+       "name": "nimoca Charge App",
+       "cat": "transit",
+       "pkg": "com.nimocaApp.nimoca",
+       "note": "Aufladen der nimoca Karte für Hakodate Bus per NFC",
+       "use": "limited",
+       "req": "Nur mit nimoca Karte und NFC Handy, App japanisch",
+       "src": "https://www.hakobus.co.jp/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Hakodate City Museum",
@@ -423388,12 +423419,17 @@
      "match": [
       "Hamamatsu"
      ],
-     "apps": [],
-     "ll": [
-      34.7109,
-      137.7262
+     "apps": [
+      {
+       "name": "Entetsu Taxi E-Taku Plus",
+       "cat": "taxi",
+       "pkg": "com.etaku.TA2400037",
+       "note": "Größte Taxiflotte der Region Hamamatsu rufen",
+       "use": "limited",
+       "req": "App japanisch, japanische Nummer meist nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.etaku.TA2400037"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Hamanako Palpal",
@@ -423512,12 +423548,31 @@
      "match": [
       "Himeji"
      ],
-     "apps": [],
-     "ll": [
-      34.8152,
-      134.6854
+     "apps": [
+      {
+       "name": "WOW! HIMEJI Castle Town Tourism",
+       "cat": "tourism",
+       "pkg": "jp.lgt.android.wowhimeji",
+       "note": "Rundgänge um Burg Himeji mit GPS Führung",
+       "src": "https://www.kobe-np.co.jp/news/himeji/202403/0017393174.shtml"
+      },
+      {
+       "name": "Himeji Central Park",
+       "cat": "tourism",
+       "pkg": "com.tenpoapp2.android.ta01309",
+       "note": "Safaripark und Freizeitpark mit Infos und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.tenpoapp2.android.ta01309"
+      },
+      {
+       "name": "Himeji Taxi Shikama",
+       "cat": "taxi",
+       "pkg": "com.shikamak",
+       "note": "Taxi von Shikama Kotsu in Himeji rufen",
+       "use": "limited",
+       "req": "App japanisch, japanische Nummer meist nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.shikamak"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Nijigen no Mori",
@@ -424062,12 +424117,17 @@
      "match": [
       "Ise"
      ],
-     "apps": [],
-     "ll": [
-      34.4875,
-      136.7093
+     "apps": [
+      {
+       "name": "Mie Kotsu Group App",
+       "cat": "transit",
+       "pkg": "jp.co.sanco.lpsanco",
+       "note": "Busfahrplan, Echtzeit und digitale Bustickets in Ise",
+       "use": "limited",
+       "req": "App japanisch, Registrierung für Tickets",
+       "src": "https://play.google.com/store/apps/details?id=jp.co.sanco.lpsanco"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque España-Shima Spain Village",
@@ -424245,12 +424305,42 @@
      "match": [
       "Kagoshima"
      ],
-     "apps": [],
-     "ll": [
-      31.5968,
-      130.5571
+     "apps": [
+      {
+       "name": "PINA Bus Location",
+       "cat": "transit",
+       "pkg": "jp.co.bitis.pina",
+       "note": "Echtzeitposition von Straßenbahn und Stadtbus",
+       "src": "https://www.kotsu-city-kagoshima.jp/location/"
+      },
+      {
+       "name": "Kagoshima Fan App Wakuwaku",
+       "cat": "tourism",
+       "pkg": "jp.co.symons.kagoshima.app",
+       "note": "Offizielle Stadt App mit Spots und Ticket CUTE",
+       "use": "limited",
+       "req": "App japanisch, Registrierung nötig",
+       "src": "https://www.city.kagoshima.lg.jp/kan-senryaku/appli_wakuwaku.html"
+      },
+      {
+       "name": "Kagoshima TAXI",
+       "cat": "taxi",
+       "pkg": "com.kagotaxi.TA2300025",
+       "note": "Taxiruf der Kagoshima Taxi Gruppe im Stadtgebiet",
+       "use": "limited",
+       "req": "App japanisch, japanische Nummer meist nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.kagotaxi.TA2300025"
+      },
+      {
+       "name": "Tsuru Taku (Tsurumaru Kotsu)",
+       "cat": "taxi",
+       "pkg": "jp.system_origin.yubitaku.tsurumaru",
+       "note": "Taxi von Tsurumaru Kotsu in ganz Kagoshima rufen",
+       "use": "limited",
+       "req": "App japanisch, japanische Nummer meist nötig",
+       "src": "https://play.google.com/store/apps/details?id=jp.system_origin.yubitaku.tsurumaru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kagoshima City Aquarium",
@@ -424371,12 +424461,15 @@
      "match": [
       "Kamakura"
      ],
-     "apps": [],
-     "ll": [
-      35.3192,
-      139.5472
+     "apps": [
+      {
+       "name": "EMot",
+       "cat": "transit",
+       "pkg": "jp.odakyu.emot",
+       "note": "Enoden Tageskarte Noriorikun digital kaufen",
+       "src": "https://www.enoden.co.jp/tourism/ticket/noriorikun/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Shin-Yokohama Raumen Museum",
@@ -425373,12 +425466,15 @@
      "match": [
       "Kawagoe"
      ],
-     "apps": [],
-     "ll": [
-      35.9251,
-      139.4858
+     "apps": [
+      {
+       "name": "Seibu Line App",
+       "cat": "transit",
+       "pkg": "jp.seibugroup.seiburailway.seibuapp.client",
+       "note": "Fahrplan und Zugposition der Seibu Bahn nach Hon Kawagoe",
+       "src": "https://play.google.com/store/apps/details?id=jp.seibugroup.seiburailway.seibuapp.client"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sanrio Puroland",
@@ -425774,12 +425870,22 @@
      "match": [
       "Kawasaki"
      ],
-     "apps": [],
-     "ll": [
-      35.5309,
-      139.703
+     "apps": [
+      {
+       "name": "Keikyu App",
+       "cat": "transit",
+       "pkg": "keikyu.kq_app",
+       "note": "Fahrplan und Störungen der Keikyu Bahn, Daishi Linie",
+       "src": "https://play.google.com/store/apps/details?id=keikyu.kq_app"
+      },
+      {
+       "name": "Tokyu Lines App",
+       "cat": "transit",
+       "pkg": "jp.co.tokyu.tokyulinesapplication",
+       "note": "Fahrplan und Betriebslage von Tokyu Bahn und Bus",
+       "src": "https://play.google.com/store/apps/details?id=jp.co.tokyu.tokyulinesapplication"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tokyo Disneyland",
@@ -426616,12 +426722,17 @@
       "Kitakyūshū",
       "北九州市"
      ],
-     "apps": [],
-     "ll": [
-      33.8834,
-      130.8752
+     "apps": [
+      {
+       "name": "Katsuyama Taxi",
+       "cat": "taxi",
+       "pkg": "jp.system_origin.yubitaku.katsuyama",
+       "note": "Taxi von Katsuyama in Kokura per Karte rufen",
+       "use": "limited",
+       "req": "Japanisch, Barzahlung im Taxi",
+       "src": "https://data-max.co.jp/article/35759"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kanmon Strait Museum",
@@ -426733,12 +426844,31 @@
      "match": [
       "Kumamoto"
      ],
-     "apps": [],
-     "ll": [
-      32.803,
-      130.7079
+     "apps": [
+      {
+       "name": "Bus Kitakumasan",
+       "cat": "transit",
+       "pkg": "jp.busvision.app.kumamoto.release",
+       "note": "Busposition der fünf Busfirmen in Kumamoto",
+       "src": "https://play.google.com/store/apps/details?id=jp.busvision.app.kumamoto.release"
+      },
+      {
+       "name": "Kumamoto Kotsu Taxi",
+       "cat": "taxi",
+       "pkg": "jp.system_origin.yubitaku.kumakou",
+       "note": "Taxi von Kumamoto Kotsu im Zentrum rufen",
+       "use": "limited",
+       "req": "Japanisch, Zahlung im Taxi",
+       "src": "https://kumamoto-kotsu.co.jp/373/"
+      },
+      {
+       "name": "Kumamoto Castle Official App",
+       "cat": "tourism",
+       "pkg": "com.evixar.kumamotocastle",
+       "note": "Mehrsprachiger Audioguide und AR in der Burg",
+       "src": "https://play.google.com/store/apps/details?id=com.evixar.kumamotocastle"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aso Cuddly Dominion",
@@ -427972,12 +428102,38 @@
       "Kōbe",
       "Kōbe-shi"
      ],
-     "apps": [],
-     "ll": [
-      34.6902,
-      135.1954
+     "apps": [
+      {
+       "name": "Hanshin App",
+       "cat": "transit",
+       "pkg": "com.hanshinapplication",
+       "note": "Betriebslage und Zugposition der Hanshin Bahn",
+       "src": "https://play.google.com/store/apps/details?id=com.hanshinapplication"
+      },
+      {
+       "name": "Hankyu Ensen App",
+       "cat": "transit",
+       "pkg": "jp.co.hankyu.tokkapp",
+       "note": "App der Hankyu Bahn mit Fahrplan und Infos",
+       "src": "https://play.google.com/store/apps/details?id=jp.co.hankyu.tokkapp"
+      },
+      {
+       "name": "Sanyo App",
+       "cat": "transit",
+       "pkg": "com.sanyoapplication",
+       "note": "Betriebslage und Zugposition der Sanyo Bahn",
+       "src": "https://play.google.com/store/apps/details?id=com.sanyoapplication"
+      },
+      {
+       "name": "Kobe Sogo Taxi",
+       "cat": "taxi",
+       "pkg": "com.KOBESOGO.TA2200016",
+       "note": "Taxi von Kobe Sogo per App bestellen",
+       "use": "limited",
+       "req": "Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=com.KOBESOGO.TA2200016"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Universal Studios Japan",
@@ -428491,12 +428647,17 @@
       "Kōchi-shi",
       "高知市"
      ],
-     "apps": [],
-     "ll": [
-      33.5588,
-      133.5312
+     "apps": [
+      {
+       "name": "Kochitaku",
+       "cat": "taxi",
+       "pkg": "jp.noruuu.ride.kochitaxi",
+       "note": "Taxis der Kochi Taxivereinigung rufen",
+       "use": "limited",
+       "req": "Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.noruuu.ride.kochitaxi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Katsurahama Aquarium",
@@ -428916,12 +429077,17 @@
      "match": [
       "Matsumoto"
      ],
-     "apps": [],
-     "ll": [
-      36.238,
-      137.972
+     "apps": [
+      {
+       "name": "Alpico Taxi",
+       "cat": "taxi",
+       "pkg": "com.ALPICO.TA2200019",
+       "note": "Taxi von Alpico in Matsumoto und Umgebung",
+       "use": "limited",
+       "req": "Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=com.ALPICO.TA2200019"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Okuhida Bear Park",
@@ -430322,12 +430488,17 @@
      "match": [
       "Mito"
      ],
-     "apps": [],
-     "ll": [
-      36.3658,
-      140.4712
+     "apps": [
+      {
+       "name": "IBR My Airport Club",
+       "cat": "flights",
+       "pkg": "jp.ajg.ibarakiairport",
+       "note": "Infos und Punkte am Flughafen Ibaraki",
+       "use": "limited",
+       "req": "Japanisch, Registrierung",
+       "src": "https://play.google.com/store/apps/details?id=jp.ajg.ibarakiairport"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Mobility Resort Motegi",
@@ -430511,12 +430682,17 @@
      "match": [
       "Miyazaki"
      ],
-     "apps": [],
-     "ll": [
-      31.9077,
-      131.4202
+     "apps": [
+      {
+       "name": "Miyako GP",
+       "cat": "transit",
+       "pkg": "jp.moaplax.miyakoh",
+       "note": "App von Miyazaki Kotsu mit Bus und Coupons",
+       "use": "limited",
+       "req": "Japanisch",
+       "src": "https://play.google.com/store/apps/details?id=jp.moaplax.miyakoh"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Miyazaki City Phoenix Zoo",
@@ -530452,12 +530628,24 @@
      "match": [
       "Thanjavur"
      ],
-     "apps": [],
-     "ll": [
-      10.787,
-      79.1378
+     "apps": [
+      {
+       "name": "Red Taxi",
+       "cat": "taxi",
+       "pkg": "com.eaglefleet.redtaxi",
+       "note": "Taxi, Auto und Bike-Taxi in Tamil Nadu buchen",
+       "use": "limited",
+       "req": "Login per SMS-Code an Handynummer",
+       "src": "https://www.redtaxi.co.in/"
+      },
+      {
+       "name": "Tamil Nadu Tourism (Sutrula)",
+       "cat": "tourism",
+       "pkg": "com.tamilnadutourism.sutrala",
+       "note": "Offizieller Reiseführer des Tourismusamts Tamil Nadu",
+       "src": "https://play.google.com/store/apps/details?id=com.tamilnadutourism.sutrala"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Saraswathi Mahal Library",
@@ -530715,12 +530903,24 @@
      "match": [
       "Tiruchirappalli"
      ],
-     "apps": [],
-     "ll": [
-      10.8269,
-      78.6928
+     "apps": [
+      {
+       "name": "Red Taxi",
+       "cat": "taxi",
+       "pkg": "com.eaglefleet.redtaxi",
+       "note": "Taxi, Auto und Bike-Taxi in Tamil Nadu buchen",
+       "use": "limited",
+       "req": "Login per SMS-Code an Handynummer",
+       "src": "https://www.redtaxi.co.in/"
+      },
+      {
+       "name": "Tamil Nadu Tourism (Sutrula)",
+       "cat": "tourism",
+       "pkg": "com.tamilnadutourism.sutrala",
+       "note": "Offizieller Reiseführer des Tourismusamts Tamil Nadu",
+       "src": "https://play.google.com/store/apps/details?id=com.tamilnadutourism.sutrala"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Government Museum, Tiruchirappalli",
@@ -531002,12 +531202,15 @@
      "match": [
       "Vadodara"
      ],
-     "apps": [],
-     "ll": [
-      22.3,
-      73.2
+     "apps": [
+      {
+       "name": "My Vadodara",
+       "cat": "transit",
+       "pkg": "com.vmc.myvadodara",
+       "note": "Stadt-App mit Stadtbuslinien, Haltestellen und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=com.vmc.myvadodara"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Baroda Museum & Picture Gallery",
@@ -575924,6 +576127,13 @@
         "AU",
         "BR"
        ]
+      },
+      {
+       "name": "Aerotim App",
+       "cat": "flights",
+       "pkg": "aerotim.app",
+       "note": "Flughafen Timisoara: Flüge live, Ziele, Parken, Anreise",
+       "src": "https://play.google.com/store/apps/details?id=aerotim.app&hl=en&gl=RO"
       }
      ],
      "ll": [
