@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:26",
+ "version": "2026-12-17 10:28",
  "categories": [
   {
    "id": "entry",
@@ -268142,12 +268142,15 @@
      "match": [
       "Kythnos"
      ],
-     "apps": [],
-     "ll": [
-      37.4123,
-      24.4298
+     "apps": [
+      {
+       "name": "Explore Kythnos",
+       "cat": "tourism",
+       "pkg": "gr.dotsoft.cityguide.kythnos",
+       "note": "Inselführer der Gemeinde: Strände, Sehenswertes, Routen",
+       "src": "https://explorekythnos.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Kythnos",
@@ -268265,12 +268268,30 @@
       "Larissa",
       "Lárisa"
      ],
-     "apps": [],
-     "ll": [
-      39.6385,
-      22.4131
+     "apps": [
+      {
+       "name": "Αστικές Συγκοινωνίες Λάρισας",
+       "cat": "transit",
+       "pkg": "gr.citybus.urbantransit.larisa",
+       "note": "Stadtbusse Larisa: Linien, Haltestellen, Abfahrten",
+       "src": "https://play.google.com/store/apps/details?id=gr.citybus.urbantransit.larisa&hl=en&gl=GR"
+      },
+      {
+       "name": "Flowbird Parking",
+       "cat": "parking",
+       "pkg": "group.flowbird.mpp",
+       "note": "Parkgebühren in Larisas Parkzonen per App zahlen",
+       "src": "https://www.larissa.gov.gr/dimotis/stathmefsi-kykloforia/systima-elegchomenis-stathmefsis-ses/flowbird/",
+       "ic": "YCM8LuDou3SDcQ4oTlbdNjVwQJt9f8Q5qSQkp96PULAV27ZyqC3lraxitLxDij8cKIA9TS4NmKE6kfLJG4SE"
+      },
+      {
+       "name": "easybike Larissa",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapelarissa",
+       "note": "Städtische Leih E-Bikes in Larisa",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapelarissa&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Yeni Mosque, Larissa",
@@ -268459,12 +268480,15 @@
      "match": [
       "Lindos"
      ],
-     "apps": [],
-     "ll": [
-      36.0913,
-      28.0855
+     "apps": [
+      {
+       "name": "Lindos Culture",
+       "cat": "tourism",
+       "pkg": "gr.dotsoft.cityguide.lindos",
+       "note": "Digitale Führung durch die Akropolis von Lindos mit 3D",
+       "src": "https://lindosculture.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Faliraki Water Park (Rhodes)",
@@ -268625,12 +268649,15 @@
      "match": [
       "Milos"
      ],
-     "apps": [],
-     "ll": [
-      36.6875,
-      24.4325
+     "apps": [
+      {
+       "name": "Milos Taxi",
+       "cat": "taxi",
+       "pkg": "com.infoxoros.autotaxi.milos",
+       "note": "Taxi auf Milos per App oder Anruf bestellen",
+       "src": "https://www.milostaxi.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Milos",
@@ -268712,12 +268739,15 @@
      "match": [
       "Monemvasia"
      ],
-     "apps": [],
-     "ll": [
-      36.6878,
-      23.0556
+     "apps": [
+      {
+       "name": "Monemvasia Trails",
+       "cat": "tourism",
+       "pkg": "gr.monemvasiatrailsmatrixd.mobile",
+       "note": "Wanderwege der Gemeinde Monemvasia mit Offline Karten",
+       "src": "https://www.monemvasiatrails.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Monemvasia Mosque",
@@ -268994,12 +269024,15 @@
       "Mytilini",
       "Μυτιλήνη"
      ],
-     "apps": [],
-     "ll": [
-      39.1047,
-      26.5536
+     "apps": [
+      {
+       "name": "KTEL Lesvou",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.les",
+       "note": "Inselbusse Lesbos: Fahrplan, Live Position, Tickets",
+       "src": "https://www.ktel-lesvou.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Mytilene",
@@ -269332,12 +269365,15 @@
       "Olympia",
       "Ολυμπία"
      ],
-     "apps": [],
-     "ll": [
-      37.6383,
-      21.63
+     "apps": [
+      {
+       "name": "Visit Olympia",
+       "cat": "tourism",
+       "pkg": "com.rwg.visitolympia",
+       "note": "Regionaler Reiseführer Ilia mit Olympia und Sehenswertem",
+       "src": "https://visit-olympia.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Olympia",
@@ -269593,12 +269629,15 @@
      "match": [
       "Ouranoupoli"
      ],
-     "apps": [],
-     "ll": [
-      40.3269,
-      23.9819
+     "apps": [
+      {
+       "name": "Chalkidiki e-Ticket",
+       "cat": "transit",
+       "pkg": "com.threepi.android.ticketsChalkidiki",
+       "note": "Bustickets der KTEL Chalkidiki, auch nach Ouranoupoli",
+       "src": "https://ktel-chalkidikis.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tower of Ouranopolis",
@@ -269662,12 +269701,29 @@
       "Patra",
       "Patras"
      ],
-     "apps": [],
-     "ll": [
-      38.2464,
-      21.7349
+     "apps": [
+      {
+       "name": "Taxi Patras 18300",
+       "cat": "taxi",
+       "pkg": "com.infoxoros.autotaxi.patra_18300",
+       "note": "Radiotaxi Patras: Taxi per Karte, Anruf oder SMS rufen",
+       "src": "https://www.taxipatras.gr/"
+      },
+      {
+       "name": "Πάτρα Στάθμευση",
+       "cat": "parking",
+       "pkg": "gr.parknet.parkman_patra",
+       "note": "Parkscheine für die Parkzonen der Stadt Patras",
+       "src": "https://symboulos.gr/2023/01/dynatotita-stathmefsis-stin-patra-kai"
+      },
+      {
+       "name": "KTEL Achaias",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.ach",
+       "note": "Überlandbusse der Region Achaia: Fahrplan und Tickets",
+       "src": "https://www.ktelachaias.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Patras",
@@ -271061,12 +271117,22 @@
       "Preveza",
       "Πρέβεζα"
      ],
-     "apps": [],
-     "ll": [
-      38.9575,
-      20.7517
+     "apps": [
+      {
+       "name": "Preveza e-Ticket",
+       "cat": "transit",
+       "pkg": "com.threepi.android.ticketsPreveza",
+       "note": "Bustickets des KTEL Preveza online kaufen",
+       "src": "https://ktelprevezas.gr/"
+      },
+      {
+       "name": "easybike Preveza",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapepreveza",
+       "note": "Städtischer E-Bike-Verleih in Preveza",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapepreveza&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Nicopolis",
@@ -271205,12 +271271,15 @@
      "match": [
       "Rethymno"
      ],
-     "apps": [],
-     "ll": [
-      35.3689,
-      24.4739
+     "apps": [
+      {
+       "name": "easybike Rethymno",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kaperethymno",
+       "note": "Städtischer E-Bike-Verleih in Rethymno",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kaperethymno&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological museum of Rethymno",
@@ -271435,12 +271504,22 @@
      "match": [
       "Samos"
      ],
-     "apps": [],
-     "ll": [
-      37.75,
-      26.8333
+     "apps": [
+      {
+       "name": "Ktel Samou",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.sam",
+       "note": "Inselbusse Samos: Fahrplan, Live-Ortung, Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.sam&hl=en&gl=GR"
+      },
+      {
+       "name": "easybike Samos",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapesamos",
+       "note": "Städtischer E-Bike-Verleih auf Samos",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapesamos&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Heraion of Samos",
@@ -271461,12 +271540,15 @@
       "Serres",
       "Σέρρες"
      ],
-     "apps": [],
-     "ll": [
-      41.0833,
-      23.55
+     "apps": [
+      {
+       "name": "easybike Serres",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapeserres",
+       "note": "Städtischer E-Bike-Verleih in Serres",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapeserres&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Serres",
@@ -271569,12 +271651,15 @@
      "match": [
       "Sitia"
      ],
-     "apps": [],
-     "ll": [
-      35.2077,
-      26.1069
+     "apps": [
+      {
+       "name": "easybike Sitia",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapesitia",
+       "note": "Städtischer E-Bike-Verleih in Sitia",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapesitia&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological museum of Sitia",
@@ -271729,12 +271814,15 @@
       "Sparta",
       "Sparti"
      ],
-     "apps": [],
-     "ll": [
-      37.0739,
-      22.4294
+     "apps": [
+      {
+       "name": "Ktel Lakonias",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.lak",
+       "note": "Überlandbusse Lakonien: Fahrplan, Live-Ortung, Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.lak&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Sparta",
@@ -271953,12 +272041,15 @@
      "match": [
       "Symi"
      ],
-     "apps": [],
-     "ll": [
-      36.5989,
-      27.8342
+     "apps": [
+      {
+       "name": "Dodekanisos Seaways",
+       "cat": "rail",
+       "pkg": "bsmapps.gr.a12nisosapp",
+       "note": "Schnellfähren Rhodos und Symi: Fahrplan und Tickets",
+       "src": "https://www.12ne.gr/en"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquarium of Rhodes",
@@ -272806,12 +272897,29 @@
       "Trikala",
       "Tríkala"
      ],
-     "apps": [],
-     "ll": [
-      39.555,
-      21.7683
+     "apps": [
+      {
+       "name": "Ktel Trikala",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.tri",
+       "note": "Überlandbusse Trikala: Fahrplan, Live-Ortung, Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.tri&hl=en&gl=GR"
+      },
+      {
+       "name": "easybike Trikala",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapetrikala",
+       "note": "Städtischer E-Bike-Verleih in Trikala",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapetrikala&hl=en&gl=GR"
+      },
+      {
+       "name": "novoville (Parkaro & Voltaro)",
+       "cat": "parking",
+       "pkg": "com.novoville",
+       "note": "Parkgebühren in Trikala per Handy zahlen",
+       "src": "https://cardlink.gr/en/novoville-trikala-android-pos-cardlink/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Trikala Castle",
@@ -272852,12 +272960,22 @@
      "match": [
       "Volos"
      ],
-     "apps": [],
-     "ll": [
-      39.3611,
-      22.9425
+     "apps": [
+      {
+       "name": "easybike Volos",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapevolos",
+       "note": "Städtischer E-Bike-Verleih in Volos",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapevolos&hl=en&gl=GR"
+      },
+      {
+       "name": "Volos Taxi",
+       "cat": "taxi",
+       "pkg": "gr.iqs.volos_taxi",
+       "note": "Funktaxi Volos per App rufen oder vorbestellen",
+       "src": "https://play.google.com/store/apps/details?id=gr.iqs.volos_taxi&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological museum of Volos",
@@ -360969,6 +361087,14 @@
        "note": "Offizielle Ortsapp mit Busplan, Tickets und Events",
        "src": "https://www.elgouna.com/visit-el-gouna/faqs",
        "ic": "JncfXjPPgiE7Q_WL-PsHKA-XMSzVSC4HGw7oyupmZouXRpqQbYB3u9gTpLRC9GEORTT9bg-IIWx8bY_0Z4365w"
+      },
+      {
+       "name": "El Gouna (Orascom)",
+       "cat": "tourism",
+       "pkg": "com.orascomhd.elgounaapp",
+       "note": "Offizielle Ortsapp: Busplan, Tickets, Strände, Events",
+       "url": "https://play.google.com/store/apps/details?id=com.orascomhd.elgounaapp",
+       "src": "https://www.elgouna.com/app"
       }
      ],
      "ll": [
