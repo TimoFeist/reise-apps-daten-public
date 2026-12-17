@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:17",
+ "version": "2026-12-17 10:18",
  "categories": [
   {
    "id": "entry",
@@ -320545,12 +320545,15 @@
      "match": [
       "Campeche"
      ],
-     "apps": [],
-     "ll": [
-      19.8448,
-      -90.5396
+     "apps": [
+      {
+       "name": "Koox Contigo",
+       "cat": "transit",
+       "pkg": "mx.gob.campeche.kooxcontigo",
+       "note": "Busnetz Ko'ox mit Echtzeit, Ladestellen und Kartensaldo",
+       "src": "https://campeche.gob.mx/koox/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Our Lady of the Immaculate Conception Cathedral, Campeche",
@@ -320833,12 +320836,15 @@
      "match": [
       "Ciudad Juárez"
      ],
-     "apps": [],
-     "ll": [
-      31.6685,
-      -106.42
+     "apps": [
+      {
+       "name": "JuárezBus",
+       "cat": "transit",
+       "pkg": "com.metgroupsas.siujuarezbus",
+       "note": "Linien, Routenplaner und Meldungen zum JuárezBus",
+       "src": "https://juarezbus.chihuahua.gob.mx/terminos-condiciones"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "El Paso Zoo",
@@ -364003,12 +364009,15 @@
      "match": [
       "Port Said"
      ],
-     "apps": [],
-     "ll": [
-      31.2625,
-      32.3061
+     "apps": [
+      {
+       "name": "SC Crossings",
+       "cat": "rail",
+       "pkg": "com.sca.crossings",
+       "note": "Status und Zeiten der Fähren über den Suezkanal",
+       "src": "https://play.google.com/store/apps/details?id=com.sca.crossings&hl=en&gl=EG"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Modern Art in Egypt",
@@ -364038,12 +364047,17 @@
      "match": [
       "Safaga"
      ],
-     "apps": [],
-     "ll": [
-      26.7517,
-      33.9344
+     "apps": [
+      {
+       "name": "MENA LINE",
+       "cat": "rail",
+       "pkg": "com.panmarine.menalines",
+       "note": "Fährtickets von Safaga nach Port of Neom (Duba)",
+       "use": "limited",
+       "req": "Einreise nach Saudi-Arabien nur mit Visum",
+       "src": "https://mena-lines.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dolphin World Egypt",
@@ -383717,12 +383731,24 @@
      "match": [
       "Resistencia"
      ],
-     "apps": [],
-     "ll": [
-      -27.4514,
-      -58.9867
+     "apps": [
+      {
+       "name": "SIDEM Resistencia",
+       "cat": "parking",
+       "pkg": "ar.com.viaparking.app.sidem",
+       "note": "Parkgebühren im Zentrum von Resistencia per App zahlen",
+       "use": "limited",
+       "req": "Registrierung mit Kennzeichen und Guthaben nötig",
+       "src": "https://www.sidem.app/"
+      },
+      {
+       "name": "SITAM",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.chaco",
+       "note": "Stadtbusse in Resistencia mit Echtzeit und Routenplaner",
+       "src": "https://play.google.com/store/apps/details?id=com.visionblo.apps.onewaraway.chaco&hl=en&gl=AR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Ferdinand the King Cathedral, Resistencia",
@@ -384087,12 +384113,15 @@
      "match": [
       "Río Gallegos"
      ],
-     "apps": [],
-     "ll": [
-      -51.6233,
-      -69.2161
+     "apps": [
+      {
+       "name": "CityBus Río Gallegos",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.riogallegos",
+       "note": "Stadtbusse in Río Gallegos mit Echtzeit und Haltestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.visionblo.apps.onewaraway.riogallegos&hl=en&gl=AR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Mausoleum of Néstor Kirchner",
@@ -384286,12 +384315,15 @@
      "match": [
       "San Juan"
      ],
-     "apps": [],
-     "ll": [
-      -31.5375,
-      -68.5364
+     "apps": [
+      {
+       "name": "WARA San Juan",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.sanjuan",
+       "note": "Busse der RedTulum in Echtzeit, vom Ministerium empfohlen",
+       "src": "https://www.diariodecuyo.com.ar/sanjuan/la-informacion-de-red-tulum-estara-disponible-en-google-maps-y-otras-app-gratuitas-1836582.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. John the Baptist Cathedral, San Juan",
@@ -384336,12 +384368,17 @@
      "match": [
       "San Miguel de Tucumán"
      ],
-     "apps": [],
-     "ll": [
-      -26.8167,
-      -65.2167
+     "apps": [
+      {
+       "name": "Red Bus Tucumán",
+       "cat": "transit",
+       "pkg": "com.red_bus.tucuman",
+       "note": "Karten Independencia und Metropolitana, Linien und Busortung",
+       "use": "limited",
+       "req": "Für Überland und Vorortbusse, Karte und Registrierung mit DNI",
+       "src": "https://tucuman.miredbus.com.ar/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Timoteo Navarro Museum of Art",
@@ -384382,12 +384419,26 @@
      "match": [
       "Santa Fe"
      ],
-     "apps": [],
-     "ll": [
-      -31.6333,
-      -60.7
+     "apps": [
+      {
+       "name": "Las Bicis",
+       "cat": "micro",
+       "pkg": "com.santafe.lasbicis",
+       "note": "Städtisches Leihradsystem von Santa Fe mit Stationen",
+       "use": "limited",
+       "req": "Registrierung und Abo in der App nötig",
+       "src": "https://lasbicis.santa-fe.smod.io/"
+      },
+      {
+       "name": "Nuevo SEOM",
+       "cat": "parking",
+       "pkg": "ar.com.viaparking.app.seom",
+       "note": "Städtisches Parken in Santa Fe per App starten und zahlen",
+       "use": "limited",
+       "req": "Registrierung mit Kennzeichen und Guthaben nötig",
+       "src": "https://seom.santafeciudad.gov.ar/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "All Saints Cathedral, Santa Fe",
@@ -384407,12 +384458,24 @@
      "match": [
       "Trelew"
      ],
-     "apps": [],
-     "ll": [
-      -43.2533,
-      -65.3094
+     "apps": [
+      {
+       "name": "Sem Trelew",
+       "cat": "parking",
+       "pkg": "com.altec.trelew",
+       "note": "Parkgebühren in Trelew per Handy verwalten",
+       "use": "limited",
+       "req": "Registrierung mit Kennzeichen nötig",
+       "src": "https://trelew.altec.com.ar/park"
+      },
+      {
+       "name": "Grupo Ceferino",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.rawson",
+       "note": "Stadtbusse in Trelew und Rawson mit Echtzeit",
+       "src": "https://cholilaonline.ar/2024/06/se-presento-la-app-del-transporte-urbano-de-la-ciudad.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Paleontology Egidio Feruglio",
@@ -393566,12 +393629,15 @@
      "match": [
       "Antofagasta"
      ],
-     "apps": [],
-     "ll": [
-      -23.6464,
-      -70.3981
+     "apps": [
+      {
+       "name": "Disfruta Antofagasta",
+       "cat": "tourism",
+       "pkg": "sitio1.unbcorp.app",
+       "note": "Offizielle Tourismus-App der Stadt Antofagasta",
+       "src": "https://disfruta.imantof.cl/privacidad"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ruinas de Huanchaca",
@@ -393591,12 +393657,15 @@
      "match": [
       "Arica"
      ],
-     "apps": [],
-     "ll": [
-      -18.4784,
-      -70.3212
+     "apps": [
+      {
+       "name": "Turismo ARI",
+       "cat": "tourism",
+       "pkg": "cl.ariai.turismo",
+       "note": "Stadtguide der Tourismuskammer Arica mit Chatbot",
+       "src": "https://guia.turismoarica.cl/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Mark's Cathedral",
@@ -394153,12 +394222,22 @@
      "match": [
       "Rancagua"
      ],
-     "apps": [],
-     "ll": [
-      -34.1654,
-      -70.7398
+     "apps": [
+      {
+       "name": "Radiotaxis ABC Rancagua",
+       "cat": "taxi",
+       "pkg": "com.rtabc.rancagua",
+       "note": "Örtliche Funktaxi-Zentrale, Taxi per App bestellen",
+       "src": "http://www.radiotaxiabc.cl/"
+      },
+      {
+       "name": "Bipay Wallet",
+       "cat": "transit",
+       "pkg": "com.clp.bipay",
+       "note": "Busticket per QR in Rancagua, Antofagasta, Temuco u.a.",
+       "src": "https://bipay.cl"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sagrario Cathedral",
@@ -394891,12 +394970,17 @@
      "match": [
       "Temuco"
      ],
-     "apps": [],
-     "ll": [
-      -38.7399,
-      -72.5901
+     "apps": [
+      {
+       "name": "Parksur",
+       "cat": "parking",
+       "pkg": "com.parksur",
+       "note": "Parken an der Straße in Temuco per App zahlen",
+       "use": "limited",
+       "req": "Registrierung mit chilenischer RUT nötig",
+       "src": "https://parksur.cl/ubicacion-y-tarifas-temuco/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Joseph Cathedral, Temuco",
@@ -396140,12 +396224,15 @@
      "match": [
       "Chiclayo"
      ],
-     "apps": [],
-     "ll": [
-      -6.7717,
-      -79.8383
+     "apps": [
+      {
+       "name": "Pinos Chiclayo",
+       "cat": "taxi",
+       "pkg": "pe.identity.passenger.taxipinos.chiclayo",
+       "note": "Taxi in Chiclayo bestellen und Preis vorschlagen",
+       "src": "https://taxipinoschiclayo.pe"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "The Royal Tombs of Sipan Museum",
