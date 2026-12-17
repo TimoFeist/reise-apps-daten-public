@@ -72190,6 +72190,22 @@
        "src": "https://play.google.com/store/apps/details?id=com.zellamsee.summercard",
        "ios": 858539293,
        "ic": "YBkdvSWfIZuY6PMyOrD5ZsVo2g38aYeWCMGEHDG27ld-RCs9mifgEowRwrAa5xYWzvnZU6viq3WhIFmed4JkCcs"
+      },
+      {
+       "name": "Salzburg Verkehr 2GO",
+       "cat": "transit",
+       "pkg": "de.eosuptrade.xixo.svv",
+       "note": "Check-in Ticket für Bus und Bahn im Land Salzburg",
+       "use": "limited",
+       "req": "Registrierung und Kreditkarte nötig",
+       "src": "https://salzburg-verkehr.at/fahrplaene/2go-app/"
+      },
+      {
+       "name": "Schmitten Inside",
+       "cat": "tourism",
+       "pkg": "de.android.appack.schmittenhoehebahn",
+       "note": "Infos zur Bergbahn Schmittenhöhe",
+       "src": "https://play.google.com/store/apps/details?id=de.android.appack.schmittenhoehebahn&hl=de&gl=AT"
       }
      ],
      "ll": [
@@ -75737,6 +75753,13 @@
       "Chur"
      ],
      "apps": [
+      {
+       "name": "City E-Guide Chur",
+       "cat": "tourism",
+       "pkg": "com.dimaster.chur",
+       "note": "Stadtführung von Chur Tourismus zum Selbstlaufen",
+       "src": "https://www.chur.graubuenden.ch/de/angebot/city-e-guide"
+      },
       {
        "name": "nextbike",
        "cat": "micro",
@@ -608412,12 +608435,15 @@
       "Khmelnytskyi",
       "Хмельницький"
      ],
-     "apps": [],
-     "ll": [
-      49.42,
-      27.0
+     "apps": [
+      {
+       "name": "CityCard",
+       "cat": "transit",
+       "pkg": "com.kentkart.citycardlutsk",
+       "note": "E-Ticket Chmelnyzkyj: Karte aufladen, QR-Ticket zeigen",
+       "src": "https://citycard.net/khmelnytskyi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Zarichchya Park",
@@ -611681,12 +611707,24 @@
       "Kryvyi Rih",
       "Krywyj Rih"
      ],
-     "apps": [],
-     "ll": [
-      47.91,
-      33.39
+     "apps": [
+      {
+       "name": "Картка Криворіжця",
+       "cat": "transit",
+       "pkg": "com.kryvyirih.gortrans",
+       "note": "Städtische App: Busse und Trams live, Routen planen",
+       "use": "limited",
+       "req": "Karte selbst nur für Einwohner, Livekarte für alle",
+       "src": "https://kpcep.dp.ua/"
+      },
+      {
+       "name": "Кривий Ріг туристичний",
+       "cat": "tourism",
+       "pkg": "ua.com.touristkr",
+       "note": "Städtischer Führer zu Industrie- und Naturzielen",
+       "src": "https://touristkr.com.ua/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kryvyi Rih arboretum",
