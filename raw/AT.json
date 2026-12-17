@@ -1071,6 +1071,97 @@
    "city": "Neukirchen am Grossvenediger",
    "use": "ok",
    "src": "https://www.wildkogel-arena.at/"
+  },
+  {
+   "name": "Parkster",
+   "cat": "parking",
+   "pkg": "se.parkster.client.android",
+   "note": "Digitaler Parkschein in Amstetten, auch per SMS",
+   "city": "Amstetten",
+   "use": "ok",
+   "src": "https://www.amstetten.at/serviceleistung/parken/"
+  },
+  {
+   "name": "VMOBIL On",
+   "cat": "transit",
+   "pkg": "com.ioki.anrufbus",
+   "note": "Rufbus und Nachtbus in Vorarlberg per App buchen",
+   "city": "Dornbirn",
+   "use": "ok",
+   "src": "https://www.vmobil.at/de/bus-bahn/unsere-vmobil-apps/on"
+  },
+  {
+   "name": "Feldkirch leben",
+   "cat": "tourism",
+   "pkg": "at.helloagain.feldkirch",
+   "note": "Stadt-App mit Events, Ausflugstipps und Bonuspunkten",
+   "city": "Feldkirch",
+   "use": "ok",
+   "src": "https://www.feldkirch.travel/service/leistungen/feldkirch-app"
+  },
+  {
+   "name": "caruso carsharing",
+   "cat": "carshare",
+   "pkg": "com.zemtu.caruso",
+   "note": "Carsharing in Vorarlberg, auch am Bahnhof Feldkirch",
+   "city": "Feldkirch",
+   "use": "limited",
+   "req": "Registrierung mit Führerscheinprüfung",
+   "src": "https://www.feldkirch.at/leben-in-feldkirch/mobilitaet/car-sharing"
+  },
+  {
+   "name": "Salzburg Verkehr Shuttle",
+   "cat": "transit",
+   "pkg": "com.ioki.sbgshuttle",
+   "note": "Rufbus EFA Shuttle in Flachau, Eben und Altenmarkt buchen",
+   "city": "Flachau",
+   "use": "ok",
+   "src": "https://www.salzburg-verkehr.at/shuttle/"
+  },
+  {
+   "name": "easymobil",
+   "cat": "transit",
+   "pkg": "at.upstream.easymobil",
+   "note": "Tickets für die Badner Bahn ab Wien Oper und den VOR",
+   "city": "Innere Stadt",
+   "use": "ok",
+   "src": "https://www.wlb.at/easymobil"
+  },
+  {
+   "name": "VVT SmartRide",
+   "cat": "transit",
+   "pkg": "de.hafas.android.vvt",
+   "note": "Fahrplanauskunft des Verkehrsverbunds Tirol",
+   "city": "Lienz",
+   "use": "ok",
+   "src": "https://www.osttirol.com/mobilitaet"
+  },
+  {
+   "name": "Parkster",
+   "cat": "parking",
+   "pkg": "se.parkster.client.android",
+   "note": "Parkgebühren auf städtischen Plätzen per Handy zahlen",
+   "city": "Lienz",
+   "use": "ok",
+   "src": "https://www.lienz.gv.at/de/stadtverwaltung/zustaendigkeiten/finanzen-abgaben/parkraum"
+  },
+  {
+   "name": "Parkster",
+   "cat": "parking",
+   "pkg": "se.parkster.client.android",
+   "note": "Kurzparkzone in Mödling per Handy bezahlen",
+   "city": "Mödling",
+   "use": "ok",
+   "src": "https://www.moedling.at/Parken_in_Moedling_-_die_Kurzparkzonen_1"
+  },
+  {
+   "name": "Red Bull Ring",
+   "cat": "tourism",
+   "pkg": "at.projektspielberg.android",
+   "note": "Tickets, Lageplan und Infos zu Rennen am Red Bull Ring",
+   "city": "Spielberg",
+   "use": "ok",
+   "src": "https://www.redbullring.com/en/red-bull-ring/red-bull-ring-app/"
   }
  ],
  "replace": [
