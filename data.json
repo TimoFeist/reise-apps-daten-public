@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:22",
+ "version": "2026-12-17 10:23",
  "categories": [
   {
    "id": "entry",
@@ -262663,6 +262663,20 @@
      ]
     },
     {
+     "name": "Hellenic Heritage Guide",
+     "cat": "tourism",
+     "pkg": "com.codedlines.hhaudioguide",
+     "note": "Offizieller Audioguide für Delphi und 40 weitere Stätten",
+     "src": "https://www.hh.gr/en/?p=3594"
+    },
+    {
+     "name": "Pausanias",
+     "cat": "tourism",
+     "pkg": "gr.culture.Pausanias",
+     "note": "Archäologischer Audioguide des Kulturministeriums",
+     "src": "https://play.google.com/store/apps/details?id=gr.culture.Pausanias&hl=en&gl=GR"
+    },
+    {
      "name": "nextbike",
      "cat": "micro",
      "pkg": "de.nextbike",
@@ -263065,12 +263079,15 @@
      "match": [
       "Argostoli"
      ],
-     "apps": [],
-     "ll": [
-      38.1739,
-      20.4883
+     "apps": [
+      {
+       "name": "Argostoli Smart City",
+       "cat": "tourism",
+       "pkg": "gr.dotsoft.smartcity.argostoli",
+       "note": "Stadt-App von Argostoli mit Wetter und Veranstaltungen",
+       "src": "https://play.google.com/store/apps/details?id=gr.dotsoft.smartcity.argostoli&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Argostoli",
@@ -263136,12 +263153,22 @@
      "match": [
       "Arta"
      ],
-     "apps": [],
-     "ll": [
-      39.165,
-      20.9875
+     "apps": [
+      {
+       "name": "KTEL Artas",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.art",
+       "note": "Überlandbusse der Region Arta: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.art&hl=en&gl=GR"
+      },
+      {
+       "name": "Discover Arta",
+       "cat": "tourism",
+       "pkg": "com.comitech.artagefuraepoxwn",
+       "note": "Stadtführer der Gemeinde Arta zu Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.comitech.artagefuraepoxwn&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Arta",
@@ -265008,12 +265035,15 @@
       "Chersonisos",
       "Chersonissos"
      ],
-     "apps": [],
-     "ll": [
-      35.3078,
-      25.3718
+     "apps": [
+      {
+       "name": "easybike Hersonisos",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapehersonisos",
+       "note": "E-Bike-Verleih der Gemeinde Chersonisos",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapehersonisos&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Watercity",
@@ -265680,12 +265710,22 @@
      "match": [
       "Delphi"
      ],
-     "apps": [],
-     "ll": [
-      38.4822,
-      22.5017
+     "apps": [
+      {
+       "name": "Digital Delphi",
+       "cat": "tourism",
+       "pkg": "gr.apt.delphi",
+       "note": "Virtueller 3D-Rundgang durch das Museum von Delphi",
+       "src": "https://play.google.com/store/apps/details?id=gr.apt.delphi&hl=en&gl=GR"
+      },
+      {
+       "name": "KTEL Fokidas",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.fok",
+       "note": "Busse der Region Fokida mit Delphi: Fahrplan, Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.fok&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Focis Mining Park",
@@ -266011,12 +266051,15 @@
      "match": [
       "Edessa"
      ],
-     "apps": [],
-     "ll": [
-      40.8,
-      22.05
+     "apps": [
+      {
+       "name": "KTEL Pellas",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.pel",
+       "note": "Überlandbusse ab Edessa: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.pel&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Water Museum of Edessa",
@@ -266615,12 +266658,15 @@
       "Ia",
       "Oia"
      ],
-     "apps": [],
-     "ll": [
-      36.4623,
-      25.3757
+     "apps": [
+      {
+       "name": "Santorini Guide & Events",
+       "cat": "tourism",
+       "pkg": "com.dotsoft.cityguide.santorini",
+       "note": "Kulturführer der Gemeinde Thira mit Veranstaltungen",
+       "src": "https://play.google.com/store/apps/details?id=com.dotsoft.cityguide.santorini&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of Prehistoric Thera",
