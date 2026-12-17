@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:03",
+ "version": "2026-12-17 10:06",
  "categories": [
   {
    "id": "entry",
@@ -319888,6 +319888,13 @@
       "TR",
       "UA"
      ]
+    },
+    {
+     "name": "Aeropuertos GAP",
+     "cat": "flights",
+     "pkg": "mx.com.aeropuertosgap.mobile.gapapp",
+     "note": "App der GAP Flughäfen: Flugstatus, Essen, VIP Lounge",
+     "src": "https://play.google.com/store/apps/details?id=mx.com.aeropuertosgap.mobile.gapapp&hl=en&gl=MX"
     }
    ],
    "cities": [
@@ -364289,6 +364296,15 @@
      "src": "https://mcrental.app",
      "ios": 6748156303,
      "ic": "PydSWdFPM1TegJRarxblJ1swkyVWUWR4Qq0xXzo5KmqjC3j-VrCD0GL-NFHrxRhkaCFr0bzNi9gS4ugn9D3Xig"
+    },
+    {
+     "name": "Airports of Morocco AIR ID",
+     "cat": "flights",
+     "pkg": "ma.onda.paxassist.app",
+     "note": "Offizielle ONDA App: Wegeführung im Terminal, Flüge",
+     "use": "limited",
+     "req": "Sehr neu, Abdeckung einzelner Flughäfen unklar",
+     "src": "https://play.google.com/store/apps/details?id=ma.onda.paxassist.app&hl=en&gl=MA"
     }
    ],
    "cities": [
@@ -424769,6 +424785,15 @@
        "src": "https://play.google.com/store/apps/details?id=jp.co.ipublishing.kanazawa.facility",
        "ios": 577714061,
        "ic": "Asg1G1RkgzKYtNvLw2e_BIyCf7-y5iF9dcizN01UPb7R-aPaV7uT1oIy148sLNoVcUCgoEJYfdAbTEnHwMWS"
+      },
+      {
+       "name": "小松空港サポーターズクラブ",
+       "cat": "flights",
+       "pkg": "jp.bitstream.kmqapp",
+       "note": "Bonusclub des Flughafens Komatsu, Stempel und Coupons",
+       "use": "limited",
+       "req": "Nur auf Japanisch, Registrierung nötig",
+       "src": "https://www.kmq-supporters.club/"
       }
      ],
      "ll": [
@@ -432887,12 +432912,17 @@
      "match": [
       "Narita"
      ],
-     "apps": [],
-     "ll": [
-      35.7767,
-      140.3183
+     "apps": [
+      {
+       "name": "ナリタニスト公式アプリ",
+       "cat": "flights",
+       "pkg": "jp.narita_airport.NARITANIST",
+       "note": "Offizielle App des Flughafens Narita (NAA)",
+       "use": "limited",
+       "req": "Überwiegend auf Japanisch",
+       "src": "https://www.narita-airport.jp/ja/discover/app/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Funabashi H. C. Andersen Park",
@@ -434828,12 +434858,17 @@
      "match": [
       "Saga"
      ],
-     "apps": [],
-     "ll": [
-      33.2635,
-      130.3008
+     "apps": [
+      {
+       "name": "九州佐賀国際空港マイエアポートクラブ",
+       "cat": "flights",
+       "pkg": "com.co.rands.purari.sagaairport",
+       "note": "Offizielle Saga Airport App, Mitgliedschaft und Coupons",
+       "use": "limited",
+       "req": "Nur auf Japanisch, Registrierung nötig",
+       "src": "https://www.pref.saga.lg.jp/airport/kiji00313093/index.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Arita Porcelain Park",
@@ -522763,12 +522798,24 @@
      "match": [
       "Amritsar"
      ],
-     "apps": [],
-     "ll": [
-      31.6269,
-      74.877
+     "apps": [
+      {
+       "name": "SGPC Official",
+       "cat": "tourism",
+       "pkg": "com.sgpcofficialapp",
+       "note": "Offizielle SGPC App zum Goldenen Tempel mit Live Kirtan",
+       "src": "https://play.google.com/store/apps/details?id=com.sgpcofficialapp"
+      },
+      {
+       "name": "PUNBUS - Punjab Roadways",
+       "cat": "rail",
+       "pkg": "com.travelyaari.punbus",
+       "note": "Bustickets der Punjab Roadways ab Amritsar",
+       "use": "limited",
+       "req": "Online-Zahlung mit ausländischer Karte nicht immer möglich",
+       "src": "https://www.punbusonline.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gobindgarh Fort",
@@ -523320,12 +523367,17 @@
      "match": [
       "Bhopal"
      ],
-     "apps": [],
-     "ll": [
-      23.2589,
-      77.4125
+     "apps": [
+      {
+       "name": "Van Vihar Bhopal",
+       "cat": "tourism",
+       "pkg": "in.netlegends.vanviharapp",
+       "note": "Nationalpark Van Vihar: Infos und Tickets",
+       "use": "limited",
+       "req": "Ticketkauf evtl. nur mit indischer Zahlung",
+       "src": "https://play.google.com/store/apps/details?id=in.netlegends.vanviharapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Indira Gandhi Rashtriya Manav Sangrahalaya",
@@ -528893,12 +528945,15 @@
      "match": [
       "Orchha"
      ],
-     "apps": [],
-     "ll": [
-      25.35,
-      78.64
+     "apps": [
+      {
+       "name": "RamRaja Temple",
+       "cat": "tourism",
+       "pkg": "com.ramrajatemple",
+       "note": "Offizielle App des Ram Raja Tempels in Orchha",
+       "src": "https://play.google.com/store/apps/details?id=com.ramrajatemple"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Jahangir Mahal, Orchha",
@@ -530083,12 +530138,17 @@
      "match": [
       "Surat"
      ],
-     "apps": [],
-     "ll": [
-      21.205,
-      72.84
+     "apps": [
+      {
+       "name": "Surat Sitilink",
+       "cat": "transit",
+       "pkg": "com.suratbrts.app.surat_brts_app",
+       "note": "BRTS und Stadtbus Surat: Tickets und Echtzeit",
+       "use": "limited",
+       "req": "Zahlung per UPI oder indischer Karte",
+       "src": "https://www.suratmunicipal.gov.in/EServices/SuratSitilinkApp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Saraswati Mandir",
@@ -560993,6 +561053,15 @@
         "SK",
         "TR"
        ]
+      },
+      {
+       "name": "NKC Airport",
+       "cat": "flights",
+       "pkg": "com.smartpark.nkcairport",
+       "note": "Flughafen Nouakchott: Fluginfos und Services",
+       "use": "limited",
+       "req": "Sehr neu, kaum genutzt",
+       "src": "https://play.google.com/store/apps/details?id=com.smartpark.nkcairport&hl=en&gl=MR"
       }
      ],
      "ll": [
