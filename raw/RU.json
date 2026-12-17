@@ -1194,6 +1194,112 @@
    "use": "limited",
    "req": "Russische Nummer für SMS, sonst Barzahlung",
    "src": "https://www.taxi703703.com/"
+  },
+  {
+   "name": "Транспорт 72",
+   "cat": "transit",
+   "pkg": "ru.its.citytransport",
+   "note": "Busse der Region Tjumen live, Haltestellen und Fahrplan",
+   "city": "Tjumen",
+   "use": "ok",
+   "src": "https://play.google.com/store/apps/details?id=ru.its.citytransport&hl=en&gl=RU"
+  },
+  {
+   "name": "ТТС",
+   "cat": "transit",
+   "pkg": "ru.oao_tts.tts",
+   "note": "Verkehrskarten TTS in Tjumen und Region aufladen",
+   "city": "Tjumen",
+   "use": "limited",
+   "req": "TTS-Karte, Aufladen nur per SBP mit russischer Bank",
+   "src": "https://oao-tts.ru/"
+  },
+  {
+   "name": "Visit Tyumen",
+   "cat": "tourism",
+   "pkg": "com.keyfactor.tyumentourizm",
+   "note": "Reiseführer der Region Tjumen mit Touren und Routen",
+   "city": "Tjumen",
+   "use": "ok",
+   "src": "https://visittyumen.ru/"
+  },
+  {
+   "name": "Автовокзалы Томска и области",
+   "cat": "rail",
+   "pkg": "ru.tomskavkdp.app",
+   "note": "Busfahrplan und Tickets ab Busbahnhof Tomsk",
+   "city": "Tomsk",
+   "use": "limited",
+   "req": "Online zahlen nur mit russischer Karte",
+   "src": "https://tomskavtovokzal.ru/"
+  },
+  {
+   "name": "ЕТК",
+   "cat": "transit",
+   "pkg": "com.advaitaunicorn.etk",
+   "note": "Verkehrskarten in Tscheboksary und Tschuwaschien aufladen",
+   "city": "Tscheboksary",
+   "use": "limited",
+   "req": "Russische Verkehrskarte, Zahlung nur russische Karte",
+   "src": "https://etk21.ru"
+  },
+  {
+   "name": "Двойки (Челябинск)",
+   "cat": "taxi",
+   "pkg": "ru.waptaxi.taxi2222222",
+   "note": "Große örtliche Taxizentrale Dwoiki in Tscheljabinsk",
+   "city": "Tscheljabinsk",
+   "use": "limited",
+   "req": "Russische Nummer empfohlen, nur bar zahlen",
+   "src": "http://www.222-2-222.ru/"
+  },
+  {
+   "name": "Транспортная карта АЛҒА",
+   "cat": "transit",
+   "pkg": "ru.brsk.alga",
+   "note": "Verkehrskarte Alga in Ufa und Baschkortostan verwalten",
+   "city": "Ufa",
+   "use": "limited",
+   "req": "Alga-Karte nötig, Aufladen nur russische Karte",
+   "src": "https://play.google.com/store/apps/details?id=ru.brsk.alga&hl=en&gl=RU"
+  },
+  {
+   "name": "Уфа. Путеводитель",
+   "cat": "tourism",
+   "pkg": "com.ufa_gorod.ufa_gorod_guide",
+   "note": "Stadtführer Ufa mit Sehenswürdigkeiten und Lokalen",
+   "city": "Ufa",
+   "use": "ok",
+   "src": "https://ufa.gorod.guide/"
+  },
+  {
+   "name": "Русь Новгородская",
+   "cat": "tourism",
+   "pkg": "ru.novgorod.travel",
+   "note": "Audioguide und Routen für Weliki Nowgorod und Region",
+   "city": "Weliki Nowgorod",
+   "use": "ok",
+   "src": "https://novgorod.travel/"
+  },
+  {
+   "name": "Такси Шесть Пятерок",
+   "cat": "taxi",
+   "pkg": "ru.taximaster.tmtaxicaller.id2511",
+   "note": "Örtliche Taxizentrale 555555 in Weliki Nowgorod",
+   "city": "Weliki Nowgorod",
+   "use": "limited",
+   "req": "Russische Nummer empfohlen, nur bar zahlen",
+   "src": "http://taxivn555555.ru/"
+  },
+  {
+   "name": "Taxiti 777666",
+   "cat": "taxi",
+   "pkg": "com.hivetaxi.client.taxiti",
+   "note": "Örtlicher Taxidienst Taxiti in Weliki Nowgorod",
+   "city": "Weliki Nowgorod",
+   "use": "limited",
+   "req": "Russische Nummer empfohlen, nur bar zahlen",
+   "src": "https://taxivn.ru/"
   }
  ],
  "replace": [
