@@ -55671,6 +55671,13 @@
        "src": "https://www.europapark.de/de/uebernachten/infos/europa-park-hotels-app",
        "ios": 1309469419,
        "ic": "-2aoznGyjq51gwONEexdBWV_0o94Eyhm-bb_vAijJnjZRTaIsyaTV8mBpVTnqRg6KbYsTIFKXEW0U7vHpmBELkM"
+      },
+      {
+       "name": "Traumatica",
+       "cat": "tourism",
+       "pkg": "com.EuropaParkMackKG.Traumatica",
+       "note": "Gruselfestival im Europa-Park mit Infos und Tickets",
+       "src": "https://www.traumatica.com/"
       }
      ],
      "ll": [
@@ -57061,6 +57068,27 @@
        "src": "https://www.flughafen-stuttgart.de",
        "ios": 414879495,
        "ic": "CCTgoWWItH5l-_NYWU-ydMNcP-VgaGnNT7S9_wRTV1HaM_xGhE11kR9IcYP6Ms-vA6S7Q0OVtzaDKCRbQ1JP"
+      },
+      {
+       "name": "SSB Flex",
+       "cat": "transit",
+       "pkg": "ssb.flex",
+       "note": "Ridepooling-Shuttle der SSB als Ergänzung zu Bus und Bahn",
+       "src": "https://play.google.com/store/apps/details?id=ssb.flex&hl=de&gl=DE"
+      },
+      {
+       "name": "Stuttgart Taxi",
+       "cat": "taxi",
+       "pkg": "at.austrosoft.t4me.MB_Stuttgart",
+       "note": "Taxibestellung bei der Taxi-Auto-Zentrale Stuttgart",
+       "src": "https://taxi-auto-zentrale.de/"
+      },
+      {
+       "name": "Wilhelma",
+       "cat": "tourism",
+       "pkg": "cn.gt.wilhelma",
+       "note": "Offizielle App des Zoos Wilhelma mit Lageplan",
+       "src": "https://www.wilhelma.de/orientierung/wilhelma-app"
       }
      ],
      "ll": [
@@ -114696,6 +114724,20 @@
        "src": "https://www.vaimoo.com",
        "ios": 1660006993,
        "ic": "JzjfLS0-apZrHxeH4Zk5FvJLi2SH3htNPGiWNPaiJHTkUQyHijdYVF9M0m-ThnF3x4jr8qtxb9EZPF-SQdw7jA"
+      },
+      {
+       "name": "Ferrotramviaria",
+       "cat": "rail",
+       "pkg": "com.ferrotramviaria",
+       "note": "Tickets und Fahrplan der Bahn Bari Nord, auch zum Flughafen",
+       "src": "https://play.google.com/store/apps/details?id=com.ferrotramviaria&hl=it&gl=IT"
+      },
+      {
+       "name": "FAL Ferrovie Appulo Lucane",
+       "cat": "rail",
+       "pkg": "com.aygewgs.fal",
+       "note": "Zug und Bus von Bari nach Matera mit Tickets",
+       "src": "https://ferrovieappulolucane.it/"
       }
      ],
      "ll": [
@@ -133322,6 +133364,13 @@
        "src": "https://www.amat.pa.it/app-mobile-palermobilita/",
        "ios": 1483908799,
        "ic": "f2-lPE9i0yqCKRUyOgYZbasLBgGFCDSR_fUbWRKi2_-H86StjLiRb1qoCBJr4_nheXVJCKLtwPGnHNwo3o4msw"
+      },
+      {
+       "name": "Palermo e Dintorni",
+       "cat": "tourism",
+       "pkg": "it.comunepalermo.palermoedintorni",
+       "note": "Offizieller Stadtführer der Stadt Palermo mit Karte",
+       "src": "https://play.google.com/store/apps/details?id=it.comunepalermo.palermoedintorni&hl=it&gl=IT"
       }
      ],
      "ll": [
@@ -138343,6 +138392,20 @@
        "src": "https://www.radiotaxirimini.it/",
        "ios": 6446092436,
        "ic": "C7shGiR0aSK9YzyUhmFkEzzvjBTrr_5JLD0li3t5HCDiBs7sr6fbiydUVcqPsWokxmP7z7zWQ-DQm4oKVHdhEkc"
+      },
+      {
+       "name": "Rimini Xperience",
+       "cat": "tourism",
+       "pkg": "it.webdeploy.riminixperience",
+       "note": "Offizieller Stadtführer von VisitRimini mit Events",
+       "src": "https://play.google.com/store/apps/details?id=it.webdeploy.riminixperience&hl=it&gl=IT"
+      },
+      {
+       "name": "Rimini Fellini App",
+       "cat": "tourism",
+       "pkg": "it.simplenetworks.felliniapp",
+       "note": "Rundgänge zu Fellini-Orten der Stadt Rimini",
+       "src": "https://play.google.com/store/apps/details?id=it.simplenetworks.felliniapp&hl=it&gl=IT"
       }
      ],
      "ll": [
@@ -220620,12 +220683,15 @@
      "match": [
       "Jelgava"
      ],
-     "apps": [],
-     "ll": [
-      56.6522,
-      23.7244
+     "apps": [
+      {
+       "name": "JAP.LV",
+       "cat": "transit",
+       "pkg": "com.jap.app",
+       "note": "Fahrten für Jelgavas Stadtbusse kaufen, QR im Bus scannen",
+       "src": "https://www.jap.lv/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Livu Akvaparks",
@@ -599156,12 +599222,15 @@
       "Veliko Tarnovo",
       "Weliko Tarnowo"
      ],
-     "apps": [],
-     "ll": [
-      43.0787,
-      25.6283
+     "apps": [
+      {
+       "name": "TaxiVT",
+       "cat": "taxi",
+       "pkg": "com.taxivt.client",
+       "note": "Taxi in Weliko Tarnowo bestellen und Wagen live verfolgen",
+       "src": "https://taxivt.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Holy Forty Martyrs Church",
