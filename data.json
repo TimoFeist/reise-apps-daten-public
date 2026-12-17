@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:36",
+ "version": "2026-12-17 10:37",
  "categories": [
   {
    "id": "entry",
@@ -186055,6 +186055,20 @@
      ],
      "apps": [
       {
+       "name": "@Périgueux",
+       "cat": "tourism",
+       "pkg": "fr.neocity.perigueux",
+       "note": "App der Stadt mit Agenda, Geschichte, Märkten und Karten",
+       "src": "https://www.perigueux.fr/projets-et-travaux/application-perigueux.html"
+      },
+      {
+       "name": "Pass Grand Périgueux",
+       "cat": "tourism",
+       "pkg": "com.otipass.perigueux",
+       "note": "Touristenpass mit Ermäßigungen im Grand Périgueux",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.perigueux&hl=en&gl=FR"
+      },
+      {
        "name": "Périvélo libre service",
        "cat": "micro",
        "pkg": "com.ecovelo.perivelo",
@@ -186406,6 +186420,27 @@
       "Reims"
      ],
      "apps": [
+      {
+       "name": "Grand Reims Mobilités",
+       "cat": "transit",
+       "pkg": "fr.cityway.android_v2.citura",
+       "note": "Bus und Tram Citura: Fahrplan, Routen und Handytickets",
+       "src": "https://www.grandreims-mobilites.fr/"
+      },
+      {
+       "name": "Les Taxis de Reims",
+       "cat": "taxi",
+       "pkg": "com.lestaxisdereims.android",
+       "note": "Taxi in Reims und Umgebung per App bestellen",
+       "src": "https://reservation.lestaxisdereims.com/"
+      },
+      {
+       "name": "Office de Tourisme Reims",
+       "cat": "tourism",
+       "pkg": "com.ikomobi.officeTourismeReims",
+       "note": "App des Tourismusbüros für die Altstadt von Reims",
+       "src": "https://play.google.com/store/apps/details?id=com.ikomobi.officeTourismeReims&hl=en&gl=FR"
+      },
       {
        "name": "ZébullO",
        "cat": "micro",
@@ -187376,6 +187411,20 @@
      ],
      "apps": [
       {
+       "name": "My Astuce",
+       "cat": "transit",
+       "pkg": "fr.cityway.android.creaastuce",
+       "note": "Netz Astuce: Metro, Bus, Fahrplan und Handytickets",
+       "src": "https://www.myastuce.fr/"
+      },
+      {
+       "name": "Rouen Pass",
+       "cat": "tourism",
+       "pkg": "com.otipass.rouen",
+       "note": "Digitaler Touristenpass für Museen und Bus in Rouen",
+       "src": "https://play.google.com/store/apps/details?id=com.otipass.rouen&hl=en&gl=FR"
+      },
+      {
        "name": "LOVÉLO libre-service",
        "cat": "micro",
        "pkg": "com.urbansharing.citybike.rouen",
@@ -187597,6 +187646,13 @@
       "Saint-Brieuc"
      ],
      "apps": [
+      {
+       "name": "TUB",
+       "cat": "transit",
+       "pkg": "fr.airweb.saintbrieuc",
+       "note": "Stadtbusse TUB Saint-Brieuc: Fahrplan und Handytickets",
+       "src": "https://www.tub.bzh/"
+      },
       {
        "name": "Vélotub",
        "cat": "micro",
@@ -188616,6 +188672,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Vélo MAT",
+       "cat": "micro",
+       "pkg": "io.birota.velomat",
+       "note": "E-Leihräder an rund 20 Stationen in Saint-Malo",
+       "src": "https://www.reseau-mat.fr/fr/le-service-velo-mat"
       }
      ],
      "ll": [
@@ -188834,6 +188897,14 @@
       "Saint-Nazaire"
      ],
      "apps": [
+      {
+       "name": "Ycéo Tickets",
+       "cat": "transit",
+       "note": "Web-App für Bustickets im Netz Ycéo in Saint-Nazaire",
+       "url": "https://yceo-mobilite.fr/mticket/",
+       "nostore": true,
+       "src": "https://yceo-mobilite.fr/mticket/"
+      },
       {
        "name": "Vélycéo VLS vélo libre-service",
        "cat": "micro",
@@ -189349,6 +189420,13 @@
      ],
      "apps": [
       {
+       "name": "Moovizy Saint-Étienne",
+       "cat": "transit",
+       "pkg": "fr.cityway.android_v2.stas",
+       "note": "Netz STAS: Tram, Bus, Routen und Handytickets",
+       "src": "https://www.reseau-stas.fr/fr/lappli-moovizy/9"
+      },
+      {
        "name": "Vélivert",
        "cat": "micro",
        "pkg": "io.birota.velivert",
@@ -189652,6 +189730,13 @@
       "Saumur"
      ],
      "apps": [
+      {
+       "name": "tixiPASS",
+       "cat": "transit",
+       "pkg": "fr.airweb.tixipass",
+       "note": "Handytickets für Busse Ogalo in Saumur Val de Loire",
+       "src": "https://ogalo-saumurvaldeloire.fr/ou_acheter_votre_tit/tixipass/"
+      },
       {
        "name": "Ogalo Cyclette",
        "cat": "micro",
@@ -190114,6 +190199,13 @@
       "Sens"
      ],
      "apps": [
+      {
+       "name": "Mobilités Intercom",
+       "cat": "transit",
+       "pkg": "com.transdev.sens",
+       "note": "Busnetz Intercom im Grand Sénonais: Fahrplan und Tickets",
+       "src": "https://www.mobilites-intercom.com/"
+      },
       {
        "name": "Brennus à vélo",
        "cat": "micro",
@@ -191245,6 +191337,13 @@
      ],
      "apps": [
       {
+       "name": "TLP Mobilités Bus",
+       "cat": "transit",
+       "pkg": "fr.tlp.tarbes",
+       "note": "Busse Tarbes Lourdes Pyrénées: Fahrplan und Tickets",
+       "src": "https://www.tlp-mobilites.com/"
+      },
+      {
        "name": "TLP mobilités",
        "cat": "micro",
        "pkg": "com.ecovelo.tlpmobilites",
@@ -192363,6 +192462,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.cronostechnologies.skiplan&hl=en&gl=FR",
        "ios": 344348247,
        "ic": "a6_1fIS59eo7AUHF67k2XxTbbcR3HuSusnTxSgqfOXqTctTVzHMeakgFFwEdk8tOaiZKnvf3IrXBDP0qpNhMJ00"
+      },
+      {
+       "name": "Skibus Vallée des Belleville",
+       "cat": "transit",
+       "pkg": "fr.viatransit.skibusbelleville",
+       "note": "Skibusse Val Thorens, Les Menuires und Saint-Martin live",
+       "src": "https://static.st-martin-belleville.com/files/horaires-navettes-vallee-hiver.pdf"
       }
      ],
      "ll": [
@@ -287222,6 +287328,20 @@
        "src": "https://parkchicago.com",
        "ios": 686658594,
        "ic": "BlJoG_MXxRpNVc8HdSeD6LFLBbvHVShBw9lRIMn71Ufl1qLgbAiP4tltj3Mkm2StVA_wS4zwjckRjtKd_QB7qg"
+      },
+      {
+       "name": "Art Institute of Chicago",
+       "cat": "tourism",
+       "pkg": "edu.artic",
+       "note": "Offizielle Museums-App mit Audiotouren und Lageplan",
+       "src": "https://www.artic.edu/visit"
+      },
+      {
+       "name": "Chicago Architecture Center",
+       "cat": "tourism",
+       "pkg": "org.architecture.org",
+       "note": "Architektur-Rundgänge mit Audio, Tickets für Flusstouren",
+       "src": "https://www.architecture.org/app"
       }
      ],
      "ll": [
@@ -294244,6 +294364,13 @@
        "pkg": "org.houston.airports",
        "note": "IAH und Hobby: Flüge live, Terminalkarte, Parken, Wartezeit",
        "src": "https://play.google.com/store/apps/details?id=org.houston.airports&hl=en&gl=US"
+      },
+      {
+       "name": "Houston METRO On Demand",
+       "cat": "transit",
+       "pkg": "com.rideco.houstonmetro",
+       "note": "Rufbus-Fahrten von METRO in ausgewählten Zonen buchen",
+       "src": "https://www.ridemetro.org/riding-metro/apps/on-demand-app"
       }
      ],
      "ll": [
@@ -304575,6 +304702,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.bicycletransit.indego",
        "ios": 1071466134,
        "ic": "zJOtYhvf3-HHpod0gB9rmEKrfsjH6u6cG1qsLQ_il9Ur1zVpzTZtFMQI8JSQDE7D_m1bIEL1jX0H9ZuGdX27"
+      },
+      {
+       "name": "meterUP",
+       "cat": "parking",
+       "pkg": "net.sharewire.meterUP",
+       "note": "Parkgebühren in Philadelphia per Handy zahlen",
+       "src": "https://play.google.com/store/apps/details?id=net.sharewire.meterUP&hl=en&gl=US"
       }
      ],
      "ll": [
@@ -378356,6 +378490,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.vailresorts.epicmix",
        "ios": 395375487,
        "ic": "m8ETuV4BTYipe--_z-AT2m8Wtag83K147iLjOwa3DpeBDygZhvJmCW3akBAuDRIYzcIL6ifDqj_w_USbrt3b"
+      },
+      {
+       "name": "Whistler Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.WhistlerTaxisea.app",
+       "note": "Taxi in Whistler bestellen, mit Preisschätzung",
+       "src": "https://play.google.com/store/apps/details?id=com.taxicaller.WhistlerTaxisea.app&hl=en&gl=CA"
       }
      ],
      "ll": [
@@ -565363,6 +565504,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Mayotte Taxi'Co",
+       "cat": "taxi",
+       "pkg": "com.mayottetaxi.user",
+       "note": "Taxi auf Mayotte buchen, Zahlung in der App",
+       "src": "https://mayottetaxico.com"
       }
      ],
      "kunde": [
