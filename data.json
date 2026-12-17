@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:25",
+ "version": "2026-12-17 10:26",
  "categories": [
   {
    "id": "entry",
@@ -3715,6 +3715,14 @@
      "src": "https://www.citylink.co.uk/",
      "ios": 6450262786,
      "ic": "e8bnu_kSLZ9zDarKkCigph2a5FgGqE5eZzu0Yy0jZVdGnj5eSp5WhzMOQu6o3XWrPGO6BhRpq-9v9nq3plpl"
+    },
+    {
+     "name": "London Stansted Airport",
+     "cat": "flights",
+     "note": "Web-App des Flughafens mit Fluginfos, Push und Karten",
+     "url": "https://mobile.stanstedairport.com/app-install/",
+     "nostore": true,
+     "src": "https://mobile.stanstedairport.com/app-install/"
     },
     {
      "name": "Donkey Republic",
@@ -299234,6 +299242,14 @@
        "src": "https://www.wegotransit.com/wego-now-accepts-credit-card-mobile-wallet-contactless-payment/",
        "ios": 1514822198,
        "ic": "hxRH7iU_cK9HoCoaV38Rigy0tr-tkOr8GI-OVeVzSlRjpfflMTJnenlUW-kt-yhix1VrUgBHOdhzI9oaNz0RB0Y"
+      },
+      {
+       "name": "Nashville Zoo at Grassmere",
+       "cat": "tourism",
+       "pkg": "org.nashvillezoo",
+       "note": "Offizielle Zoo-App mit Karte, Planung und Neuigkeiten",
+       "url": "https://play.google.com/store/apps/details?id=org.nashvillezoo",
+       "src": "https://www.nashvillezoo.org/app"
       }
      ],
      "ll": [
@@ -374138,6 +374154,14 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Niagara Transit Plus",
+       "cat": "transit",
+       "pkg": "com.rideco.niagara",
+       "note": "Rufbus von Niagara Transit in den Microtransit-Zonen buchen",
+       "url": "https://play.google.com/store/apps/details?id=com.rideco.niagara",
+       "src": "https://niagaratransit.ca/microtransit/"
       }
      ],
      "ll": [
@@ -523821,6 +523845,13 @@
      "req": "Führerschein mit Internationalem Führerschein, Ausweisprüfung",
      "src": "https://zymo.app",
      "ic": "26NVkuu2kGeM0KR92OcRi5VAD-A3UP5uB_FKbfM1fDf2Z7XiNqpLmVJQu3mR9f7LIm-KqHQlKuOTcG8Lcx-5DlU"
+    },
+    {
+     "name": "Kannur International Airport",
+     "cat": "flights",
+     "pkg": "com.kial",
+     "note": "Offizielle App des Flughafens Kannur mit Fluginfos",
+     "src": "https://play.google.com/store/apps/details?id=com.kial&hl=en&gl=IN"
     }
    ],
    "cities": [
@@ -654073,12 +654104,17 @@
       "Saratov",
       "Saratow"
      ],
-     "apps": [],
-     "ll": [
-      51.53,
-      46.035
+     "apps": [
+      {
+       "name": "KASSABUS",
+       "cat": "rail",
+       "pkg": "ru.kassabus.app",
+       "note": "Busfahrpläne und Tickets der Gruppe Noi 64 ab Saratow",
+       "use": "limited",
+       "req": "Russische Nummer, Zahlung nur mit russischer Karte",
+       "src": "https://kassabus.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Radishchev Art Museum",
@@ -654230,12 +654266,17 @@
       "Smolensk",
       "Смоленск"
      ],
-     "apps": [],
-     "ll": [
-      54.7828,
-      32.0453
+     "apps": [
+      {
+       "name": "Автовокзал Смоленска",
+       "cat": "rail",
+       "pkg": "ru.smolensk.app",
+       "note": "Fahrplan und Tickets des Busbahnhofs Smolensk",
+       "use": "limited",
+       "req": "Russische Nummer, Zahlung nur mit russischer Karte",
+       "src": "https://smolavtovokzal.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Smolensk Art Gallery",
@@ -654584,12 +654625,17 @@
       "Stavropol",
       "Stawropol"
      ],
-     "apps": [],
-     "ll": [
-      45.05,
-      41.9833
+     "apps": [
+      {
+       "name": "Ставрополье",
+       "cat": "transit",
+       "pkg": "ru.stavtransport.stavropolye",
+       "note": "Verkehrskarte Stawropolje aufladen und Guthaben prüfen",
+       "use": "limited",
+       "req": "Stawropolje-Karte, Zahlung nur mit russischer Karte",
+       "src": "https://stavtransport.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Stavropol Local Museum",
@@ -654731,12 +654777,17 @@
      "match": [
       "Taganrog"
      ],
-     "apps": [],
-     "ll": [
-      47.2333,
-      38.9
+     "apps": [
+      {
+       "name": "Такси Минутка Таганрог",
+       "cat": "taxi",
+       "pkg": "ru.taximaster.tmtaxicaller.id3246",
+       "note": "Örtliches Taxi in Taganrog per App bestellen",
+       "use": "limited",
+       "req": "Russische Nummer für SMS, sonst Barzahlung",
+       "src": "https://www.minutka-tgn.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "birthplace of Anton Chekhov",
@@ -655149,12 +655200,17 @@
       "Tambov",
       "Tambow"
      ],
-     "apps": [],
-     "ll": [
-      52.7231,
-      41.4539
+     "apps": [
+      {
+       "name": "Такси 703-703",
+       "cat": "taxi",
+       "pkg": "lime.taxi.key.id77_2",
+       "note": "Örtliche Taxizentrale in Tambow und Umgebung",
+       "use": "limited",
+       "req": "Russische Nummer für SMS, sonst Barzahlung",
+       "src": "https://www.taxi703703.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Church of the Exaltation of the Holy Cross, Tambov",
