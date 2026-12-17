@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:53",
+ "version": "2026-12-17 10:54",
  "categories": [
   {
    "id": "entry",
@@ -66759,6 +66759,15 @@
        "note": "Offizieller Paznaun-Guide für Galtür mit Live-Infos",
        "src": "https://www.ischgl.com/de/apps",
        "ic": "nJJBy5XzWeHxDzvNW1ipKKYwjo-QWfijFRhjVlg3TWNCVuwu82k5O-VCtm6KnOhonFzNrq8PzLLae49KqG66Eic"
+      },
+      {
+       "name": "floMOBIL",
+       "cat": "carshare",
+       "pkg": "de.cantamen.ewi3.woergl",
+       "note": "E-Carsharing aus Tirol, Autos in Ischgl und Kappl",
+       "use": "limited",
+       "req": "Vorab Registrierung und Führerscheinprüfung nötig",
+       "src": "https://www.ischgl.com/de/reise-planen/mobilitaet"
       }
      ],
      "ll": [
@@ -69962,6 +69971,20 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "mikroBUS:SI Villach",
+       "cat": "transit",
+       "pkg": "com.anexia.maas.villach",
+       "note": "Rufbus der Stadt Villach per App buchen",
+       "src": "https://www.villach.at/mikrobussi_app"
+      },
+      {
+       "name": "MAX Mobility",
+       "cat": "micro",
+       "pkg": "app.maxmotion.gourban.app",
+       "note": "E-Scooter-Verleih in Villach",
+       "src": "https://www.villach.at/Stadt-Service/Parken-und-Verkehr/E-Scooter-in-Villach"
       }
      ],
      "ll": [
@@ -229135,6 +229158,13 @@
        "note": "Parken in Den Haag bezahlen",
        "src": "https://play.google.com/store/apps/details?id=nl.appsint.pom",
        "ic": "TXXMSWrdJlmz9VIAhxBFnk7EDfklDHsGtc6jqukCNpSIAU0dZZ0E5H2qZysjVKaWT7H8NtojTqDC8EK4TbNQyg"
+      },
+      {
+       "name": "Mauritshuis",
+       "cat": "tourism",
+       "pkg": "nl.mauritshuis.museum",
+       "note": "Offizielle Museums-App mit Touren zu den Gemälden",
+       "src": "https://play.google.com/store/apps/details?id=nl.mauritshuis.museum&hl=en&gl=NL"
       }
      ],
      "ll": [
@@ -233878,6 +233908,22 @@
         "CA",
         "US"
        ]
+      },
+      {
+       "name": "Zeeuws Museum",
+       "cat": "tourism",
+       "pkg": "com.zeeuwsmuseum.zeeuwsmuseum",
+       "note": "Audiotour durch das Zeeuws Museum in Middelburg",
+       "src": "https://www.zeeuwsmuseum.nl/nl/app"
+      },
+      {
+       "name": "Zeeland Veilig",
+       "cat": "safety",
+       "pkg": "nl.zeelandveilig.app",
+       "note": "Pushmeldungen bei großen Unglücken in Zeeland",
+       "use": "limited",
+       "req": "Meldungen auf Niederländisch",
+       "src": "https://www.zeelandveilig.nl/app"
       }
      ],
      "ll": [
@@ -327813,6 +327859,13 @@
         "UA",
         "US"
        ]
+      },
+      {
+       "name": "Explore South Australia",
+       "cat": "tourism",
+       "pkg": "com.southaustralia.travelmate",
+       "note": "Offizielle Reiseplanung der Tourismusbehörde Südaustraliens",
+       "src": "https://southaustralia.com/app"
       }
      ],
      "ll": [
@@ -331153,6 +331206,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Perth Trails",
+       "cat": "tourism",
+       "pkg": "au.gov.wa.perth.perthtrails.app",
+       "note": "Stadtrundgänge zu Geschichte, Kunst und Kultur von Perth",
+       "src": "https://play.google.com/store/apps/details?id=au.gov.wa.perth.perthtrails.app&hl=en&gl=AU"
       }
      ],
      "ll": [
@@ -374321,6 +374381,13 @@
         "TR",
         "UA"
        ]
+      },
+      {
+       "name": "Space for Life",
+       "cat": "tourism",
+       "pkg": "ca.montreal.eplv",
+       "note": "Begleiter für Biodôme und Insectarium der Stadt Montréal",
+       "src": "https://play.google.com/store/apps/details?id=ca.montreal.eplv&hl=en&gl=CA"
       }
      ],
      "ll": [
@@ -398569,6 +398636,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Parque de las Leyendas",
+       "cat": "tourism",
+       "pkg": "com.parque.parque_leyendas",
+       "note": "Zoo und Park: Tickets kaufen und Lageplan",
+       "src": "https://leyendas.gob.pe/politica-de-privacidad-para-la-aplicacion-del-parque-de-las-leyendas/"
       }
      ],
      "ll": [
@@ -467890,6 +467964,15 @@
        "src": "https://play.google.com/store/apps/details?id=com.teixido.shoppingdelsol",
        "ios": 1059046952,
        "ic": "5KOuJ9otPWicROguFaWO8gWihV4Q0NAlkN1e_9qRivClsja7m5DkO489BLL-Ea1PtwN8LKHYda1s1hribmFYBA"
+      },
+      {
+       "name": "PARXin Autos",
+       "cat": "parking",
+       "pkg": "py.com.consorcio.parxin.mobile",
+       "note": "Parkscheine für die Kurzparkzonen von Asunción per App",
+       "use": "limited",
+       "req": "Nur mit Mietwagen; Zahlung per QR oder online",
+       "src": "https://parxin.com.py/"
       }
      ],
      "ll": [
@@ -551158,6 +551241,13 @@
        "src": "https://play.google.com/store/apps/details?id=com.kickride.app",
        "ios": 6446202561,
        "ic": "hDICgCqOKV0lHhxLOCs83Ao3PuEuDA33EHnnqkg1gAWyXNCUWhZy3JD84k522duDpyHHQCMAiN3QoUP48o665g"
+      },
+      {
+       "name": "Puerto Rico Ferry",
+       "cat": "rail",
+       "pkg": "com.hornblower.prferry",
+       "note": "Fährtickets nach Cataño, Vieques und Culebra",
+       "src": "https://www.puertoricoferry.com/"
       }
      ],
      "ll": [
