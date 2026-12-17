@@ -1065,6 +1065,85 @@
    "use": "limited",
    "req": "Fahrplan ok, Zahlen nur mit russischer Karte",
    "src": "https://newskursk.ru/fn_1118405.html"
+  },
+  {
+   "name": "ПЕНЗАКАРТ",
+   "cat": "transit",
+   "pkg": "ru.penzakart.penzakart",
+   "note": "Transportkarte Pensa aufladen und Guthaben prüfen",
+   "city": "Pensa",
+   "use": "limited",
+   "req": "Aufladen nur per SBP mit russischer Bank",
+   "src": "https://penzakart.ru"
+  },
+  {
+   "name": "Пермский транспорт",
+   "cat": "transit",
+   "pkg": "com.permtransapp",
+   "note": "Transportkarte Perm aufladen, Fahrten bezahlen",
+   "city": "Perm",
+   "use": "limited",
+   "req": "Bezahlen nur mit russischer Karte oder SBP",
+   "src": "https://proezdnoy59.ru/"
+  },
+  {
+   "name": "Пермь Здесь",
+   "cat": "tourism",
+   "pkg": "com.letary.permhereapp",
+   "note": "Offizieller Stadtführer zu Denkmälern in Perm",
+   "city": "Perm",
+   "use": "ok",
+   "src": "https://gcop-perm.ru/"
+  },
+  {
+   "name": "Карта Стрелка",
+   "cat": "transit",
+   "pkg": "ru.uec.strelka",
+   "note": "Strelka Karte für Busse im Moskauer Umland aufladen",
+   "city": "Podolsk",
+   "use": "limited",
+   "req": "Aufladen nur mit russischer Bankkarte",
+   "src": "https://play.google.com/store/apps/details?id=ru.uec.strelka&hl=en&gl=RU"
+  },
+  {
+   "name": "Простор",
+   "cat": "transit",
+   "note": "Transportkarte Prostor aufladen, nur im RuStore",
+   "city": "Rostow am Don",
+   "use": "no",
+   "req": "Russische Nummer und Bankkarte oder SBP nötig",
+   "url": "https://www.rustore.ru/catalog/app/ru.prostor",
+   "nostore": true,
+   "src": "https://www.rustore.ru/catalog/app/ru.prostor"
+  },
+  {
+   "name": "Такси 2-306-306",
+   "cat": "taxi",
+   "pkg": "lime.taxi.key.id52",
+   "note": "Örtliches Taxi in Rostow, Batajsk und Aksai",
+   "city": "Rostow am Don",
+   "use": "limited",
+   "req": "Bar zahlen, Anmeldung per SMS",
+   "src": "http://www.taxi306.ru"
+  },
+  {
+   "name": "ОТК",
+   "cat": "transit",
+   "pkg": "ru.polypay.otk",
+   "note": "Transportkarte OTK für Samara und Region aufladen",
+   "city": "Samara",
+   "use": "limited",
+   "req": "Aufladen nur per SBP mit russischer Bank",
+   "src": "https://s-otk.ru"
+  },
+  {
+   "name": "Рязань Путеводитель",
+   "cat": "tourism",
+   "pkg": "app.turizm.ryzan",
+   "note": "Offizieller Reiseführer mit Routen durch Rjasan",
+   "city": "Rjasan",
+   "use": "ok",
+   "src": "https://ryazantourism.ru/"
   }
  ],
  "replace": [
