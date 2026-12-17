@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:24",
+ "version": "2026-12-17 10:25",
  "categories": [
   {
    "id": "entry",
@@ -266738,12 +266738,22 @@
      "match": [
       "Ierapetra"
      ],
-     "apps": [],
-     "ll": [
-      35.0106,
-      25.736
+     "apps": [
+      {
+       "name": "Ierapetra Events",
+       "cat": "tourism",
+       "pkg": "gr.events.ierapetra",
+       "note": "Veranstaltungskalender der Gemeinde mit Karte",
+       "src": "https://play.google.com/store/apps/details?id=gr.events.ierapetra&hl=en&gl=GR"
+      },
+      {
+       "name": "Radiotaxi Ierapetras",
+       "cat": "taxi",
+       "pkg": "com.autotaxi_call.ierapetra",
+       "note": "Funktaxi Ierapetra per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.autotaxi_call.ierapetra&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological museum of Ierapetra",
@@ -266793,12 +266803,15 @@
      "match": [
       "Igoumenitsa"
      ],
-     "apps": [],
-     "ll": [
-      39.5003,
-      20.2636
+     "apps": [
+      {
+       "name": "KTEL Thesprotias",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.thesp",
+       "note": "Überlandbusse Thesprotien: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.thesp&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gitanae",
@@ -266839,12 +266852,29 @@
      "match": [
       "Ioannina"
      ],
-     "apps": [],
-     "ll": [
-      39.6636,
-      20.8522
+     "apps": [
+      {
+       "name": "KTEL Ioannina",
+       "cat": "transit",
+       "pkg": "uperktelioannina.mobile.transport",
+       "note": "Überlandbusse ab Ioannina: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=uperktelioannina.mobile.transport&hl=en&gl=GR"
+      },
+      {
+       "name": "easybike Ioannina",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapeioannina",
+       "note": "Städtisches Leihradsystem in Ioannina",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapeioannina&hl=en&gl=GR"
+      },
+      {
+       "name": "Radiotaxi Ioanninon",
+       "cat": "taxi",
+       "pkg": "com.infoxoros.autotaxi.ioannina",
+       "note": "Funktaxi Ioannina per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.infoxoros.autotaxi.ioannina&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aslan Pasha Mosque",
@@ -267005,12 +267035,15 @@
       "Ithaca",
       "Ithaka"
      ],
-     "apps": [],
-     "ll": [
-      38.4167,
-      20.6667
+     "apps": [
+      {
+       "name": "Levante Ferries",
+       "cat": "rail",
+       "pkg": "com.ioniangroup",
+       "note": "Fähren Patras, Sami und Ithaka buchen",
+       "src": "https://www.levanteferries.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ithaca archaeological museum",
@@ -267071,12 +267104,36 @@
       "Kalamata",
       "Καλαμάτα"
      ],
-     "apps": [],
-     "ll": [
-      37.0378,
-      22.1111
+     "apps": [
+      {
+       "name": "KTEL Messinias",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.mes",
+       "note": "Überlandbusse Messenien: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.mes&hl=en&gl=GR"
+      },
+      {
+       "name": "Radiotaxi Kalamatas",
+       "cat": "taxi",
+       "pkg": "com.autotaxi_call.kalamata",
+       "note": "Funktaxi Kalamata per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.autotaxi_call.kalamata&hl=en&gl=GR"
+      },
+      {
+       "name": "Kalamata by CityMobile",
+       "cat": "tourism",
+       "pkg": "gr.dotsoft.citymobile.apps.android66a86589e4b01",
+       "note": "Stadtführer mit Sehenswürdigkeiten und Unterkünften",
+       "src": "https://play.google.com/store/apps/details?id=gr.dotsoft.citymobile.apps.android66a86589e4b01&hl=en&gl=GR"
+      },
+      {
+       "name": "Gallery of Kalamata",
+       "cat": "tourism",
+       "pkg": "com.pinakothikikalamatas.app",
+       "note": "Audioguide der Kunstgalerie Kalamata",
+       "src": "https://play.google.com/store/apps/details?id=com.pinakothikikalamatas.app&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Messenia",
@@ -267158,12 +267215,22 @@
      "match": [
       "Kalymnos"
      ],
-     "apps": [],
-     "ll": [
-      36.9959,
-      26.995
+     "apps": [
+      {
+       "name": "Explore Kalymnos",
+       "cat": "tourism",
+       "pkg": "com.comitech.kalimnos_app",
+       "note": "Inselführer der Gemeinde mit AR und Kulturerbe",
+       "src": "https://play.google.com/store/apps/details?id=com.comitech.kalimnos_app&hl=en&gl=GR"
+      },
+      {
+       "name": "Kalymnos Delivery",
+       "cat": "delivery",
+       "pkg": "com.kalymnosdelivery.gr",
+       "note": "Örtlicher Essens und Einkaufslieferdienst",
+       "src": "https://kalymnosdelivery.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Kalymnos",
@@ -267275,12 +267342,22 @@
       "Kastoria",
       "Καστοριά"
      ],
-     "apps": [],
-     "ll": [
-      40.5181,
-      21.2688
+     "apps": [
+      {
+       "name": "KTEL Kastorias",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.kas",
+       "note": "Überlandbusse Kastoria: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.kas&hl=en&gl=GR"
+      },
+      {
+       "name": "easybike Kastoria",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapekastoria",
+       "note": "Städtisches Leihradsystem in Kastoria",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapekastoria&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Byzantine Museum of Kastoria",
@@ -267415,12 +267492,29 @@
      "match": [
       "Kavala"
      ],
-     "apps": [],
-     "ll": [
-      40.9396,
-      24.4069
+     "apps": [
+      {
+       "name": "KTEL Kavalas",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.kav",
+       "note": "Überlandbusse Kavala: Fahrplan und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=ime.com.gr.ticketweb.kav&hl=en&gl=GR"
+      },
+      {
+       "name": "EuroTaxi Kavala",
+       "cat": "taxi",
+       "pkg": "gr.iqs.kavala_client",
+       "note": "Taxi in Kavala per App bestellen",
+       "src": "https://www.eurotaxikavala.gr/"
+      },
+      {
+       "name": "Discover Kavala",
+       "cat": "tourism",
+       "pkg": "com.prismaelectronics.xenagoskavala",
+       "note": "Standortbezogener Stadtführer zu Geschichte und Kultur",
+       "src": "https://discoverkavala.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Kavala",
@@ -267635,12 +267729,22 @@
       "Komotini",
       "Komotiní"
      ],
-     "apps": [],
-     "ll": [
-      41.1167,
-      25.4
+     "apps": [
+      {
+       "name": "Komotini",
+       "cat": "tourism",
+       "pkg": "io.scms.komotini",
+       "note": "Offizielle Stadt-App mit Veranstaltungen und Infos",
+       "src": "https://komotini.gr"
+      },
+      {
+       "name": "easybike Komotini",
+       "cat": "micro",
+       "pkg": "gr.brainbox.kapekomotini",
+       "note": "Städtisches Leihradsystem in Komotini",
+       "src": "https://play.google.com/store/apps/details?id=gr.brainbox.kapekomotini&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Komotini",
@@ -267745,12 +267849,29 @@
       "Korinth",
       "Kórinthos"
      ],
-     "apps": [],
-     "ll": [
-      37.9386,
-      22.9272
+     "apps": [
+      {
+       "name": "KTEL Corinthia",
+       "cat": "transit",
+       "pkg": "ime.com.gr.ticketweb.kor",
+       "note": "Überlandbusse Korinthia: Fahrplan und Tickets",
+       "src": "https://www.ktelkorinthias.gr/"
+      },
+      {
+       "name": "Smartcity Korinthos",
+       "cat": "tourism",
+       "pkg": "gr.dotsoft.smartcity.korinthos",
+       "note": "Offizielle Stadt-App mit Karte und Verkehrsinfos",
+       "src": "https://play.google.com/store/apps/details?id=gr.dotsoft.smartcity.korinthos&hl=en&gl=GR"
+      },
+      {
+       "name": "Corinth Canal MR Museum",
+       "cat": "tourism",
+       "pkg": "com.WINGS_ICT_SOLUTIONS.CorinthCanal_Mobile",
+       "note": "AR-Rundgang durch das Museum am Kanal von Korinth",
+       "src": "https://play.google.com/store/apps/details?id=com.WINGS_ICT_SOLUTIONS.CorinthCanal_Mobile&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Archaeological Museum of Ancient Corinth",
