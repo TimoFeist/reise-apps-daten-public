@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:08",
+ "version": "2026-12-17 10:09",
  "categories": [
   {
    "id": "entry",
@@ -326571,12 +326571,22 @@
      "match": [
       "Broome"
      ],
-     "apps": [],
-     "ll": [
-      -17.9619,
-      122.2361
+     "apps": [
+      {
+       "name": "Oiii",
+       "cat": "taxi",
+       "pkg": "com.oiii.passenger",
+       "note": "Buchungsapp von Broome Taxis",
+       "src": "https://www.visitbroome.com.au/members/broome-taxis"
+      },
+      {
+       "name": "Explore Broome",
+       "cat": "tourism",
+       "pkg": "com.mytoursapp.android.app2150",
+       "note": "Offizielle Stadtführer-App der Shire of Broome",
+       "src": "https://www.visitbroome.com.au/activities/explore-broome-app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Our Lady Queen of Peace Cathedral",
@@ -328836,12 +328846,15 @@
      "match": [
       "Newcastle"
      ],
-     "apps": [],
-     "ll": [
-      -32.9167,
-      151.75
+     "apps": [
+      {
+       "name": "Newcastle Transport On Demand",
+       "cat": "transit",
+       "pkg": "newcastle.transport",
+       "note": "Rufbus von Newcastle Transport per App buchen",
+       "src": "https://www.newcastletransport.info/on-demand/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Newcastle Art Gallery",
@@ -369795,12 +369808,15 @@
      "match": [
       "Charlottetown"
      ],
-     "apps": [],
-     "ll": [
-      46.2353,
-      -63.1267
+     "apps": [
+      {
+       "name": "City Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.CityTaxiInc.app",
+       "note": "Taxi in Charlottetown und auf ganz PEI buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxicaller.CityTaxiInc.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Red Point Provincial Park",
@@ -370258,12 +370274,22 @@
      "match": [
       "Gatineau"
      ],
-     "apps": [],
-     "ll": [
-      45.4833,
-      -75.65
+     "apps": [
+      {
+       "name": "STO on demand",
+       "cat": "transit",
+       "pkg": "io.padam.android_customer.STOALaDemande",
+       "note": "Rufbus der STO in Gatineau per App buchen",
+       "src": "https://www.sto.ca/en/schedules-and-routes/sto-on-demand/"
+      },
+      {
+       "name": "Taxi Loyal",
+       "cat": "taxi",
+       "pkg": "com.taxiloyal.passenger",
+       "note": "Taxi in Gatineau bestellen und verfolgen",
+       "src": "https://www.taxiloyal.com"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Calypso Park",
@@ -371136,12 +371162,29 @@
      "match": [
       "Kingston"
      ],
-     "apps": [],
-     "ll": [
-      44.2306,
-      -76.4811
+     "apps": [
+      {
+       "name": "HONK",
+       "cat": "parking",
+       "pkg": "com.honkmobile",
+       "note": "Parken in Kingston auf Straße und Parkplätzen zahlen",
+       "src": "https://www.cityofkingston.ca/residents/parking/app-pay"
+      },
+      {
+       "name": "Amey's Taxi",
+       "cat": "taxi",
+       "pkg": "com.apcurium.MK.AmeysTaxi",
+       "note": "Taxi in Kingston bestellen",
+       "src": "https://www.ameystaxi.com"
+      },
+      {
+       "name": "Modern City Taxi",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.ModernCityTaxi",
+       "note": "Taxi in Kingston bestellen und verfolgen",
+       "src": "https://moderncitytaxi.ca"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Fort Henry",
@@ -371249,12 +371292,29 @@
      "match": [
       "London"
      ],
-     "apps": [],
-     "ll": [
-      42.9837,
-      -81.2497
+     "apps": [
+      {
+       "name": "HONK",
+       "cat": "parking",
+       "pkg": "com.honkmobile",
+       "note": "Parken in London an Straße und städtischen Parkplätzen",
+       "src": "https://london.ca/parking"
+      },
+      {
+       "name": "U-Need-A Cab",
+       "cat": "taxi",
+       "pkg": "com.limolabs.uneedacab",
+       "note": "Taxi in London buchen, zahlen und verfolgen",
+       "src": "https://play.google.com/store/apps/details?id=com.limolabs.uneedacab"
+      },
+      {
+       "name": "London Taxi",
+       "cat": "taxi",
+       "pkg": "com.yellowlondon.passengerapp",
+       "note": "Taxi in London (Ontario) bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.yellowlondon.passengerapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Storybook Gardens",
@@ -371351,12 +371411,15 @@
      "match": [
       "Longueuil"
      ],
-     "apps": [],
-     "ll": [
-      45.5141,
-      -73.438
+     "apps": [
+      {
+       "name": "RTL à la demande",
+       "cat": "transit",
+       "pkg": "rtl.demande",
+       "note": "Rufbus des RTL in Longueuil buchen",
+       "src": "https://www.rtl-longueuil.qc.ca/rtl-demande"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "La Ronde",
@@ -371719,12 +371782,29 @@
      "match": [
       "Moncton"
      ],
-     "apps": [],
-     "ll": [
-      46.0933,
-      -64.775
+     "apps": [
+      {
+       "name": "CODIAC+",
+       "cat": "transit",
+       "pkg": "com.genfare.mobile2.codiac",
+       "note": "Busfahrkarten für Codiac Transpo aufs Handy",
+       "src": "https://www.codiactranspo.ca"
+      },
+      {
+       "name": "Codiac Transpo",
+       "cat": "transit",
+       "pkg": "com.tripspark.myride.moncton",
+       "note": "Echtzeit, Fahrplan und Routen von Codiac Transpo",
+       "src": "https://www.codiactranspo.ca"
+      },
+      {
+       "name": "Air Cab Taxi",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.AirCabTaxi.app",
+       "note": "Taxi in Moncton bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.taxicaller.AirCabTaxi.app"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Magic Mountain Water Park",
@@ -374109,12 +374189,15 @@
      "match": [
       "Rimouski"
      ],
-     "apps": [],
-     "ll": [
-      48.45,
-      -68.5333
+     "apps": [
+      {
+       "name": "RikiP$",
+       "cat": "parking",
+       "pkg": "com.integrapark.rimouski",
+       "note": "Offizielle Park-App der Stadt Rimouski",
+       "src": "https://rimouski.ca/services/transports/stationnement-et-bornes-de-recharge"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "HMCS Onondaga",
@@ -374165,12 +374248,15 @@
      "match": [
       "Saguenay"
      ],
-     "apps": [],
-     "ll": [
-      48.4167,
-      -71.0667
+     "apps": [
+      {
+       "name": "STS GO!",
+       "cat": "transit",
+       "pkg": "com.ridewithvia.sts.stsgosaguenay",
+       "note": "Rufbus der STS in Saguenay buchen",
+       "src": "https://sts.saguenay.ca/infos-pratiques"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parc de la Rivière-du-Moulin",
@@ -374200,12 +374286,43 @@
      "match": [
       "Saskatoon"
      ],
-     "apps": [],
-     "ll": [
-      52.1352,
-      -106.6584
+     "apps": [
+      {
+       "name": "Transit Go",
+       "cat": "transit",
+       "pkg": "com.justride.saskatoon",
+       "note": "Busfahrkarten für Saskatoon Transit aufs Handy",
+       "src": "https://transit.saskatoon.ca"
+      },
+      {
+       "name": "Saskatoon Transit OnDemand",
+       "cat": "transit",
+       "pkg": "com.sparelabs.platform.rider.saskatoontransit",
+       "note": "Rufbus von Saskatoon Transit buchen",
+       "src": "https://transit.saskatoon.ca/plan-my-trip/ondemand-transit"
+      },
+      {
+       "name": "Parkedin",
+       "cat": "parking",
+       "pkg": "com.preciseparklink.parkedin",
+       "note": "Städtische Parkzonen in Saskatoon per App zahlen",
+       "src": "https://saskatoon.ca/moving-around/parking/understanding-parking-saskatoon"
+      },
+      {
+       "name": "Comfort Cabs",
+       "cat": "taxi",
+       "pkg": "com.comfortcabs.passengerapp",
+       "note": "Taxi in Saskatoon bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.comfortcabs.passengerapp"
+      },
+      {
+       "name": "Saskatoon Radio Cab",
+       "cat": "taxi",
+       "pkg": "com.saskatoonradiocars.passengerapp",
+       "note": "Taxi in Saskatoon bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.saskatoonradiocars.passengerapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Remai Modern",
@@ -374259,12 +374376,36 @@
      "match": [
       "St. John's"
      ],
-     "apps": [],
-     "ll": [
-      47.5614,
-      -52.7119
+     "apps": [
+      {
+       "name": "m-Mobile",
+       "cat": "transit",
+       "pkg": "hr.apps.n1005513",
+       "note": "Metrobus Fahrplan, Abfahrten und Routen",
+       "src": "https://metrobus.com/app.html"
+      },
+      {
+       "name": "Metrobus On Demand",
+       "cat": "transit",
+       "pkg": "ridewithvia.stjohnsquidividimicro",
+       "note": "Rufbus von Metrobus buchen",
+       "src": "https://metrobus.com/BookARideSH/metrobus-on-demand.html"
+      },
+      {
+       "name": "Jiffy Cab",
+       "cat": "taxi",
+       "pkg": "com.jiffycabs.passengerapp",
+       "note": "Taxi in St. John's bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.jiffycabs.passengerapp"
+      },
+      {
+       "name": "City Wide Taxi",
+       "cat": "taxi",
+       "pkg": "com.citywidetaxi.passengerapp",
+       "note": "Taxi in St. John's bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.citywidetaxi.passengerapp"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Signal Hill",
@@ -375547,12 +375688,15 @@
      "match": [
       "Trois-Rivières"
      ],
-     "apps": [],
-     "ll": [
-      46.35,
-      -72.55
+     "apps": [
+      {
+       "name": "Taxi COOP Trois-Rivières",
+       "cat": "taxi",
+       "pkg": "com.megataxi.taxicoopmauricie",
+       "note": "Taxi der örtlichen Genossenschaft per App bestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.megataxi.taxicoopmauricie&hl=en&gl=CA"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Assumption Cathedral",
@@ -376876,12 +377020,15 @@
      "match": [
       "Whitehorse"
      ],
-     "apps": [],
-     "ll": [
-      60.7172,
-      -135.0558
+     "apps": [
+      {
+       "name": "Yukon Cab",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.YukonCab.app",
+       "note": "Örtliches Taxiunternehmen in Whitehorse",
+       "src": "https://play.google.com/store/apps/details?id=com.taxicaller.YukonCab.app&hl=en&gl=CA"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Yukon Beringia Interpretive Centre",
@@ -376901,12 +377048,22 @@
      "match": [
       "Windsor"
      ],
-     "apps": [],
-     "ll": [
-      42.3173,
-      -83.0353
+     "apps": [
+      {
+       "name": "Passport Parking Canada",
+       "cat": "parking",
+       "pkg": "ca.passportparking.mobile.passportcanada",
+       "note": "Offizielle App der Stadt für Parkuhren und Parkplätze",
+       "src": "https://www.citywindsor.ca/residents/traffic-and-parking/on-off-street-parking/parking-app"
+      },
+      {
+       "name": "Vets Cab",
+       "cat": "taxi",
+       "pkg": "com.vetscab.passengerapp",
+       "note": "Offizielle App des großen Taxiunternehmens in Windsor",
+       "src": "https://www.vetscab.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Detroit Zoo",
@@ -377617,12 +377774,29 @@
      "match": [
       "Yellowknife"
      ],
-     "apps": [],
-     "ll": [
-      62.4422,
-      -114.3975
+     "apps": [
+      {
+       "name": "Passport Parking Canada",
+       "cat": "parking",
+       "pkg": "ca.passportparking.mobile.passportcanada",
+       "note": "Einzige App für die Parkuhren in der Innenstadt",
+       "src": "https://www.yellowknife.ca/parking"
+      },
+      {
+       "name": "Yellowknife Cab",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.YellowknifeCab",
+       "note": "Taxi in Yellowknife und Umgebung bestellen",
+       "src": "https://play.google.com/store/apps/details?id=digital.dispatch.mobilebooker.YellowknifeCab&hl=en&gl=CA"
+      },
+      {
+       "name": "Aurora Taxi",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.AuroraTaxi",
+       "note": "Zweites örtliches Taxiunternehmen in Yellowknife",
+       "src": "https://play.google.com/store/apps/details?id=digital.dispatch.mobilebooker.AuroraTaxi&hl=en&gl=CA"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Prince of Wales Northern Heritage Centre",
@@ -385665,12 +385839,24 @@
      "match": [
       "Belém"
      ],
-     "apps": [],
-     "ll": [
-      -1.4558,
-      -48.5039
+     "apps": [
+      {
+       "name": "Vai Passe Fácil",
+       "cat": "transit",
+       "pkg": "com.autopass.tapp.passefacilmais",
+       "note": "Busfahrt per QR-Code zahlen, Aufladen mit Pix",
+       "use": "limited",
+       "req": "Aufladen per Pix, CPF nötig",
+       "src": "https://diariodopara.com.br/belem/vai-passe-facil-ja-esta-disponivel-confira-como-pagar-onibus-pelo-celular-em-belem/"
+      },
+      {
+       "name": "Vem Busão",
+       "cat": "transit",
+       "pkg": "br.com.m2m.meuonibus.belem",
+       "note": "Busse im Großraum Belém live verfolgen",
+       "src": "https://diariodopara.com.br/belem/vem-busao-acompanhe-os-onibus-de-belem-em-tempo-real-pelo-celular/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museu Paraense Emílio Goeldi",
@@ -386150,12 +386336,17 @@
      "match": [
       "Campinas"
      ],
-     "apps": [],
-     "ll": [
-      -22.9009,
-      -47.0573
+     "apps": [
+      {
+       "name": "EMDEC",
+       "cat": "parking",
+       "pkg": "br.com.emdec.app",
+       "note": "Zona Azul aktivieren und Infos der Verkehrsbehörde",
+       "use": "limited",
+       "req": "CPF für Registrierung",
+       "src": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/341292-zona-azul-digital-cresce-em-campinas-com-expansao-de-vagas-e-facilidades-no-pagamento.html"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Hopi Hari",
@@ -386228,12 +386419,17 @@
      "match": [
       "Campo Grande"
      ],
-     "apps": [],
-     "ll": [
-      -20.4686,
-      -54.6222
+     "apps": [
+      {
+       "name": "PegFácil",
+       "cat": "transit",
+       "pkg": "nav.g2i.com.pegfacil",
+       "note": "Offizielle Bus-App des Consórcio Guaicurus",
+       "use": "limited",
+       "req": "Ticketkauf mit CPF",
+       "src": "https://correiodoestado.com.br/noticia/detalhe/cadastro-do-passe-do-estudante-2025-esta-aberto/440532/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Pantanal Aquarium",
