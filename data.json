@@ -212763,12 +212763,15 @@
      "match": [
       "Hämeenlinna"
      ],
-     "apps": [],
-     "ll": [
-      60.9944,
-      24.4667
+     "apps": [
+      {
+       "name": "Taksi Häme",
+       "cat": "taxi",
+       "pkg": "com.taxicaller.TaksiHme.app",
+       "note": "Taxi in Hämeenlinna und Kanta Häme bestellen",
+       "src": "https://www.taksihame.fi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Puuhamaa",
@@ -212961,12 +212964,22 @@
      "match": [
       "Joensuu"
      ],
-     "apps": [],
-     "ll": [
-      62.6,
-      29.7639
+     "apps": [
+      {
+       "name": "Joensuu",
+       "cat": "tourism",
+       "pkg": "fi.joensuu.joensuu",
+       "note": "Offizielle Stadt App mit Events, Angeboten und Infos",
+       "src": "https://www.joensuu.fi/hallinto-ja-paatoksenteko/viestinta-ja-markkinointi/joensuu-sovellus/"
+      },
+      {
+       "name": "Taksi Itä-Suomi",
+       "cat": "taxi",
+       "pkg": "digital.dispatch.mobilebooker.TaksiItaSuomi",
+       "note": "Taxi in Joensuu und Ostfinnland bestellen",
+       "src": "https://www.taksiitasuomi.fi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Joensuu Church",
@@ -213264,12 +213277,15 @@
      "match": [
       "Kotka"
      ],
-     "apps": [],
-     "ll": [
-      60.4667,
-      26.9458
+     "apps": [
+      {
+       "name": "Taksi Kymenlaakso",
+       "cat": "taxi",
+       "pkg": "fi.kymenlaakson.kytaxi",
+       "note": "Taxi in Kotka, Hamina und Kouvola bestellen",
+       "src": "https://www.kymenlaaksontaksi.fi"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kotka Maretarium",
@@ -574471,12 +574487,22 @@
      "match": [
       "Arad"
      ],
-     "apps": [],
-     "ll": [
-      46.1667,
-      21.3167
+     "apps": [
+      {
+       "name": "Transport Public Arad",
+       "cat": "transit",
+       "pkg": "com.modeshift.arad",
+       "note": "Offizielle CTP App für Tram und Bus, QR Tickets",
+       "src": "https://ctparad.ro/aplicatii-mobile/"
+      },
+      {
+       "name": "Arad Parking",
+       "cat": "parking",
+       "pkg": "com.bordeac03.aradparking",
+       "note": "Parkgebühren in Arad zahlen, App der Recons Arad",
+       "src": "https://www.reconsarad.ro/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Fortress of Arad",
@@ -574550,12 +574576,17 @@
      "match": [
       "Baia Mare"
      ],
-     "apps": [],
-     "ll": [
-      47.6567,
-      23.5719
+     "apps": [
+      {
+       "name": "Baia Mare Online",
+       "cat": "transit",
+       "pkg": "ro.indecosoft.baiamare.online",
+       "note": "Städtische App, auch Urbis Bustickets und Abos",
+       "use": "limited",
+       "req": "Konto muss vom Rathaus freigegeben werden",
+       "src": "https://urbis2.codecloud.ro/bilete-si-abonamente-prin-aplicatia-baia-mare-online/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Baia Mare Ethnography and Folk Art Museum",
@@ -574892,12 +574923,22 @@
      "match": [
       "Brăila"
      ],
-     "apps": [],
-     "ll": [
-      45.2692,
-      27.9575
+     "apps": [
+      {
+       "name": "Brăila Transport Public",
+       "cat": "transit",
+       "pkg": "com.modeshift.braila",
+       "note": "Fahrplan und Echtzeit für Tram und Bus in Brăila",
+       "src": "https://www.braicar.ro/new/index.php/pages-2/aplic-tr"
+      },
+      {
+       "name": "Visit Brăila",
+       "cat": "tourism",
+       "pkg": "com.vmasoftware.visit_braila",
+       "note": "Offizieller Stadtführer des Rathauses Brăila",
+       "src": "https://play.google.com/store/apps/details?id=com.vmasoftware.visit_braila&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Maria Filotti Theatre",
@@ -575870,12 +575911,15 @@
       "Buzau",
       "Buzău"
      ],
-     "apps": [],
-     "ll": [
-      45.1517,
-      26.8167
+     "apps": [
+      {
+       "name": "Transport Public Buzau",
+       "cat": "transit",
+       "pkg": "com.modeshift.buzau",
+       "note": "Stadtbus Buzău mit Routen, Echtzeit und Tickets",
+       "src": "https://www.transbusbuzau.ro/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Crâng park",
@@ -576650,12 +576694,29 @@
      "match": [
       "Galați"
      ],
-     "apps": [],
-     "ll": [
-      45.4336,
-      28.0553
+     "apps": [
+      {
+       "name": "Galați City App",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.galati",
+       "note": "Offizielle Stadt-App mit Sehenswürdigkeiten und Terminen",
+       "src": "https://galaticityapp.ro/ro"
+      },
+      {
+       "name": "Transurb Galati",
+       "cat": "transit",
+       "pkg": "ro.gabrielent.transurbapp",
+       "note": "Linien, Fahrpläne und Haltestellen der Stadtbusse und Trams",
+       "src": "https://transurbgalati.ro"
+      },
+      {
+       "name": "Taxi Galati",
+       "cat": "taxi",
+       "pkg": "ro.taxigalati.client",
+       "note": "Taxi-Zentrale Echo Taxi, Bestellung mit Kartenansicht",
+       "src": "https://echotaxi.ro/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castra of Tirighina-Bărboși",
@@ -576695,12 +576756,15 @@
      "match": [
       "Hunedoara"
      ],
-     "apps": [],
-     "ll": [
-      45.7697,
-      22.9203
+     "apps": [
+      {
+       "name": "Municipiul Hunedoara e-Parking",
+       "cat": "parking",
+       "pkg": "ro.indsoft.parking.hunedoara",
+       "note": "Offizielle Stadt-App zum Bezahlen öffentlicher Parkplätze",
+       "src": "https://play.google.com/store/apps/details?id=ro.indsoft.parking.hunedoara&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Arsenal Aventura & Aqua Park",
@@ -577024,12 +577088,29 @@
      "match": [
       "Oradea"
      ],
-     "apps": [],
-     "ll": [
-      47.0722,
-      21.9211
+     "apps": [
+      {
+       "name": "OTL Oradea",
+       "cat": "transit",
+       "pkg": "ro.otl",
+       "note": "Tram- und Busfahrscheine per Karte, Routen und Live-Ortung",
+       "src": "https://play.google.com/store/apps/details?id=ro.otl&hl=en&gl=RO"
+      },
+      {
+       "name": "Parking Oradea",
+       "cat": "parking",
+       "pkg": "com.oradeaparking.android",
+       "note": "Städtische App für Parktickets und Parkhäuser",
+       "src": "https://play.google.com/store/apps/details?id=com.oradeaparking.android&hl=en&gl=RO"
+      },
+      {
+       "name": "City TAXI Oradea",
+       "cat": "taxi",
+       "pkg": "ro.ette.CityTaxiOradea",
+       "note": "Örtliche Taxi-Zentrale, nächstes freies Taxi per App",
+       "src": "https://www.citytaxioradea.ro/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Țării Crișurilor Museum",
@@ -577105,12 +577186,15 @@
      "match": [
       "Piatra Neamț"
      ],
-     "apps": [],
-     "ll": [
-      46.9275,
-      26.3708
+     "apps": [
+      {
+       "name": "Piatra Neamț City App",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.piatra_neamt",
+       "note": "Offizielle Stadt-App mit Sehenswürdigkeiten und Touren",
+       "src": "https://play.google.com/store/apps/details?id=net.eventya.android.piatra_neamt&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of History and Archaeology of Piatra Neamț",
@@ -577140,12 +577224,15 @@
      "match": [
       "Ploiești"
      ],
-     "apps": [],
-     "ll": [
-      44.9411,
-      26.0225
+     "apps": [
+      {
+       "name": "Ploiești City App",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.ploiesticityapp",
+       "note": "Offizielle Stadt-App mit Infos, Terminen und Zielen",
+       "src": "https://play.google.com/store/apps/details?id=net.eventya.android.ploiesticityapp&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Therme București",
@@ -577177,12 +577264,15 @@
      "match": [
       "Râmnicu Vâlcea"
      ],
-     "apps": [],
-     "ll": [
-      45.1047,
-      24.3756
+     "apps": [
+      {
+       "name": "ETA Bus",
+       "cat": "transit",
+       "pkg": "ro.etabus.ticketing",
+       "note": "Tickets und Abos für die Stadtbusse von ETA kaufen",
+       "src": "https://eta-bus.ro"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castra Buridava",
@@ -577202,12 +577292,29 @@
      "match": [
       "Satu Mare"
      ],
-     "apps": [],
-     "ll": [
-      47.79,
-      22.89
+     "apps": [
+      {
+       "name": "TUSM",
+       "cat": "transit",
+       "pkg": "ro.sm",
+       "note": "Bustickets per Karte, Routen und Busse in Echtzeit",
+       "src": "https://www.tusm.ro"
+      },
+      {
+       "name": "Parking Satu Mare",
+       "cat": "parking",
+       "pkg": "com.fidasolutions.satumareparking",
+       "note": "Parkgebühren der Stadt per Karte zahlen und verlängern",
+       "src": "https://primariasm.ro/anunt-important-2"
+      },
+      {
+       "name": "PrimaTAXI Satu-Mare",
+       "cat": "taxi",
+       "pkg": "ro.sm.primataxi",
+       "note": "Taxi-Bestellung bei der örtlichen Zentrale PrimaTAXI",
+       "src": "http://www.primataxi.ro"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ascension Cathedral",
@@ -577876,12 +577983,15 @@
      "match": [
       "Suceava"
      ],
-     "apps": [],
-     "ll": [
-      47.6514,
-      26.2556
+     "apps": [
+      {
+       "name": "SuceavaPass",
+       "cat": "transit",
+       "pkg": "ro.tplsv.ticketing",
+       "note": "Fahrscheine für alle Busse von TPL Suceava kaufen",
+       "src": "https://play.google.com/store/apps/details?id=ro.tplsv.ticketing&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bukovina Museum",
@@ -577997,12 +578107,15 @@
       "Tergowisch",
       "Târgoviște"
      ],
-     "apps": [],
-     "ll": [
-      44.9244,
-      25.4572
+     "apps": [
+      {
+       "name": "Târgoviște City",
+       "cat": "tourism",
+       "pkg": "net.eventya.android.targoviste",
+       "note": "Offizielle Stadt App mit Sehenswürdigkeiten und Events",
+       "src": "https://targovistecity.ro"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Chindia Tower",
@@ -578629,12 +578742,15 @@
       "Drobeta-Turnu Severin",
       "Turm Severin"
      ],
-     "apps": [],
-     "ll": [
-      44.6361,
-      22.6556
+     "apps": [
+      {
+       "name": "TPU Drobeta",
+       "cat": "transit",
+       "pkg": "com.modeshift.drobeta",
+       "note": "Busfahrkarten kaufen, per QR entwerten, Routenplaner",
+       "src": "https://drobeta-transport.telelink.city/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Iron Gates Region Museum",
@@ -578706,12 +578822,36 @@
      "match": [
       "Târgu Mureș"
      ],
-     "apps": [],
-     "ll": [
-      46.5497,
-      24.5597
+     "apps": [
+      {
+       "name": "Visit Mures",
+       "cat": "tourism",
+       "pkg": "com.visitmures.travelapp",
+       "note": "Offizieller Reiseführer für Târgu Mureș und Kreis Mureș",
+       "src": "https://visitmures.com/"
+      },
+      {
+       "name": "Târgu Mureș Zoo",
+       "cat": "tourism",
+       "pkg": "com.zooapp",
+       "note": "Offizielle Zoo App mit Tierinfos, Plan und Programm",
+       "src": "https://zootirgumures.ro/"
+      },
+      {
+       "name": "Taxi Relaxa Mures",
+       "cat": "taxi",
+       "pkg": "ro.sm.taxirelaxa",
+       "note": "Taxi der Flotte Relaxa in Târgu Mureș bestellen",
+       "src": "https://play.google.com/store/apps/details?id=ro.sm.taxirelaxa&hl=en&gl=RO"
+      },
+      {
+       "name": "Taxi Cornisa Viva",
+       "cat": "taxi",
+       "pkg": "ro.sm.cornisataxi",
+       "note": "Taxi von Cornișa Viva in Târgu Mureș bestellen",
+       "src": "https://play.google.com/store/apps/details?id=ro.sm.cornisataxi&hl=en&gl=RO"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Târgu Mureș Zoo",
@@ -657248,12 +657388,26 @@
       "Vladimir",
       "Wladimir"
      ],
-     "apps": [],
-     "ll": [
-      56.1286,
-      40.4058
+     "apps": [
+      {
+       "name": "Такси 414141, Владимир",
+       "cat": "taxi",
+       "pkg": "lime.taxi.key.vlad41",
+       "note": "Örtliche Taxizentrale 41 in Wladimir per App bestellen",
+       "use": "limited",
+       "req": "Russische Nummer, Bar oder russische Karte",
+       "src": "https://taxi414141.ru/"
+      },
+      {
+       "name": "Такси 33 Владимирская область",
+       "cat": "taxi",
+       "pkg": "taximaster.tmtaxicaller.id2890",
+       "note": "Taxi 33 für Wladimir und Orte der Region",
+       "use": "limited",
+       "req": "Russische Nummer, Bar oder russische Karte",
+       "src": "https://2-15-15.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Golden Gate",
