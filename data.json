@@ -259460,12 +259460,17 @@
      "match": [
       "Seyðisfjörður"
      ],
-     "apps": [],
-     "ll": [
-      65.2601,
-      -14.0058
+     "apps": [
+      {
+       "name": "Smyril Line Travel",
+       "cat": "rail",
+       "pkg": "com.smyrilline.smlinfo",
+       "note": "Fähre Norröna ab Seyðisfjörður nach Färöer und Dänemark",
+       "src": "https://smyrilline.com/",
+       "ios": 6775806149,
+       "ic": "sfvLvBIFIpGyuAnKqdyUynALy_52GxGRzFa3Vc8nWMikwe-R0WKQs-2Qq_3mMJzYg82XR0ylKOJI88Yz617T0A"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gufufoss",
@@ -606358,12 +606363,17 @@
      "match": [
       "Bender"
      ],
-     "apps": [],
-     "ll": [
-      46.8333,
-      29.4833
+     "apps": [
+      {
+       "name": "АСОП",
+       "cat": "transit",
+       "pkg": "com.apb.transit.android",
+       "note": "Fahrgeld in Bussen Transnistriens per Handy, Linien",
+       "use": "limited",
+       "req": "Nur mit Karte der Agroprombank (Prepaid vor Ort)",
+       "src": "https://www.asop.md/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bender Fortress",
