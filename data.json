@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:54",
+ "version": "2026-12-17 10:56",
  "categories": [
   {
    "id": "entry",
@@ -528389,6 +528389,31 @@
        "src": "https://play.google.com/store/apps/details?id=org.digiyatra.org",
        "ios": 6479873321,
        "ic": "9LS69PblxAuvKUrMuEfHc0MGC2dXzRWID0CMGiPtrXBgDVSxpTctp_x21p8l7MmQmGN_hTL4DiWG7TDOT7aMig"
+      },
+      {
+       "name": "Namo Bharat Connect",
+       "cat": "transit",
+       "pkg": "com.ncrtc",
+       "note": "Schnellbahn Delhi nach Meerut, QR Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.ncrtc&hl=en&gl=IN"
+      },
+      {
+       "name": "Yatri",
+       "cat": "taxi",
+       "pkg": "net.openkochi.yatri",
+       "note": "Autorikschas und Taxis ohne Provision",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=net.openkochi.yatri&hl=en&gl=IN"
+      },
+      {
+       "name": "Refex",
+       "cat": "taxi",
+       "pkg": "com.refex.eveelz",
+       "note": "Elektro Taxis, auch Flughafentransfer",
+       "use": "limited",
+       "req": "Registrierung per Handynummer, ausländische evtl. nicht",
+       "src": "https://play.google.com/store/apps/details?id=com.refex.eveelz&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -529595,6 +529620,24 @@
        "src": "https://www.longdrivecars.com/",
        "ios": 6466695391,
        "ic": "ZY78IJ_ri_veaZYGL4YNBrlb8GjuejC87atBZeHWO49ZIvB-k4JwU_UWKadk1tsxr5Wje5Nch-S4eHHZSZMq"
+      },
+      {
+       "name": "Refex",
+       "cat": "taxi",
+       "pkg": "com.refex.eveelz",
+       "note": "Elektro Taxis, auch Flughafentransfer",
+       "use": "limited",
+       "req": "Registrierung per Handynummer, ausländische evtl. nicht",
+       "src": "https://play.google.com/store/apps/details?id=com.refex.eveelz&hl=en&gl=IN"
+      },
+      {
+       "name": "Mana Yatri",
+       "cat": "taxi",
+       "pkg": "in.mobility.manayatri",
+       "note": "Motorradtaxi, Autorikscha und Taxi in Hyderabad",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=in.mobility.manayatri&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -530271,6 +530314,15 @@
        "note": "Freie Parkplätze der Smart City Jaipur finden",
        "src": "https://play.google.com/store/apps/details?id=com.jscl.parking",
        "ic": "NFFjtjS6qaXv4_IUFZ2o01pfb-vzvuiLNKE1ANRnAHdA5iUdirEgfUM_7jMXcAS5x4KfGJAx-DLYJ_Qwrsgs-w"
+      },
+      {
+       "name": "Yatri",
+       "cat": "taxi",
+       "pkg": "net.openkochi.yatri",
+       "note": "Autorikschas und Taxis ohne Provision",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=net.openkochi.yatri&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -530680,6 +530732,22 @@
        "src": "https://play.google.com/store/apps/details?id=com.insuide.cochin",
        "ios": 1459788346,
        "ic": "8_cGtY8IgOIQI23L0ZAcZlSQF8n1Xoh74qY2Fhw8uOA6rjGux-p_n1dsBiBaLl9wZ72PwSC_jcQBfXyYbf-V"
+      },
+      {
+       "name": "Yatri",
+       "cat": "taxi",
+       "pkg": "net.openkochi.yatri",
+       "note": "Autorikschas und Taxis ohne Provision",
+       "use": "limited",
+       "req": "Anmeldung per OTP, meist indische Nummer nötig",
+       "src": "https://play.google.com/store/apps/details?id=net.openkochi.yatri&hl=en&gl=IN"
+      },
+      {
+       "name": "Fort Kochi AR",
+       "cat": "tourism",
+       "pkg": "org.keralatourism.arkochiexperiences",
+       "note": "AR Rundgang Fort Kochi und Mattancherry",
+       "src": "https://play.google.com/store/apps/details?id=org.keralatourism.arkochiexperiences&hl=en&gl=IN"
       }
      ],
      "ll": [
@@ -580842,12 +580910,17 @@
      "match": [
       "Bled"
      ],
-     "apps": [],
-     "ll": [
-      46.3683,
-      14.1147
+     "apps": [
+      {
+       "name": "Mobiln.si",
+       "cat": "micro",
+       "pkg": "com.scbikes.mobilnsi",
+       "note": "Leihräder von Gorenjska.bike in Bled ausleihen",
+       "use": "limited",
+       "req": "Registrierung und Kauf eines Nutzungspakets",
+       "src": "https://www.mobiln.si/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Happ's Reptilienzoo",
@@ -580965,12 +581038,24 @@
      "match": [
       "Bovec"
      ],
-     "apps": [],
-     "ll": [
-      46.3378,
-      13.5522
+     "apps": [
+      {
+       "name": "ToyotaGo",
+       "cat": "transit",
+       "pkg": "com.toyotagoslo",
+       "note": "E-Kleinbus ab Bovec zum Mangart reservieren und bezahlen",
+       "src": "https://www.soca-valley.com/sl/dolina-soce/trajnostna-mobilnost/"
+      },
+      {
+       "name": "The Walk Of Peace",
+       "cat": "tourism",
+       "pkg": "it.promoturismofvg.thewalkofpeace",
+       "note": "Weg des Friedens ab Log pod Mangartom: Etappen, WWI Stätten",
+       "use": "limited",
+       "req": "Teils nur Slowenisch und Italienisch",
+       "src": "https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/37864-one-of-europe-s-most-scenic-wwi-trails-unveils-new-ways-to-explore"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Butterfly house of Bordano",
@@ -581637,12 +581722,24 @@
       "Krainburg",
       "Kranj"
      ],
-     "apps": [],
-     "ll": [
-      46.2389,
-      14.3556
+     "apps": [
+      {
+       "name": "Mobiln.si",
+       "cat": "micro",
+       "pkg": "com.scbikes.mobilnsi",
+       "note": "Leihräder von Gorenjska.bike in Kranj ausleihen",
+       "use": "limited",
+       "req": "Registrierung und Kauf eines Nutzungspakets",
+       "src": "https://www.mobiln.si/"
+      },
+      {
+       "name": "Smart Kranj",
+       "cat": "tourism",
+       "pkg": "si.smartcity.kranj",
+       "note": "Stadt App Kranj: freie Parkplätze, Termine, Neuigkeiten",
+       "src": "https://pametni.kranj.si/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ljubljana Zoo",
@@ -582674,12 +582771,17 @@
      "match": [
       "Murska Sobota"
      ],
-     "apps": [],
-     "ll": [
-      46.6586,
-      16.1619
+     "apps": [
+      {
+       "name": "Mobiln.si",
+       "cat": "micro",
+       "pkg": "com.scbikes.mobilnsi",
+       "note": "Leihräder des Systems Pomurje in Murska Sobota",
+       "use": "limited",
+       "req": "Registrierung und Kauf eines Nutzungspakets",
+       "src": "https://www.mobiln.si/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Galerija Murska Sobota",
@@ -583066,12 +583168,17 @@
      "match": [
       "Postojna"
      ],
-     "apps": [],
-     "ll": [
-      45.7743,
-      14.2153
+     "apps": [
+      {
+       "name": "Mobiln.si",
+       "cat": "micro",
+       "pkg": "com.scbikes.mobilnsi",
+       "note": "Leihräder und E-Bikes von POSbikes in Postojna",
+       "use": "limited",
+       "req": "Registrierung und Kauf eines Nutzungspakets",
+       "src": "https://www.mobiln.si/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ljubljana Zoo",
@@ -583211,12 +583318,15 @@
      "match": [
       "Ptuj"
      ],
-     "apps": [],
-     "ll": [
-      46.4186,
-      15.8714
+     "apps": [
+      {
+       "name": "TravelAR Slovenia - Ptuj",
+       "cat": "tourism",
+       "pkg": "com.ctrlart.travelarptuj",
+       "note": "Altstadt Ptuj mit Burg und Kurent in erweiterter Realität",
+       "src": "https://visitptuj.eu/en/see-do/tours/guided-tours/travelar-slovenia-ptuj-interactive-tour/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ptuj Castle",
@@ -585856,12 +585966,15 @@
      "match": [
       "Prešov"
      ],
-     "apps": [],
-     "ll": [
-      49.0,
-      21.2333
+     "apps": [
+      {
+       "name": "Prešov Taxi",
+       "cat": "taxi",
+       "pkg": "sk.eko.taxi.presov",
+       "note": "Taxi in Prešov per App bestellen",
+       "src": "https://presovtaxi.sk/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquapark Delňa",
@@ -586171,12 +586284,22 @@
      "match": [
       "Trnava"
      ],
-     "apps": [],
-     "ll": [
-      48.3777,
-      17.5862
+     "apps": [
+      {
+       "name": "Eurotaxi Trnava",
+       "cat": "taxi",
+       "pkg": "sk.eurotaxitt.customerapp",
+       "note": "Taxi in Trnava per App bestellen",
+       "src": "https://www.eurotaxitt.sk/"
+      },
+      {
+       "name": "Freebike 3.0",
+       "cat": "micro",
+       "pkg": "com.freebike30.app",
+       "note": "App für den Trnavaer E-Bike-Verleih der Stadt",
+       "src": "https://www.trnava.sk/zivotne-situacie/724/vypozicka-zdielaneho-elektrobicykla-trnavsky-bikesharing"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquapark Senec",
@@ -590764,6 +590887,13 @@
         "SI",
         "SK"
        ]
+      },
+      {
+       "name": "JACC",
+       "cat": "tourism",
+       "pkg": "com.jacc.kw",
+       "note": "Kulturzentrum Sheikh Jaber, Programm und Tickets",
+       "src": "https://play.google.com/store/apps/details?id=com.jacc.kw&hl=en&gl=KW"
       }
      ],
      "ll": [
@@ -597357,12 +597487,15 @@
       "Kasanlak",
       "Kazanlak"
      ],
-     "apps": [],
-     "ll": [
-      42.6187,
-      25.3932
+     "apps": [
+      {
+       "name": "Public transport Kazanlak",
+       "cat": "transit",
+       "pkg": "com.modeshift.kazanlak",
+       "note": "Stadtbusse Kasanlak: Route planen, Ticket kaufen",
+       "src": "https://biletnasistema.kazanlak.bg/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Stara Zagora Zoo",
@@ -598836,12 +598969,22 @@
       "Sonnenstrand",
       "Sunny Beach"
      ],
-     "apps": [],
-     "ll": [
-      42.6931,
-      27.7083
+     "apps": [
+      {
+       "name": "SB Taxi Sunny Beach",
+       "cat": "taxi",
+       "pkg": "com.sunnybeach.taxi",
+       "note": "Taxi in Sonnenstrand und Nessebar mit Preisanzeige vorab",
+       "src": "https://sunnybeach.taxi/"
+      },
+      {
+       "name": "Ridenow Taxi",
+       "cat": "taxi",
+       "pkg": "io.ridenow.passenger",
+       "note": "Taxibestellung per App in Sonnenstrand",
+       "src": "https://ridenow.taxi/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aqua Paradise Water Park",
@@ -599060,12 +599203,22 @@
       "Stara Sagora",
       "Stara Zagora"
      ],
-     "apps": [],
-     "ll": [
-      42.4257,
-      25.6346
+     "apps": [
+      {
+       "name": "Transport Stara Zagora",
+       "cat": "transit",
+       "pkg": "com.modeshift.starazagora",
+       "note": "Stadtbusse Stara Sagora: Echtzeit, Routen und Tickets",
+       "src": "https://transport.starazagora.bg/"
+      },
+      {
+       "name": "Vika Taxi",
+       "cat": "taxi",
+       "pkg": "vika.taxi.passenger",
+       "note": "Taxi in Stara Sagora per App bestellen",
+       "src": "https://www.vikataxi.bg/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Stara Zagora Zoo",
@@ -622987,6 +623140,20 @@
         "SK",
         "US"
        ]
+      },
+      {
+       "name": "KIBHAS",
+       "cat": "transit",
+       "pkg": "com.nokosoft.kibhasmobil",
+       "note": "Flughafenbusse zum Ercan, Fahrplan und Tickets",
+       "src": "https://kibhas.org"
+      },
+      {
+       "name": "Akgünler Denizcilik",
+       "cat": "rail",
+       "pkg": "net.makonet.akgunlerdenizcilik",
+       "note": "Fähren Girne nach Taşucu und Mersin, Tickets",
+       "src": "https://akgunlerdenizcilik.com"
       }
      ],
      "kunde": [
@@ -623508,6 +623675,13 @@
        "src": "https://www.pafos.org.cy",
        "ios": 6443693715,
        "ic": "dH3xZb5UmMsvqEggsr0iS4ULSv_RLSHaNDmU89c8Ubwbcbg6fgw0eyxZXg_dzYW_WIqC3G6qhLn5QE80OD_F"
+      },
+      {
+       "name": "OSYPA BUSES",
+       "cat": "transit",
+       "pkg": "com.geomatic.osypa",
+       "note": "Stadt- und Regionalbusse Paphos, Linien und Fahrplan",
+       "src": "https://play.google.com/store/apps/details?id=com.geomatic.osypa&hl=en&gl=CY"
       }
      ],
      "ll": [
@@ -629315,12 +629489,17 @@
       "Babruysk",
       "Бабруйск"
      ],
-     "apps": [],
-     "ll": [
-      53.15,
-      29.2333
+     "apps": [
+      {
+       "name": "МинскЛайн",
+       "cat": "rail",
+       "pkg": "com.minskline.MinskLine",
+       "note": "Kleinbus Babrujsk Minsk mit Online Sitzplatzbuchung",
+       "use": "limited",
+       "req": "Nur russisch, SMS Code nötig, Zahlung beim Einsteigen",
+       "src": "https://minskline.by/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Babruysk Fortress",
@@ -629675,12 +629854,17 @@
      "match": [
       "Hrodna"
      ],
-     "apps": [],
-     "ll": [
-      53.6667,
-      23.8167
+     "apps": [
+      {
+       "name": "BroCar BY",
+       "cat": "taxi",
+       "pkg": "com.brocar.by",
+       "note": "Taxi bestellen mit Festpreis vorab und Live Verfolgung",
+       "use": "limited",
+       "req": "Ausländische Karten oft eingeschränkt, Barzahlung einplanen",
+       "src": "https://brocar.by/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Grodno Zoo",
@@ -629930,12 +630114,17 @@
      "match": [
       "Lida"
      ],
-     "apps": [],
-     "ll": [
-      53.8956,
-      25.2958
+     "apps": [
+      {
+       "name": "BroCar BY",
+       "cat": "taxi",
+       "pkg": "com.brocar.by",
+       "note": "Taxi bestellen mit Festpreis vorab und Live Verfolgung",
+       "use": "limited",
+       "req": "Ausländische Karten oft eingeschränkt, Barzahlung einplanen",
+       "src": "https://brocar.by/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lida Castle",
@@ -631101,12 +631290,26 @@
       "Polatsak",
       "Polazk"
      ],
-     "apps": [],
-     "ll": [
-      55.4833,
-      28.8
+     "apps": [
+      {
+       "name": "npm.by Полоцкий экспресс",
+       "cat": "rail",
+       "pkg": "npm.by_client",
+       "note": "Plätze im Linienkleinbus Polazk Minsk buchen",
+       "use": "limited",
+       "req": "Nur russisch, Zahlung beim Einsteigen",
+       "src": "https://npm.by/"
+      },
+      {
+       "name": "Naminsk.by",
+       "cat": "rail",
+       "pkg": "com.naminsk",
+       "note": "Kleinbus Nawapolazk Polazk Minsk online reservieren",
+       "use": "limited",
+       "req": "Nur russisch, Zahlung bar in BYN beim Einsteigen",
+       "src": "https://naminsk.by/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of the Belarusian book printing in Polack",
@@ -631227,12 +631430,26 @@
       "Vitebsk",
       "Witebsk"
      ],
-     "apps": [],
-     "ll": [
-      55.1833,
-      30.1667
+     "apps": [
+      {
+       "name": "BroCar BY",
+       "cat": "taxi",
+       "pkg": "com.brocar.by",
+       "note": "Taxi bestellen mit Festpreis vorab und Live Verfolgung",
+       "use": "limited",
+       "req": "Ausländische Karten oft eingeschränkt, Barzahlung einplanen",
+       "src": "https://brocar.by/"
+      },
+      {
+       "name": "Smilebus",
+       "cat": "rail",
+       "pkg": "com.smilebus.smilebus",
+       "note": "Kleinbusse Witebsk Minsk und weitere Strecken buchen",
+       "use": "limited",
+       "req": "Nur russisch, Zahlung beim Einsteigen",
+       "src": "https://smilebus.by/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Marc Chagall Museum",
