@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:38",
+ "version": "2026-12-17 10:39",
  "categories": [
   {
    "id": "entry",
@@ -26562,6 +26562,41 @@
      ],
      "apps": [
       {
+       "name": "swa Mobil",
+       "cat": "transit",
+       "pkg": "de.swa.mobil",
+       "note": "Bus und Tram Augsburg: Fahrplan, Echtzeit, Handytickets",
+       "src": "https://www.sw-augsburg.de/privatkunden/dienstleistungen/swa-apps"
+      },
+      {
+       "name": "mein AVV",
+       "cat": "transit",
+       "pkg": "com.mentz.avvgullivrapp",
+       "note": "Verkehrsverbund Augsburg: Auskunft und Tickets",
+       "src": "https://www.avv-augsburg.de/service/app-meinavv"
+      },
+      {
+       "name": "swaxi",
+       "cat": "transit",
+       "pkg": "com.ioki.augsburg",
+       "note": "Rufbus der Stadtwerke Augsburg per App buchen",
+       "src": "https://www.sw-augsburg.de/swaxi"
+      },
+      {
+       "name": "swa Carsharing",
+       "cat": "carshare",
+       "pkg": "de.cantamen.swa",
+       "note": "Carsharing der Stadtwerke Augsburg",
+       "src": "https://www.sw-augsburg.de/privatkunden/dienstleistungen/swa-apps"
+      },
+      {
+       "name": "Stadt Augsburg",
+       "cat": "tourism",
+       "pkg": "de.by.augsburg.smartvillage.app",
+       "note": "Offizielle Stadt-App: Bäder, Parkhäuser, Abfahrten",
+       "src": "https://play.google.com/store/apps/details?id=de.by.augsburg.smartvillage.app&hl=en&gl=DE"
+      },
+      {
        "name": "swabi",
        "cat": "micro",
        "pkg": "io.birota.swabikes",
@@ -43407,6 +43442,13 @@
        "note": "App der Stadt Kaiserslautern mit Infos",
        "src": "https://www.kaiserslautern.de/",
        "ic": "nN8HtSOX_j49Np_dQFfqeH2R861vM9prYTIS2dXQI0ev8L3Sq7E7ROFOxaGx1pFV0QRywvhiUePjGEkJMG2vTw"
+      },
+      {
+       "name": "Discover Kaiserslautern",
+       "cat": "tourism",
+       "pkg": "de.droidsolutions.barbarossa",
+       "note": "Virtueller Stadtrundgang durch die Barbarossastadt",
+       "src": "https://www.kaiserslautern.de/service/apps/index.html.de"
       }
      ]
     },
@@ -47812,6 +47854,20 @@
       "Mainz"
      ],
      "apps": [
+      {
+       "name": "Mainzer Mobilität",
+       "cat": "transit",
+       "pkg": "de.hansecom.mainz",
+       "note": "Bus und Tram Mainz: Verbindungen und Handytickets",
+       "src": "https://www.mainzer-mobilitaet.de/service/app"
+      },
+      {
+       "name": "MAINZ",
+       "cat": "tourism",
+       "pkg": "com.mainzplus.mainz",
+       "note": "Offizielle Stadt-App mit Rundgängen und Veranstaltungen",
+       "src": "https://www.mainz-app.de/"
+      },
       {
        "name": "meinRad",
        "cat": "micro",
@@ -192742,6 +192798,20 @@
      ],
      "apps": [
       {
+       "name": "Transvilles",
+       "cat": "transit",
+       "pkg": "com.is.android.valenciennes",
+       "note": "Bus und Tram Valenciennes: Fahrplan und Echtzeit",
+       "src": "https://www.transvilles.com/lapplication-temps-reel/"
+      },
+      {
+       "name": "Valenciennes l'appli",
+       "cat": "tourism",
+       "pkg": "md.valenciennes",
+       "note": "Offizielle Stadt-App mit Infos und Veranstaltungen",
+       "src": "https://play.google.com/store/apps/details?id=md.valenciennes&hl=en&gl=FR"
+      },
+      {
        "name": "Donkey Republic",
        "cat": "micro",
        "pkg": "com.donkeyrepublic.bike.android",
@@ -195139,6 +195209,13 @@
       "Épinal"
      ],
      "apps": [
+      {
+       "name": "Booje",
+       "cat": "transit",
+       "pkg": "com.instantsystem.booje",
+       "note": "Bus, Leihräder und TER im Raum Épinal: Routen, Echtzeit",
+       "src": "https://booje.fr/points-de-vente/"
+      },
       {
        "name": "Vilvolt",
        "cat": "micro",
