@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:06",
+ "version": "2026-12-17 10:08",
  "categories": [
   {
    "id": "entry",
@@ -380654,12 +380654,15 @@
      "match": [
       "Bahía Blanca"
      ],
-     "apps": [],
-     "ll": [
-      -38.7182,
-      -62.2673
+     "apps": [
+      {
+       "name": "GPSBahía",
+       "cat": "transit",
+       "pkg": "ar.com.nixel.GPSBahia",
+       "note": "Buslinien, Takt und SUBE Ladestellen in Bahía Blanca",
+       "src": "https://www.gpsbahia.com.ar/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Our Lady of Mercy Cathedral, Bahía Blanca",
@@ -382052,12 +382055,17 @@
      "match": [
       "Comodoro Rivadavia"
      ],
-     "apps": [],
-     "ll": [
-      -45.8667,
-      -67.5
+     "apps": [
+      {
+       "name": "SEM Comodoro Rivadavia",
+       "cat": "parking",
+       "pkg": "gob.ar.semcomodoro.app",
+       "note": "Städtische App für das Parken im Zentrum",
+       "use": "limited",
+       "req": "Registrierung mit Kennzeichen nötig",
+       "src": "https://www.comodoro.gov.ar/sem/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Comodoro Rivadavia Cathedral",
@@ -382077,12 +382085,15 @@
      "match": [
       "Corrientes"
      ],
-     "apps": [],
-     "ll": [
-      -27.4833,
-      -58.8167
+     "apps": [
+      {
+       "name": "Municipalidad de Corrientes",
+       "cat": "tourism",
+       "pkg": "mcc.corrientes.main",
+       "note": "Stadt App mit Buslinien, Kultur und Tourismus",
+       "src": "https://play.google.com/store/apps/details?id=mcc.corrientes.main&hl=en&gl=AR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Our Lady of the Rosary Cathedral, Corrientes",
@@ -382746,12 +382757,31 @@
      "match": [
       "Neuquén"
      ],
-     "apps": [],
-     "ll": [
-      -38.9518,
-      -68.0592
+     "apps": [
+      {
+       "name": "COLE",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.neuquen",
+       "note": "Stadtbusse in Neuquén mit Echtzeit und Routenplaner",
+       "src": "https://www.rionegro.com.ar/municipales/como-funciona-la-app-de-los-nuevos-colectivos-de-neuquen-cole-2694089/"
+      },
+      {
+       "name": "TaxiGo!",
+       "cat": "taxi",
+       "pkg": "com.visionblo.taxisnqn.pasajero",
+       "note": "Städtische App zum Bestellen von Taxis in Neuquén",
+       "src": "https://www.noticiasnqn.com.ar/noticias/2025/05/29/314093-lanzaron-taxi-go-la-app-municipal-obligatoria-que-modernizara-el-servicio-y-mejora-la-seguridad"
+      },
+      {
+       "name": "SiBici Neuquén",
+       "cat": "micro",
+       "pkg": "ar.gov.neuquencapital.sibicineuquen",
+       "note": "Städtische Leihräder an Stationen per QR Code",
+       "use": "limited",
+       "req": "Registrierung nötig",
+       "src": "https://play.google.com/store/apps/details?id=ar.gov.neuquencapital.sibicineuquen&hl=en&gl=AR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Carlos Ameghino Provincial Museum",
@@ -382770,12 +382800,15 @@
      "match": [
       "Paraná"
      ],
-     "apps": [],
-     "ll": [
-      -31.7331,
-      -60.5297
+     "apps": [
+      {
+       "name": "Arriba Paraná",
+       "cat": "transit",
+       "pkg": "com.visionblo.apps.onewaraway.parana",
+       "note": "Stadtbusse in Paraná mit Echtzeit und Haltestellen",
+       "src": "https://www.elonce.com/parana/como-funciona-la-app-arriba-parana-del-nuevo-transporte-urbano.htm"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Our Lady of the Rosary Cathedral, Paraná",
@@ -382795,12 +382828,15 @@
      "match": [
       "Posadas"
      ],
-     "apps": [],
-     "ll": [
-      -27.3667,
-      -55.8969
+     "apps": [
+      {
+       "name": "BondiYa!",
+       "cat": "transit",
+       "pkg": "com.serviciosurbanos.bondiya",
+       "note": "Infos zu den Stadtbussen in Posadas",
+       "src": "https://play.google.com/store/apps/details?id=com.serviciosurbanos.bondiya&hl=en&gl=AR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "St. Joseph's Cathedral, Posadas",
@@ -386315,12 +386351,22 @@
      "match": [
       "Cuiabá"
      ],
-     "apps": [],
-     "ll": [
-      -15.5958,
-      -56.0969
+     "apps": [
+      {
+       "name": "Meu Ônibus MTU",
+       "cat": "transit",
+       "pkg": "br.com.m2m.meuonibus.mtu",
+       "note": "Busankunft in Echtzeit für Cuiabá",
+       "src": "https://diariodotransporte.com.br/2025/10/08/passagem-de-onibus-entre-cuiaba-e-santo-antonio-de-leverger-mt-sobe-para-r-800-a-partir-deste-domingo-12/"
+      },
+      {
+       "name": "Turismo Cuiabá",
+       "cat": "tourism",
+       "pkg": "com.appturismocuiaba",
+       "note": "Offizieller Stadtführer mit Routen, Essen und Hotels",
+       "src": "https://play.google.com/store/apps/details?id=com.appturismocuiaba&hl=en&gl=BR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Massairo Okamura State Park",
@@ -387987,12 +388033,22 @@
      "match": [
       "Natal"
      ],
-     "apps": [],
-     "ll": [
-      -5.795,
-      -35.2089
+     "apps": [
+      {
+       "name": "NuBus Natal",
+       "cat": "transit",
+       "pkg": "br.com.mobinlife.nubus",
+       "note": "Stadtbusse Natal live verfolgen, Fahrplan und Planer",
+       "src": "https://diariodotransporte.com.br/2026/04/26/tarifa-zero-nos-onibus-de-natal-rn-comeca-neste-domingo-26-para-usuarios-do-cartao-nubus/"
+      },
+      {
+       "name": "Trem de Bolso Natal",
+       "cat": "transit",
+       "pkg": "br.gov.cbtu.natal.tremdebolso",
+       "note": "Fahrpläne und Netzkarte der CBTU Vorortzüge",
+       "src": "https://play.google.com/store/apps/details?id=br.gov.cbtu.natal.tremdebolso&hl=en&gl=BR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Forte dos Reis Magos",
@@ -388087,12 +388143,15 @@
      "match": [
       "Osasco"
      ],
-     "apps": [],
-     "ll": [
-      -23.5328,
-      -46.7919
+     "apps": [
+      {
+       "name": "Autoparque Pay",
+       "cat": "parking",
+       "pkg": "com.autoparquepay.app",
+       "note": "Offizielle App für die Zona Azul in Osasco",
+       "src": "https://www.despachantedok.com.br/blog/dicas/zona-azul-osasco"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cidade da Criança",
@@ -388268,12 +388327,15 @@
      "match": [
       "Ouro Preto"
      ],
-     "apps": [],
-     "ll": [
-      -20.3853,
-      -43.5036
+     "apps": [
+      {
+       "name": "Rotativo Digital Ouro Preto",
+       "cat": "parking",
+       "pkg": "com.rotativodigitalouropretord",
+       "note": "Parkzeit im Zentrum per App kaufen",
+       "src": "https://www.itatiaia.com.br/ouropreto/rotativo-digital-de-ouro-preto-chega-a-50-mil-usuarios-cadastrados/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museu da Inconfidência",
@@ -390632,12 +390694,24 @@
      "match": [
       "Santos"
      ],
-     "apps": [],
-     "ll": [
-      -23.9336,
-      -46.3286
+     "apps": [
+      {
+       "name": "Zona Azul Santos",
+       "cat": "parking",
+       "pkg": "br.com.mobilicidade.santos",
+       "note": "Parkscheine der Zona Azul per App lösen",
+       "src": "https://play.google.com/store/apps/details?id=br.com.mobilicidade.santos&hl=en&gl=BR"
+      },
+      {
+       "name": "Bike Santos",
+       "cat": "micro",
+       "pkg": "br.com.mobilicidade.bikesantos",
+       "note": "Städtisches Leihradsystem von Santos",
+       "use": "limited",
+       "req": "Registrierung nötig, evtl. CPF",
+       "src": "https://play.google.com/store/apps/details?id=br.com.mobilicidade.bikesantos&hl=en&gl=BR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cidade da Criança",
@@ -390772,12 +390846,24 @@
      "match": [
       "São Luís"
      ],
-     "apps": [],
-     "ll": [
-      -2.53,
-      -44.3028
+     "apps": [
+      {
+       "name": "Bilhete Fácil SLZ",
+       "cat": "transit",
+       "pkg": "br.com.pmb.abtsaoluis",
+       "note": "Busfahrt per QR Code zahlen, Guthaben aufladen",
+       "use": "limited",
+       "req": "Aufladen vor allem per Pix",
+       "src": "https://oimparcial.com.br/noticias/2025/04/set-lanca-aplicativo-para-recarga-de-cartoes-e-pagamento-de-passagens/"
+      },
+      {
+       "name": "Meu Ônibus São Luís",
+       "cat": "transit",
+       "pkg": "br.com.m2m.meuonibus.saoluiz",
+       "note": "Busankunft in Echtzeit für São Luís",
+       "src": "https://play.google.com/store/apps/details?id=br.com.m2m.meuonibus.saoluiz&hl=en&gl=BR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Bacanga State Park",
@@ -399886,12 +399972,15 @@
      "match": [
       "Hamilton"
      ],
-     "apps": [],
-     "ll": [
-      -37.7833,
-      175.2833
+     "apps": [
+      {
+       "name": "Flex BUSIT",
+       "cat": "transit",
+       "pkg": "hamilton.rider",
+       "note": "Rufbus von BUSIT in Hamilton, auch zum Flughafen",
+       "src": "https://ridewithvia.com/news/hamilton-flex-via-and-waikatos-new-on-demand-public-transport-service-is-already-receiving-rave-reviews"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Hamilton Zoo",
