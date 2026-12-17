@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:23",
+ "version": "2026-12-17 10:24",
  "categories": [
   {
    "id": "entry",
@@ -650057,12 +650057,17 @@
       "Pensa",
       "Penza"
      ],
-     "apps": [],
-     "ll": [
-      53.2,
-      45.0
+     "apps": [
+      {
+       "name": "ПЕНЗАКАРТ",
+       "cat": "transit",
+       "pkg": "ru.penzakart.penzakart",
+       "note": "Transportkarte Pensa aufladen und Guthaben prüfen",
+       "use": "limited",
+       "req": "Aufladen nur per SBP mit russischer Bank",
+       "src": "https://penzakart.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Penza Zoo",
@@ -650172,12 +650177,24 @@
      "match": [
       "Perm"
      ],
-     "apps": [],
-     "ll": [
-      58.0139,
-      56.2489
+     "apps": [
+      {
+       "name": "Пермский транспорт",
+       "cat": "transit",
+       "pkg": "com.permtransapp",
+       "note": "Transportkarte Perm aufladen, Fahrten bezahlen",
+       "use": "limited",
+       "req": "Bezahlen nur mit russischer Karte oder SBP",
+       "src": "https://proezdnoy59.ru/"
+      },
+      {
+       "name": "Пермь Здесь",
+       "cat": "tourism",
+       "pkg": "com.letary.permhereapp",
+       "note": "Offizieller Stadtführer zu Denkmälern in Perm",
+       "src": "https://gcop-perm.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Perm Zoo",
@@ -650431,12 +650448,17 @@
      "match": [
       "Podolsk"
      ],
-     "apps": [],
-     "ll": [
-      55.4311,
-      37.5456
+     "apps": [
+      {
+       "name": "Карта Стрелка",
+       "cat": "transit",
+       "pkg": "ru.uec.strelka",
+       "note": "Strelka Karte für Busse im Moskauer Umland aufladen",
+       "use": "limited",
+       "req": "Aufladen nur mit russischer Bankkarte",
+       "src": "https://play.google.com/store/apps/details?id=ru.uec.strelka&hl=en&gl=RU"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Gorky Park",
@@ -650758,12 +650780,15 @@
       "Rjasan",
       "Ryazan"
      ],
-     "apps": [],
-     "ll": [
-      54.63,
-      39.7425
+     "apps": [
+      {
+       "name": "Рязань Путеводитель",
+       "cat": "tourism",
+       "pkg": "app.turizm.ryzan",
+       "note": "Offizieller Reiseführer mit Routen durch Rjasan",
+       "src": "https://ryazantourism.ru/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Museum of the History of the Youth Movement",
@@ -650795,12 +650820,27 @@
       "Rostov-on-Don",
       "Rostow am Don"
      ],
-     "apps": [],
-     "ll": [
-      47.2225,
-      39.71
+     "apps": [
+      {
+       "name": "Простор",
+       "cat": "transit",
+       "note": "Transportkarte Prostor aufladen, nur im RuStore",
+       "url": "https://www.rustore.ru/catalog/app/ru.prostor",
+       "nostore": true,
+       "use": "no",
+       "req": "Russische Nummer und Bankkarte oder SBP nötig",
+       "src": "https://www.rustore.ru/catalog/app/ru.prostor"
+      },
+      {
+       "name": "Такси 2-306-306",
+       "cat": "taxi",
+       "pkg": "lime.taxi.key.id52",
+       "note": "Örtliches Taxi in Rostow, Batajsk und Aksai",
+       "use": "limited",
+       "req": "Bar zahlen, Anmeldung per SMS",
+       "src": "http://www.taxi306.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Dolphinarium in Rostov-on-Don",
@@ -651601,12 +651641,17 @@
      "match": [
       "Samara"
      ],
-     "apps": [],
-     "ll": [
-      53.1833,
-      50.1167
+     "apps": [
+      {
+       "name": "ОТК",
+       "cat": "transit",
+       "pkg": "ru.polypay.otk",
+       "note": "Transportkarte OTK für Samara und Region aufladen",
+       "use": "limited",
+       "req": "Aufladen nur per SBP mit russischer Bank",
+       "src": "https://s-otk.ru"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Samara Art Museum",
