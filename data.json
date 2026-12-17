@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 10:19",
+ "version": "2026-12-17 10:20",
  "categories": [
   {
    "id": "entry",
@@ -156961,12 +156961,15 @@
      "match": [
       "Setúbal"
      ],
-     "apps": [],
-     "ll": [
-      38.5243,
-      -8.8926
+     "apps": [
+      {
+       "name": "Walkbox",
+       "cat": "tourism",
+       "pkg": "com.walkboxapp.Walkbox",
+       "note": "Selbstgeführte Stadtrundgänge durch Setúbal",
+       "src": "https://visitsetubal.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lisbon Oceanarium",
@@ -157197,12 +157200,15 @@
      "match": [
       "Sintra"
      ],
-     "apps": [],
-     "ll": [
-      38.7974,
-      -9.3904
+     "apps": [
+      {
+       "name": "Município de Sintra",
+       "cat": "tourism",
+       "pkg": "com.edubox.appsintra",
+       "note": "Stadt-App mit Kulturagenda, Infos und Apotheken",
+       "src": "https://play.google.com/store/apps/details?id=com.edubox.appsintra&hl=en&gl=PT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lisbon Oceanarium",
@@ -157611,12 +157617,15 @@
      "match": [
       "Tomar"
      ],
-     "apps": [],
-     "ll": [
-      39.6,
-      -8.4167
+     "apps": [
+      {
+       "name": "Moov-u",
+       "cat": "transit",
+       "pkg": "com.bitcliq.moovu",
+       "note": "Busfahrpläne und Tickets der Rodoviária do Tejo",
+       "src": "https://www.rodotejo.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Castelo de Tomar",
@@ -157670,12 +157679,15 @@
      "match": [
       "Viana do Castelo"
      ],
-     "apps": [],
-     "ll": [
-      41.7,
-      -8.8333
+     "apps": [
+      {
+       "name": "CM Viana do Castelo",
+       "cat": "tourism",
+       "pkg": "pt.vianadocastelo.municipe",
+       "note": "Offizielle Stadt-App mit News und Veranstaltungen",
+       "src": "https://www.cm-viana-castelo.pt/download-da-app-mobile"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ruínas da cidade velha de Santa Luzia",
@@ -157747,12 +157759,22 @@
      "match": [
       "Vila Real"
      ],
-     "apps": [],
-     "ll": [
-      41.2953,
-      -7.7461
+     "apps": [
+      {
+       "name": "UrbVR",
+       "cat": "transit",
+       "pkg": "pt.eleven.tuvr",
+       "note": "Stadtbusse Vila Real: Linien und Abfahrten",
+       "src": "https://play.google.com/store/apps/details?id=pt.eleven.tuvr&hl=en&gl=PT"
+      },
+      {
+       "name": "Município de Vila Real",
+       "cat": "tourism",
+       "pkg": "com.goodbarber.agendacmvr",
+       "note": "Stadt-App mit Veranstaltungen und Sehenswürdigkeiten",
+       "src": "https://play.google.com/store/apps/details?id=com.goodbarber.agendacmvr&hl=en&gl=PT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Parque Aquático de Amarante",
@@ -157816,12 +157838,29 @@
      "match": [
       "Viseu"
      ],
-     "apps": [],
-     "ll": [
-      40.6575,
-      -7.9139
+     "apps": [
+      {
+       "name": "MUV Viseu",
+       "cat": "transit",
+       "pkg": "pt.softinsa.cmviseu_muv",
+       "note": "Stadtbus Viseu live, Telebus, Pässe und Parkplätze",
+       "src": "https://play.google.com/store/apps/details?id=pt.softinsa.cmviseu_muv&hl=en&gl=PT"
+      },
+      {
+       "name": "MobiViseuDãoLafões",
+       "cat": "transit",
+       "pkg": "pt.eleven.vdl",
+       "note": "Regionalbusse Viseu Dão Lafões: Fahrpläne",
+       "src": "https://play.google.com/store/apps/details?id=pt.eleven.vdl&hl=en&gl=PT"
+      },
+      {
+       "name": "Visit Viseu Dão Lafões",
+       "cat": "tourism",
+       "pkg": "app.visitviseudolafes.android",
+       "note": "Regionaler Tourismusführer für Viseu Dão Lafões",
+       "src": "https://www.visitviseudaolafoes.pt/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Grão Vasco National Museum",
@@ -157852,12 +157891,22 @@
      "match": [
       "Évora"
      ],
-     "apps": [],
-     "ll": [
-      38.5725,
-      -7.9072
+     "apps": [
+      {
+       "name": "Município de Évora",
+       "cat": "tourism",
+       "pkg": "com.edubox.appevora",
+       "note": "Stadt-App mit Kulturagenda und Infos für Besucher",
+       "src": "https://www.cm-evora.pt/"
+      },
+      {
+       "name": "Évora Mobilidade",
+       "cat": "parking",
+       "pkg": "com.evoramove.urbanmotion",
+       "note": "Straßenparken und Nahverkehr in Évora per App",
+       "src": "https://play.google.com/store/apps/details?id=com.evoramove.urbanmotion&hl=en&gl=PT"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "National Museum Frei Manuel do Cenáculo",
@@ -262500,12 +262549,22 @@
      "match": [
       "Agios Nikolaos"
      ],
-     "apps": [],
-     "ll": [
-      35.1892,
-      25.7173
+     "apps": [
+      {
+       "name": "Spinalonga Guide",
+       "cat": "tourism",
+       "pkg": "net.Diadrasis.SpinalogaGuide",
+       "note": "Offizieller Inselführer Spinalonga mit Karte und 3D",
+       "src": "https://diadrasis.gr/portfolio-item/digital-journey-to-spinalonga/?lang=en"
+      },
+      {
+       "name": "Agios Nikolaos Arch. Museum AR",
+       "cat": "tourism",
+       "pkg": "com.AmanAr",
+       "note": "AR-Begleiter für das Archäologische Museum",
+       "src": "https://play.google.com/store/apps/details?id=com.AmanAr&hl=en&gl=GR"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Aquaworld Aquarium",
@@ -262609,12 +262668,15 @@
       "Alexandroupolis",
       "Alexandroúpoli"
      ],
-     "apps": [],
-     "ll": [
-      40.85,
-      25.8667
+     "apps": [
+      {
+       "name": "Evros e-Ticket",
+       "cat": "transit",
+       "pkg": "com.threepi.android.ticketsEvros",
+       "note": "Bustickets der KTEL Evros per Handy kaufen",
+       "src": "https://ktelevrou.gr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Alexandroupolis Mosque",
