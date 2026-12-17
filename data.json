@@ -456519,12 +456519,22 @@
      "match": [
       "Çanakkale"
      ],
-     "apps": [],
-     "ll": [
-      40.15,
-      26.4
+     "apps": [
+      {
+       "name": "Gestaş Mobil",
+       "cat": "rail",
+       "pkg": "com.gestas.mobileticket",
+       "note": "Fähren ab Çanakkale nach Eceabat und Gökçeada buchen",
+       "src": "https://gestas.com.tr/"
+      },
+      {
+       "name": "Gelibolu Tarihi Alan Rehberi",
+       "cat": "tourism",
+       "pkg": "com.gelibolu.catabmobile",
+       "note": "Offizieller Führer zum historischen Gebiet Gallipoli",
+       "src": "https://play.google.com/store/apps/details?id=com.gelibolu.catabmobile"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Çanakkale Archaeological Museum",
@@ -456627,12 +456637,24 @@
      "match": [
       "Şanlıurfa"
      ],
-     "apps": [],
-     "ll": [
-      37.1583,
-      38.7917
+     "apps": [
+      {
+       "name": "Urfa Ulaşım",
+       "cat": "transit",
+       "pkg": "com.teknarteknoloji.urfakart",
+       "note": "Stadtbusse Şanlıurfa mit Linien und Haltestellen",
+       "src": "https://www.urfaulasim.com.tr/"
+      },
+      {
+       "name": "e-UrfaKart",
+       "cat": "transit",
+       "pkg": "com.asis.urfa",
+       "note": "UrfaKart für Busse aufladen und Guthaben prüfen",
+       "use": "limited",
+       "req": "Türkisch, UrfaKart nötig",
+       "src": "https://play.google.com/store/apps/details?id=com.asis.urfa"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Şanlıurfa Archaeology and Mosaic Museum",
@@ -472787,12 +472809,15 @@
      "match": [
       "Ansan"
      ],
-     "apps": [],
-     "ll": [
-      37.3236,
-      126.8219
+     "apps": [
+      {
+       "name": "Gyeonggi Bus Info (경기버스정보)",
+       "cat": "transit",
+       "pkg": "kr.or.gbushybrid",
+       "note": "Busse in Gyeonggi mit Ankunftszeiten in Echtzeit",
+       "src": "https://www.gbis.go.kr/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lotte World",
@@ -473142,12 +473167,26 @@
      "match": [
       "Daegu"
      ],
-     "apps": [],
-     "ll": [
-      35.8717,
-      128.6017
+     "apps": [
+      {
+       "name": "Daeguro (대구로)",
+       "cat": "delivery",
+       "pkg": "com.insungdata.daegudelivery",
+       "note": "Öffentliche Liefer und Taxi App der Stadt Daegu",
+       "use": "no",
+       "req": "Koreanisch, koreanische Handynummer",
+       "src": "https://daeguro.co.kr/"
+      },
+      {
+       "name": "Daegu City Tour (대구시티투어)",
+       "cat": "tourism",
+       "pkg": "kr.co.o2ent.daegucitytour",
+       "note": "Stadtrundfahrt Daegu mit Routen und Buchung",
+       "use": "limited",
+       "req": "Koreanisch",
+       "src": "https://www.daegucitytour.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Cheongdo Provence",
@@ -474361,12 +474400,26 @@
       "Jeonju",
       "전주"
      ],
-     "apps": [],
-     "ll": [
-      35.8239,
-      127.1475
+     "apps": [
+      {
+       "name": "Kkotsingi (꽃싱이)",
+       "cat": "micro",
+       "pkg": "net.marusoft.jeonjubike",
+       "note": "Öffentliche Leihräder der Stadt Jeonju",
+       "use": "no",
+       "req": "Koreanisch, koreanische Handynummer",
+       "src": "https://play.google.com/store/apps/details?id=net.marusoft.jeonjubike"
+      },
+      {
+       "name": "Jeonju Sarang Call (전주사랑콜)",
+       "cat": "taxi",
+       "pkg": "com.inavimobility.taxi.jeonju",
+       "note": "Taxiruf für Jeonju",
+       "use": "no",
+       "req": "Koreanisch, koreanische Handynummer",
+       "src": "https://www.inavimobility.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Imsil Cheese Theme Park",
@@ -475675,12 +475728,22 @@
      "match": [
       "Suwon"
      ],
-     "apps": [],
-     "ll": [
-      37.2858,
-      127.01
+     "apps": [
+      {
+       "name": "Gyeonggi Bus Info (경기버스정보)",
+       "cat": "transit",
+       "pkg": "kr.or.gbushybrid",
+       "note": "Busse in Gyeonggi mit Ankunftszeiten in Echtzeit",
+       "src": "https://www.gbis.go.kr/"
+      },
+      {
+       "name": "Touch Suwon (터치수원)",
+       "cat": "tourism",
+       "pkg": "com.suwonfortress",
+       "note": "Stadtführer zur Festung Hwaseong mit Audio und AR",
+       "src": "https://play.google.com/store/apps/details?id=com.suwonfortress"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Lotte World",
@@ -475799,12 +475862,22 @@
      "match": [
       "Ulsan"
      ],
-     "apps": [],
-     "ll": [
-      35.55,
-      129.3167
+     "apps": [
+      {
+       "name": "Ulsan Bus Info (울산버스정보)",
+       "cat": "transit",
+       "pkg": "com.ulsanbus.city2023",
+       "note": "Busse Ulsan in Echtzeit mit Routen und Haltestellen",
+       "src": "https://play.google.com/store/apps/details?id=com.ulsanbus.city2023"
+      },
+      {
+       "name": "Wasseo Ulsan (왔어울산)",
+       "cat": "tourism",
+       "pkg": "com.ulsantourist.whale",
+       "note": "Tourismusplattform für Ulsan mit Zielen und Touren",
+       "src": "https://play.google.com/store/apps/details?id=com.ulsantourist.whale"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Ulsan Museum",
@@ -504620,12 +504693,16 @@
      "match": [
       "Zhuhai"
      ],
-     "apps": [],
-     "ll": [
-      22.2742,
-      113.5719
+     "apps": [
+      {
+       "name": "HZMB Shuttle Bus (港珠澳大桥穿梭巴士)",
+       "cat": "transit",
+       "note": "Busse über die Brücke nach Hongkong und Macau buchen",
+       "url": "https://www.hzmbus.com/",
+       "nostore": true,
+       "src": "https://www.hzmbus.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Macau Fisherman's Wharf",
@@ -507962,12 +508039,15 @@
      "match": [
       "Alor Setar"
      ],
-     "apps": [],
-     "ll": [
-      6.1167,
-      100.3667
+     "apps": [
+      {
+       "name": "Kota Setar Journey Planner",
+       "cat": "transit",
+       "pkg": "bsmart.technology.journery.planner.gopi",
+       "note": "Linien und Haltestellen der Stadtbusse Bas.my Alor Setar",
+       "src": "https://play.google.com/store/apps/details?id=bsmart.technology.journery.planner.gopi&hl=en&gl=MY"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kedah State Art Gallery",
@@ -508016,12 +508096,15 @@
      "match": [
       "Genting Highlands"
      ],
-     "apps": [],
-     "ll": [
-      3.4237,
-      101.7934
+     "apps": [
+      {
+       "name": "Genting SkyWorlds",
+       "cat": "tourism",
+       "pkg": "com.genting.skyworlds",
+       "note": "Offizielle App des Freizeitparks mit Tickets und Wartezeiten",
+       "src": "https://www.gentingskyworlds.com/"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Berjaya Times Square Theme Park",
@@ -509335,12 +509418,15 @@
      "match": [
       "Kota Bharu"
      ],
-     "apps": [],
-     "ll": [
-      6.1333,
-      102.25
+     "apps": [
+      {
+       "name": "Kota Bharu Journey Planner",
+       "cat": "transit",
+       "pkg": "bsmart.technology.journery.planner.emutiara",
+       "note": "Linien und Haltestellen der Stadtbusse Bas.my Kota Bharu",
+       "src": "https://play.google.com/store/apps/details?id=bsmart.technology.journery.planner.emutiara&hl=en&gl=MY"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Kelantan Islamic Museum",
@@ -511090,12 +511176,15 @@
      "match": [
       "Putrajaya"
      ],
-     "apps": [],
-     "ll": [
-      2.93,
-      101.69
+     "apps": [
+      {
+       "name": "Nadiputra",
+       "cat": "transit",
+       "pkg": "com.ppj.nadiputra_rider",
+       "note": "Live Ortung und Routenplaner der Nadiputra Stadtbusse",
+       "src": "https://play.google.com/store/apps/details?id=com.ppj.nadiputra_rider&hl=en&gl=MY"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Sunway Lagoon",
@@ -536761,12 +536850,15 @@
       "Hsinchu City",
       "新竹市"
      ],
-     "apps": [],
-     "ll": [
-      24.8047,
-      120.9714
+     "apps": [
+      {
+       "name": "新竹通 Hsinchu Pass",
+       "cat": "parking",
+       "pkg": "tw.gov.hccg.hsinchupass",
+       "note": "Stadt App Hsinchu mit Busankunft, Parkplätzen, Parkgebühr",
+       "src": "https://play.google.com/store/apps/details?id=tw.gov.hccg.hsinchupass"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Shang Shun Mall",
@@ -537460,12 +537552,15 @@
       "Keelung",
       "基隆市"
      ],
-     "apps": [],
-     "ll": [
-      25.1283,
-      121.7419
+     "apps": [
+      {
+       "name": "Keelung Dinosauria AR",
+       "cat": "tourism",
+       "pkg": "com.digispace.keelungdinosauriaar",
+       "note": "Nötig für den AR Dinosaurierpark im Chaojing Park",
+       "src": "https://play.google.com/store/apps/details?id=com.digispace.keelungdinosauriaar"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Taipei Children's Amusement Park",
@@ -553132,12 +553227,15 @@
      "match": [
       "Eilat"
      ],
-     "apps": [],
-     "ll": [
-      29.55,
-      34.95
+     "apps": [
+      {
+       "name": "Ramon Airport",
+       "cat": "flights",
+       "pkg": "com.iaaramon.mobile",
+       "note": "Offizielle App des Flughafens Ramon mit Flugplan und Anreise",
+       "src": "https://play.google.com/store/apps/details?id=com.iaaramon.mobile&hl=en&gl=IL"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Terminal Park Eilat",
@@ -568812,6 +568910,13 @@
        "src": "https://www.karouest.re/",
        "ios": 1475766354,
        "ic": "fgchj2XnQ4Wf4ByJYzkBBcWYnqCo_lMep54lpgRiRd6F-BsjgslLT1jBOFWokqCTaD4DfhHvtq62Ydc9WRW6-o0"
+      },
+      {
+       "name": "Pass Ouest",
+       "cat": "tourism",
+       "pkg": "com.otipass.passouest",
+       "note": "Touristenpass für Aktivitäten im Westen der Insel",
+       "src": "https://www.ouest-lareunion.com/pass-ouest-reunion"
       }
      ],
      "ll": [
@@ -587243,12 +587348,15 @@
       "Rustavi",
       "Rustawi"
      ],
-     "apps": [],
-     "ll": [
-      41.5436,
-      45.0117
+     "apps": [
+      {
+       "name": "Rustavi Transport",
+       "cat": "transit",
+       "pkg": "com.azry.ttc.android.rustavi",
+       "note": "Stadtbusse Rustawi: Routenplaner, Live-Ankunft, QR-Ticket",
+       "src": "https://play.google.com/store/apps/details?id=com.azry.ttc.android.rustavi&hl=en&gl=GE"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Tbilisi Zoo",
@@ -684877,12 +684985,24 @@
       "Urganch",
       "Urgench"
      ],
-     "apps": [],
-     "ll": [
-      41.5345,
-      60.6249
+     "apps": [
+      {
+       "name": "Go Urgench",
+       "cat": "transit",
+       "pkg": "uz.a1tech.busapp",
+       "note": "Stadtbusse von Urganch live auf der Karte mit Ankunftszeiten",
+       "src": "https://urganchshahar.uz/uz/privacy-policy-go-urgench.html"
+      },
+      {
+       "name": "Taxi 1066",
+       "cat": "taxi",
+       "pkg": "uz.xm1066.client",
+       "note": "Örtliche Taxizentrale für Urganch und Choresm mit Festpreis",
+       "use": "limited",
+       "req": "Anmeldung per SMS-Code, ausländische Nummer unsicher",
+       "src": "https://kho1066.taxisoft.uz"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Contemporary Art Museum of Uzbekistan",
