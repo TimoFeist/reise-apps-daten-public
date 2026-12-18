@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-17 11:55",
+ "version": "2026-12-18 01:12",
  "categories": [
   {
    "id": "entry",
@@ -404172,6 +404172,15 @@
        "pkg": "hamilton.rider",
        "note": "Rufbus von BUSIT in Hamilton, auch zum Flughafen",
        "src": "https://ridewithvia.com/news/hamilton-flex-via-and-waikatos-new-on-demand-public-transport-service-is-already-receiving-rave-reviews"
+      },
+      {
+       "name": "PayMyPark",
+       "cat": "parking",
+       "pkg": "nz.co.adriley.paymypark",
+       "note": "Parkgebühren in der Innenstadt per App zahlen",
+       "src": "https://www.hamilton.govt.nz/parking-and-transport/parking/general-parking-in-the-central-city",
+       "ios": 1039736488,
+       "ic": "5EvAf93tdLmXpvkYQgv5D_eoi_5XH7c_RRBQZZp9ZsGCr3pLzajtOvbvFL-LA-IZ04ZI5Nk4N8spPU4W38lEpg"
       }
      ],
      "sights": [
@@ -404346,12 +404355,17 @@
      "match": [
       "Napier"
      ],
-     "apps": [],
-     "ll": [
-      -39.4903,
-      176.9178
+     "apps": [
+      {
+       "name": "ParkMate",
+       "cat": "parking",
+       "pkg": "nz.co.wilson.phonegap",
+       "note": "Parken in Napier per App bezahlen",
+       "src": "https://www.napier.govt.nz/services/parking/parkmate-parking-app/",
+       "ios": 950420961,
+       "ic": "dWLjqBWVDc_tpNu7HA3-_tuaYsB_rKwQREJsRt9BkVd5g9V6kEewO2tEnM1jQZx0meQ_IZwkMn8K0JvhhbA0Gjs"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "Splash Planet",
@@ -404735,6 +404749,13 @@
        "src": "https://www.tauranga.govt.nz/transport/parking/where-to-park-in-the-city",
        "ios": 1039736488,
        "ic": "5EvAf93tdLmXpvkYQgv5D_eoi_5XH7c_RRBQZZp9ZsGCr3pLzajtOvbvFL-LA-IZ04ZI5Nk4N8spPU4W38lEpg"
+      },
+      {
+       "name": "Baybus OnDemand",
+       "cat": "transit",
+       "pkg": "ridewithvia.thu.taurangaondemand",
+       "note": "Rufbus der Region Bay of Plenty per App buchen",
+       "src": "https://www.baybus.co.nz/ondemand/"
       }
      ],
      "ll": [
@@ -405348,7 +405369,7 @@
    "src": "https://www.bento.travel/new-zealand",
    "lgbtq_note": "Das Auswärtige Amt nennt für Neuseeland keine besonderen Strafrechtsbestimmungen für LGBTIQ-Reisende.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/neuseeland-node/neuseelandsicherheit/220146",
-   "checked": "2026-11-17",
+   "checked": "2026-12-18",
    "cont": "OC",
    "info": {
     "emergency": [
@@ -420842,7 +420863,7 @@
    "src": "https://www.visitguam.com/about-guam/entry-and-exit-formalities/",
    "lgbtq_note": "Gleichgeschlechtliche Handlungen sind seit 1978 legal, die Ehe ist seit 2015 geöffnet, es gibt Diskriminierungsschutz und eine jährliche Pride.",
    "lgbtq_src": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Guam",
-   "checked": "2026-11-17",
+   "checked": "2026-12-18",
    "cont": "OC",
    "info": {
     "emergency": [
@@ -727378,28 +727399,6 @@
    "lc": "Schladming"
   },
   {
-   "name": "Christmas Night Market (Queen Victoria Market)",
-   "city": "Melbourne",
-   "cc": "AU",
-   "lat": -37.814,
-   "lon": 144.963,
-   "start": "2026-11-25",
-   "end": "2026-12-16",
-   "month": 11,
-   "url": "https://thenightmarket.com.au/",
-   "last": "2026-12-09",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-11-25",
-    "2026-12-02",
-    "2026-12-09",
-    "2026-12-16"
-   ],
-   "place": "Queen Victoria Market",
-   "lc": "Melbourne"
-  },
-  {
    "name": "Reichsstädter Advent (Aalener Weihnachtsmarkt)",
    "city": "Aalen",
    "cc": "DE",
@@ -729148,22 +729147,6 @@
     "2026-12-30"
    ],
    "place": "Neuer Markt, Lange Straße"
-  },
-  {
-   "name": "Waiblinger Weihnachtsmarkt",
-   "city": "Waiblingen",
-   "cc": "DE",
-   "lat": 48.831,
-   "lon": 9.317,
-   "start": "2026-11-26",
-   "end": "2026-12-16",
-   "month": 11,
-   "url": "https://waiblingen.digital/aktuelles/waiblinger-weihnachtsmarkt-2026-festlicher-budenzauber-kunsthandwerk-und-eine-neue-wichtelkegelbahn",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Marktplatz/Altstadt",
-   "lc": "Stuttgart"
   },
   {
    "name": "Weidener Christkindlmarkt",
@@ -733822,26 +733805,6 @@
     "2026-12-23"
    ],
    "place": "Marktplatz am Schweinebrunnen"
-  },
-  {
-   "name": "Butzbacher Weihnachtsfunkeln",
-   "city": "Butzbach",
-   "cc": "DE",
-   "lat": 50.434,
-   "lon": 8.671,
-   "start": "2026-12-02",
-   "end": "2026-12-16",
-   "month": 12,
-   "url": "https://stadt-butzbach.de/kultur/weihnachtsfunkeln-auch-2026-wieder-an-drei-abenden/",
-   "last": "2026-12-09",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-02",
-    "2026-12-09",
-    "2026-12-16"
-   ],
-   "lc": "Frankfurt"
   },
   {
    "name": "Seehäusl Panorama Weihnacht",
@@ -740185,21 +740148,6 @@
    "cat": "xmas",
    "place": "Altstadt",
    "lc": "Bern"
-  },
-  {
-   "name": "Wichtelweihnachtsmarkt",
-   "city": "Neukirch/Lausitz",
-   "cc": "DE",
-   "lat": 51.097,
-   "lon": 14.308,
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "month": 12,
-   "url": "https://www.neukirch-lausitz.de/de/veranstaltungskalender.html",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Jugend- und Mehrgenerationenhaus"
   },
   {
    "name": "Weihnachtsmarkt in Perleberg",
