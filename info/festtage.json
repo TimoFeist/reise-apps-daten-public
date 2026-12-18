@@ -1,0 +1,184 @@
+{
+ "hinweis": "Festtage, die in den gesetzlichen Feiertagen (feiertage.json, date.nager.at) eines Landes fehlen, für den Gruß des Papierfliegers in App und Web. Nur Termine aus offiziellen Quellen (Regierung, Wetter- bzw. Kalenderamt), je Eintrag die Quelle in q. e = englischer Name, muss zu einer Festregel in Anim.kt/app.js passen (z. B. Diwali, Deepavali, Holi, Eid al-Fitr, Eid al-Adha, Lunar New Year, Mid-Autumn Festival, Hanukkah, Vesak Day, Buddha Purnima). l = Länder, d = Tage. merge_raw.py hängt sie als info.fest an jedes Land. geprueft = Tag der letzten Prüfung auf fehlende Termine (Cloud-Aufgabe „Termine“, etwa monatlich).",
+ "geprueft": "2026-12-18",
+ "fest": [
+  {
+   "e": "Lunar New Year",
+   "l": [
+    "CN",
+    "HK",
+    "MO",
+    "TW",
+    "SG",
+    "MY"
+   ],
+   "d": [
+    "2026-02-17",
+    "2027-02-06",
+    "2028-01-26",
+    "2029-02-13",
+    "2030-02-03"
+   ],
+   "q": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt"
+  },
+  {
+   "e": "Mid-Autumn Festival",
+   "l": [
+    "CN",
+    "HK",
+    "MO",
+    "TW",
+    "SG",
+    "MY"
+   ],
+   "d": [
+    "2026-09-25",
+    "2027-09-15",
+    "2028-10-03",
+    "2029-09-22",
+    "2030-09-12"
+   ],
+   "q": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt"
+  },
+  {
+   "e": "Diwali",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2026-11-08"
+   ],
+   "q": "https://cag.gov.in/uploads/media/Holiday-List-2026-069521fe6f358d0-89936988.pdf"
+  },
+  {
+   "e": "Diwali",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2027-10-29"
+   ],
+   "q": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
+  },
+  {
+   "e": "Deepavali",
+   "l": [
+    "SG"
+   ],
+   "d": [
+    "2026-11-08",
+    "2027-10-28"
+   ],
+   "q": "https://www.mom.gov.sg/employment-practices/public-holidays"
+  },
+  {
+   "e": "Holi",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2026-03-04"
+   ],
+   "q": "https://cag.gov.in/uploads/media/Holiday-List-2026-069521fe6f358d0-89936988.pdf"
+  },
+  {
+   "e": "Holi",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2027-03-23"
+   ],
+   "q": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
+  },
+  {
+   "e": "Eid al-Fitr",
+   "l": [
+    "SG",
+    "MY",
+    "ID",
+    "BN",
+    "IN",
+    "AE",
+    "SA",
+    "QA",
+    "OM",
+    "KW",
+    "BH",
+    "JO"
+   ],
+   "d": [
+    "2026-03-21",
+    "2027-03-10"
+   ],
+   "q": "https://www.mom.gov.sg/employment-practices/public-holidays"
+  },
+  {
+   "e": "Eid al-Adha",
+   "l": [
+    "SG",
+    "MY",
+    "ID",
+    "BN",
+    "IN",
+    "AE",
+    "SA",
+    "QA",
+    "OM",
+    "KW",
+    "BH",
+    "JO"
+   ],
+   "d": [
+    "2026-05-27",
+    "2027-05-17"
+   ],
+   "q": "https://www.mom.gov.sg/employment-practices/public-holidays"
+  },
+  {
+   "e": "Hanukkah",
+   "l": [
+    "IL"
+   ],
+   "d": [
+    "2026-12-05",
+    "2027-12-25",
+    "2028-12-13",
+    "2029-12-02",
+    "2030-12-21"
+   ],
+   "q": "https://www.hebcal.com"
+  },
+  {
+   "e": "Vesak Day",
+   "l": [
+    "SG"
+   ],
+   "d": [
+    "2026-05-31",
+    "2027-05-20"
+   ],
+   "q": "https://www.mom.gov.sg/employment-practices/public-holidays"
+  },
+  {
+   "e": "Buddha Purnima",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2026-05-01"
+   ],
+   "q": "https://cag.gov.in/uploads/media/Holiday-List-2026-069521fe6f358d0-89936988.pdf"
+  },
+  {
+   "e": "Buddha Purnima",
+   "l": [
+    "IN"
+   ],
+   "d": [
+    "2027-05-20"
+   ],
+   "q": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf"
+  }
+ ]
+}
