@@ -1,7 +1,7 @@
 {
  "copyright": "© 2026 Timo Feist. Alle Rechte vorbehalten. App-Namen und Marken gehören den jeweiligen Inhabern; Quellen je Eintrag in src.",
  "schema": 1,
- "version": "2026-12-18 10:19",
+ "version": "2026-12-19 01:15",
  "categories": [
   {
    "id": "entry",
@@ -335053,6 +335053,13 @@
        "pn": [
         "*"
        ]
+      },
+      {
+       "name": "Townsville Tours & Trails",
+       "cat": "tourism",
+       "pkg": "com.acoustiguidemobile.jezzine",
+       "note": "Audio-Stadtrundgänge des Stadtrats mit GPS-Stationen",
+       "src": "https://play.google.com/store/apps/details?id=com.acoustiguidemobile.jezzine"
       }
      ],
      "ll": [
@@ -341333,12 +341340,22 @@
      "match": [
       "Durban"
      ],
-     "apps": [],
-     "ll": [
-      -29.8583,
-      31.025
+     "apps": [
+      {
+       "name": "Visit Durban",
+       "cat": "tourism",
+       "pkg": "com.visit.durban_travel",
+       "note": "Offizielle Stadt-App mit Stränden, Touren und Events",
+       "src": "https://play.google.com/store/apps/details?id=com.visit.durban_travel"
+      },
+      {
+       "name": "eThekwini Mobile App",
+       "cat": "safety",
+       "pkg": "eThekwini.municipality",
+       "note": "Stadt-App mit Verkehrsmeldungen und Notrufnummern",
+       "src": "https://play.google.com/store/apps/details?id=eThekwini.municipality"
+      }
      ],
-     "ziel": 1,
      "sights": [
       {
        "n": "uShaka Marine World",
@@ -342303,10 +342320,6 @@
      ]
     },
     "holidays": [
-     {
-      "d": "2026-12-16",
-      "n": "Day of Reconciliation"
-     },
      {
       "d": "2026-12-25",
       "n": "Christmas Day"
@@ -407941,7 +407954,7 @@
    "src": "https://www.auswaertiges-amt.de/de/service/laender/seychellen-node/seychellensicherheit-226912",
    "lgbtq_note": "Homosexuelle Handlungen sind auf den Seychellen nicht strafbar.",
    "lgbtq_src": "https://www.auswaertiges-amt.de/de/service/laender/seychellen-node/seychellensicherheit-226912",
-   "checked": "2026-11-17",
+   "checked": "2026-12-19",
    "cont": "AF",
    "info": {
     "emergency": [
@@ -422873,7 +422886,7 @@
    "src": "https://www.auswaertiges-amt.de/de/service/laender/frankreich-node/frankreichsicherheit-209524",
    "lgbtq_note": "Es gilt französisches Recht: keine Strafbarkeit, gleichgeschlechtliche Ehe seit 2013 möglich, Schutz vor Diskriminierung, Rae-rae sind traditionell Teil der Gesellschaft.",
    "lgbtq_src": "https://equaldex.com/region/french-polynesia",
-   "checked": "2026-11-17",
+   "checked": "2026-12-19",
    "cont": "OC",
    "info": {
     "emergency": [
@@ -434147,6 +434160,13 @@
        "src": "https://play.google.com/store/apps/details?id=jp.noruuu.ride.kochitaxi",
        "ios": 6744643794,
        "ic": "zRd-jVS3rQDTadKHMKcDQ5q8Vo0Nqv_vo8XdaB2r71I7S1umpiVoP4hkH7Wmk7OOr2yBnj1X_B5WUgqkivaJ"
+      },
+      {
+       "name": "Kochi Bousai",
+       "cat": "safety",
+       "pkg": "jp.lg.kochi.bousai",
+       "note": "Katastrophen-App der Präfektur mit Warnungen und Pegeln",
+       "src": "https://play.google.com/store/apps/details?id=jp.lg.kochi.bousai"
       }
      ],
      "sights": [
@@ -439038,6 +439058,13 @@
        "req": "App auf Japanisch",
        "src": "https://ryuto-link.com/",
        "ic": "RPUPyWTg97vcdtqd6DFI7c5enHqZ-rhpo5k9eGAwkjKbgYhL5QsTJQpvf0XuLFZH-ujX3U9FszOK-Eal0naot3o"
+      },
+      {
+       "name": "Niigata Bousai Navi",
+       "cat": "safety",
+       "pkg": "jp.lg.niigata.pref.bousai",
+       "note": "Warnungen, Gefahrenkarten und Notunterkünfte der Präfektur",
+       "src": "https://play.google.com/store/apps/details?id=jp.lg.niigata.pref.bousai"
       }
      ],
      "sights": [
@@ -512779,6 +512806,13 @@
        "src": "https://www.gentingskyworlds.com/",
        "ios": 1549139441,
        "ic": "y8IH5zl5yze97oCecJq2-wXDh6nqPPT65DzBAknHNZcqHDhpuevxiTTxBnooQvqpNYnAxZq0t86K3oWPTBaI-Q"
+      },
+      {
+       "name": "Resorts World Genting",
+       "cat": "tourism",
+       "pkg": "com.rwgenting.graviton",
+       "note": "Hotels, Tickets und Infos für das Bergresort buchen",
+       "src": "https://play.google.com/store/apps/details?id=com.rwgenting.graviton"
       }
      ],
      "sights": [
@@ -518808,6 +518842,13 @@
      "src": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
      "ios": 686449807,
      "ic": "PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0"
+    },
+    {
+     "name": "Hello Bus ET",
+     "cat": "rail",
+     "pkg": "com.hellobus_et.hello_bus",
+     "note": "Fernbustickets vieler Busfirmen in ganz Äthiopien",
+     "src": "https://play.google.com/store/apps/details?id=com.hellobus_et.hello_bus"
     }
    ],
    "cities": [
@@ -590995,11 +591036,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-16",
-      "n": "اليوم الوطني",
-      "e": "National Day"
-     },
-     {
       "d": "2026-12-17",
       "n": "اليوم الوطني",
       "e": "National Day"
@@ -639259,11 +639295,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-16",
-      "n": "বিজয় দিবস",
-      "e": "Victory Day"
-     },
-     {
       "d": "2026-12-25",
       "n": "বড়দিন",
       "e": "Christmas Day"
@@ -672326,11 +672357,6 @@
     },
     "holidays": [
      {
-      "d": "2026-12-16",
-      "n": "Тәуелсіздік күні",
-      "e": "Independence Day"
-     },
-     {
       "d": "2027-01-01",
       "n": "Жаңа жыл",
       "e": "New Year's Day"
@@ -695834,26 +695860,6 @@
     "2026-12-22"
    ],
    "lc": "Heidelberg"
-  },
-  {
-   "name": "GAYnachtsmarkt",
-   "city": "Stuttgart",
-   "cc": "DE",
-   "lat": 48.776,
-   "lon": 9.177,
-   "start": "2026-11-26",
-   "end": "2026-12-17",
-   "month": 11,
-   "url": "https://www.stuttgart-pride.de/event/gaynachtsmarkt-2/2026-12-03/",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-11-26",
-    "2026-12-03",
-    "2026-12-10",
-    "2026-12-17"
-   ],
-   "lc": "Stuttgart"
   },
   {
    "name": "POPair Party",
@@ -736801,27 +736807,6 @@
    "place": "Altstadt"
   },
   {
-   "name": "Adventsbasar in der Mit-Mach-Werkstatt",
-   "city": "Senftenberg",
-   "cc": "DE",
-   "lat": 51.525,
-   "lon": 14.002,
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.reiseland-brandenburg.de/veranstaltung/lausitzer-seenland/adventsbasar-in-der-mit-mach-werkstatt/",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "place": "Mittendrin Senftenberg e.V., Markt 1"
-  },
-  {
    "name": "Weihnachtsmarkt Sternschanze",
    "city": "Sternschanze",
    "cc": "DE",
@@ -737052,26 +737037,6 @@
    ],
    "place": "Innenstadt",
    "lc": "Heidelberg"
-  },
-  {
-   "name": "Winterzauber Bad Königshofen",
-   "city": "Bad Königshofen im Grabfeld",
-   "cc": "DE",
-   "lat": 50.301,
-   "lon": 10.469,
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.hassberge-tourismus.de/detail/id=5fcf5b700d41be5c3a640328",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-03",
-    "2026-12-10",
-    "2026-12-17"
-   ],
-   "place": "Marktplatz"
   },
   {
    "name": "Bad Kötztinger Christkindlmarkt",
@@ -737312,26 +737277,6 @@
     "2026-12-20"
    ],
    "place": "Oberer Marktplatz"
-  },
-  {
-   "name": "Advent am Marktplatz",
-   "city": "Grabenstätt",
-   "cc": "DE",
-   "lat": 47.845,
-   "lon": 12.543,
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.chiemsee-alpenland.de/_Resources/Persistent/6e208e1fbb1806c57ca9dbfc8d9543856d6a8810/%C3%9Cbersicht%20Christkindlm%C3%A4rkte%202026.pdf",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-03",
-    "2026-12-10",
-    "2026-12-17"
-   ],
-   "place": "Marktplatz"
   },
   {
    "name": "Granitweihnacht 2026",
@@ -737657,26 +737602,6 @@
    ],
    "place": "Rathausplatz",
    "lc": "Frankfurt"
-  },
-  {
-   "name": "Biber Weihnachtswäldchen",
-   "city": "Ostbevern",
-   "cc": "DE",
-   "lat": 52.04,
-   "lon": 7.842,
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://wirtschaft-ostbevern.de/",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-03",
-    "2026-12-10",
-    "2026-12-17"
-   ],
-   "place": "Hauptstraße 43"
   },
   {
    "name": "Sagenhafte Weihnachtswelt",
@@ -740594,32 +740519,6 @@
    "place": "Naturschutzzentrum"
   },
   {
-   "name": "Advent in der Alpenstadt",
-   "city": "Sonthofen",
-   "cc": "DE",
-   "lat": 47.518,
-   "lon": 10.283,
-   "start": "2026-12-07",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.allgaeu.de/veranstaltungen/advent-in-der-alpenstadt",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "days": [
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "place": "Spitalplatz",
-   "lc": "Oberstdorf"
-  },
-  {
    "name": "Adventdorf am Hauptplatz Bad Radkersburg",
    "city": "Bad Radkersburg",
    "cc": "AT",
@@ -742280,53 +742179,6 @@
    "place": "Altstadtinsel Ried"
   },
   {
-   "name": "Weihnachtsmarkt in der Kita Regenbogen",
-   "city": "Guben",
-   "cc": "DE",
-   "lat": 51.95,
-   "lon": 14.706,
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.reiseland-brandenburg.de/veranstaltung/lausitzer-seenland/adventskalender-weihnachtsmarkt-in-der-kita/",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Kita Regenbogen, Goethestraße 90"
-  },
-  {
-   "name": "Weihnachtsmarkt der Grundschule Lindenberg",
-   "city": "Lindenberg",
-   "cc": "DE",
-   "lat": 52.603,
-   "lon": 13.524,
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.ahrensfelde.de/portal/meldungen/weihnachtsmaerkte-und-adventsveranstaltungen-2026-in-der-gemeinde-900000644-30601.html?rubrik=900000033",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Grundschule Lindenberg",
-   "lc": "Berlin"
-  },
-  {
-   "name": "Weihnachtsmarkt am Hopfenteich",
-   "city": "Markranstädt",
-   "cc": "DE",
-   "lat": 51.301,
-   "lon": 12.22,
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.markranstaedt.de/de/lebendiger_adventskalender.html",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "place": "Hopfenteich",
-   "lc": "Leipzig"
-  },
-  {
    "name": "Monheimer Weihnachtsmarkt",
    "city": "Monheim",
    "cc": "DE",
@@ -742372,21 +742224,6 @@
    "cat": "xmas",
    "place": "Innenstadt / Rathaus",
    "lc": "Hanover"
-  },
-  {
-   "name": "Kuchenmarkt & Spitzweckendorf",
-   "city": "Wolfach",
-   "cc": "DE",
-   "lat": 48.293,
-   "lon": 8.216,
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "month": 12,
-   "url": "https://www.schwarzwald-kinzigtal.info",
-   "last": "2026-12-02",
-   "type": "fest",
-   "cat": "xmas",
-   "lc": "Black Forest"
   },
   {
    "name": "Mercat del Llibre per Nadal al Mercat de Sant Antoni",
