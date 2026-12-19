@@ -1,7 +1,7 @@
 {
 "src": "https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv",
 "license": "CC BY 3.0, MobilityData",
-"checked": "2026-12-18",
+"checked": "2026-12-19",
 "systems": [
 {
 "id": "dott-abu-dhabi",
@@ -8136,6 +8136,15 @@
 ]
 },
 {
+"id": "rydelillestrom",
+"cc": "NO",
+"loc": "Lillestrom",
+"name": "Ryde Lillestrøm",
+"url": "https://www.ryde-technology.com/",
+"pkg": "com.ryde_android",
+"ff": []
+},
+{
 "id": "getaround_lorenskog",
 "cc": "NO",
 "loc": "Lorenskog",
@@ -8189,15 +8198,6 @@
 "ff": [
 "car"
 ]
-},
-{
-"id": "otto",
-"cc": "NO",
-"loc": "Norway",
-"name": "Otto",
-"url": "https://www.otto.no/",
-"pkg": "com.regap.biliblant",
-"ff": []
 },
 {
 "id": "getaround_oslo",
@@ -10766,13 +10766,13 @@
 "t": "àVélo",
 "checked": "2026-11-26"
 },
-"com.regap.biliblant": {
-"t": "Otto",
-"checked": "2026-12-18"
-},
 "com.ridedott.rider": {
 "t": "Dott (previously TIER)",
 "checked": "2026-11-26"
+},
+"com.ryde_android": {
+"t": "Ryde - Always nearby",
+"checked": "2026-12-19"
 },
 "com.tam_way.mobiletickets": {
 "t": "M'Ticket - TaM mobile ticket",
